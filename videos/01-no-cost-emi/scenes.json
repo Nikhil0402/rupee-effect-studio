@@ -1,0 +1,1102 @@
+{
+ "slug": "01-no-cost-emi",
+ "title": "No-Cost EMI Was Never Free (obviously)",
+ "format": "investigation",
+ "targetSeconds": 825,
+ "scenes": [
+  {
+   "id": "s01",
+   "beat": "cold-open",
+   "vo": "The ad said zero interest. You checked. Six EMIs, and they add up to the phone's price. Zero interest.",
+   "notes": [
+    "[VISUAL: 0:00 phone box on a counter, green \"No Cost EMI\" sticker]",
+    "[VISUAL: 0:05 a credit card statement slides in; one line glows]",
+    "[ON-SCREEN: 0:06 \"Interest: ₹0\" in green]",
+    "Retention: contradiction lands at 0:08. Contract with a count by 0:25. **[LOOP 1 OPEN: where did ₹796 come from?]** **[LOOP 5 OPEN: the one question at the counter]**"
+   ],
+   "layers": [
+    {
+     "c": "Product",
+     "props": {
+      "kind": "phone",
+      "sticker": "No Cost EMI"
+     },
+     "at": 0,
+     "slot": "left"
+    },
+    {
+     "c": "Headline",
+     "props": {
+      "text": "Zero interest.",
+      "highlight": "Zero",
+      "tone": "fix"
+     },
+     "at": "w:zero",
+     "until": "w:checked",
+     "slot": "right"
+    },
+    {
+     "c": "PhoneMock",
+     "props": {
+      "screen": "statement",
+      "title": "6 EMIs",
+      "lines": [
+       {
+        "text": "EMI 1/6",
+        "amount": "✓"
+       },
+       {
+        "text": "EMI 2/6",
+        "amount": "✓"
+       },
+       {
+        "text": "EMI 3/6",
+        "amount": "✓"
+       },
+       {
+        "text": "EMI 4/6",
+        "amount": "✓"
+       },
+       {
+        "text": "EMI 5/6",
+        "amount": "✓"
+       },
+       {
+        "text": "EMI 6/6",
+        "amount": "✓"
+       },
+       {
+        "text": "6 EMIs",
+        "amount": "₹1,00,000",
+        "tone": "fix",
+        "glow": true,
+        "at": 2.4
+       }
+      ]
+     },
+     "at": "w:checked",
+     "slot": "right",
+     "tall": {
+      "slot": "bottom"
+     }
+    }
+   ],
+   "camera": {
+    "zoomFrom": 1,
+    "zoomTo": 1.06,
+    "x": 0,
+    "y": 0
+   },
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "0:00"
+  },
+  {
+   "id": "s02",
+   "beat": "cold-open",
+   "vo": "So why does your card statement show seven hundred and ninety-six rupees you never agreed to?",
+   "notes": [
+    "[ON-SCREEN: 0:08 red \"+₹796\" slams in beside it]"
+   ],
+   "layers": [
+    {
+     "c": "PhoneMock",
+     "props": {
+      "screen": "statement",
+      "title": "Card statement",
+      "lines": [
+       {
+        "text": "Interest",
+        "amount": "₹0",
+        "tone": "fix"
+       },
+       {
+        "text": "GST on EMI interest",
+        "amount": "₹225",
+        "tone": "cost",
+        "glow": true,
+        "at": 1.4
+       }
+      ]
+     },
+     "at": 0,
+     "slot": "left"
+    },
+    {
+     "c": "RupeeMeter",
+     "props": {
+      "sign": "+",
+      "steps": [
+       {
+        "value": 796,
+        "at": 0.1,
+        "label": "you never agreed to"
+       }
+      ],
+      "tone": "cost"
+     },
+     "at": "w:seven",
+     "slot": "right",
+     "tall": {
+      "slot": "bottom"
+     }
+    }
+   ],
+   "minDuration": 0,
+   "pauseAfter": 0.5,
+   "scriptTime": "0:08"
+  },
+  {
+   "id": "s03",
+   "beat": "cold-open",
+   "vo": "By the end of this video, you'll know exactly where it came from. You'll know the three costs hiding inside no-cost EMI, from easiest to spot to hardest. And the one question that gets you a better deal at the counter.",
+   "notes": [
+    "[ON-SCREEN: 0:22 counter \"3 hidden costs\" with three empty slots]"
+   ],
+   "layers": [
+    {
+     "c": "CostSlots",
+     "props": {
+      "title": "3 hidden costs",
+      "count": 3,
+      "lockLast": true
+     },
+     "at": 0,
+     "slot": "center"
+    },
+    {
+     "c": "Headline",
+     "props": {
+      "text": "+ the one question to ask at the counter",
+      "highlight": "one question",
+      "size": 64
+     },
+     "at": "w:question",
+     "slot": "lower-third"
+    }
+   ],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [
+     1,
+     5
+    ],
+    "paid": []
+   },
+   "scriptTime": "0:14"
+  },
+  {
+   "id": "s04",
+   "beat": "popular-story",
+   "vo": "Here's the story everyone believes.",
+   "notes": [
+    "[VISUAL: 0:30 phone screen with a product page]",
+    "Retention: visual changes at 0:50, 1:10, 1:40. **[LOOP 2 OPEN: RBI's two words, 1:45]** \"That's what they want you to think\" turn at 1:58."
+   ],
+   "layers": [
+    {
+     "c": "Headline",
+     "props": {
+      "text": "The story everyone believes",
+      "highlight": "believes",
+      "sub": "The popular story"
+     },
+     "at": 0,
+     "slot": "center"
+    }
+   ],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "0:30"
+  },
+  {
+   "id": "s05",
+   "beat": "popular-story",
+   "vo": "You open a shopping app. A phone costs one lakh rupees. Under the price, a little green tag. No Cost EMI. Six months.",
+   "notes": [],
+   "layers": [
+    {
+     "c": "PhoneMock",
+     "props": {
+      "screen": "product",
+      "title": "Shopping app",
+      "price": "₹1,00,000",
+      "sticker": "No Cost EMI · 6 months"
+     },
+     "at": 0,
+     "slot": "left"
+    },
+    {
+     "c": "Character",
+     "props": {
+      "who": "rahul",
+      "pose": "happy",
+      "label": "Rahul, 27"
+     },
+     "at": 0.6,
+     "slot": "right",
+     "tall": {
+      "slot": "bottom"
+     }
+    }
+   ],
+   "minDuration": 0,
+   "pauseAfter": 0.5,
+   "scriptTime": "0:32"
+  },
+  {
+   "id": "s06",
+   "beat": "popular-story",
+   "vo": "And it feels true. In the store, the salesperson says, \"Sir, same price, just in instalments.\" The app puts a big zero next to the word interest. You add up the six payments, and they come to about one lakh. Where's the catch?",
+   "notes": [
+    "[VISUAL: 0:50 cartoon salesperson, speech bubble]"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "0:42"
+  },
+  {
+   "id": "s07",
+   "beat": "popular-story",
+   "vo": "And it's everywhere. Phones, laptops, fridges, even the TV in your parents' living room. Big festive sale, small green tag.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "1:00"
+  },
+  {
+   "id": "s08",
+   "beat": "popular-story",
+   "vo": "Most people stop right there. That's exactly where they're meant to stop.",
+   "notes": [
+    "[VISUAL: 1:10 six coins stack into \"₹1,00,000\"]"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "1:08"
+  },
+  {
+   "id": "s09",
+   "beat": "popular-story",
+   "vo": "Because here's something that shouldn't exist if this were really free.",
+   "notes": [
+    "[ON-SCREEN: 1:15 \"6 EMIs = ₹1,00,000 ✓\"]"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "1:13"
+  },
+  {
+   "id": "s10",
+   "beat": "popular-story",
+   "vo": "In 2013, the Reserve Bank of India wrote to every commercial bank in the country about zero percent EMI schemes. In that letter, there's one line that describes the whole idea in two words. We'll read it out in a couple of minutes.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "1:18"
+  },
+  {
+   "id": "s11",
+   "beat": "popular-story",
+   "vo": "For now, hold on to this. The bank that funds your no-cost EMI is not a charity. It is charging interest. Every rupee of it. Someone just pays it before you get to see it.",
+   "notes": [
+    "[VISUAL: 1:40 an old typed letter on RBI-style letterhead, one line blurred out (no real logo)]",
+    "[ON-SCREEN: 1:45 blurred line with a yellow \"?\" tag]"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [
+     2
+    ],
+    "paid": []
+   },
+   "scriptTime": "1:36"
+  },
+  {
+   "id": "s12",
+   "beat": "popular-story",
+   "vo": "So the deal isn't \"no interest\". The deal is \"interest you don't see\".",
+   "notes": [
+    "[ON-SCREEN: 1:55 \"No interest\" crossed out in yellow, \"Interest you don't see\" written below]"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "1:50"
+  },
+  {
+   "id": "s13",
+   "beat": "popular-story",
+   "vo": "And that's what they want you to think is free.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "1:56"
+  },
+  {
+   "id": "s14",
+   "beat": "sting",
+   "vo": "",
+   "notes": [
+    "[VISUAL: 3-second ₹ logo, yellow highlighter swipe, asterisk pop. No VO.]"
+   ],
+   "layers": [
+    {
+     "c": "Sting",
+     "props": {},
+     "at": 0,
+     "slot": "full"
+    }
+   ],
+   "minDuration": 3,
+   "pauseAfter": 0.25,
+   "scriptTime": "2:00"
+  },
+  {
+   "id": "s15",
+   "beat": "machine",
+   "vo": "So let's follow the money. Same phone, one lakh rupees. Three characters. You. The shop or the brand. And the bank behind your credit card.",
+   "notes": [
+    "[VISUAL: 2:10 three characters on a board: Rahul, Shop, Bank]",
+    "Retention: rehook at 3:45 (callback to ₹796). **[LOOP 2 PAID, 4:25]** **[LOOP 3 OPEN, 4:50: the biggest cost isn't on checkout or the statement]** **[LOOP 6 OPEN, 4:35: RBI's \"weapon\" line]** Fourth character tease (paid at 7:30)."
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.5,
+   "scriptTime": "2:10"
+  },
+  {
+   "id": "s16",
+   "beat": "machine",
+   "vo": "Step one. You pick no-cost EMI for six months. The bank lends you the money, and it charges interest. In one bank's published offer terms, that rate is fifteen percent a year. On one lakh, over six months, that works out to about four thousand four hundred and twenty rupees of interest.",
+   "notes": [
+    "[VISUAL: 2:40 arrow Bank → Rahul \"₹1,00,000 loan\"; arrow Rahul → Bank \"₹4,420 interest\" in red]"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.5,
+   "scriptTime": "2:20"
+  },
+  {
+   "id": "s17",
+   "beat": "machine",
+   "vo": "Step two. The shop or the brand pays that interest for you. Not to you. For you. It shows up as a discount. One payments company's guide for merchants says it plainly: the merchant bears the cost of no-cost EMI. It's given to you as an upfront discount, and the merchant gets paid the order amount minus that interest.",
+   "notes": [
+    "[ON-SCREEN: 2:55 \"Interest ₹4,420 at 15% a year, 6 months (example rate)\"]"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "2:41"
+  },
+  {
+   "id": "s18",
+   "beat": "machine",
+   "vo": "And it isn't always instant. One bank's own guide says the interest benefit is either cut from the price upfront, or credited back to your card within ninety to a hundred and twenty days. So on some deals, you pay the interest first and wait months to get it back.",
+   "notes": [
+    "[VISUAL: 3:10 arrow Shop → Bank \"₹4,420\" with label \"discount\"]",
+    "[ON-SCREEN: 3:20 merchant-guide quote in mono with source tag]"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "3:04"
+  },
+  {
+   "id": "s19",
+   "beat": "machine",
+   "vo": "So look at the board. The bank gets its full interest, from a company that isn't going to miss a payment. The shop gets a sale that might not have happened at one lakh in one go. And you get the phone, at a price that looks untouched.",
+   "notes": [
+    "[VISUAL: 3:40 scoreboard: Bank ✓, Shop ✓, Rahul \"₹0?\"]"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "3:24"
+  },
+  {
+   "id": "s20",
+   "beat": "machine",
+   "vo": "So far nobody has paid a rupee extra. So where does seven hundred and ninety-six come from?",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "3:43"
+  },
+  {
+   "id": "s21",
+   "beat": "machine",
+   "vo": "Here's the turn. That discount is sized to cancel the interest. Just the interest. Anything charged on top of the interest, or next to it, isn't in the discount. And there's a fourth character in this flow chart you haven't met yet. We'll meet them in the scan.",
+   "notes": [
+    "[VISUAL: 4:05 a fourth empty chair slides into the frame, silhouette only]"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "3:50"
+  },
+  {
+   "id": "s22",
+   "beat": "machine",
+   "vo": "Now, that RBI letter. September 2013. Here's the line. RBI wrote that in zero percent EMI schemes, \"the interest element is often camouflaged and passed on to customer in the form of processing fee.\" And then the two words: \"the very concept of zero percent interest is non-existent.\"",
+   "notes": [
+    "[VISUAL: 4:15 RBI letter un-blurs, highlighter runs across the two lines]",
+    "[ON-SCREEN: 4:20 \"RBI, 17 Sep 2013\" source tag]"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [],
+    "paid": [
+     2
+    ]
+   },
+   "scriptTime": "4:09"
+  },
+  {
+   "id": "s23",
+   "beat": "machine",
+   "vo": "Non-existent. That's the regulator, not me.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "4:28"
+  },
+  {
+   "id": "s24",
+   "beat": "machine",
+   "vo": "And today, RBI's card rules go further. There's a line in them that's basically a weapon for you, and almost nobody uses it. It's coming up.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [
+     6
+    ],
+    "paid": []
+   },
+   "scriptTime": "4:31"
+  },
+  {
+   "id": "s25",
+   "beat": "machine",
+   "vo": "But first, the bad news is smaller than you think, and also bigger. The first two costs are a few hundred rupees each. The third one is bigger than both of them put together. And it isn't on the checkout page. It isn't even on your statement.",
+   "notes": [
+    "[VISUAL: 4:50 three cost slots, third one glows red with a lock]",
+    "[ON-SCREEN: 4:50 \"Cost #3 > Cost #1 + Cost #2\"]"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.5,
+   "loops": {
+    "open": [
+     3
+    ],
+    "paid": []
+   },
+   "rehook": true,
+   "scriptTime": "4:41"
+  },
+  {
+   "id": "s26",
+   "beat": "fine-print",
+   "vo": "Clause one. The easiest to spot, because it's often right there at checkout, in small grey text.",
+   "notes": [
+    "[VISUAL: 5:00 checkout screen zooms to a tiny grey line]",
+    "[ON-SCREEN: clause in mono, yellow highlight on \"borne by\". ₹ meter: ₹0 → ₹299 → ₹353 (red). Label \"Cost #1\"]"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "5:00"
+  },
+  {
+   "id": "s27",
+   "beat": "fine-print",
+   "vo": "Here's the line from that bank's offer terms. \"The processing fee, GST/taxes as applicable on Merchant/Brand EMI will be borne by the\" card holder. Borne by. That's you.",
+   "notes": [
+    "[VISUAL: 5:25 clause card slides in]"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "5:11"
+  },
+  {
+   "id": "s28",
+   "beat": "fine-print",
+   "vo": "What does Rahul expect? Zero. It says no cost.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "5:30"
+  },
+  {
+   "id": "s29",
+   "beat": "fine-print",
+   "vo": "What's the actual number? Another bank's published charges list the processing fee on a merchant EMI at two hundred and ninety-nine rupees, plus GST. GST at eighteen percent adds fifty-four. So three hundred and fifty-three rupees, gone before your first EMI.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.5,
+   "scriptTime": "5:36"
+  },
+  {
+   "id": "s30",
+   "beat": "fine-print",
+   "vo": "And remember RBI's 2013 line? Interest camouflaged as a processing fee. Thirteen years later, the fee is still there. It's just smaller, and it's written down now.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "6:03"
+  },
+  {
+   "id": "s31",
+   "beat": "fine-print",
+   "vo": "Not huge. But it's not zero. And it's the smallest of the three.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "6:21"
+  },
+  {
+   "id": "s32",
+   "beat": "mode-change",
+   "vo": "Quick pause. If you've ever done a no-cost EMI, open your last credit card statement right now. Search for the letters G, S, T. I'll wait.",
+   "notes": [
+    "[VISUAL: full-screen phone mock of a generic statement, search bar typing \"GST\", a 5-second countdown ring]",
+    "[ON-SCREEN: \"PAUSE. Open your statement. Search 'GST'.\" Countdown 5…1]",
+    "Retention: mode change at the halfway mark. Rehook to ₹796."
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "modeChange": true,
+   "scriptTime": "6:30"
+  },
+  {
+   "id": "s33",
+   "beat": "mode-change",
+   "vo": "Found a small line you don't remember agreeing to? Good. That's cost number two. And that's the seven ninety-six.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "rehook": true,
+   "scriptTime": "6:47"
+  },
+  {
+   "id": "s34",
+   "beat": "fine-print",
+   "vo": "Clause two. Here's how another bank words it on its EMI charges page. \"GST will be applicable on interest amount, processing fee & foreclosure charges.\"",
+   "notes": [
+    "[VISUAL: 7:00 clause card]",
+    "[ON-SCREEN: yellow highlight on \"interest amount\". ₹ meter: ₹353 → ₹1,149 (red). Month strip: ₹225 · ₹189 · ₹152 · ₹115 · ₹77 · ₹39 = ₹796]",
+    "Retention: **[LOOP 1 PAID, 7:55]** Fourth character paid."
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "7:00"
+  },
+  {
+   "id": "s35",
+   "beat": "fine-print",
+   "vo": "On interest amount. Remember, the discount paid the interest. Nobody paid the tax on the interest. Except you.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "7:09"
+  },
+  {
+   "id": "s36",
+   "beat": "fine-print",
+   "vo": "And here's our fourth character. The government. Eighteen percent of the interest.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "7:16"
+  },
+  {
+   "id": "s37",
+   "beat": "fine-print",
+   "vo": "What does Rahul expect? Zero. The interest was zero, so the tax on it should be zero.",
+   "notes": [
+    "[VISUAL: 7:25 fourth chair from 4:05 lights up: government character]"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "7:20"
+  },
+  {
+   "id": "s38",
+   "beat": "fine-print",
+   "vo": "The actual number: eighteen percent of four thousand four hundred and twenty is seven hundred and ninety-six rupees.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.5,
+   "scriptTime": "7:26"
+  },
+  {
+   "id": "s39",
+   "beat": "fine-print",
+   "vo": "And it's harder to spot because it never arrives in one piece. It drips. Two hundred and twenty-five in month one. A hundred and eighty-nine in month two. Smaller every month, until it's thirty-nine. Six small lines you'd never question. Each one looks like a rounding error. Together, they're a dinner for two.",
+   "notes": [
+    "[VISUAL: 7:45 six statement lines drip into a bucket]"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "7:33"
+  },
+  {
+   "id": "s40",
+   "beat": "fine-print",
+   "vo": "That's your seven ninety-six. Mystery solved. But we're not done, because I promised you the third cost is bigger than these two combined.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [],
+    "paid": [
+     1
+    ]
+   },
+   "scriptTime": "7:52"
+  },
+  {
+   "id": "s41",
+   "beat": "counter",
+   "vo": "Now the weapon. RBI's current credit card directions say card issuers must be fully transparent when converting a purchase to EMI, \"by clearly indicating the principal, interest and upfront discount provided by the merchant/card-issuer (to make it no cost), prior to the conversion.\" It must also be shown separately on your bill.",
+   "notes": [
+    "[VISUAL: clause card, green border]",
+    "[ON-SCREEN: green highlight on \"prior to the conversion\" and \"separately indicated in the credit card bill\". Source tag \"RBI Credit Card & Debit Card Directions, 2025, para 12(3)\"]",
+    "Retention: **[LOOP 6 PAID]**"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "8:00"
+  },
+  {
+   "id": "s42",
+   "beat": "counter",
+   "vo": "Before you tap convert, the bank has to show you the interest. You just have to look.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [],
+    "paid": [
+     6
+    ]
+   },
+   "scriptTime": "8:23"
+  },
+  {
+   "id": "s43",
+   "beat": "fine-print",
+   "vo": "Clause three. The hardest to spot, because it's not at checkout and it's not on your statement. It only shows up when you try to leave.",
+   "notes": [
+    "[VISUAL: 8:30 a \"Pay off now\" button; Rahul taps it; a trapdoor opens under the button]",
+    "[ON-SCREEN: mono clause \"Merchant EMI: 3% on Principal Outstanding\", yellow on \"3%\". ₹ meter jumps: ₹67,491 × 3% = ₹2,025 → +GST → ₹2,389 (red). Side-by-side: \"#1 + #2 = ₹1,149\" vs \"#3 = ₹2,389\"]",
+    "Retention: **[LOOP 3 PAID, 9:10]**"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "8:30"
+  },
+  {
+   "id": "s44",
+   "beat": "fine-print",
+   "vo": "Say you get a bonus in month two and think, let me just clear this EMI. It's interest-free anyway, right?",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "8:39"
+  },
+  {
+   "id": "s45",
+   "beat": "fine-print",
+   "vo": "That same bank's charges page lists foreclosure on a merchant EMI at three percent of the principal outstanding. Plus GST.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "8:45"
+  },
+  {
+   "id": "s46",
+   "beat": "fine-print",
+   "vo": "After two EMIs, about sixty-seven and a half thousand is still outstanding. Three percent of that is two thousand and twenty-five. GST takes it to two thousand three hundred and eighty-nine rupees.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.5,
+   "scriptTime": "8:52"
+  },
+  {
+   "id": "s47",
+   "beat": "fine-print",
+   "vo": "Bigger than costs one and two put together.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "9:02"
+  },
+  {
+   "id": "s48",
+   "beat": "fine-print",
+   "vo": "The cost of getting in is a few hundred rupees. The cost of getting out is a few thousand. That's not an accident. That's a door that only swings one way.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.5,
+   "loops": {
+    "open": [],
+    "paid": [
+     3
+    ]
+   },
+   "scriptTime": "9:05"
+  },
+  {
+   "id": "s49",
+   "beat": "who-benefits",
+   "vo": "So who designed it this way?",
+   "notes": [
+    "[VISUAL: 9:15 board returns, each character gets a ₹ bag sized to its share]",
+    "Retention: **[LOOP 4 OPEN, 9:55: \"one more thing\"]** **[LOOP 4 PAID, 10:35]** Reframe at 11:15 (82% of runtime)."
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "9:15"
+  },
+  {
+   "id": "s50",
+   "beat": "who-benefits",
+   "vo": "Start with the bank. It gets its full interest, paid by a business instead of a stranger. It keeps the processing fee. And if you leave early, there's a charge for that too.",
+   "notes": [
+    "[ON-SCREEN: 9:30 \"Bank: interest + ₹299 fee · Shop: the sale · Govt: 18% GST · You: 6 months\"]"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "9:18"
+  },
+  {
+   "id": "s51",
+   "beat": "who-benefits",
+   "vo": "The shop gets a sale. The discount is a marketing cost, and it can be cheaper than cutting the price for everyone.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "9:33"
+  },
+  {
+   "id": "s52",
+   "beat": "who-benefits",
+   "vo": "The government gets eighteen percent on the interest, and on the fee.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "9:43"
+  },
+  {
+   "id": "s53",
+   "beat": "who-benefits",
+   "vo": "And you get something real: six months to pay. That's worth something. Just not zero.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [
+     4
+    ],
+    "paid": []
+   },
+   "scriptTime": "9:49"
+  },
+  {
+   "id": "s54",
+   "beat": "who-benefits",
+   "vo": "And the deal has conditions of its own. That bank's shopping guide from earlier says you get no-cost EMI only if the order isn't cancelled, returned or exchanged. One electronics chain's terms say you can't even have a second item in the cart. Every condition is a way the zero can quietly stop being zero.",
+   "notes": [
+    "[VISUAL: 10:00 split screen: \"No-cost EMI\" vs \"Card EMI + instant discount\"]",
+    "[ON-SCREEN: 10:15 mono clause from offer terms with \"(past offer, Jan–Feb 2026)\" tag]"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "9:56"
+  },
+  {
+   "id": "s55",
+   "beat": "who-benefits",
+   "vo": "But there's one more thing, and it's my favourite. Sometimes picking no-cost EMI switches off a different discount.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "10:21"
+  },
+  {
+   "id": "s56",
+   "beat": "who-benefits",
+   "vo": "Here's a real offer from earlier this year. One bank's card, at one electronics chain: seven and a half percent instant discount, up to three thousand rupees, on EMI transactions. And in the same terms, the instant discount does not apply to brand-subvented transactions. That includes no-cost EMI.",
+   "notes": [
+    "[VISUAL: 10:40 a ₹3,000 tag slides off the screen behind the green sticker]"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.5,
+   "loops": {
+    "open": [],
+    "paid": [
+     4
+    ]
+   },
+   "scriptTime": "10:30"
+  },
+  {
+   "id": "s57",
+   "beat": "who-benefits",
+   "vo": "So the shop puts a green \"no cost\" tag next to the price, and somewhere in the terms, a three thousand rupee discount quietly steps aside. Sometimes no-cost still wins. Sometimes the other offer wins. You only know if you put the two prices side by side.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "10:52"
+  },
+  {
+   "id": "s58",
+   "beat": "who-benefits",
+   "vo": "And nobody at the counter is going to do that for you.",
+   "notes": [
+    "[VISUAL: 11:15 reframe line on black, typed]",
+    "[ON-SCREEN: 11:15 \"The problem was never the EMI. It's the zero you were shown.\" Yellow on \"zero\"]"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "11:14"
+  },
+  {
+   "id": "s59",
+   "beat": "who-benefits",
+   "vo": "So here's the real problem.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "11:19"
+  },
+  {
+   "id": "s60",
+   "beat": "who-benefits",
+   "vo": "The problem was never the EMI. It's the zero you were shown, instead of the price you weren't.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "11:22"
+  },
+  {
+   "id": "s61",
+   "beat": "fix",
+   "vo": "So here's what to do. One question, and three checks. One for each cost. Screenshot this.",
+   "notes": [
+    "[VISUAL: 11:30 clipboard checklist builds line by line, green ticks]",
+    "[ON-SCREEN: green checklist card, \"SCREENSHOT THIS\" stamp at 11:35. Question in quotes. \"Fee + 18%\", \"Interest × 18%\", \"Foreclosure %?\". Exact email sentence in a green box. \"30 days → cms.rbi.org.in (free)\"]",
+    "Retention: **[LOOP 5 PAID, 11:50]** \"Screenshot this\" at 11:35."
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "11:30"
+  },
+  {
+   "id": "s62",
+   "beat": "fix",
+   "vo": "The question first. Before you pick any payment option, ask this, word for word:",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "11:36"
+  },
+  {
+   "id": "s63",
+   "beat": "fix",
+   "vo": "\"What's the final price if I pay in full today, and which offers do I lose if I choose no-cost EMI?\"",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [],
+    "paid": [
+     5
+    ]
+   },
+   "scriptTime": "11:42"
+  },
+  {
+   "id": "s64",
+   "beat": "fix",
+   "vo": "Two answers, side by side. That's the better deal at the counter. If the cashier can't answer, that's an answer too. Check the bank offers on the payment page yourself before you pick.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "11:50"
+  },
+  {
+   "id": "s65",
+   "beat": "fix",
+   "vo": "Check one. The fee. Before you tap convert, find the processing fee. Add eighteen percent. On a two ninety-nine fee, that's three fifty-three.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "12:04"
+  },
+  {
+   "id": "s66",
+   "beat": "fix",
+   "vo": "Check two. The GST on interest. RBI says the screen must show you the interest before you convert. Take eighteen percent of it. On one lakh over six months at fifteen percent, that's about eight hundred rupees. Screenshot that screen.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.5,
+   "scriptTime": "12:13"
+  },
+  {
+   "id": "s67",
+   "beat": "fix",
+   "vo": "Check three. The exit. If there's any chance you'll pay early, open the bank's schedule of charges and find the foreclosure charge first. If it's three percent, and you might have the cash in two months, paying in full or waiting might be cheaper.",
+   "notes": [
+    "[VISUAL: 12:45 email template on a phone]"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "12:29"
+  },
+  {
+   "id": "s68",
+   "beat": "fix",
+   "vo": "And if your statement doesn't show the principal, the interest and the discount as separate lines, write to your bank. Say this:",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "12:46"
+  },
+  {
+   "id": "s69",
+   "beat": "fix",
+   "vo": "\"Please share the principal, interest, upfront discount and GST on my no-cost EMI. RBI's card directions require them to be shown separately.\"",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "12:55"
+  },
+  {
+   "id": "s70",
+   "beat": "fix",
+   "vo": "No reply in thirty days, or a reply you're not happy with? File a free complaint with the RBI Ombudsman at cms dot rbi dot org dot in.",
+   "notes": [
+    "[VISUAL: 13:05 RBI CMS portal screen (generic mock)]"
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "13:04"
+  },
+  {
+   "id": "s71",
+   "beat": "trap-score",
+   "vo": "Trap Score. No-cost EMI gets a five out of ten.",
+   "notes": [
+    "[VISUAL: Trap Score badge spins in, lands on 5. End screen with video 2 card]",
+    "[ON-SCREEN: \"TRAP SCORE 5/10\". Verdict: \"Not free. Cheaper than it looks, if you check.\" Comment prompt: \"What did yours cost?\"]",
+    "Retention: comment question; end-screen line names what the next video reveals."
+   ],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "13:15"
+  },
+  {
+   "id": "s72",
+   "beat": "trap-score",
+   "vo": "It's not a scam. You do get six months to pay, and the interest really is covered. But it's not zero. About eleven hundred rupees on one lakh if you hold it to the end, more if you leave early, and sometimes a discount you didn't know you gave up.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.5,
+   "scriptTime": "13:18"
+  },
+  {
+   "id": "s73",
+   "beat": "trap-score",
+   "vo": "Not free. Just cheaper than it looks, if you check.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "13:31"
+  },
+  {
+   "id": "s74",
+   "beat": "trap-score",
+   "vo": "Now go look at your last statement. What did your no-cost EMI actually cost? Drop the number in the comments.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "13:34"
+  },
+  {
+   "id": "s75",
+   "beat": "trap-score",
+   "vo": "And on the fourth of December, RBI raised rates. Your EMI might not change at all. That's the problem. Next video.",
+   "notes": [],
+   "layers": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "13:39"
+  }
+ ]
+}

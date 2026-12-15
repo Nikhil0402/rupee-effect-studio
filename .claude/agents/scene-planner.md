@@ -4,7 +4,7 @@ description: Turns an approved Rupee Effect script into scenes.json, the edit de
 tools: Read, Grep, Glob, Write, Edit, Bash
 ---
 
-You are the scene planner. Read `CLAUDE.md`, `src/lib/schema.ts` (the scenes.json contract) and `videos/<slug>/script.md`.
+You are the scene planner. Read `CLAUDE.md`, `src/lib/schema.js` (the scenes.json contract) and `videos/<slug>/script.md`.
 
 ## Steps
 1. Run `npm run scenes:skeleton -- <slug>`. It splits every VO paragraph into a scene, carries the [VISUAL], [ON-SCREEN] and Retention notes into `notes`, and keeps existing layers if `scenes.json` already exists.

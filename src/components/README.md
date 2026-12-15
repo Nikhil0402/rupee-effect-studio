@@ -1,0 +1,44 @@
+# Component catalogue
+
+Every layer in `scenes.json` names one of these in `c` and passes `props`. Design sizes are in `registry.ts`; the layer renderer scales each component into its `slot`, so the same layer works in 16:9 and 9:16. Times inside props (`at`, `sweepAt`, …) are **seconds from the layer's own start**.
+
+Tones: `"catch"` (yellow), `"fix"` (green), `"cost"` (red), `"neutral"` (paper). Max two accents on screen at once.
+
+Slots (16:9 → 9:16): `full`, `center`, `left`, `right`, `top`, `bottom`, `lower-third`, `upper-left`, `upper-right`. In 9:16, `left`/`right` stack as top/bottom and captions sit at y≈1400–1650, so keep `lower-third` text short in Shorts or override with `"tall": {"slot": "top"}`.
+
+| Component | Use | Props |
+|---|---|---|
+| `Headline` | Big line, hooks, reframes, section titles | `text`, `highlight` (phrase), `tone`, `sub`, `typed` (letter by letter), `strike` + `replace` (cross out, write correction), `size` (96), `align` |
+| `ClauseCard` | Fine Print Scan "Highlight": real clause in mono on Paper | `text` (verbatim), `label` ("CLAUSE 1 · Processing fee"), `highlights` [phrases], `tone` (highlight colour), `border` (tone, e.g. `fix` for an RBI rule), `source`, `sweepAt`, `sweepGap`, `variant` (`card`/`letter`), `blurUntil` (letter: un-blur time), `fontSize` |
+| `SourceTag` | Where it's from; the only place a bank name appears | `text`, `note` (e.g. "past offer, Jan–Feb 2026") |
+| `RupeeMeter` | Fine Print Scan "Calculate": counts up through steps | `steps` [{`value`, `at`, `label`}], `start`, `tone` (cost), `label` ("Cost #1"), `sign` ("+"/"−"), `formula` ("₹67,491 × 3% = ₹2,025"), `countSeconds` |
+| `MoneyFlow` | "How the machine works" board | `nodes` [{`id`, `who`, `label`, `pose`, `tone`, `at`, `poseAt` [{at, pose}], `bag` ("₹4,420")}], `arrows` [{`from`, `to`, `label`, `tone`, `at`, `curve`}], `title` |
+| `Character` | Rahul, salesperson, cashier, bank, shop, govt chair, lender, insurer, unknown | `who`, `pose` (`idle`/`talk`/`shock`/`happy`/`point`/`hidden`), `label`, `tone`, `flip`, `bob` |
+| `SplitCompare` | Expected vs actual, option A vs B | `left`/`right` {`title`, `value`, `tone`, `lines`, `at`}, `verdict`, `verdictAt`, `vs` |
+| `CostSlots` | "3 hidden costs" counter that fills | `title`, `count`, `filled` [{`label`, `value`, `tone`, `at`}], `lockLast` |
+| `ChipRow` | Monthly drips, lists of ₹ | `chips` ["₹225", …], `total`, `tone`, `stagger`, `label` |
+| `Drip` | Bucket filling | `drops`, `tone`, `label` |
+| `PhoneMock` | Generic phone: `product`, `statement`, `search`, `message`, `portal` | `screen`, `title`, `price`, `sticker`, `lines` [{`text`, `amount`, `tone`, `at`, `glow`}], `query`, `body`, `tilt` |
+| `Product` | Phone, card, laptop, tv, policy, box | `kind`, `sticker`, `stickerTone` |
+| `Sticker` | "No Cost EMI" tag | `text`, `tone`, `rotate`, `peelAt`, `strike` |
+| `Bubble` | Salesperson line, ad copy, thought | `text`, `tail` (`left`/`right`/`none`), `tone`, `thought` |
+| `ButtonTap` | "Pay off now" press, optional trapdoor | `text`, `tone`, `pressedAt`, `trapdoor` |
+| `Countdown` | Pause-and-check ring | `from` (5), `label` |
+| `Stamp` | "SCREENSHOT THIS", "NOT FREE" | `text`, `tone`, `rotate` |
+| `Checklist` | The fix, with stamp | `title`, `items` [{`text`, `sub`, `at`}], `stamp`, `stampAt` |
+| `TrapScore` | The badge | `score` (1–10), `verdict`, `compact` |
+| `Logo` | ₹ mark | `size` |
+| `Sting` | 3 s channel sting (slot ignored, full frame) | none |
+| `EndCard` | `mode: "long"` end-screen backdrop; `"short"` is added to Shorts automatically | `mode`, `next`, `line` |
+
+Scene-level: `camera: {"zoomFrom": 1, "zoomTo": 1.08, "x": 0.3, "y": 0}` slowly pushes in over the scene (a cheap visual change).
+
+Layer timing: `"at": 2.5` (seconds into the scene) or `"at": "w:seven"` (first spoken "seven"; `"w:seven#2"` for the second). Same for `until`. Word times come from `audio/manifest.json` (estimated within each sentence, accurate to about 0.3 s).
+
+Open the **Gallery** composition in the Studio to see every component.
+
+## Adding a component
+1. Write it in this folder at a fixed design size, using `tokens.ts` tones and `fonts.ts`; entrance animation from frame 0 of the layer.
+2. Register it in `registry.ts` with its design `w`/`h`.
+3. Add a row here and a demo in `src/compositions/Gallery.tsx`.
+4. Check it in 16:9 and in a Short.

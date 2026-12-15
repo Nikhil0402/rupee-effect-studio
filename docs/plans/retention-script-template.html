@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retention script template</title>
+<meta name="claude:search" content="A modular script template for faceless Indian personal-finance explainer videos, built from a beat-by-beat breakdown of nine niche videos. It maps hooks, open loops, rehooks, pattern interrupts, number reveals and closes onto Investigation and Decoder formats, with timing benchmarks, word budgets and fill-in placeholder lines. Dark ink page with yellow highlighter accents and a retention timeline, like a writers' room playbook.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#111114;--bg2:#1b1b20;--ink:#F4F1E8;--mute:#b9b5aa;--hl:#FFE14D;--green:#2BD47D;--red:#FF5A4E;--line:#2e2e35}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:72px}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,5vw,52px);max-width:22ch}
+h2{font-size:clamp(24px,3vw,34px);margin-bottom:16px}
+h3{font-size:19px;margin-bottom:8px}
+p{margin:0 0 10px;max-width:72ch}
+a{color:var(--hl)}
+.lede{color:var(--mute);font-size:17px;margin-top:14px}
+nav.band{padding-block:14px;border-block:1px solid var(--line)}
+.scroll{display:flex;gap:18px;padding-block:6px}
+.scroll a{flex:none;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--hl)}
+@media(min-width:900px){nav.band{position:sticky;top:0;background:var(--bg);z-index:5}}
+/* timeline */
+.tabs{display:flex;gap:8px;margin:26px 0 14px;flex-wrap:wrap}
+.tabs button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--hl);color:#111114;border-color:var(--hl)}
+.tabs button:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.tl{position:relative;padding-bottom:8px}
+.beats{display:flex;height:96px;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.beat{padding:8px;font-size:13px;line-height:1.2;border-right:1px solid var(--bg);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.beat b{font-size:13px}
+.beat span{color:inherit;opacity:.8}
+.b0{background:var(--hl);color:#111114}.b1{background:#2a2a31}.b2{background:#3a3a42}.b3{background:#F4F1E8;color:#111114}.b4{background:var(--red);color:#111114}.b5{background:var(--green);color:#111114}.b6{background:#55555f}.bs{background:#000}
+.lanes{position:relative;margin-top:10px}
+.lane{position:relative;height:26px;margin-bottom:6px}
+.loop{position:absolute;top:0;height:22px;border:2px solid var(--hl);border-top:0;border-radius:0 0 10px 10px;font-size:12.5px;color:var(--hl);padding:2px 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ticks{position:relative;height:40px;margin-top:4px}
+.tick{position:absolute;top:0;transform:translateX(-50%);font-size:12.5px;text-align:center;line-height:1.2;width:92px}
+.tick i{display:block;margin:0 auto 3px;width:2px;height:10px;background:var(--ink)}
+.tick.r i{background:var(--green)}.tick.r{color:var(--green)}
+.tick.m i{background:var(--red)}.tick.m{color:var(--red)}
+.axis{display:flex;justify-content:space-between;color:var(--mute);font-size:13px;margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--mute);margin-top:12px}
+.legend span::before{content:"";display:inline-block;width:14px;height:10px;margin-right:6px;border:2px solid var(--hl);border-top:0;vertical-align:0}
+.legend .g::before{border:0;width:2px;height:12px;background:var(--green)}
+.legend .m::before{border:0;width:2px;height:12px;background:var(--red)}
+@media(max-width:640px){.beat span{display:none}.beats{height:72px}.tick{width:64px;font-size:11.5px}}
+/* findings */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.card p{font-size:15.5px}
+.src{color:var(--mute);font-size:13.5px}
+.big{font-family:"Archivo Black",Impact,sans-serif;color:var(--hl);font-size:28px;line-height:1}
+/* modules */
+.mod{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;border-top:1px solid var(--line);padding-block:18px}
+.mod .t{font-family:"Archivo Black",Impact,sans-serif;font-size:20px;color:var(--hl);line-height:1.1}
+.mod .t small{display:block;font:600 13.5px Inter,sans-serif;color:var(--mute);margin-top:6px}
+.mod h3{font-size:21px}
+.mod ul{margin:6px 0 10px;padding-left:20px}
+.mod li{margin-bottom:4px;max-width:75ch}
+.ph{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:13.5px;background:#0b0b0d;border-left:3px solid var(--hl);padding:10px 12px;border-radius:0 6px 6px 0;margin:6px 0;white-space:pre-wrap}
+.dev{display:inline-block;font-size:13px;font-weight:700;color:#111114;background:var(--green);border-radius:4px;padding:1px 8px;margin:2px 4px 2px 0}
+@media(max-width:640px){.mod{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* table */
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:600;font-size:13.5px}
+td.n{white-space:nowrap}
+.vf{color:var(--hl);font-weight:700;font-size:13px}
+/* lines */
+.lib{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:16px}
+.lib .card h3{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.copy{font:600 13px Inter,sans-serif;min-height:36px;padding:0 12px;border-radius:6px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.copy:focus-visible{outline:3px solid var(--green)}
+.no li{margin-bottom:8px;max-width:75ch}.no b{color:var(--red)}
+footer{color:var(--mute);font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body>
+
+<header class="band">
+<div class="wrap">
+<h1>Keep one open loop live at every second of the video</h1>
+<p class="lede">The retention template for The Rupee Effect, built from a beat-by-beat breakdown of nine videos on Indian cards, EMIs, loan apps, insurance and UPI. The pattern that holds across all of them: the contract is stated in the first 30 seconds, a new question opens before the last one closes, the mode changes at the halfway mark, and the worst reveal is saved for the final third. Below is that pattern laid over our two Bible formats, with word budgets and lines to fill in.</p>
+<div class="tabs" role="group" aria-label="Format">
+<button id="tInv" aria-pressed="true">Investigation, 13:45</button>
+<button id="tDec" aria-pressed="false">Decoder, 10:00</button>
+</div>
+<div class="tl">
+<div class="beats" id="beats"></div>
+<div class="lanes" id="lanes"></div>
+<div class="ticks" id="ticks"></div>
+<div class="axis" id="axis"></div>
+</div>
+<div class="legend"><span>Open loop: planted, then paid off</span><span class="g">Rehook</span><span class="m">Pattern interrupt or reset</span></div>
+</div>
+</header>
+
+<nav class="band"><div class="wrap scroll">
+<a href="#findings">What the videos share</a><a href="#template">The template</a><a href="#devices">Five retention devices</a><a href="#lines">Line library</a><a href="#bench">Timing benchmarks</a><a href="#videos">Videos analysed</a><a href="#limits">Limits and rules</a>
+</div></nav>
+
+<section class="band" id="findings">
+<div class="wrap">
+<h2>Seven patterns that repeat across the nine videos</h2>
+<div class="grid" id="find"></div>
+</div>
+</section>
+
+<section class="band" id="template" style="padding-top:0">
+<div class="wrap">
+<h2>The template, module by module</h2>
+<p style="color:var(--mute)">Times are for a 13:45 Investigation at about 150 spoken words a minute (about 2,000 words). The Decoder column under each module shows the compressed version for a 10-minute Decoder (about 1,500 words). Square brackets are slots to fill; every ₹ slot must come from that video's own ₹1 lakh maths or a cited source.</p>
+<div id="mods"></div>
+</div>
+</section>
+
+<section class="band" id="devices" style="padding-top:0">
+<div class="wrap">
+<h2>The five retention devices, and how we use each</h2>
+<div class="grid" id="devs"></div>
+</div>
+</section>
+
+<section class="band" id="lines" style="padding-top:0">
+<div class="wrap">
+<h2>Line library for faceless narration</h2>
+<p style="color:var(--mute)">Written for the ElevenLabs voice: short spoken sentences, no symbols inside spoken lines, rupees not percentages. Each line is a pattern taken from the videos and rewritten in our voice; none is a quote.</p>
+<div class="lib" id="lib"></div>
+</div>
+</section>
+
+<section class="band" id="bench" style="padding-top:0">
+<div class="wrap">
+<h2>Timing benchmarks</h2>
+<p style="color:var(--mute)">"Seen in" gives where the analysed videos placed the same move, as a share of runtime. Our timestamps put each move at or before that point.</p>
+<div class="scroll" style="display:block"><table class="stack" id="bt"></table></div>
+</div>
+</section>
+
+<section class="band" id="videos" style="padding-top:0">
+<div class="wrap">
+<h2>Videos analysed</h2>
+<p style="color:var(--mute)">Transcripts were read from auto-captions through youtubetotranscript.com on 15 December 2026. YouTube itself was not reachable from this workspace, so <span class="vf">VERIFY</span> each view count: open the link and drop any video under 500,000 views from the evidence. Positions are estimated from transcript share, not timestamps.</p>
+<div class="scroll" style="display:block"><table class="stack" id="vt"></table></div>
+</div>
+</section>
+
+<section class="band" id="limits" style="padding-top:0">
+<div class="wrap grid">
+<div>
+<h2>Limits of this analysis</h2>
+<ul class="no">
+<li><b>View counts are unconfirmed.</b> The 500K bar could not be checked from here; the links are listed so it takes a minute to confirm.</li>
+<li><b>Beat level, not frame level.</b> Auto-captions show what was said and in what order, not the edit, the B-roll or the retention graph. Visual-change timing comes from the Bible, not from these videos.</li>
+<li><b>Mostly one channel.</b> Four of the nine are Zero1 by Zerodha. Their structure is consistent and on-topic, but the patterns lean on one writers' room.</li>
+<li><b>Treat it as a hypothesis.</b> Check it at the two review checkpoints in the plan: if average view duration drops at a module, that module is the one to rewrite.</li>
+</ul>
+</div>
+<div>
+<h2>Rules the template never breaks</h2>
+<ul class="no">
+<li><b>Every loop pays off.</b> One analysed video teases its tips and the transcript ends before them. Never plant a loop the script doesn't close.</li>
+<li><b>No like-and-subscribe before the payoff.</b> The early ask at about 4% in one video spends attention before it is earned. Our ask lives in the Trap Score close.</li>
+<li><b>Escalate by how hidden, unless the ₹ is known.</b> "Worst last" means highest rupee cost only when the maths proves it.</li>
+<li><b>Aggregate stakes need a source.</b> Crore-scale numbers only from RBI, IRDAI, NPCI or government data, named on screen.</li>
+<li><b>End on the fix, not the fear.</b> The doom-style close in the analysed videos is what the Bible tells us not to copy.</li>
+<li><b>No investment calls.</b> The reframe never becomes "put the money in X instead".</li>
+</ul>
+</div>
+</div>
+</section>
+
+<footer class="band" style="padding-top:0"><div class="wrap">Template made 15 December 2026 for The Rupee Effect. Pairs with the 90-day plan, where each of the 30 concepts carries its own hook, loops, reset and close. Educational content only; no stock, mutual fund or crypto recommendations.</div></footer>
+
+<script>
+{
+const e=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const vf=s=>e(s).replace(/VERIFY/g,'<span class="vf">VERIFY</span>');
+const T={
+inv:{len:825,beats:[["Cold open",0,30,"b0","hook + contract"],["Popular story",30,120,"b1","steelman"],["",120,130,"bs",""],["How the machine works",130,300,"b2","money flow"],["Fine Print Scan",300,540,"b3","3-clause ladder"],["Who benefits",540,660,"b4","climax"],["The fix",660,780,"b5","numbered steps"],["Score",780,825,"b6","close"]],
+loops:[[0,25,510,"Loop 1: the ₹ contradiction from the hook"],[1,105,280,"Loop 2: but that's not the part that costs you"],[2,285,500,"Loop 3: the worst clause, saved for last"],[1,540,630,"Loop 4: follow the money"],[0,690,825,"Loop 5: the exact words to say"],[2,800,825,"End screen"]],
+ticks:[[25,"Contract",""],[125,"Sting","m"],[210,"Rehook","r"],[405,"Mode change","m"],[480,"Rehook","r"],[600,"Reframe","r"],[700,"Screenshot","m"]]},
+dec:{len:600,beats:[["Answer first",0,30,"b0","answer + catch"],["Why it matters",30,120,"b1","₹1 lakh"],["Fine Print Scan",120,360,"b3","Highlight, Calculate, Counter"],["3 mistakes",360,480,"b4","worst last"],["The fix",480,570,"b5","steps"],["Score",570,600,"b6","next video"]],
+loops:[[0,20,330,"Loop 1: the catch most people miss"],[1,100,250,"Loop 2: guess the ₹ before the meter"],[2,340,470,"Loop 3: mistake 3 is the costly one"],[0,470,560,"Loop 4: the line to say"],[1,585,600,"End screen"]],
+ticks:[[20,"Contract",""],[150,"Rehook","r"],[300,"Mode change","m"],[420,"Rehook","r"],[520,"Screenshot","m"]]}};
+const mm=s=>Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
+function draw(k){const d=T[k],p=s=>s/d.len*100;
+document.getElementById("beats").innerHTML=d.beats.map(b=>`<div class="beat ${b[3]}" style="width:${p(b[2]-b[1])}%" title="${e(b[0])} ${mm(b[1])}–${mm(b[2])}">${b[0]?`<b>${e(b[0])}</b><span>${e(b[4])}</span>`:""}</div>`).join("");
+document.getElementById("lanes").innerHTML=[0,1,2].map(l=>`<div class="lane">${d.loops.filter(x=>x[0]==l).map(x=>`<div class="loop" style="left:${p(x[1])}%;width:${p(x[2]-x[1])}%" title="${e(x[3])}: ${mm(x[1])} to ${mm(x[2])}">${e(x[3])}</div>`).join("")}</div>`).join("");
+document.getElementById("ticks").innerHTML=d.ticks.map(t=>`<div class="tick ${t[2]}" style="left:${p(t[0])}%"><i></i>${e(t[1])}</div>`).join("");
+document.getElementById("axis").innerHTML=[0,.25,.5,.75,1].map(f=>`<span>${mm(Math.round(d.len*f))}</span>`).join("");
+document.getElementById("tInv").setAttribute("aria-pressed",k=="inv");document.getElementById("tDec").setAttribute("aria-pressed",k=="dec");
+try{localStorage.setItem("rt-fmt",k)}catch(x){}}
+document.getElementById("tInv").onclick=()=>draw("inv");document.getElementById("tDec").onclick=()=>draw("dec");
+let k0="inv";try{k0=localStorage.getItem("rt-fmt")||"inv"}catch(x){}draw(k0);
+
+const F=[
+["The contract lands by 30 seconds","Every video states what you will know by the end before any context. The four Zero1 videos open on a stat or a claim, then promise a fact-check, a count or a rating. None opens with a channel intro.","Zero1 cards, health, UPI, EMI; BBC loan apps"],
+["A countable promise works as a progress bar","\"Nine hidden clauses\", \"three scams\", \"five rules\". Viewers know how far through they are and stay to finish the list. The health insurance video also scores each clause on a 10-point meter, the same job our Trap Score does.","Zero1 health insurance; Zero1 UPI"],
+["Numbers arrive in three stages","Scale first (a crore-level figure), then one person's example, then expected against actual with the gap shown. The EMI videos all reuse a single phone purchase as the anchor and hold every other variable fixed.","Zero1 EMI; Nitish Rajput; Gyan Therapy; dummy finance"],
+["The mode changes at the halfway mark","Street interviews at about 40%, a mid-roll channel plug at about 48%, a news bulletin clip at about 50%. Something different on screen and in the voice, right where attention usually sags.","Zero1 cards; Zero1 UPI; BBC loan apps"],
+["Escalate, and save the worst for the last third","The health video climbs from a 3/10 clause to a 10/10 one at 75 to 95%. The BBC piece climbs the money trail from victim to call centre to manager to owner. \"And it gets worse\" is the most common bridge.","Zero1 health insurance; BBC loan apps; Zero1 EMI"],
+["A reframe just before the end","\"The card isn't the problem, discipline is.\" \"Not a scam, but not a smart buy.\" \"EMIs are fine; the share of income is the problem.\" A one-line verdict lands at 85 to 97% and becomes the takeaway.","Zero1 cards; Zero1 EMI; Gyan Therapy; Firstpost"],
+["The close is the weakest part, and our opening","Three of the nine end on a sponsor, a garbled sign-off or a tease the transcript never pays. Only the UPI video ends on a usable checklist. Our fix-plus-Trap-Score close is the gap to own.","Nitish Rajput; Zero1 health; dummy finance; Zero1 UPI"]];
+document.getElementById("find").innerHTML=F.map((f,i)=>`<div class="card"><div class="big">${i+1}</div><h3 style="margin-top:8px">${e(f[0])}</h3><p>${e(f[1])}</p><div class="src">Seen in: ${e(f[2])}</div></div>`).join("");
+
+const M=[
+["0:00–0:30","60–75 words","Cold open","Hook, contradiction, contract. Pick one of the five hook types and say the ₹ contradiction in the first 10 seconds.",["Hook type: promise vs reality, authority trigger, stat plus scoreboard, in medias res, or you've noticed","The contradiction in rupees, from this video's own maths","The contract: what they'll know, plus a count (3 clauses, 4 steps)","Plant loop 1: the question only the Fine Print Scan answers"],"The [ad or offer] says [promise]. Your [statement or bill] says [₹ figure].\nBoth are true. By the end, you'll know where the [₹ figure] comes from,\nand the exact line to say to your bank. Three clauses. The last one costs the most.",["Open loop","Contrast"],"Decoder, 0:00–0:30: the answer in one sentence, then \"But there's a catch most people miss\", then the count."],
+["0:30–2:00","~220 words","The popular story","Steelman the belief. Show the ad, the offer screen, the salesperson's line, and why it feels true. Then turn it.",["Rahul's moment: where and when he meets the offer","Why the belief is reasonable (no mocking the viewer)","The turn: \"That's what they want you to think\"","Plant loop 2 before the sting"],"And honestly? It makes sense. [Why the belief feels true].\nThat's exactly what it's designed to feel like.\nBecause there's a line in the [document] that changes all of this. We'll get to it.",["Contrast","Open loop"],"Decoder, 0:30–2:00 (why it matters): the ₹1 lakh example, and loop 2 is a guess-the-number."],
+["2:00–2:10","3–10 seconds","Channel sting","Logo and highlighter swipe. A hard reset before the explainer starts.",["No voiceover, or one short line","Never a subscribe ask here"],"[STING]",["Cognitive reset"],"Decoder: no sting; the Fine Print Scan starts at 2:00."],
+["2:10–5:00","~420 words","How the machine works","Who pays whom. One transaction drawn as money moving between characters, with every share sourced.",["One worked flow on ₹100 or ₹1 lakh, the same anchor as the hook","Rehook at about 3:30 with a question the flow raises","Pay off a small loop here so the viewer trusts the big ones","Plant loop 3: \"but that's not the part that costs you\""],"Follow the ₹1 lakh. First it goes to [A]. [B] takes [share, sourced].\nSo if [belief] were true, who would be paying for it?\nThat's the business. But it's not the part that costs you.",["Rehook","Open loop"],"Decoder: skipped; one sentence of mechanism sits inside the Fine Print Scan."],
+["5:00–9:00","~600 words","Fine Print Scan","Three clauses as an escalation ladder. For each: Highlight the real wording, state what Rahul expects, run the ₹ meter to the actual, show the gap.",["Clause order: least hidden to most hidden, or smallest to biggest ₹ when the maths proves it","Each clause 60–90 seconds, each ends on its ₹ gap","Mode change at about 6:45: pause-and-check, a quiz card, a split screen or a 15-second skit","Pay loop 1 by 8:30; open loop 4 as you finish"],"Read this line. [Clause, word for word, on screen].\nYou'd expect [₹ expected]. The meter says [₹ actual].\nThat's [₹ gap] you never agreed to. And that's the small one.",["Stakes amplification","Cognitive reset","Rehook"],"Decoder, 2:00–6:00: the same ladder; the mode change sits at about 5:00."],
+["9:00–11:00","~300 words","Who benefits","The climax. Follow the money up the chain to the party that designed it, using only what their own documents show.",["Name the incentive, not a villain's motive","Every claim on screen with its source","The reframe line lands here: the problem isn't the product, it's the default","Pay loop 4"],"So who wins when [the clause] does its job? [Party], and here's their own [document] saying so.\nThe problem was never [product]. It's [the default or the clause] you were never shown.",["Stakes amplification","Contrast"],"Decoder, 6:00–8:00 (three mistakes): ranked, the costly one last, one short scene each."],
+["11:00–13:00","~300 words","The fix","Numbered steps that match the count promised in the hook, the exact words to say, and the calculator.",["3 to 5 steps, each doable tonight","\"Screenshot this\" on the step list","The exact sentence for the bank, the app or the insurer","Pay loop 5 (the line to say)"],"Screenshot this. Step one: [action]. Step two: [action].\nAnd when they say [objection], say exactly this: [sentence].\nThe free calculator is linked below.",["Open loop payoff"],"Decoder, 8:00–9:30: same steps, plus the calculator."],
+["13:00–13:45","~100 words","Trap Score and close","The verdict, the reframe in one line, one comment prompt, and a specific loop into the next video.",["Trap Score badge, one-line reason","One question for the comments","End screen promise names what the next video reveals, not \"watch more\""],"Trap Score: [N] out of 10. [One-line verdict].\nWhat would you give it? Tell me below.\nThere's a second clause that does the same thing to your [product]. It's in this one.",["Open loop","Rehook"],"Decoder, last 30 seconds: same close, end screen to the related Investigation."]];
+document.getElementById("mods").innerHTML=M.map(m=>`<div class="mod"><div class="t">${e(m[0])}<small>${e(m[1])}</small></div><div><h3>${e(m[2])}</h3><p>${e(m[3])}</p><ul>${m[4].map(x=>`<li>${e(x)}</li>`).join("")}</ul><div class="ph">${e(m[5])}</div><div>${m[6].map(d=>`<span class="dev">${e(d)}</span>`).join("")}</div><p class="src" style="margin-top:8px">${e(m[7])}</p></div></div>`).join("");
+
+const D=[
+["Open loop stacking","A question opens before the previous one closes, so at least one is live at every second. Hand-off rule: plant the next loop in the same breath as paying the last.","Plant loop 1 in the cold open and pay it late in the Fine Print Scan; loops 2 to 5 overlap it.","Zero1 health (nine-clause count); BBC loan apps (who is behind the app)"],
+["Contrast framing","Two states side by side: promise and reality, option A and option B, expected and actual. The gap is the content.","Every Fine Print Scan clause is expected against actual in rupees; split screens for A against B.","BBC loan apps opening line; Zero1 EMI cash, EMI and no-cost EMI; Gyan Therapy scam or smart buy"],
+["Stakes amplification","Raise the cost in steps: one rupee figure, then the same figure over the tenure, then sourced scale. Each step on the ₹ meter.","₹ meter climbs clause by clause; aggregate figures only with a named source.","Zero1 UPI crore-level loss up front; Zero1 health claim-rejection figure; Gyan Therapy staged totals"],
+["Rehooks","A line that re-sells the next minute: a question the last section raised, a callback to the hook's ₹ figure, or \"and that's the small one\".","At least one every 60 to 90 seconds; always a promise the next section keeps.","Zero1 health (\"but here's the problem\"); Gyan Therapy (\"and that's not even the worst part\")"],
+["Cognitive resets","A change of mode that clears fatigue: a different visual grammar, a direct instruction, a quiz, a skit, a sting. Placed where attention sags.","The sting at 2:00, a mode change near the halfway mark, and \"Screenshot this\" in the fix.","Zero1 cards street interviews; BBC news bulletin; Zero1 UPI mid-roll plug; dummy finance \"move your eyes to\""]];
+document.getElementById("devs").innerHTML=D.map(d=>`<div class="card"><h3>${e(d[0])}</h3><p>${e(d[1])}</p><p><b style="color:var(--green)">Our use:</b> ${e(d[2])}</p><div class="src">Seen in: ${e(d[3])}</div></div>`).join("");
+
+const L=[
+["Hooks",["The [offer] says [promise]. Your [statement] says [₹ figure]. Both are true.","On [date], RBI [did X]. Your [product] may change without a single message from your bank.","[₹ figure] on a ₹1 lakh [product]. Three clauses do it. I've scored each one.","It's [time]. [Scene]. Rahul assumes [belief]. He's off by [₹ figure].","You've probably noticed [symptom]. That's not an accident."]],
+["Contract",["By the end, you'll know [the number], and the exact line to say to your bank.","Three clauses, one rule that protects you, and the fix. Let's start with the small one."]],
+["Loop plants",["There's one line in [document] that changes all of this. We'll get to it.","Hold on to that [₹ figure]. It's about to get bigger.","But that's not the part that costs you.","Before you see the answer, guess. [Option A] or [option B]?"]],
+["Rehooks",["Remember the [₹ figure] from the start? This is where it comes from.","So if [belief] isn't true, who's paying for it?","And that's the small one.","Here's the part the [ad] leaves out."]],
+["Contrast and reveal",["Option A: [₹ X]. Option B: [₹ Y]. Same loan. Same bank. One button.","You'd expect [₹ expected]. The meter says [₹ actual]. The gap is [₹ gap].","On paper, [promise]. On your statement, [reality]."]],
+["Resets",["Quick check. Pause this, open your last [statement], and find the line that says [term].","Forget percentages. One lakh rupees. Watch the meter.","Let's say this the way your bank never will."]],
+["Who benefits and reframe",["Follow the [₹ figure]. [A] gets [share]. [B] keeps [share]. Source on screen.","The problem was never [product]. It's the [default or clause] you were never shown."]],
+["Fix and close",["Screenshot this. Step one: [action].","When they say [objection], say exactly this: [sentence].","Trap Score: [N] out of 10. [Verdict]. What would you give it?","There's a second clause that does this to your [product]. It's in this video."]]];
+document.getElementById("lib").innerHTML=L.map((l,i)=>`<div class="card"><h3>${e(l[0])}<button class="copy" data-i="${i}">Copy</button></h3>${l[1].map(x=>`<div class="ph">${e(x)}</div>`).join("")}</div>`).join("");
+document.getElementById("lib").addEventListener("click",async ev=>{const b=ev.target.closest(".copy");if(!b)return;try{await navigator.clipboard.writeText(L[b.dataset.i][1].join("\n"));b.textContent="Copied"}catch(x){b.textContent="Select the text to copy"}setTimeout(()=>b.textContent="Copy",1600)});
+
+const B=[["Contract stated","0:25","0:20","0–5%"],["First ₹ number on screen","0:10","0:10","5–12%"],["Channel sting","2:00","none","n/a"],["First rehook","3:30","2:30","about 20%"],["Mode change","6:45","5:00","40–50%"],["Worst reveal or villain","9:00–11:00","7:00–8:00","75–95%"],["Reframe verdict","10:30","8:00","85–97%"],["Fix and checklist","11:00","8:00","78–95%"],["Close and end-screen loop","13:00","9:30","last 3–5%"],["Open loop live","every second","every second","all"],["Rehook gap","60–90 s","60–90 s","n/a"],["Visual change","30–45 s","30–45 s","Bible rule"]];
+document.getElementById("bt").innerHTML=`<thead><tr><th>Move</th><th>Investigation</th><th>Decoder</th><th>Seen in</th></tr></thead><tbody>${B.map(r=>`<tr>${r.map((c,i)=>`<td class="${i?"n":""}">${e(c)}</td>`).join("")}</tr>`).join("")}</tbody>`;
+
+const V=[
+["No Cost EMIs (EXPOSED)","Zero1 by Zerodha","https://www.youtube.com/watch?v=4fYlQtcm6qY","English","Three-way comparison on one ₹1 lakh phone; escalation into foreclosure costs; reframe to EMI share of income"],
+["Credit Card Secrets Revealed | Deinfluencing","Zero1 by Zerodha","https://www.youtube.com/watch?v=QcB7QSrtdhs","English","Myth list then a fact-check promise; street interviews at 40–62% as the reset; reframe to discipline"],
+["DON'T Buy Health Insurance","Zero1 by Zerodha","https://www.youtube.com/watch?v=nqOCyELuNCA","English","Nine clauses on a 10-point meter, climbing to the worst at 75–95%; each clause runs term, example, expected, actual"],
+["Biggest UPI SCAMS Exposed","Zero1 by Zerodha","https://www.youtube.com/watch?v=E33SZphM3yU","English","Crore-level stat in the first minute; three dramatised scams, each set up then broken down; five-rule checklist close"],
+["Reality Of Credit Cards","Nitish Rajput","https://www.youtube.com/watch?v=pBO9JLe3iV8","Hindi","RBI-notice cold open; \"why would a bank give it free?\" loop; ₹100 transaction split as the money flow"],
+["Inside India's deadly instant loan app scam","BBC News","https://www.youtube.com/watch?v=KkYqQVhSpcs","English","Promise against reality in one line; money trail climbs to the owner; news clip as the midpoint reset"],
+["SCAM or Smart Buy - EMI Loan Dark Reality !","Gyan Therapy","https://www.youtube.com/watch?v=A6mknnvjBFU","Hindi","Opens mid-scene on a collection call; scam-or-smart binary; staged ₹ totals; verdict close"],
+["Why Banks in India are Reducing Credit Card Rewards","Firstpost (Vantage)","https://www.youtube.com/watch?v=mzrOrvdgvu0","English","\"You've noticed\" hook; scale stat then specific cuts; one-line reframe as loyalty programme"],
+["America Put Everything on Credit. Now It's Due","dummy finance (US, out of niche)","https://www.youtube.com/watch?v=uehZ4CgGfzU","English","Structure reference only: a named character as the anchor, one variable changed at a time, a deflate-then-reframe beat"]];
+document.getElementById("vt").innerHTML=`<thead><tr><th>Video</th><th>Channel</th><th>Lang</th><th>Views</th><th>What we took</th></tr></thead><tbody>${V.map(v=>`<tr><td><a href="${e(v[2])}">${e(v[0])}</a></td><td>${e(v[1])}</td><td>${e(v[3])}</td><td><span class="vf">VERIFY</span></td><td>${e(v[4])}</td></tr>`).join("")}</tbody>`;
+}
+</script>
+</body>
+</html>

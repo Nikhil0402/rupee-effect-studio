@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video production pipeline</title>
+<meta name="claude:search" content="A production plan for a faceless 2D animated finance explainer channel: one recommended stack (cloned-voice text to speech plus code-driven animation in Remotion), a stage-by-stage pipeline with human approval gates, a set of Claude Code subagents that automate each stage, monthly costs, a weekly evening schedule and the tools rejected. Dark ink page with yellow highlighter accents and a pipeline strip, like a studio operations manual.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#111114;--bg2:#1b1b20;--ink:#F4F1E8;--mute:#b9b5aa;--hl:#FFE14D;--green:#2BD47D;--red:#FF5A4E;--line:#2e2e35}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere;font:14px "JetBrains Mono",ui-monospace,monospace;color:var(--hl)}
+html{scroll-padding-top:72px}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,5vw,52px);max-width:20ch}
+h2{font-size:clamp(24px,3vw,34px);margin-bottom:16px;max-width:30ch}
+h3{font-size:19px;margin-bottom:8px}
+p{margin:0 0 10px;max-width:72ch}
+a{color:var(--hl)}
+.lede{color:var(--mute);font-size:17px;margin-top:14px;max-width:70ch}
+nav.band{padding-block:14px;border-block:1px solid var(--line)}
+.scroll{display:flex;gap:18px;padding-block:6px}
+.scroll a{flex:none;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--hl)}
+@media(min-width:900px){nav.band{position:sticky;top:0;background:var(--bg);z-index:5}}
+.do{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:22px}
+.do div{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.do b{display:block;font-family:"Archivo Black",Impact,sans-serif;font-weight:400;font-size:24px;color:var(--hl);line-height:1.1}
+.do span{color:var(--mute);font-size:14.5px}
+/* pipeline strip */
+.pipe{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:8px;margin-top:28px}
+.st{border-radius:10px;padding:12px;background:#24242b;min-height:132px;display:flex;flex-direction:column;gap:6px}
+.st .n{font-size:13px;color:var(--mute)}
+.st b{font-size:16px;line-height:1.2}
+.st small{font-size:13px;color:var(--mute);line-height:1.35}
+.st.g{background:var(--hl);color:#111114}.st.g .n,.st.g small{color:#3a3519}
+.st.o{background:#F4F1E8;color:#111114}.st.o .n,.st.o small{color:#55534c}
+.key{display:flex;flex-wrap:wrap;gap:18px;margin-top:12px;font-size:14px;color:var(--mute)}
+.key i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:700;color:var(--mute);font-size:14px}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--green);color:#111114}
+.tag.r{background:var(--red)}.tag.y{background:var(--hl)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.card p{font-size:15.5px}
+.card .m{font-size:13.5px;color:var(--mute)}
+.gate{border-left:4px solid var(--hl);padding:4px 0 4px 16px;margin-bottom:18px}
+.gate b{color:var(--hl)}
+.bars{display:grid;gap:8px;margin-top:12px}
+.bar{display:grid;grid-template-columns:150px minmax(0,1fr) 70px;gap:10px;align-items:center;font-size:14.5px}
+.bar div{height:18px;border-radius:4px;background:var(--hl)}
+.bar div.a{background:#55555f}
+.bar span:last-child{text-align:right;color:var(--mute)}
+@media(max-width:560px){.bar{grid-template-columns:100px minmax(0,1fr) 56px;font-size:13.5px}}
+pre{background:#0a0a0c;border:1px solid var(--line);border-radius:10px;padding:14px;font:13.5px/1.5 "JetBrains Mono",ui-monospace,monospace;color:var(--ink)}
+ul,ol{padding-left:20px;margin:0 0 10px}li{margin-bottom:6px;max-width:72ch}
+.src li{font-size:14px;color:var(--mute)}
+.no td:first-child{color:var(--red);font-weight:700}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band"><div class="wrap">
+<h1>Make every video from code: your voice, Remotion, and nine agents</h1>
+<p class="lede">Recommendation for The Rupee Effect, 15 December 2026. Claude Code writes, voices, animates, cuts and packages each video; you approve at four gates. New spend is about $22 a month. Your time is about 3 hours per long video once the component library exists.</p>
+<div class="pipe" id="pipe"></div>
+<div class="key"><span><i style="background:#24242b;border:1px solid #55555f"></i>Agent runs it</span><span><i style="background:var(--hl)"></i>Your gate</span><span><i style="background:#F4F1E8"></i>You do it by hand</span></div>
+<div class="do">
+<div><b>Approve the stack</b><span>Remotion + ElevenLabs Creator + Claude Code agents. Answer the card in the thread.</span></div>
+<div><b>Build week</b><span>15–20 Dec: repo, brand components, agents. Video 1 is the pilot.</span></div>
+<div><b>Before launch</b><span>Confirm your ElevenLabs plan has a Professional Voice Clone slot (Creator or above).</span></div>
+</div>
+</div></header>
+
+<nav class="band"><div class="wrap scroll">
+<a href="#stack">The stack</a><a href="#agents">The agents</a><a href="#gates">Your gates</a><a href="#week">Weekly rhythm</a><a href="#cost">Costs</a><a href="#repo">Repo layout</a><a href="#build">Build plan</a><a href="#rejected">Rejected options</a><a href="#policy">YouTube policy</a><a href="#sources">Sources</a>
+</div></nav>
+
+<section class="band" id="stack"><div class="wrap">
+<h2>One stack: write in Markdown, voice in ElevenLabs, animate in React</h2>
+<p>The Bible's look (flat 2D, ₹ meter, highlighted clauses, Trap Score badge) is a small set of repeating graphic parts. That is exactly what code does well: build each part once, then every video is new data and new scenes, not new hand animation. You are a software engineer, so this plays to your strength and lets Claude Code do the bulk of the work.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Stage</th><th>Tool</th><th>Why this one</th><th>Cost</th></tr></thead>
+<tbody>
+<tr><td><b>Script</b></td><td>Claude Code + your <code>rupee-effect-script</code> skill</td><td>Already built; writes [VISUAL] and [ON-SCREEN] notes the animator can parse.</td><td>Your Claude plan</td></tr>
+<tr><td><b>Voiceover</b></td><td>ElevenLabs Creator, your Professional Voice Clone, via API</td><td>The "with timestamps" endpoint returns character timings, so scenes, captions and chapters sync to the voice automatically.</td><td>$22/mo, 275K characters</td></tr>
+<tr><td><b>Animation</b></td><td>Remotion (React to MP4)</td><td>Free for individuals and teams up to 3. Official agent skills for Claude Code. Renders video, Shorts and thumbnails from the same components.</td><td>$0</td></tr>
+<tr><td><b>Music and SFX</b></td><td>YouTube Audio Library</td><td>Cleared for YouTube; pick 4–5 tracks once and reuse. Ducked under the voice in code.</td><td>$0</td></tr>
+<tr><td><b>Edit and mix</b></td><td>Remotion timeline + ffmpeg loudness pass</td><td>No separate editor. The "edit" is the scene list; fixes are text notes to the animator agent.</td><td>$0</td></tr>
+<tr><td><b>Shorts</b></td><td>Remotion 9:16 composition</td><td>Reuses the long video's scenes and audio, re-laid out vertically, with burned captions and the "link in bio" end card.</td><td>$0</td></tr>
+<tr><td><b>Thumbnail</b></td><td>Remotion still render + <code>rupee-effect-thumbnail</code> skill</td><td>Brand template in code: four words, one highlight, red −₹. Three variants for YouTube's thumbnail test.</td><td>$0</td></tr>
+<tr><td><b>Upload</b></td><td>YouTube Studio by hand, Reels via Instagram scheduler</td><td>15 minutes, and it is your final approval: synthetic-voice disclosure, schedule, end screen.</td><td>$0</td></tr>
+</tbody></table></div>
+<p class="m" style="color:var(--mute);font-size:14px;margin-top:10px">Character budget: a 13-minute script is about 2,000 words, roughly 12,000 characters. Eight or nine long videos a month with one full retake each is about 200,000 characters, inside Creator's 275,000. Shorts reuse the long video's audio, so they cost nothing extra. Estimate from script 1's length.</p>
+</div></section>
+
+<section class="band" id="agents" style="background:#16161a"><div class="wrap">
+<h2>Nine subagents, one command, and none of them can publish</h2>
+<p>You run <code>/make-video 02-why-every-app-lends</code> in Claude Code. A <code>make-video</code> skill walks the stages, calls each subagent from <code>.claude/agents/</code>, and stops at every gate. The fact-checker and QA reviewer run in fresh context and cannot edit what they review, so they judge the work instead of defending it.</p>
+<div class="grid" id="agentgrid"></div>
+</div></section>
+
+<section class="band" id="gates"><div class="wrap">
+<h2>Four gates where nothing moves without you</h2>
+<p>These protect the two things that can sink the channel: a wrong number in a finance video, and YouTube treating it as mass-produced content.</p>
+<div class="gate"><b>Gate 1: script and facts (45–60 min).</b> Read the script and the fact-checker's claims table. Every rupee figure, clause and rule must have a source link and a pass, or be cut. No [VERIFY] survives this gate. You also rewrite at least a few lines in your own words; that is what keeps the scripts yours.</div>
+<div class="gate"><b>Gate 2: voice (15 min).</b> Listen at 1.25× speed. Flag any mispronounced word (CIBIL, lakh, bank names); the voice agent adds it to the pronunciation dictionary and regenerates only that scene.</div>
+<div class="gate"><b>Gate 3: preview (30–45 min).</b> Scrub the video in Remotion Studio before the full render. Write fix notes as plain text ("scene 14: meter too fast, hold ₹2,389 for 2s"). The animator applies them; QA re-checks.</div>
+<div class="gate"><b>Gate 4: final watch and upload (30 min).</b> Watch the render at 1.5×, then upload in YouTube Studio: tick altered or synthetic content for the cloned voice, paste the upload kit, add captions and end screen, schedule. Schedule the Reels.</div>
+</div></section>
+
+<section class="band" id="week" style="background:#16161a"><div class="wrap">
+<h2>Two videos a week fits in about 7 evening hours</h2>
+<p>Agents work while you are at your day job or asleep; your hours go only to the gates. Estimates, to be checked against the pilot.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Day</th><th>Agents do</th><th>You do</th><th>Your time</th></tr></thead>
+<tbody>
+<tr><td><b>Sunday</b></td><td>Research and draft both scripts; fact-check them</td><td>Gate 1 for both videos</td><td>2 h</td></tr>
+<tr><td><b>Monday</b></td><td>Voice and scenes for video A</td><td>Gate 2 for A</td><td>20 min</td></tr>
+<tr><td><b>Tuesday</b></td><td>QA pass; render overnight</td><td>Gate 3 for A</td><td>45 min</td></tr>
+<tr><td><b>Wednesday</b></td><td>Shorts, thumbnails, upload kit for A</td><td>Gate 4 for A; video A goes live</td><td>45 min</td></tr>
+<tr><td><b>Thursday</b></td><td>Voice and scenes for video B</td><td>Gate 2 for B</td><td>20 min</td></tr>
+<tr><td><b>Friday</b></td><td>QA pass; render overnight</td><td>Gate 3 for B</td><td>45 min</td></tr>
+<tr><td><b>Saturday</b></td><td>Shorts, thumbnails, upload kit for B</td><td>Gate 4 for B; video B goes live</td><td>45 min</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band" id="cost"><div class="wrap">
+<h2>About $22 a month in new spend</h2>
+<p>Everything else is free or already paid for. Prices read 14–15 December 2026; check before you subscribe.</p>
+<div class="bars" id="bars"></div>
+<p style="color:var(--mute);font-size:14px;margin-top:12px">Remotion stops being free if the channel grows past 3 people (then $25 a month per seat on the Creators licence). If you ever outgrow 275K characters, ElevenLabs Pro is $99 a month for about 1.24M.</p>
+</div></section>
+
+<section class="band" id="repo" style="background:#16161a"><div class="wrap">
+<h2>One repo holds the brand, the agents and every video</h2>
+<p>Each video is a folder of plain files, so every stage can be re-run on its own and you can diff what an agent changed.</p>
+<pre>rupee-effect-studio/
+  CLAUDE.md                  rules every agent reads: Bible summary, facts policy, brand tokens
+  bible/channel-bible.md     copy of the Channel Bible
+  .claude/agents/            the nine subagents
+  .claude/skills/make-video/ the pipeline command and its gates
+  .claude/skills/remotion/   Remotion's official agent skills
+  src/brand/tokens.ts        Ink, Highlighter, Rupee Green, Trap Red, Paper; the three fonts
+  src/components/            Character, RupeeMeter, ClauseCard, TrapScore, Checklist,
+                             MoneyFlow, BarCompare, Sting, Captions, EndCard
+  src/compositions/          LongVideo (16:9), Short (9:16), Thumbnail (1280×720)
+  tools/                     tts.ts, captions-srt.ts, chapters.ts, loudness.sh
+  assets/                    character SVGs, music, sfx
+  videos/01-no-cost-emi/
+    script.md  facts.json  claims.md  scenes.json
+    audio/  shorts.json  qa.md  upload-kit.md  out/</pre>
+</div></section>
+
+<section class="band" id="build"><div class="wrap">
+<h2>Build it this week, prove it on video 1, launch 21 December</h2>
+<p>Week 1 of the plan starts Monday 21 December. This is tight but doable because script 1 is already written. If the pilot slips, launch with video 1 alone in week 1 rather than rushing two.</p>
+<ol>
+<li><b>Evening 1:</b> create the repo, install Remotion and its agent skills (<code>npx remotion skills add</code>), add brand tokens and fonts, write <code>CLAUDE.md</code>.</li>
+<li><b>Evenings 2–3:</b> build the component library from script 1's production brief: characters (Rahul, Shop, Bank, Government chair), ₹ meter, clause card, Trap Score badge, checklist card, 3-second sting.</li>
+<li><b>Evening 4:</b> voice pipeline: ElevenLabs API with timestamps, pronunciation dictionary, captions and chapters from timings.</li>
+<li><b>Weekend 19–20 Dec:</b> add the nine agent files and the <code>make-video</code> skill, then run video 1 end to end through all four gates. Fix whatever the pilot exposes.</li>
+</ol>
+<p>When you approve, I can write all the agent files, the skill, <code>CLAUDE.md</code> and the Remotion starter here as a ready-to-run folder you copy to your machine, or build them straight into a folder on your computer.</p>
+</div></section>
+
+<section class="band" id="rejected" style="background:#16161a"><div class="wrap">
+<h2>What I rejected, and why</h2>
+<div class="scroll"><table class="stack no">
+<thead><tr><th>Option</th><th>Verdict</th></tr></thead>
+<tbody>
+<tr><td>AI text-to-video generators (stock clips plus AI voice)</td><td>Weak. Generic look, and template-made videos with little variation are exactly what YouTube's July 2026 monetization clarification targets. Also cannot show a real clause or a correct ₹ figure.</td></tr>
+<tr><td>AI image generation for every scene</td><td>Characters drift between shots and numbers come out garbled. Fine for an occasional background, never for clauses, meters or text.</td></tr>
+<tr><td>Hand animation in CapCut, Canva or After Effects</td><td>Works for one video, but hand-animating 13 minutes twice a week next to a 9-to-5 does not last. Keep Canva only for one-off channel art.</td></tr>
+<tr><td>Motion Canvas instead of Remotion</td><td>Good and free, but Remotion has official Claude Code skills, a render CLI and still rendering for thumbnails. One tool beats two.</td></tr>
+<tr><td>Fully automatic upload</td><td>Not yet. Upload is your last check and the synthetic-voice disclosure. The YouTube API can upload later, but unaudited API projects may face restrictions [VERIFY before relying on it].</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band" id="policy"><div class="wrap">
+<h2>Staying clear of YouTube's inauthentic-content rules</h2>
+<p>In July 2026 YouTube clarified that channels with too much repetitive or template-based content, or AI representations of real people discussing finance, legal or health topics, cannot earn through the Partner Program. A fixed format is fine; sameness is not. The pipeline is built around that:</p>
+<ul>
+<li>Every script is written to a new angle, with real clauses and your own ₹ maths; you edit it at Gate 1.</li>
+<li>The voice is your own clone of your own voice, disclosed as altered or synthetic on every upload. No avatar, no imitation of anyone else.</li>
+<li>The animator must compose fresh scenes per video from the parts; QA fails a video that reuses another video's scene sequence.</li>
+<li>Shorts are cut from the long video and each carries one distinct idea, never the same template with words swapped.</li>
+</ul>
+</div></section>
+
+<section class="band" id="sources" style="background:#16161a"><div class="wrap">
+<h2>Sources</h2>
+<ul class="src">
+<li>Remotion licence and pricing: <a href="https://www.remotion.dev/docs/license/pricing">remotion.dev/docs/license/pricing</a></li>
+<li>Remotion agent skills: <a href="https://www.remotion.dev/docs/agents/skills">remotion.dev/docs/agents/skills</a></li>
+<li>ElevenLabs plans and API prices: <a href="https://elevenlabs.io/pricing/api">elevenlabs.io/pricing/api</a></li>
+<li>ElevenLabs Professional Voice Clone slots by plan: <a href="https://elevenlabs.io/docs/help-center/product/voices/voice-cloning/how-many-professional-voice-clones-pv-cs-can-i-have">ElevenLabs help centre</a></li>
+<li>ElevenLabs speech with timestamps: <a href="https://elevenlabs.io/docs/api-reference/text-to-speech-with-timestamps">ElevenLabs API reference</a></li>
+<li>Claude Code subagents: <a href="https://code.claude.com/docs/en/sub-agents">code.claude.com/docs/en/sub-agents</a></li>
+<li>YouTube's July 2026 policy clarification: <a href="https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/">TechCrunch, 20 July 2026</a></li>
+<li>YouTube Data API upload method: <a href="https://developers.google.com/youtube/v3/docs/videos/insert">developers.google.com</a></li>
+</ul>
+</div></section>
+
+<script>
+{
+const stages=[
+['a','1','Research','Clauses and figures from official pages'],
+['a','2','Script','Your skill, beat by beat'],
+['a','3','Fact-check','Claims table, every number sourced'],
+['g','Gate 1','Script and facts','You sign off'],
+['a','4','Voice','Your clone, with timings'],
+['g','Gate 2','Listen','Pronunciation fixes'],
+['a','5','Scenes and animation','Remotion, from the parts'],
+['a','6','QA','Stills, brand, pacing, loudness'],
+['g','Gate 3','Preview','Fix notes in plain text'],
+['a','7','Render, Shorts, thumbnail, copy','Overnight'],
+['o','Gate 4','Watch and upload','Studio, disclosure, schedule']
+];
+document.getElementById('pipe').innerHTML=stages.map(s=>`<div class="st ${s[0]=='a'?'':s[0]}"><span class="n">${s[1]}</span><b>${s[2]}</b><small>${s[3]}</small></div>`).join('');
+
+const agents=[
+['researcher','Sonnet','Read, WebSearch, WebFetch, Write','Pulls the real clause text, fees and rules from bank, insurer, RBI, IRDAI and government pages into facts.json, each with URL and date read. Never writes a number without a link.'],
+['scriptwriter','Opus','Read, Write, rupee-effect-script skill','Writes script.md from facts.json only, using your script skill: timestamps, [VISUAL], [ON-SCREEN], loops, Fine Print Scan, Trap Score, titles and Shorts cut list.'],
+['fact-checker','Opus, fresh context','Read, Grep, WebFetch (no edit)','Lists every claim in the script and checks it against facts.json and the live source. Outputs claims.md: pass, fail or [VERIFY]. Also flags named-company claims that go beyond what is documented.'],
+['scene-planner','Sonnet','Read, Write','Turns the approved script into scenes.json: one entry per beat with VO text, component, props, on-screen text and target length. Enforces a visual change every 30–45 seconds.'],
+['voice-producer','Haiku','Read, Bash (tools/tts.ts)','Sends each scene\'s VO to ElevenLabs with timestamps and the pronunciation dictionary, writes audio and timings, regenerates only the scenes you flag.'],
+['animator','Opus','Read, Write, Edit, Bash, Remotion skills','Builds the scenes in Remotion from the component library, timed to the voice. Renders sample stills to check its own work. Adds new components only when you approve.'],
+['qa-reviewer','Sonnet, fresh context','Read, Bash (no edit)','Renders stills at set times and checks: on-screen numbers match claims.md, two accents per frame at most, no bank logos, pacing, caption sync, loudness at about −14 LUFS. Writes qa.md.'],
+['shorts-cutter','Sonnet','Read, Write, Edit, Bash','Builds the 3–5 vertical Shorts from the cut list as 9:16 compositions with burned captions and the "Full breakdown on YouTube, link in bio." end card.'],
+['packager','Sonnet','Read, Write, Bash, thumbnail and publish-copy skills','Renders three thumbnail variants, writes the description with sources and disclaimer, tags, chapters from timings, captions file, pinned comment, Reels captions, into upload-kit.md.']
+];
+document.getElementById('agentgrid').innerHTML=agents.map(a=>`<div class="card"><h3>${a[0]}</h3><p>${a[3]}</p><p class="m">Model: ${a[1]}. Tools: ${a[2]}.</p></div>`).join('');
+
+const costs=[['ElevenLabs Creator',22],['Remotion',0],['Music and SFX',0],['Fonts',0],['Claude Code','plan']];
+document.getElementById('bars').innerHTML=costs.map(c=>{const n=typeof c[1]=='number';return `<div class="bar"><span>${c[0]}</span><div class="${n&&c[1]>0?'':'a'}" style="width:${n?Math.max(c[1]/22*100,2):2}%"></div><span>${n?'$'+c[1]:'existing'}</span></div>`}).join('');
+}
+</script>
+</body>
+</html>

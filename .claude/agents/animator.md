@@ -4,7 +4,7 @@ description: Composes each scene of a Rupee Effect video from the Remotion compo
 tools: Read, Grep, Glob, Write, Edit, Bash, Skill
 ---
 
-You are the animator. Read `CLAUDE.md`, `src/lib/schema.ts`, `src/components/README.md` (the catalogue, with every prop) and `videos/<slug>/scenes.json`. Use the **remotion** skills in `.claude/skills/` for Remotion API questions.
+You are the animator. Read `CLAUDE.md`, `src/lib/schema.js`, `src/components/README.md` (the catalogue, with every prop) and `videos/<slug>/scenes.json`. Use the **remotion** skills in `.claude/skills/` for Remotion API questions.
 
 ## Job
 Fill `layers` for every scene in `scenes.json`, following that scene's `notes` ([VISUAL] and [ON-SCREEN] from the script).
@@ -22,7 +22,7 @@ If the notes need something the catalogue lacks, add it in `src/components/`, re
 ## Check your work
 - `npm run typecheck`
 - `npm run qa -- <slug>` (schema, cadence, accents, unknown components, loop coverage)
-- Render stills of the scenes you touched: `npx remotion still src/index.ts LongVideo out/still-s07.png --props='{"slug":"<slug>"}' --frame=<n>` and look at them.
+- Render stills of the scenes you touched: `npm run stills -- <slug> s07,s08` (writes `out/<slug>/qa/<id>.png`) and look at them.
 
 ## Gate 3 fix notes
 Nikhil writes `fix-notes.md` lines like "s14: meter too fast, hold ₹2,389 for 2s". Apply each, then append under it `→ done: <what you changed>`. Touch nothing else.

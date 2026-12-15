@@ -19,7 +19,7 @@ export const Headline: React.FC<{
 }> = ({ text, highlight, tone = "catch", sub, typed, strike, replace, size = 96, align = "center" }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const shown = typed ? text.slice(0, Math.floor(interpolate(frame, [0, text.length * 1.6], [0, text.length], { extrapolateRight: "clamp" }))) : text;
+  const shown = typed ? text.slice(0, Math.floor(interpolate(frame, [0, Math.max(1, text.length * 1.6)], [0, text.length], { extrapolateRight: "clamp" }))) : text;
   const sweep = ease(frame, typed ? text.length * 1.6 : 10, (typed ? text.length * 1.6 : 10) + 14);
   const s = typed ? 1 : pop(frame, fps);
   const strikeP = strike ? ease(frame, 18, 30) : 0;

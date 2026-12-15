@@ -35,9 +35,9 @@ export const MoneyFlow: React.FC<{ nodes: Node[]; arrows?: Arrow[]; title?: stri
           const A = pos(i), B = pos(j);
           const dir = Math.sign(B.x - A.x) || 1;
           const x1 = A.x + dir * 150, x2 = B.x - dir * 150;
-          const curve = a.curve ?? (k % 2 ? 1 : -1);
-          const y = 560 + curve * 0;
-          const cy = y + curve * 150;
+          const curve = a.curve ?? 1;
+          const y = 580;
+          const cy = y + curve * (90 + (k % 3) * 150);
           const d = `M ${x1} ${y} Q ${(x1 + x2) / 2} ${cy} ${x2} ${y}`;
           const len = Math.abs(x2 - x1) * 1.3;
           const col = toneColor(a.tone ?? "neutral");
@@ -46,8 +46,8 @@ export const MoneyFlow: React.FC<{ nodes: Node[]; arrows?: Arrow[]; title?: stri
               <path d={d} stroke={col} strokeWidth={10} fill="none" strokeLinecap="round" strokeDasharray={len} strokeDashoffset={len * (1 - p)} markerEnd={p > 0.95 ? `url(#ah-${a.tone ?? "neutral"})` : undefined} />
               {a.label && (
                 <g opacity={ease(frame, (a.at ?? 0) * fps + 10, (a.at ?? 0) * fps + 22)}>
-                  <rect x={(x1 + x2) / 2 - 170} y={(y + cy) / 2 - 34 + curve * 10} width={340} height={64} rx={32} fill={colors.inkSoft} stroke={col} strokeWidth={3} />
-                  <text x={(x1 + x2) / 2} y={(y + cy) / 2 + 10 + curve * 10} textAnchor="middle" fontFamily={fonts.body} fontWeight={800} fontSize={32} fill={col}>{a.label}</text>
+                  <rect x={(x1 + x2) / 2 - 170} y={(y + cy) / 2 - 32} width={340} height={64} rx={32} fill={colors.inkSoft} stroke={col} strokeWidth={3} />
+                  <text x={(x1 + x2) / 2} y={(y + cy) / 2 + 11} textAnchor="middle" fontFamily={fonts.body} fontWeight={800} fontSize={32} fill={col}>{a.label}</text>
                 </g>
               )}
             </g>
@@ -60,7 +60,7 @@ export const MoneyFlow: React.FC<{ nodes: Node[]; arrows?: Arrow[]; title?: stri
         if (frame < appear) return null;
         const pose = (m.poseAt ?? []).reduce<Pose>((acc, e) => (frame >= e.at * fps ? e.pose : acc), m.pose ?? "idle");
         return (
-          <div key={m.id} style={{ position: "absolute", left: p.x - 150, top: 90, width: 300, height: 420 }}>
+          <div key={m.id} style={{ position: "absolute", left: p.x - 170, top: 60, width: 340, height: 480 }}>
             <Seq from={appear}><Character who={m.who} pose={pose} label={m.label} tone={m.tone} /></Seq>
             {m.bag && (
               <div style={{ position: "absolute", top: -40, right: -40, padding: "6px 16px", borderRadius: 12, background: colors.inkSoft, border: `3px solid ${colors.paperDim}`, fontFamily: fonts.body, fontWeight: 800, fontSize: 28, color: colors.paper }}>{m.bag}</div>

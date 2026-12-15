@@ -11,6 +11,7 @@ const skin = "#C98E64";
 const cloth = "#3A3F55";
 const clothB = "#4B4F63";
 const line = colors.ink;
+const hair = "#4A3426";
 
 const Face: React.FC<{ cx: number; cy: number; pose: Pose; frame: number; r?: number }> = ({ cx, cy, pose, frame, r = 1 }) => {
   const blink = frame % 96 > 90 ? 0.15 : 1;
@@ -50,9 +51,9 @@ const Person: React.FC<{ who: Who; pose: Pose; frame: number }> = ({ who, pose, 
       <rect x="182" y="270" width="36" height="60" fill={skin} />
       <circle cx="200" cy="200" r="92" fill={skin} />
       {/* hair */}
-      {who === "rahul" && <path d="M 110 190 Q 110 100 200 100 Q 300 100 292 196 Q 270 140 200 146 Q 140 146 110 190 Z" fill={line} />}
-      {who === "salesperson" && <path d="M 112 176 Q 130 104 200 106 Q 276 108 288 176 Q 240 130 112 176 Z" fill="#2B2B33" />}
-      {who === "cashier" && <path d="M 108 230 Q 96 104 200 104 Q 306 104 292 230 Q 290 150 200 150 Q 120 150 108 230 Z" fill="#2B2B33" />}
+      {who === "rahul" && <path d="M 110 190 Q 110 100 200 100 Q 300 100 292 196 Q 270 140 200 146 Q 140 146 110 190 Z" fill={hair} />}
+      {who === "salesperson" && <path d="M 112 176 Q 130 104 200 106 Q 276 108 288 176 Q 240 130 112 176 Z" fill={hair} />}
+      {who === "cashier" && <path d="M 108 230 Q 96 104 200 104 Q 306 104 292 230 Q 290 150 200 150 Q 120 150 108 230 Z" fill={hair} />}
       <Face cx={200} cy={210} pose={pose} frame={frame} />
     </g>
   );

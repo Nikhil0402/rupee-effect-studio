@@ -1,0 +1,8 @@
+{
+  "_comment": "Voice is not final. Kokoro is the free CPU default; switch provider here when Nikhil decides. Recorded voice uses `npm run voice -- import`, no provider needed.",
+  "provider": "kokoro",
+  "providers": {
+    "kokoro": { "voice": "am_michael", "speed": 1.0, "lang": "en-us", "model": "models/kokoro-v1.0.onnx", "voices": "models/voices-v1.0.bin" },
+    "azure": { "voice": "en-IN-PrabhatNeural", "speed": 1.0 }
+  }
+}

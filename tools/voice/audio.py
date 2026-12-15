@@ -1,0 +1,75 @@
+"""Small audio helpers (numpy only): trim, silence, resample, level, word timing estimates."""
+from __future__ import annotations
+
+import re
+
+import numpy as np
+
+
+def to_mono(x: np.ndarray) -> np.ndarray:
+    return x.mean(axis=1).astype(np.float32) if x.ndim > 1 else x.astype(np.float32)
+
+
+def resample(x: np.ndarray, sr: int, target: int) -> np.ndarray:
+    if sr == target:
+        return x
+    n = int(round(len(x) * target / sr))
+    return np.interp(np.linspace(0, len(x) - 1, n), np.arange(len(x)), x).astype(np.float32)
+
+
+def frame_db(x: np.ndarray, sr: int, win: float = 0.02) -> np.ndarray:
+    hop = max(1, int(sr * win))
+    n = len(x) // hop
+    if n == 0:
+        return np.array([-120.0])
+    frames = x[: n * hop].reshape(n, hop)
+    rms = np.sqrt((frames ** 2).mean(axis=1) + 1e-12)
+    return 20 * np.log10(rms)
+
+
+def trim(x: np.ndarray, sr: int, thresh_db: float = -45, pad: float = 0.05) -> np.ndarray:
+    db = frame_db(x, sr)
+    hop = int(sr * 0.02)
+    voiced = np.where(db > thresh_db)[0]
+    if not len(voiced):
+        return x
+    a = max(0, voiced[0] * hop - int(pad * sr))
+    b = min(len(x), (voiced[-1] + 1) * hop + int(pad * sr))
+    return x[a:b]
+
+
+def silences(x: np.ndarray, sr: int, min_len: float = 0.5, thresh_db: float = -42) -> list[tuple[float, float]]:
+    """(start, end) seconds of every silence longer than min_len."""
+    db = frame_db(x, sr)
+    quiet = db < thresh_db
+    out, start = [], None
+    for i, q in enumerate(quiet):
+        if q and start is None:
+            start = i
+        elif not q and start is not None:
+            if (i - start) * 0.02 >= min_len:
+                out.append((start * 0.02, i * 0.02))
+            start = None
+    return out
+
+
+def level(x: np.ndarray, target_db: float = -18.0, peak: float = 0.95) -> np.ndarray:
+    """Bring speech RMS to target (final loudness is done on the mix with ffmpeg loudnorm)."""
+    db = frame_db(x, 24000)
+    voiced = db[db > -45]
+    if not len(voiced):
+        return x
+    cur = 20 * np.log10(np.mean(10 ** (voiced / 20)))
+    y = x * (10 ** ((target_db - cur) / 20))
+    m = np.abs(y).max()
+    return (y * (peak / m) if m > peak else y).astype(np.float32)
+
+
+def estimate_words(text: str, start: float, end: float) -> list[dict]:
+    """Spread words over a sentence by character length. Good to ~0.3 s; enough to cue a layer."""
+    words = re.findall(r"\S+", text)
+    if not words:
+        return []
+    weights = np.array([len(re.sub(r"\W", "", w)) + 1.5 for w in words], dtype=float)
+    edges = start + (end - start) * np.concatenate([[0], np.cumsum(weights) / weights.sum()])
+    return [{"w": re.sub(r"^[^\w₹]+|[^\w%]+$", "", w), "start": round(float(edges[i]), 3), "end": round(float(edges[i + 1]), 3)} for i, w in enumerate(words)]

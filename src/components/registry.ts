@@ -1,0 +1,45 @@
+import React from "react";
+import { Headline } from "./Headline";
+import { ClauseCard } from "./ClauseCard";
+import { RupeeMeter } from "./RupeeMeter";
+import { Character } from "./Character";
+import { MoneyFlow } from "./MoneyFlow";
+import { TrapScore } from "./TrapScore";
+import { Checklist } from "./Checklist";
+import { SplitCompare } from "./SplitCompare";
+import { Sting } from "./Sting";
+import { EndCard } from "./EndCard";
+import { PhoneMock } from "./PhoneMock";
+import { SourceTag } from "./SourceTag";
+import { Logo } from "./Logo";
+import { CostSlots, ChipRow, Countdown, Stamp, Sticker, Bubble, ButtonTap, Product, Drip } from "./Bits";
+
+// Every component the animator may use in scenes.json, with its design size (w x h).
+// The layer renderer scales the design box to fit the layer's slot, so components are
+// drawn once at a fixed size and work in 16:9 and 9:16.
+export const registry: Record<string, { C: React.FC<any>; w: number; h: number; full?: boolean }> = {
+  Headline: { C: Headline, w: 1600, h: 500 },
+  ClauseCard: { C: ClauseCard, w: 1400, h: 700 },
+  RupeeMeter: { C: RupeeMeter, w: 1000, h: 520 },
+  Character: { C: Character, w: 400, h: 600 },
+  MoneyFlow: { C: MoneyFlow, w: 1700, h: 820 },
+  TrapScore: { C: TrapScore, w: 1200, h: 760 },
+  Checklist: { C: Checklist, w: 1300, h: 820 },
+  SplitCompare: { C: SplitCompare, w: 1600, h: 640 },
+  PhoneMock: { C: PhoneMock, w: 520, h: 1000 },
+  SourceTag: { C: SourceTag, w: 1300, h: 100 },
+  Logo: { C: Logo, w: 400, h: 400 },
+  CostSlots: { C: CostSlots, w: 1500, h: 400 },
+  ChipRow: { C: ChipRow, w: 1100, h: 420 },
+  Countdown: { C: Countdown, w: 700, h: 640 },
+  Stamp: { C: Stamp, w: 900, h: 260 },
+  Sticker: { C: Sticker, w: 700, h: 220 },
+  Bubble: { C: Bubble, w: 1000, h: 260 },
+  ButtonTap: { C: ButtonTap, w: 900, h: 400 },
+  Product: { C: Product, w: 700, h: 600 },
+  Drip: { C: Drip, w: 500, h: 620 },
+  Sting: { C: Sting, w: 1920, h: 1080, full: true },
+  EndCard: { C: EndCard, w: 1920, h: 1080, full: true },
+};
+
+export const componentNames = Object.keys(registry);

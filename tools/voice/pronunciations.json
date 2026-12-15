@@ -1,0 +1,31 @@
+{
+  "_comment": "Whole-word, case-sensitive replacements applied before TTS. Value = how to spell it so the engine says it right. Test with: npm run voice -- say \"...\". Per-provider overrides go under _providers.",
+  "EMI": "E M I",
+  "EMIs": "E M Eyes",
+  "UPI": "U P I",
+  "KYC": "K Y C",
+  "IRDAI": "I R D A I",
+  "CIBIL": "sibil",
+  "RBI": "R B I",
+  "NPCI": "N P C I",
+  "GST": "G S T",
+  "LPA": "L P A",
+  "BNPL": "B N P L",
+  "NBFC": "N B F C",
+  "NBFCs": "N B F Cs",
+  "SEBI": "say-bee",
+  "PAN": "pan",
+  "CMS": "C M S",
+  "T&C": "terms and conditions",
+  "T&Cs": "terms and conditions",
+  "p.a.": "a year",
+  "vs": "versus",
+  "rbi": "R B I",
+  "cms": "C M S",
+  "_providers": {
+    "azure": {
+      "CIBIL": "CIBIL",
+      "EMIs": "EMIs"
+    }
+  }
+}

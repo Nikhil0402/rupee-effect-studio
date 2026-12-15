@@ -8,3 +8,7 @@ __pycache__/
 videos/*/audio/cache/
 .env
 .DS_Store
+# voice audio is regenerated locally (cached); keep only the timing manifest
+videos/*/audio/scenes/
+videos/*/audio/voice.wav
+videos/*/audio/cache/

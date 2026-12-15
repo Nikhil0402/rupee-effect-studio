@@ -23,4 +23,4 @@ Write `videos/<slug>/shorts.json` with 3 to 5 Shorts, following the script's cut
 - Shorts must differ from each other in idea, not just words (Bible + YouTube repetitive-content rule).
 
 ## Check
-Run `npm run qa -- <slug>` (it validates shorts.json durations) and render one still per Short at 2 s: `npx remotion still src/index.ts Short-sh1 videos/<slug>/out/qa/sh1.png --props='{"slug":"<slug>","short":"sh1"}' --frame=60`. Fix any layer that is cut off in 9:16 by adding a `tall` override to that layer's props in `scenes.json` (`"tall": {"slot": "top"}`), not by editing components.
+Run `npm run qa -- <slug>` (it validates shorts.json durations) and render one still per Short at 2 s: `npx remotion still src/index.ts Short out/<slug>/qa/sh1.png --props='{"slug":"<slug>","short":"sh1"}' --frame=60`. Fix any layer that is cut off in 9:16 by adding a `tall` override to that layer in `scenes.json` (`"tall": {"slot": "top"}`, or `{"hide": true}`), not by editing components.

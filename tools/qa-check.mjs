@@ -1,0 +1,147 @@
+#!/usr/bin/env node
+// npm run qa -- <slug>   Mechanical QA. Exit 1 on blocking issues. The qa-reviewer agent adds the judgement.
+import fs from "node:fs";
+import path from "node:path";
+import { VideoSchema, ManifestSchema, ShortsSchema } from "../src/lib/schema.js";
+import { buildTimeline, totalFrames, resolveAt, sceneRange } from "../src/lib/timeline.js";
+
+const slug = process.argv[2];
+const dir = path.join("videos", slug ?? "");
+if (!slug || !fs.existsSync(dir)) { console.error("usage: npm run qa -- <slug>"); process.exit(1); }
+const fps = 30;
+const blocking = [], minor = [], info = [];
+const read = (f) => (fs.existsSync(path.join(dir, f)) ? fs.readFileSync(path.join(dir, f), "utf8") : null);
+const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, "0")}`;
+
+// 1. schema
+let video;
+try { video = VideoSchema.parse(JSON.parse(read("scenes.json"))); }
+catch (e) { console.error("scenes.json invalid:\n" + (e.issues ? JSON.stringify(e.issues, null, 1) : e.message)); process.exit(1); }
+let manifest = null;
+if (read("audio/manifest.json")) manifest = ManifestSchema.parse(JSON.parse(read("audio/manifest.json")));
+else minor.push("No audio/manifest.json yet: timings are estimated at 150 wpm.");
+const tl = buildTimeline(video, manifest, fps);
+const total = totalFrames(tl) / fps;
+
+// 2. components exist
+const reg = fs.readFileSync("src/components/registry.ts", "utf8");
+const known = new Set([...reg.matchAll(/^\s+(\w+): \{ C:/gm)].map((m) => m[1]));
+for (const s of video.scenes) for (const l of s.layers) if (!known.has(l.c)) blocking.push(`${s.id}: unknown component "${l.c}"`);
+
+// 3. animation coverage and visual-change cadence (Bible: every 30-45 s)
+const unanimated = video.scenes.filter((s) => !s.layers.length).map((s) => s.id);
+if (unanimated.length) (unanimated.length === video.scenes.length ? minor : blocking).push(`${unanimated.length} scene(s) have no layers: ${unanimated.slice(0, 12).join(", ")}${unanimated.length > 12 ? "…" : ""}`);
+const changes = [];
+for (const e of tl) {
+  const base = e.startFrame / fps;
+  if (e.scene.camera) changes.push(base);
+  for (const l of e.scene.layers) changes.push(base + (resolveAt(l.at ?? 0, e, fps) ?? 0) / fps);
+  for (const l of e.scene.layers) for (const k of ["steps", "items", "arrows", "chips"]) {
+    const arr = l.props?.[k];
+    if (Array.isArray(arr)) for (const it of arr) if (typeof it?.at === "number") changes.push(base + (resolveAt(l.at ?? 0, e, fps) ?? 0) / fps + it.at);
+  }
+}
+changes.sort((a, b) => a - b);
+if (changes.length && !unanimated.includes(video.scenes[0].id)) {
+  const pts = [0, ...changes, total];
+  for (let i = 1; i < pts.length; i++) if (pts[i] - pts[i - 1] > 45) blocking.push(`No visual change for ${Math.round(pts[i] - pts[i - 1])}s from ${mmss(pts[i - 1])} (max 45s)`);
+}
+
+// 4. accent rule: max two of catch/fix/cost per scene
+const tonesIn = (o, acc = new Set()) => {
+  if (Array.isArray(o)) o.forEach((x) => tonesIn(x, acc));
+  else if (o && typeof o === "object") for (const [k, v] of Object.entries(o)) {
+    if ((k === "tone" || k === "border" || k === "stickerTone") && ["catch", "fix", "cost"].includes(v)) acc.add(v);
+    else tonesIn(v, acc);
+  }
+  return acc;
+};
+const DEFAULT_TONE = { RupeeMeter: "cost", ClauseCard: "catch", Checklist: "fix", Sticker: "fix", Stamp: "fix", ChipRow: "cost", Drip: "cost", Headline: "catch" };
+for (const s of video.scenes) {
+  const t = tonesIn(s.layers.map((l) => l.props));
+  for (const l of s.layers) if (DEFAULT_TONE[l.c] && l.props?.tone === undefined) t.add(DEFAULT_TONE[l.c]);
+  if (t.size > 2) minor.push(`${s.id}: ${t.size} accents (${[...t].join(", ")}); Bible allows two per frame. Check they aren't on screen together.`);
+}
+
+// 5. loops
+const opened = new Map(), paid = new Map();
+tl.forEach((e) => { for (const l of e.scene.loops?.open ?? []) opened.set(l, e.startFrame / fps); for (const l of e.scene.loops?.paid ?? []) paid.set(l, e.startFrame / fps); });
+for (const [l, t] of opened) {
+  if (!paid.has(l)) blocking.push(`Loop ${l} opened at ${mmss(t)} is never paid`);
+  else if (paid.get(l) < t) blocking.push(`Loop ${l} is paid (${mmss(paid.get(l))}) before it opens (${mmss(t)})`);
+}
+for (const l of paid.keys()) if (!opened.has(l)) minor.push(`Loop ${l} is paid but never opened`);
+// live-loop coverage between first open and last pay
+if (opened.size) {
+  const spans = [...opened].filter(([l]) => paid.has(l)).map(([l, a]) => [a, paid.get(l)]).sort((x, y) => x[0] - y[0]);
+  let reach = spans[0]?.[0] ?? 0;
+  for (const [a, b] of spans) { if (a > reach + 1) minor.push(`No open loop from ${mmss(reach)} to ${mmss(a)}`); reach = Math.max(reach, b); }
+}
+
+// 6. duration
+if (video.targetSeconds) {
+  const d = total / video.targetSeconds - 1;
+  (Math.abs(d) > 0.15 ? minor : info).push(`Runtime ${mmss(total)} vs target ${mmss(video.targetSeconds)} (${d >= 0 ? "+" : ""}${Math.round(d * 100)}%)`);
+} else info.push(`Runtime ${mmss(total)}`);
+const fmtRange = video.format === "investigation" ? [12 * 60, 15 * 60] : [8 * 60, 12 * 60];
+if (total < fmtRange[0] - 60 || total > fmtRange[1] + 60) minor.push(`Runtime ${mmss(total)} is outside the ${video.format} range (${mmss(fmtRange[0])}–${mmss(fmtRange[1])})`);
+
+// 7. audio freshness
+if (manifest) {
+  const byId = new Map(manifest.scenes.map((s) => [s.id, s]));
+  for (const s of video.scenes) {
+    if (!s.vo) continue;
+    const a = byId.get(s.id);
+    if (!a || !a.file) { blocking.push(`${s.id}: VO has no audio`); continue; }
+    const spoken = a.sentences.map((x) => x.text).join(" ").replace(/\s+/g, " ").trim();
+    if (spoken && spoken !== s.vo.replace(/\s+/g, " ").trim()) blocking.push(`${s.id}: audio is stale (VO text changed). Run: npm run voice -- synth ${slug} --only ${s.id}`);
+  }
+}
+
+// 8. on-screen ₹ figures must appear in the script
+const script = read("script.md") ?? "";
+const scriptNums = new Set([...script.matchAll(/₹\s?([\d,]+(?:\.\d+)?)/g)].map((m) => m[1].replace(/,/g, "")));
+const propText = JSON.stringify(video.scenes.map((s) => s.layers));
+for (const m of propText.matchAll(/₹\s?([\d,]+(?:\.\d+)?)/g)) {
+  const n = m[1].replace(/,/g, "");
+  if (!scriptNums.has(n)) blocking.push(`On-screen ₹${m[1]} is not in script.md (check the ₹ maths)`);
+}
+for (const s of video.scenes) for (const l of s.layers) if (l.c === "RupeeMeter") for (const st of l.props?.steps ?? []) if (!scriptNums.has(String(st.value))) blocking.push(`${s.id}: RupeeMeter value ${st.value} is not a ₹ figure in script.md`);
+if (/\[VERIFY/i.test(propText)) blocking.push("A [VERIFY] tag is in on-screen text");
+
+// 9. originality: 5-scene runs of beat+components shared with another video
+const sig = (v) => v.scenes.map((s) => `${s.beat}:${s.layers.map((l) => l.c).sort().join("+")}`);
+const mine = sig(video);
+for (const other of fs.readdirSync("videos")) {
+  if (other === slug) continue;
+  const f = path.join("videos", other, "scenes.json");
+  if (!fs.existsSync(f)) continue;
+  const theirs = sig(JSON.parse(fs.readFileSync(f, "utf8"))).join("|");
+  for (let i = 0; i + 5 <= mine.length; i++) {
+    const run = mine.slice(i, i + 5);
+    if (run.some((x) => x.endsWith(":"))) continue;
+    if (theirs.includes(run.join("|"))) { blocking.push(`Scenes ${video.scenes[i].id}–${video.scenes[i + 4].id} repeat a 5-scene sequence from ${other}. Compose them differently.`); break; }
+  }
+}
+
+// 10. shorts
+const shortsRaw = read("shorts.json");
+if (shortsRaw) {
+  const shorts = ShortsSchema.parse(JSON.parse(shortsRaw));
+  if (shorts.shorts.length < 3 || shorts.shorts.length > 5) minor.push(`${shorts.shorts.length} Shorts (Bible: 3–5)`);
+  const byId = new Map(tl.map((e) => [e.scene.id, e]));
+  for (const sh of shorts.shorts) {
+    try {
+      const ids = sh.segments.flatMap((g) => sceneRange(video, g.from, g.to));
+      const secs = ids.reduce((a, id) => a + byId.get(id).durationInFrames / fps, 0) + (sh.opener ? sh.opener.seconds ?? 2.5 : 0) + 3;
+      if (secs < 30 || secs > 63) blocking.push(`Short ${sh.id}: ${Math.round(secs)}s incl. end card (needs 30–60s)`);
+      else info.push(`Short ${sh.id} (${sh.type}): ${Math.round(secs)}s`);
+      if (sh.title.length > 60) minor.push(`Short ${sh.id}: title over 60 characters`);
+    } catch (e) { blocking.push(`Short ${sh.id}: ${e.message}`); }
+  }
+}
+
+const out = [`# QA checks: ${slug}`, "", `Verdict: ${blocking.length ? `FAIL (${blocking.length} blocking, ${minor.length} minor)` : `PASS (${minor.length} minor)`}`, "",
+  "## Blocking", ...(blocking.length ? blocking.map((x) => "- " + x) : ["- none"]), "", "## Minor", ...(minor.length ? minor.map((x) => "- " + x) : ["- none"]), "", "## Info", ...info.map((x) => "- " + x)];
+console.log(out.join("\n"));
+process.exit(blocking.length ? 1 : 0);

@@ -1,0 +1,55 @@
+import React from "react";
+import { AbsoluteFill, Sequence, useVideoConfig, staticFile } from "remotion";
+import { Audio } from "@remotion/media";
+import { z } from "zod";
+import { Background } from "../components/Background";
+import { LayoutProvider } from "../lib/layout";
+import { SceneView } from "../scenes/SceneView";
+import { buildTimeline, totalFrames } from "../lib/timeline.js";
+import { loadVideo } from "../lib/load";
+import type { Video, Manifest } from "../lib/types";
+
+export const longSchema = z.object({
+  slug: z.string(),
+  debug: z.boolean().default(false),
+  fromScene: z.string().optional(),   // preview a range: start at this scene id
+  toScene: z.string().optional(),
+});
+type Props = z.infer<typeof longSchema> & { video?: Video; manifest?: Manifest | null };
+
+const sliceVideo = (video: Video, from?: string, to?: string): Video => {
+  if (!from && !to) return video;
+  const ids = video.scenes.map((s) => s.id);
+  const a = from ? Math.max(0, ids.indexOf(from)) : 0;
+  const b = to ? ids.indexOf(to) : ids.length - 1;
+  return { ...video, scenes: video.scenes.slice(a, (b < 0 ? ids.length - 1 : b) + 1) };
+};
+
+export const calculateLongMetadata = async ({ props }: { props: Props }) => {
+  const { video, manifest } = await loadVideo(props.slug);
+  const sliced = sliceVideo(video, props.fromScene, props.toScene);
+  const tl = buildTimeline(sliced, manifest, 30);
+  return { durationInFrames: Math.max(30, totalFrames(tl)), props: { ...props, video: sliced, manifest } };
+};
+
+export const LongVideo: React.FC<Props> = ({ slug, video, manifest, debug }) => {
+  const { fps } = useVideoConfig();
+  if (!video) return null;
+  const tl = buildTimeline(video, manifest ?? null, fps);
+  const total = totalFrames(tl);
+  return (
+    <LayoutProvider kind="wide">
+      <AbsoluteFill>
+        <Background />
+        {tl.map((entry: any) => (
+          <Sequence key={entry.scene.id} from={entry.startFrame} durationInFrames={entry.durationInFrames} name={`${entry.scene.id} ${entry.scene.beat}`}>
+            <SceneView entry={entry} slug={slug} debug={debug} />
+          </Sequence>
+        ))}
+        {video.music && (
+          <Audio src={staticFile(video.music.src)} loop volume={video.music.volume ?? 0.08} durationInFrames={total} />
+        )}
+      </AbsoluteFill>
+    </LayoutProvider>
+  );
+};

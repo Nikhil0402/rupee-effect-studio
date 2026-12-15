@@ -47,12 +47,12 @@ At a gate: run `npm run gate -- <slug> <n>` (mechanical preconditions), then pos
 - Reply "approve gate 2" or give notes. Notes go to `voice-producer`, which fixes the dictionary and regenerates only those scenes.
 
 **Gate 3 · preview (30–45 min)**
-- `npm run studio`, open `LongVideo`, pick `<slug>` in the props panel and scrub. Or watch `out/preview.mp4` (`npm run render:preview -- <slug>`).
+- `npm run studio`, open `LongVideo`, pick `<slug>` in the props panel and scrub. Or watch `out/<slug>/preview.mp4` (`npm run render:preview -- <slug>`).
 - Write fixes in `videos/<slug>/fix-notes.md`, one per line: `s14: meter too fast, hold ₹2,389 for 2s`.
 - Reply "approve gate 3" or "notes ready". Notes go to `animator`, then `qa-reviewer` again.
 
 **Gate 4 · final watch + upload (30 min)**
-- Watch `out/long.mp4` at 1.5×, check Shorts in `out/shorts/` and thumbnails in `out/thumbs/`.
+- Watch `out/<slug>/long.mp4` at 1.5×, check Shorts in `out/<slug>/shorts/` and thumbnails in `out/<slug>/thumbs/`.
 - Follow the upload checklist in `upload-kit.md` in YouTube Studio yourself (synthetic-content disclosure if the voice is AI).
 - Reply "approve gate 4" once it's scheduled. Then append the video to `videos/LOG.md` (slug, title, publish date, voice provider).
 

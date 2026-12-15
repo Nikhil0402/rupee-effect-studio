@@ -1,0 +1,16 @@
+{
+ "shorts": [
+  {
+   "id": "sh1",
+   "type": "hook",
+   "title": "You paid zero interest. So why ₹796 more? #Shorts",
+   "segments": [
+    {
+     "from": "s01",
+     "to": "s03"
+    }
+   ],
+   "opener": null
+  }
+ ]
+}

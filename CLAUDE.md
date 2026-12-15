@@ -6,6 +6,7 @@ Production pipeline for **The Rupee Effect** (@TheRupeeEffect), a faceless Engli
 
 - `bible/channel-bible.md` is the Channel Bible. If a request conflicts with it, say so before doing it.
 - `bible/retention-template.md` is the retention template (loops, rehooks, word budgets).
+- `docs/90-day-plan.md` has all 30 concepts (hook, loops, reset, ladder, close). Start every new video from its concept there.
 - Viewer: "Rahul, 27", salaried metro professional on ₹6–15 LPA who signs money products without reading them.
 - Pillars: Card Traps, Loan & EMI Math, Policy Gaps, Know Your Rights, The Big Picture.
 - Formats: Investigation (12–15 min) and Decoder (8–12 min). Mix 1:2. 3–5 Shorts (30–60 s, 9:16) per long video, cut from it.
@@ -58,8 +59,10 @@ qa.md             QA verdict and issues
 fix-notes.md      Nikhil's Gate 3 notes, and what the animator changed
 upload-kit.md     title options, description, tags, pinned comment, captions, checklist
 gates.json        gate approvals (only Nikhil sets approved: true)
-out/              renders (git-ignored)
+captions.srt      from the voice timings
 ```
+Renders go to `out/<slug>/` at the repo root (git-ignored): `long.mp4`, `preview.mp4`, `shorts/*.mp4`, `thumbs/*.png`, `qa/*.png`.
+Voice audio (`audio/scenes/`, `voice.wav`, `cache/`) is git-ignored and regenerated locally; `audio/manifest.json` is committed.
 
 ## Commands
 
@@ -70,7 +73,7 @@ npm run voice -- synth 01-no-cost-emi --only s07            # regenerate one sce
 npm run voice -- import 01-no-cost-emi --dir ~/recordings   # use your own recorded WAVs
 npm run voice -- say "Your CIBIL score and six EMIs"        # pronunciation test
 npm run scenes:skeleton -- 01-no-cost-emi                   # script.md -> scenes.json skeleton
-npm run studio                                              # Remotion Studio preview (Gate 3)
+npm run studio                                              # Remotion Studio preview (Gate 3); Gallery shows every component
 npm run render:preview -- 01-no-cost-emi                    # fast half-res render
 npm run render:long -- 01-no-cost-emi                       # 1920x1080 final
 npm run render:shorts -- 01-no-cost-emi                     # 1080x1920 Shorts
@@ -86,4 +89,5 @@ npm run gate -- 01-no-cost-emi 1                            # check a gate's pre
 - No agent runs `git push`, uploads to YouTube or Instagram, or posts anywhere.
 - Spoken text: numbers in words, rupees not percentages where possible, Indian terms as said (EMI, CIBIL, UPI, lakh, crore). On-screen text: ₹ and digits in Indian grouping (₹1,00,000).
 - Visual change every 30–45 s; open loop live every second; scenes are composed fresh per video (QA fails a video that copies another video's scene sequence).
-- Laptop budget: no GPU, 12 GB RAM. Keep renders at `--concurrency=2` and voice on CPU.
+- Laptop budget: no GPU, 12 GB RAM. Keep renders at `--concurrency=2` and voice on CPU. A 13-minute 1080p render takes a while; run it overnight.
+- Components and props: `src/components/README.md`. Voice: `tools/voice/README.md`. The scenes.json contract: `src/lib/schema.js`.

@@ -13,10 +13,10 @@ You are the packager. Read `CLAUDE.md`, `bible/channel-bible.md`, `videos/<slug>
    ```
    Then `npm run render:thumbs -- <slug>` and look at each PNG at 120 px wide (readability on a phone).
 3. **Captions:** `npm run captions -- <slug>` writes `captions.srt` from the voice timings.
-4. Write `upload-kit.md` in this order: title options (5, recommended pick and A/B pair), description, tags, pinned comment, each Short (title + Instagram caption + hashtags), file list (`out/long.mp4`, `out/shorts/*.mp4`, `out/thumbs/*.png`, `captions.srt`), and the **upload checklist** below, unticked.
+4. Write `upload-kit.md` in this order: title options (5, recommended pick and A/B pair), description, tags, pinned comment, each Short (title + Instagram caption + hashtags), file list (`out/<slug>/long.mp4`, `out/<slug>/shorts/*.mp4`, `out/<slug>/thumbs/*.png`, `captions.srt`), and the **upload checklist** below, unticked.
 
 ## Upload checklist (Nikhil does this by hand in YouTube Studio)
-- [ ] Watch `out/long.mp4` at 1.5× (Gate 4)
+- [ ] Watch `out/<slug>/long.mp4` at 1.5× (Gate 4)
 - [ ] Upload, paste title, description, tags
 - [ ] Altered or synthetic content: **Yes** if the voice is AI (Kokoro or any clone); not needed for his own recorded voice
 - [ ] Upload `captions.srt` (English)

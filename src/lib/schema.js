@@ -14,11 +14,11 @@ const At = z.union([z.number().min(0), z.string().regex(/^w:.+/)]);
 
 export const LayerSchema = z.object({
   c: z.string(),                       // component name from src/components/registry.ts
-  props: z.record(z.any()).default({}),
+  props: z.record(z.string(), z.any()).default({}),
   at: At.default(0),
   until: At.optional(),                // default: end of scene
   slot: z.enum(SLOTS).default("center"),
-  tall: z.object({ slot: z.enum(SLOTS).optional(), hide: z.boolean().optional(), props: z.record(z.any()).optional() }).optional(),
+  tall: z.object({ slot: z.enum(SLOTS).optional(), hide: z.boolean().optional(), props: z.record(z.string(), z.any()).optional() }).optional(),
   id: z.string().optional(),
 });
 

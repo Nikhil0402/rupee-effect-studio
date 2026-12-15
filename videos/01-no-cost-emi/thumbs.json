@@ -1,0 +1,33 @@
+{
+ "thumbs": [
+  {
+   "id": "t1",
+   "words": [
+    "NOT",
+    "ZERO"
+   ],
+   "highlight": "ZERO",
+   "figure": "−₹796",
+   "visual": "phone-sticker"
+  },
+  {
+   "id": "t2",
+   "words": [
+    "FREE?"
+   ],
+   "highlight": "FREE?",
+   "figure": "−₹796",
+   "visual": "phone-sticker"
+  },
+  {
+   "id": "t3",
+   "words": [
+    "READ",
+    "THE",
+    "TAX"
+   ],
+   "highlight": "TAX",
+   "visual": "rahul-shock"
+  }
+ ]
+}

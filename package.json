@@ -5,19 +5,22 @@
   "description": "Production pipeline for The Rupee Effect: scripts, voice, Remotion animation, Shorts and upload kits.",
   "type": "module",
   "scripts": {
-    "studio": "remotion studio src/index.ts",
+    "setup": "npm install && node tools/setup-voice.mjs && node tools/stage.mjs",
+    "setup:voice": "node tools/setup-voice.mjs",
+    "studio": "node tools/stage.mjs && remotion studio src/index.ts",
     "new-video": "node tools/new-video.mjs",
     "scenes:skeleton": "node tools/script-to-scenes.mjs",
     "stage": "node tools/stage.mjs",
-    "render:long": "node tools/render.mjs long",
+    "voice": "node tools/py.mjs -m tools.voice",
     "render:preview": "node tools/render.mjs preview",
+    "render:long": "node tools/render.mjs long",
     "render:shorts": "node tools/render.mjs shorts",
     "render:thumbs": "node tools/render.mjs thumbs",
     "qa": "node tools/qa-check.mjs",
     "gate": "node tools/gate-check.mjs",
     "captions": "node tools/captions.mjs",
-    "voice": "python3 -m tools.voice",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "stills": "node tools/stills.mjs"
   },
   "dependencies": {
     "@remotion/cli": "4.0.550",
@@ -26,10 +29,13 @@
     "react": "19.2.0",
     "react-dom": "19.2.0",
     "remotion": "4.0.550",
-    "zod": "3.22.3"
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@types/react": "19.2.2",
     "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
