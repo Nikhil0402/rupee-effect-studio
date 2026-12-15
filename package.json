@@ -1,0 +1,35 @@
+{
+  "name": "rupee-effect-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Production pipeline for The Rupee Effect: scripts, voice, Remotion animation, Shorts and upload kits.",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "new-video": "node tools/new-video.mjs",
+    "scenes:skeleton": "node tools/script-to-scenes.mjs",
+    "stage": "node tools/stage.mjs",
+    "render:long": "node tools/render.mjs long",
+    "render:preview": "node tools/render.mjs preview",
+    "render:shorts": "node tools/render.mjs shorts",
+    "render:thumbs": "node tools/render.mjs thumbs",
+    "qa": "node tools/qa-check.mjs",
+    "gate": "node tools/gate-check.mjs",
+    "captions": "node tools/captions.mjs",
+    "voice": "python3 -m tools.voice",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "@remotion/google-fonts": "4.0.550",
+    "@remotion/media": "4.0.550",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.550",
+    "zod": "3.22.3"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}

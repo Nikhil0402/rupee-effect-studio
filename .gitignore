@@ -1,0 +1,10 @@
+node_modules/
+out/
+public/videos
+models/
+.venv/
+__pycache__/
+*.pyc
+videos/*/audio/cache/
+.env
+.DS_Store
