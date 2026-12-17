@@ -12,3 +12,6 @@ videos/*/audio/cache/
 videos/*/audio/scenes/
 videos/*/audio/voice.wav
 videos/*/audio/cache/
+
+# style lab voice cut (derived from local Kokoro audio)
+public/stylelab/vo.wav

@@ -6,6 +6,8 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import { colors } from "../brand/tokens";
 import { fonts } from "../brand/fonts";
+import { B, EndSlate, baseCues, Actor, Hi, ScanBar as Scan2, scanX as scanAt } from "./lib";
+import { SALES, RAHUL } from "./characters/Person";
 import { useT, p, popIn, camAt, World, Grain, Vignette, shake, Soundtrack, inr, CamKey, Cue } from "./shared";
 
 const C = colors;
@@ -170,6 +172,63 @@ const ScanBar: React.FC<{ x: number; t: number }> = ({ x, t }) => {
   );
 };
 
+
+// ---- act 2: back to the bright ad world for the popular story; the scan starts again at "Where's the catch?" ----
+const Story: React.FC<{ t: number }> = ({ t }) => {
+  const z = 1 + (t - 28.7) * 0.004;
+  const zero = popIn(t, 48.7, 0.45);
+  return (
+    <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 45%, #FFFFFF 0%, ${C.paper} 55%, #E4DFD0 100%)`, transform: `scale(${z})` }}>
+      <div style={{ ...H, left: 110, top: 90, fontSize: 72, color: C.ink, transform: `scale(${popIn(t, 28.9, 0.4)})`, transformOrigin: "left" }}>The story <Hi k={p(t, 30.0, 0.4)}>everyone</Hi> believes</div>
+      {/* phone with the app */}
+      <div style={{ position: "absolute", left: 760, top: 220, width: 380, height: 760, borderRadius: 58, background: "#16161b", padding: 18, boxSizing: "border-box", boxShadow: "0 50px 90px rgba(0,0,0,.35)", transform: `translateY(${(1 - p(t, 29.8, 0.6)) * 900}px)` }}>
+        <div style={{ width: "100%", height: "100%", borderRadius: 42, background: "#FFFFFF", padding: 26, boxSizing: "border-box", fontFamily: fonts.body }}>
+          <div style={{ fontWeight: 800, fontSize: 26, color: C.ink }}>Shopping app</div>
+          <div style={{ height: 300, borderRadius: 20, background: "#ECE8DD", marginTop: 16, display: "flex", alignItems: "center", justifyContent: "center" }}><div style={{ width: 110, height: 220, borderRadius: 18, background: C.ink }} /></div>
+          <div style={{ fontFamily: fonts.headline, fontSize: 52, color: C.ink, marginTop: 18, opacity: p(t, 33.9, 0.3) }}>₹1,00,000</div>
+          <div style={{ display: "inline-block", marginTop: 10, background: C.green, color: C.ink, fontWeight: 800, fontSize: 24, padding: "6px 14px", borderRadius: 8, transform: `scale(${popIn(t, 37.44, 0.4)})`, transformOrigin: "left" }}>No Cost EMI{t > 39.15 ? " · 6 months" : ""}</div>
+          <div style={{ marginTop: 20, display: "flex", justifyContent: "space-between", fontSize: 24, color: C.ink, opacity: p(t, 48.7, 0.3) }}><span>Interest</span><b>₹0</b></div>
+          <div style={{ marginTop: 22, height: 64, borderRadius: 14, background: C.ink, color: C.paper, fontWeight: 800, fontSize: 26, display: "flex", alignItems: "center", justifyContent: "center" }}>Buy now</div>
+        </div>
+      </div>
+      {/* the salesperson at the counter */}
+      <div style={{ position: "absolute", left: 90, top: 300, opacity: p(t, 41.9, 0.3) }}>
+        <Actor t={t} look={SALES} keys={[[0, "neutral"], [44.2, "explain"], [47.0, "thumbsUp"]]} talk={[[44.3, 46.85]]} width={330} />
+      </div>
+      {t > 44.2 && t < 47.1 && (
+        <div style={{ position: "absolute", left: 380, top: 250, background: C.ink, color: C.paper, borderRadius: 26, padding: "22px 30px", fontFamily: fonts.body, fontWeight: 800, fontSize: 40, maxWidth: 360, transform: `scale(${popIn(t, 44.3, 0.35)})`, transformOrigin: "left bottom" }}>"Sir, same price, just in instalments."</div>
+      )}
+      <div style={{ position: "absolute", left: 0, top: 860, width: 1920, height: 230, background: "#C9A27A", borderTop: `8px solid ${C.ink}`, opacity: p(t, 41.9, 0.3) }} />
+      {/* Rahul, adding it up */}
+      <div style={{ position: "absolute", left: 1350, top: 300, transform: `translateX(${(1 - p(t, 40.5, 0.5)) * 700}px)` }}>
+        <Actor t={t} look={RAHUL} keys={[[0, "neutral"], [41.0, "thumbsUp"], [50.2, "confused"], [53.97, "shocked"]]} width={330} />
+      </div>
+      <div style={{ position: "absolute", left: 1180, top: 170, width: 260, height: 260, transform: `scale(${zero}) rotate(-10deg)` }}>
+        <svg width="260" height="260" viewBox="-150 -150 300 300" style={{ position: "absolute" }}><polygon fill={C.green} points={Array.from({ length: 28 }, (_, i) => { const r = i % 2 ? 120 : 148; const a = (i / 28) * Math.PI * 2; return `${Math.cos(a) * r},${Math.sin(a) * r}`; }).join(" ")} /></svg>
+        <div style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", fontFamily: fonts.headline, color: C.ink }}><div style={{ fontSize: 120, lineHeight: 1 }}>0</div><div style={{ fontSize: 30 }}>interest</div></div>
+      </div>
+      {t > 50.2 && (
+        <div style={{ position: "absolute", left: 1150, top: 930, display: "flex", gap: 10, opacity: 1 - p(t, 53.8, 0.2) }}>
+          {[0, 1, 2, 3, 4, 5].map((i) => (
+            <div key={i} style={{ width: 80, height: 80, borderRadius: 40, background: C.ink, color: C.paper, fontFamily: fonts.mono, fontWeight: 700, fontSize: 22, display: "flex", alignItems: "center", justifyContent: "center", transform: `scale(${popIn(t, 50.6 + i * 0.3, 0.3)})` }}>EMI</div>
+          ))}
+          <div style={{ fontFamily: fonts.headline, fontSize: 60, color: C.ink, marginLeft: 16, alignSelf: "center", opacity: p(t, 52.9, 0.3) }}>= ₹1,00,000 ✓</div>
+        </div>
+      )}
+    </AbsoluteFill>
+  );
+};
+const Catch: React.FC<{ t: number }> = ({ t }) => {
+  if (t < 54.0) return null;
+  const x = scanAt(t, 54.0, 1.3);
+  return (
+    <AbsoluteFill style={{ clipPath: `inset(0 ${Math.max(0, 1920 - x)}px 0 0)`, background: C.ink }}>
+      <AbsoluteFill style={{ backgroundImage: "linear-gradient(rgba(244,241,232,.06) 2px, transparent 2px), linear-gradient(90deg, rgba(244,241,232,.06) 2px, transparent 2px)", backgroundSize: "60px 60px" }} />
+      <div style={{ ...H, left: 0, right: 0, top: 380, textAlign: "center", fontSize: 170, color: C.paper }}>Where's the <span style={{ color: C.highlighter }}>catch?</span></div>
+    </AbsoluteFill>
+  );
+};
+
 export const XrayScan: React.FC = () => {
   const t = useT();
   const cam = camAt(t, keys);
@@ -192,9 +251,13 @@ export const XrayScan: React.FC = () => {
         </AbsoluteFill>
       )}
       <ScanBar x={scanX} t={t} />
+      {t >= 28.6 && <Story t={t} />}
+      <Catch t={t} />
+      <Scan2 t={t} from={54.0} dur={1.3} />
       <Grain opacity={0.1} />
       <Vignette strength={0.4} />
-      <Soundtrack cues={cues} />
+      <Soundtrack cues={[...cues, ...baseCues().filter((c) => c[0] > 28.5), [28.6, "whoosh", 0.5], [54.0, "marker", 0.4], [54.5, "marker", 0.4]]} />
+      <EndSlate t={t} id="C" name="Fine print scan" line="A bright ad world. The scan bar turns it into an X-ray." />
     </AbsoluteFill>
   );
 };

@@ -20,6 +20,8 @@ export type Look = {
   moustache: boolean;
   headphones: boolean | "neck";
   outfit: "varsity" | "office";
+  shirt?: string;
+  pants?: string;
 };
 
 const INK = "#16161A";
@@ -33,6 +35,8 @@ const OUTFIT = {
   varsity: { body: "#1B1B20", sleeve: "#EFE6D0", rib: "#1B1B20", stripe: "#EFE6D0", tee: "#6F7A45", pants: "#5E6A3B", pantsShade: "#4D5830", shoe: "#1D1D22", sole: "#F4F1E8" },
   office: { body: "#8DB7DD", sleeve: "#8DB7DD", rib: "#8DB7DD", stripe: "#7AA6CF", tee: "#8DB7DD", pants: "#2E3550", pantsShade: "#252B42", shoe: "#2A1F1A", sole: "#2A1F1A" },
 };
+
+const outfitOf = (look: Look) => ({ ...OUTFIT[look.outfit], ...(look.shirt ? { body: look.shirt, sleeve: look.shirt, rib: look.shirt, tee: look.shirt } : {}), ...(look.pants ? { pants: look.pants } : {}) });
 
 // ---------- hands (local frame: wrist at 0,0, fingers point +y) ----------
 const HandShape: React.FC<{ kind: Hand; skin: string; shade: string }> = ({ kind, skin, shade }) => {
@@ -90,7 +94,7 @@ const L2 = 160;
 const ang = (dx: number, dy: number) => (Math.atan2(-dx, dy) * 180) / Math.PI; // SVG rotation that points "down" along (dx, dy)
 
 const ArmView: React.FC<{ arm: Arm; x: number; y: number; side: 1 | -1; look: Look }> = ({ arm, x, y, side, look }) => {
-  const o = OUTFIT[look.outfit];
+  const o = outfitOf(look);
   const sleeveW = look.outfit === "varsity" ? 78 : 66;
   const foreW = look.outfit === "varsity" ? 68 : 58;
   const [tx, ty] = arm.to;
@@ -267,7 +271,7 @@ const Head: React.FC<{ pose: Pose; look: Look; blink?: boolean }> = ({ pose, loo
 };
 
 const Torso: React.FC<{ look: Look }> = ({ look }) => {
-  const o = OUTFIT[look.outfit];
+  const o = outfitOf(look);
   if (look.outfit === "varsity") {
     return (
       <g>
@@ -320,7 +324,7 @@ const Torso: React.FC<{ look: Look }> = ({ look }) => {
 };
 
 const Legs: React.FC<{ look: Look }> = ({ look }) => {
-  const o = OUTFIT[look.outfit];
+  const o = outfitOf(look);
   const cargo = look.outfit === "varsity";
   return (
     <g>
@@ -399,3 +403,5 @@ export const POSES: Record<string, Pose> = {
     tilt: -6,
   },
 };
+
+export const SALES: Look = { skin: "#C48A60", skinShade: "#A86E46", hair: "sidepart", glasses: false, beard: "none", moustache: true, headphones: false, outfit: "office", shirt: "#B5574B", pants: "#3B3B44" };

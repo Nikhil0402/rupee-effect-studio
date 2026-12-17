@@ -5,6 +5,7 @@ import React from "react";
 import { AbsoluteFill, staticFile, Img } from "remotion";
 import { colors } from "../brand/tokens";
 import { fonts } from "../brand/fonts";
+import { B, EndSlate, Hi, baseCues } from "./lib";
 import { useT, p, popIn, camAt, World, Grain, Vignette, shake, Soundtrack, inr, CamKey, Cue } from "./shared";
 
 const C = colors;
@@ -25,7 +26,14 @@ const keys: CamKey[] = [
   { t: 24.4, x: 1750, y: 1450, z: 1.02, dur: 5.0 },
   { t: 25.3, x: 1750, y: 2330, z: 1.08, dur: 0.75 }, // the margin note
   { t: 28.4, x: 1760, y: 2330, z: 1.16, dur: 3.0 },
-  { t: 29.3, x: 1200, y: 1700, z: 0.3, dur: 0.9 },
+  { t: 29.4, x: 670, y: 1990, z: 1.12, dur: 0.8 },
+  { t: 31.6, x: 670, y: 2360, z: 1.0, dur: 0.6 },
+  { t: 41.0, x: 680, y: 2380, z: 1.12, dur: 8.0 },
+  { t: 42.6, x: 670, y: 2810, z: 1.1, dur: 0.7 },
+  { t: 47.7, x: 670, y: 3130, z: 1.05, dur: 0.6 },
+  { t: 50.8, x: 700, y: 1330, z: 1.0, dur: 0.7 },
+  { t: 54.6, x: 1400, y: 470, z: 1.8, dur: 0.75 },
+  { t: 56.5, x: 1400, y: 470, z: 2.0, dur: 2.0 },
 ];
 
 const cues: Cue[] = [
@@ -71,7 +79,7 @@ const Ad: React.FC<{ t: number }> = ({ t }) => {
   const z = popIn(t, 0.55, 0.45);
   const i = popIn(t, 1.08, 0.45);
   const star = popIn(t, 1.55, 0.5);
-  const pulse = t > 8.2 && t < 10.2 ? 1.6 + 0.5 * Math.abs(Math.sin((t - 8.2) * 7)) : 1;
+  const pulse = (t > 8.2 && t < 10.2) || t > 54 ? 1.6 + 0.5 * Math.abs(Math.sin((t - 8.2) * 7)) : 1;
   const tick = p(t, 1.98, 0.45);
   return (
     <Block x={170} y={190} w={1500} h={560}>
@@ -233,6 +241,48 @@ const MarginNote: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 
+
+// ---- act 2: the popular story, further down the same page ----
+const Story: React.FC<{ t: number }> = ({ t }) => {
+  if (t < 28.5) return null;
+  const tag = popIn(t, B.tag + 0.9, 0.45);
+  const zero = popIn(t, B.bigzero + 1.6, 0.45);
+  return (
+    <>
+      <Block x={170} y={1880} w={1000} h={200} pad={40}>
+        <div style={{ fontFamily: fonts.mono, fontSize: 28, color: C.ink, opacity: 0.6, letterSpacing: 3 }}>SECTION 2</div>
+        <div style={{ fontFamily: fonts.headline, fontSize: 70, color: C.ink, transform: `scale(${popIn(t, B.story + 0.2, 0.4)})`, transformOrigin: "left" }}>The story <Hi k={p(t, 30.0, 0.4)}>everyone</Hi> believes</div>
+      </Block>
+      <Block x={170} y={2120} w={1000} h={500} pad={40}>
+        <div style={{ fontFamily: fonts.mono, fontSize: 30, color: C.ink, opacity: p(t, B.app, 0.3) }}>SHOPPING APP · SMARTPHONE</div>
+        <div style={{ display: "flex", gap: 40, marginTop: 24, alignItems: "center" }}>
+          <div style={{ width: 230, height: 330, borderRadius: 34, background: C.ink, transform: `scale(${popIn(t, B.app + 0.4, 0.45)})` }} />
+          <div>
+            <div style={{ fontFamily: fonts.headline, fontSize: 120, color: C.ink, opacity: p(t, B.lakh + 1.0, 0.3) }}>₹1,00,000</div>
+            <div style={{ display: "inline-block", marginTop: 20, background: C.green, color: C.ink, fontFamily: fonts.headline, fontSize: 46, padding: "10px 24px", borderRadius: 10, whiteSpace: "nowrap", transform: `scale(${tag}) rotate(-4deg)` }}>No Cost EMI{t > B.sixm ? " · 6 months" : ""}</div>
+          </div>
+        </div>
+      </Block>
+      <Block x={170} y={2660} w={1000} h={300} pad={44}>
+        <div style={{ fontFamily: fonts.mono, fontSize: 28, color: C.ink, opacity: 0.6 }}>AT THE STORE</div>
+        <div style={{ fontFamily: fonts.body, fontWeight: 800, fontSize: 60, color: C.ink, marginTop: 16, clipPath: `inset(0 ${(1 - p(t, B.sir, 2.2, (x: number) => x)) * 100}% 0 0)` }}>"Sir, same price, just in instalments."</div>
+      </Block>
+      <Block x={170} y={2990} w={1000} h={300} pad={40}>
+        <div style={{ display: "flex", alignItems: "center", gap: 50 }}>
+          <div style={{ fontFamily: fonts.headline, fontSize: 90, color: C.ink }}>INTEREST</div>
+          <div style={{ fontFamily: fonts.headline, fontSize: 230, color: C.ink, transform: `scale(${zero})`, lineHeight: 1 }}><Hi k={p(t, B.bigzero + 2.0, 0.4)} color={C.green}>0</Hi></div>
+        </div>
+      </Block>
+    </>
+  );
+};
+const Catch: React.FC<{ t: number }> = ({ t }) => {
+  if (t < B.catchQ) return null;
+  return (
+    <div style={{ position: "absolute", left: 1420, top: 600, fontFamily: fonts.headline, fontSize: 64, color: C.ink, background: C.highlighter, padding: "6px 22px", borderRadius: 10, transform: `scale(${popIn(t, B.catchQ + 0.4, 0.4)}) rotate(-6deg)`, whiteSpace: "nowrap" }}>where's the catch?</div>
+  );
+};
+
 export const FinePrint: React.FC = () => {
   const t = useT();
   const cam = camAt(t, keys);
@@ -247,12 +297,15 @@ export const FinePrint: React.FC = () => {
           <Redacted t={t} />
           <MarginNote t={t} />
           <Footnote t={t} />
+          <Story t={t} />
+          <Catch t={t} />
           <Trail t={t} />
         </div>
       </World>
       <Grain opacity={0.1} />
       <Vignette strength={0.35} />
-      <Soundtrack cues={cues} />
+      <Soundtrack cues={[...cues, ...baseCues().filter((c) => c[0] > 28.5), [B.catchQ + 0.4, "marker", 0.5]]} />
+      <EndSlate t={t} id="A" name="Follow the asterisk" line="One giant page of fine print. The camera follows the asterisk." />
     </AbsoluteFill>
   );
 };

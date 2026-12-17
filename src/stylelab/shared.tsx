@@ -4,7 +4,7 @@ import React from "react";
 import { AbsoluteFill, Img, Sequence, staticFile, useCurrentFrame, useVideoConfig, interpolate, Easing } from "remotion";
 import { Audio } from "@remotion/media";
 
-export const LAB_SECONDS = 29.4;
+export const LAB_SECONDS = 59;
 
 // seconds since start
 export const useT = () => {

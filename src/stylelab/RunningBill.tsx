@@ -6,6 +6,7 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import { colors } from "../brand/tokens";
 import { fonts } from "../brand/fonts";
+import { B, EndSlate, baseCues } from "./lib";
 import { useT, p, popIn, Grain, Vignette, shake, Soundtrack, inr, Cue } from "./shared";
 
 const C = colors;
@@ -72,14 +73,27 @@ const lines: Line[] = [
   { at: 20.39, el: (t) => <Scratch n={3} t={t} at={20.39} /> },
   { at: 25.36, h: 110, el: () => <><Dash /><Center bold size={30}>+ 1 QUESTION TO ASK</Center></> },
   { at: 27.8, h: 44, el: () => <Center>AT THE COUNTER</Center> },
-  { at: 28.5, h: 70, el: () => <Center size={24}>** KEEP THIS RECEIPT **</Center> },
+  { at: 28.2, h: 70, el: () => <Center size={24}>** KEEP THIS RECEIPT **</Center> },
+  // act 2: a fresh receipt for the popular story
+  { at: 29.0, h: 64, el: () => <Center size={32} bold>THE POPULAR STORY</Center> },
+  { at: 29.3, h: 44, el: () => <Center>what everyone believes</Center> },
+  { at: 29.5, h: 48, el: () => <Dash /> },
+  { at: 31.1, el: () => <Row l="Shopping app" r="phone" /> },
+  { at: 33.9, el: () => <Row l="Price" r="₹1,00,000" bold /> },
+  { at: 37.5, h: 56, el: () => <Center bold color="#178A50" size={30}>[ NO COST EMI · 6 MONTHS ]</Center> },
+  { at: 44.3, h: 90, el: () => <Center size={24}>"Sir, same price,<br />just in instalments."</Center> },
+  { at: 48.7, el: () => <Row l="Interest" r="₹0" bold /> },
+  { at: 50.2, h: 48, el: () => <Dash /> },
+  ...[50.6, 50.9, 51.2, 51.5, 51.8, 52.1].map((a, i): Line => ({ at: a, h: 44, el: () => <Row l={`EMI ${i + 1}/6`} r="₹16,667" /> })),
+  { at: 52.9, h: 56, el: () => <Row l="TOTAL" r="₹1,00,000 ✓" bold /> },
+  { at: 53.97, h: 70, el: () => <Center bold size={34}>WHERE'S THE CATCH?</Center> },
 ];
 
 const Receipt: React.FC<{ t: number }> = ({ t }) => (
   <div style={{ position: "absolute", left: 300, width: 640, bottom: 150, transform: "rotate(-2.5deg)", transformOrigin: "bottom center" }}>
     <div style={{ background: C.paper, padding: "0 34px 26px", boxShadow: "0 30px 80px rgba(0,0,0,.55)", display: "flex", flexDirection: "column" }}>
       <div style={{ height: 900 }} />
-      {lines.map((l, i) => {
+      {lines.filter((l) => (t < 28.9 ? l.at < 28.9 : l.at >= 28.9)).map((l, i) => {
         const h = l.h ?? LH;
         const grow = p(t, l.at, 0.18);
         if (grow <= 0) return null;
@@ -182,7 +196,39 @@ const Panels: React.FC<{ t: number }> = ({ t }) => (
         <span style={{ opacity: p(t, 24.0, 0.3) }}>HARDEST</span>
       </div>
     </Panel>
-    <Panel t={t} from={24.91} to={31}>
+    <Panel t={t} from={28.7} to={31.0}>
+      <div style={{ ...H, fontSize: 120 }}>The story</div>
+      <div style={{ ...H, fontSize: 120, marginTop: 10 }}><Hi k={p(t, 30.0, 0.4)}>everyone</Hi></div>
+      <div style={{ ...H, fontSize: 120, marginTop: 10 }}>believes</div>
+    </Panel>
+    <Panel t={t} from={31.09} to={35.0}>
+      <div style={{ width: 240, height: 420, borderRadius: 40, background: "#2a2a33", border: `10px solid ${C.paper}`, transform: `scale(${popIn(t, 31.3, 0.45)})` }} />
+      <div style={{ ...H, fontSize: 120, marginTop: 30, opacity: p(t, 33.9, 0.3) }}>₹1,00,000</div>
+    </Panel>
+    <Panel t={t} from={35.08} to={40.45}>
+      <div style={{ ...H, fontSize: 60, color: C.paperDim }}>a little green tag</div>
+      <div style={{ display: "inline-block", alignSelf: "flex-start", marginTop: 30, background: C.green, color: C.ink, fontFamily: fonts.headline, fontSize: 110, padding: "16px 40px", borderRadius: 18, transform: `scale(${popIn(t, 37.44, 0.45)}) rotate(-5deg)`, whiteSpace: "nowrap" }}>No Cost EMI</div>
+      <div style={{ ...H, fontSize: 90, marginTop: 40, opacity: p(t, 39.15, 0.3) }}>6 months</div>
+    </Panel>
+    <Panel t={t} from={40.55} to={47.0}>
+      <div style={{ ...H, fontSize: 200, color: C.paperDim, height: 120 }}>"</div>
+      <div style={{ fontFamily: fonts.headline, fontSize: 92, color: C.paper, lineHeight: 1.05, clipPath: `inset(0 0 ${(1 - p(t, 44.3, 2.4, (x: number) => x)) * 100}% 0)` }}>Sir, same price, just in instalments.</div>
+      <div style={{ fontFamily: fonts.mono, fontSize: 32, color: C.paperDim, marginTop: 24, opacity: p(t, 45.5, 0.3) }}>— the salesperson</div>
+    </Panel>
+    <Panel t={t} from={47.13} to={50.1}>
+      <div style={{ ...H, fontSize: 90 }}>a big</div>
+      <div style={{ ...H, fontSize: 360, color: C.green, transform: `scale(${popIn(t, 48.7, 0.45)})`, transformOrigin: "left" }}>0</div>
+      <div style={{ ...H, fontSize: 90 }}>next to "interest"</div>
+    </Panel>
+    <Panel t={t} from={50.21} to={53.9}>
+      <div style={{ ...H, fontSize: 110 }}>6 × ₹16,667</div>
+      <div style={{ ...H, fontSize: 130, marginTop: 30, transform: `scale(${popIn(t, 52.9, 0.4)})`, transformOrigin: "left" }}>= ₹1,00,000 ✓</div>
+    </Panel>
+    <Panel t={t} from={53.97} to={60}>
+      <div style={{ ...H, fontSize: 150 }}>Where's the</div>
+      <div style={{ ...H, fontSize: 190, marginTop: 10, transform: `scale(${popIn(t, 54.3, 0.45)})`, transformOrigin: "left" }}><Hi k={p(t, 54.5, 0.4)}>catch?</Hi></div>
+    </Panel>
+    <Panel t={t} from={24.91} to={28.65}>
       <div style={{ ...H, fontSize: 150, transform: `scale(${popIn(t, 25.36, 0.4)})`, transformOrigin: "left" }}>+ 1 <Hi k={p(t, 25.6, 0.4)}>question</Hi></div>
       <div style={{ fontFamily: fonts.body, fontWeight: 800, fontSize: 56, color: C.paper, marginTop: 30, opacity: p(t, 26.3, 0.3) }}>that gets you a better deal</div>
       <div style={{ fontFamily: fonts.body, fontWeight: 800, fontSize: 56, color: C.paper, opacity: p(t, 27.8, 0.3) }}>at the counter.</div>
@@ -191,12 +237,12 @@ const Panels: React.FC<{ t: number }> = ({ t }) => (
 );
 
 const Meter: React.FC<{ t: number }> = ({ t }) => {
-  const v = 100000 + Math.min(796, Math.max(0, ((t - 10.61) / 1.79) * 796));
-  const red = t > 10.61;
+  const v = t >= 28.7 ? 100000 : 100000 + Math.min(796, Math.max(0, ((t - 10.61) / 1.79) * 796));
+  const red = t > 10.61 && t < 28.7;
   const flash = t > 12.4 && t < 12.7;
   return (
     <div style={{ position: "absolute", right: 70, top: 56, textAlign: "right", opacity: p(t, 6.07, 0.3) }}>
-      <div style={{ fontFamily: fonts.mono, fontSize: 26, color: C.paperDim, letterSpacing: 4 }}>YOU ACTUALLY PAY</div>
+      <div style={{ fontFamily: fonts.mono, fontSize: 26, color: C.paperDim, letterSpacing: 4 }}>{t < 28.7 ? "YOU ACTUALLY PAY" : "YOU THINK YOU PAY"}</div>
       <div style={{ fontFamily: fonts.headline, fontSize: 64, color: red ? C.red : C.paper, transform: `scale(${flash ? 1.12 : 1})`, transformOrigin: "right" }}>₹{inr(v)}</div>
     </div>
   );
@@ -230,7 +276,8 @@ export const RunningBill: React.FC = () => {
       </AbsoluteFill>
       <Grain opacity={0.1} />
       <Vignette strength={0.45} />
-      <Soundtrack cues={cues} />
+      <Soundtrack cues={[...cues, ...baseCues().filter((c) => c[0] > 28.5), [28.75, "paper", 0.6], ...[29.0, 31.1, 33.9, 37.5, 44.3, 48.7, 50.6, 52.9, 53.97].map((a): Cue => [a, "printer", 0.28])]} />
+      <EndSlate t={t} id="B" name="The running bill" line="Every video prints its own receipt. The ₹ meter is the total." />
     </AbsoluteFill>
   );
 };
