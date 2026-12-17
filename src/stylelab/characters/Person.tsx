@@ -14,18 +14,18 @@ export type Pose = { left: Arm; right: Arm; face: Face; tilt?: number; lean?: nu
 export type Look = {
   skin: string;
   skinShade: string;
-  hair: "quiff" | "sidepart";
+  hair: "quiff" | "sidepart" | "curlytop";
   glasses: boolean;
   beard: "full" | "trim" | "none" | "stubble";
   moustache: boolean;
-  headphones: boolean;
+  headphones: boolean | "neck";
   outfit: "varsity" | "office";
 };
 
 const INK = "#16161A";
 const OUT = { stroke: INK, strokeWidth: 6, strokeLinejoin: "round" as const, strokeLinecap: "round" as const };
 
-export const NIKHIL: Look = { skin: "#E0A87E", skinShade: "#C98D62", hair: "quiff", glasses: true, beard: "trim", moustache: true, headphones: true, outfit: "varsity" };
+export const NIKHIL: Look = { skin: "#C98A5E", skinShade: "#AD6F45", hair: "curlytop", glasses: true, beard: "trim", moustache: true, headphones: "neck", outfit: "varsity" };
 export const RAHUL: Look = { skin: "#B97B52", skinShade: "#A2663F", hair: "sidepart", glasses: false, beard: "stubble", moustache: true, headphones: false, outfit: "office" };
 
 // ---------- palette per outfit ----------
@@ -147,7 +147,7 @@ const FaceView: React.FC<{ face: Face; look: Look; blink?: boolean }> = ({ face,
   const lipFill = beard ? "#2A1A16" : "#5A2A22";
   const mouth = (() => {
     switch (face.mouth) {
-      case "smile": return <path d={`M 268 ${mouthY} Q 300 ${mouthY + 26} 332 ${mouthY}`} fill="none" stroke={beard ? "#F4F1E8" : INK} strokeWidth={beard ? 6 : 7} strokeLinecap="round" />;
+      case "smile": return <path d={`M 264 ${mouthY + 6} Q 300 ${mouthY + 32} 336 ${mouthY + 6}`} fill="none" stroke={beard ? "#F4F1E8" : INK} strokeWidth={beard ? 6 : 7} strokeLinecap="round" />;
       case "grin": return <path d={`M 262 ${mouthY - 4} Q 300 ${mouthY + 44} 338 ${mouthY - 4} Z`} fill="#F4F1E8" stroke={INK} strokeWidth={6} strokeLinejoin="round" />;
       case "o": return <ellipse cx={300} cy={mouthY + 12} rx={18} ry={26} fill={lipFill} stroke={INK} strokeWidth={6} />;
       case "talk": return <path d={`M 272 ${mouthY} Q 300 ${mouthY + 30} 328 ${mouthY} Z`} fill={lipFill} stroke={INK} strokeWidth={6} strokeLinejoin="round" />;
@@ -175,8 +175,8 @@ const FaceView: React.FC<{ face: Face; look: Look; blink?: boolean }> = ({ face,
         );
       })}
       {/* brows */}
-      <path d={`M 222 ${browY + 6 - tilt * 8} L 278 ${browY + tilt * 10}`} stroke={look.hair === "quiff" ? "#141417" : "#1B1310"} strokeWidth={15} strokeLinecap="round" />
-      <path d={`M 322 ${browY + tilt * 10} L 378 ${browY + 6 - tilt * 8}`} stroke={look.hair === "quiff" ? "#141417" : "#1B1310"} strokeWidth={15} strokeLinecap="round" />
+      <path d={`M 222 ${browY - tilt * 8} Q 250 ${browY - 8} 278 ${browY + 4 + tilt * 10}`} fill="none" stroke={look.hair === "quiff" ? "#141417" : "#1B1310"} strokeWidth={15} strokeLinecap="round" />
+      <path d={`M 322 ${browY + 4 + tilt * 10} Q 350 ${browY - 8} 378 ${browY - tilt * 8}`} fill="none" stroke={look.hair === "quiff" ? "#141417" : "#1B1310"} strokeWidth={15} strokeLinecap="round" />
       {/* glasses */}
       {look.glasses && (
         <g fill="rgba(255,255,255,.12)" stroke="#121215" strokeWidth={8} strokeLinejoin="round">
@@ -200,6 +200,15 @@ const Head: React.FC<{ pose: Pose; look: Look; blink?: boolean }> = ({ pose, loo
     <g transform={`rotate(${pose.tilt ?? 0} 300 420) translate(300 430) scale(1.12) translate(-300 -430)`}>
       {/* neck */}
       <rect x={262} y={370} width={76} height={80} fill={look.skinShade} {...OUT} />
+      {look.headphones === "neck" && (
+        <g>
+          <path d="M 214 452 Q 300 520 386 452" fill="none" stroke="#2A2A31" strokeWidth={20} strokeLinecap="round" />
+          <rect x={196} y={414} width={50} height={84} rx={22} fill="#2A2A31" {...OUT} transform="rotate(-24 221 456)" />
+          <rect x={354} y={414} width={50} height={84} rx={22} fill="#2A2A31" {...OUT} transform="rotate(24 379 456)" />
+          <rect x={210} y={430} width={12} height={52} rx={6} fill="#4A4A55" transform="rotate(-24 221 456)" />
+          <rect x={378} y={430} width={12} height={52} rx={6} fill="#4A4A55" transform="rotate(24 379 456)" />
+        </g>
+      )}
       {/* ears */}
       <ellipse cx={178} cy={280} rx={24} ry={34} fill={look.skin} {...OUT} />
       <ellipse cx={422} cy={280} rx={24} ry={34} fill={look.skin} {...OUT} />
@@ -210,12 +219,32 @@ const Head: React.FC<{ pose: Pose; look: Look; blink?: boolean }> = ({ pose, loo
         <path d="M 188 268 L 192 330 Q 206 420 300 430 Q 394 420 408 330 L 412 268 Q 402 300 392 318 Q 360 318 340 334 Q 300 322 260 334 Q 240 318 208 318 Q 198 300 188 268 Z" fill={beardFill} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
       )}
       {look.beard === "trim" && (
-        <path d="M 190 306 Q 194 400 300 430 Q 406 400 410 306 Q 404 330 390 344 Q 372 380 300 392 Q 228 380 210 344 Q 196 330 190 306 Z" fill={beardFill} stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+        <g>
+          <path d="M 189 292 Q 190 408 300 438 Q 410 408 411 292 Q 408 326 398 342 Q 376 384 332 388 Q 300 382 268 388 Q 224 384 202 342 Q 192 326 189 292 Z" fill={beardFill} stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+          <path d="M 284 384 Q 300 378 316 384 L 312 404 Q 300 408 288 404 Z" fill={beardFill} />
+        </g>
       )}
       {look.beard === "stubble" && <path d="M 196 320 Q 210 412 300 420 Q 390 412 404 320 Q 380 380 300 386 Q 220 380 196 320 Z" fill={look.skinShade} opacity={0.55} />}
-      {look.moustache && <path d={look.beard === "full" || look.beard === "trim" ? "M 254 338 Q 300 316 346 338 Q 324 330 300 334 Q 276 330 254 338 Z" : "M 262 336 Q 300 320 338 336 Q 300 330 262 336 Z"} fill={beardFill} stroke={INK} strokeWidth={4} />}
+      {look.moustache && <path d={look.beard === "trim" ? "M 254 346 Q 262 326 300 328 Q 338 326 346 346 Q 330 340 300 342 Q 270 340 254 346 Z" : look.beard === "full" ? "M 254 338 Q 300 316 346 338 Q 324 330 300 334 Q 276 330 254 338 Z" : "M 262 336 Q 300 320 338 336 Q 300 330 262 336 Z"} fill={beardFill} stroke={INK} strokeWidth={4} />}
       {/* hair */}
-      {look.hair === "quiff" ? (
+      {look.hair === "curlytop" ? (
+        <g>
+          {/* faded sides */}
+          <path d="M 186 262 Q 180 190 206 160 L 232 168 Q 206 200 204 262 Z" fill="#231D1F" opacity={0.75} />
+          <path d="M 414 262 Q 420 190 394 160 L 368 168 Q 394 200 396 262 Z" fill="#231D1F" opacity={0.75} />
+          {/* tall curly top: a base plus a crown of curls */}
+          <path d="M 200 176 Q 196 120 224 96 L 380 96 Q 408 120 400 176 Q 360 156 300 158 Q 240 156 200 176 Z" fill="#17151A" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+          {[[212,128,30],[234,98,32],[266,80,34],[302,72,35],[340,74,35],[374,88,33],[398,118,28],[254,116,30],[292,106,30],[332,108,30],[368,122,26],[224,154,22],[388,150,22],[402,92,22]].map(([cx, cy, r], i) => (
+            <circle key={i} cx={cx} cy={cy} r={r} fill="#17151A" stroke={INK} strokeWidth={5} />
+          ))}
+          {[[212,128,30],[234,98,32],[266,80,34],[302,72,35],[340,74,35],[374,88,33],[398,118,28],[254,116,30],[292,106,30],[332,108,30],[368,122,26],[224,154,22],[388,150,22],[402,92,22]].map(([cx, cy, r], i) => (
+            <circle key={"f" + i} cx={cx} cy={cy} r={r - 4} fill="#17151A" />
+          ))}
+          {[[262,78],[300,68],[340,70],[376,86],[246,110],[318,104]].map(([x, y], i) => (
+            <path key={"h" + i} d={`M ${x - 10} ${y + 4} q 10 -12 20 0`} fill="none" stroke="#3A3640" strokeWidth={5} strokeLinecap="round" />
+          ))}
+        </g>
+      ) : look.hair === "quiff" ? (
         <path d="M 182 236 Q 166 140 210 96 Q 236 50 296 34 Q 360 22 396 52 Q 380 54 372 62 Q 432 92 420 236 Q 410 186 384 166 Q 344 154 300 150 Q 252 156 222 170 Q 194 190 182 236 Z" fill="#141417" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
       ) : (
         <path d="M 184 240 Q 172 150 230 118 Q 290 92 360 110 Q 420 132 418 236 Q 404 176 380 160 Q 330 150 268 166 Q 236 140 222 172 Q 196 196 184 240 Z" fill="#1B1310" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
@@ -223,7 +252,7 @@ const Head: React.FC<{ pose: Pose; look: Look; blink?: boolean }> = ({ pose, loo
       {look.hair === "quiff" && <path d="M 236 92 Q 280 52 350 50 M 252 118 Q 300 90 380 96" fill="none" stroke="#3A3A44" strokeWidth={6} strokeLinecap="round" />}
       <FaceView face={pose.face} look={look} blink={blink} />
       {/* headphones */}
-      {look.headphones && (
+      {look.headphones === true && (
         <g>
           <path d="M 170 250 Q 160 70 300 58 Q 440 70 430 250" fill="none" stroke="#2A2A31" strokeWidth={22} strokeLinecap="round" />
           <path d="M 170 250 Q 160 70 300 58 Q 440 70 430 250" fill="none" stroke={INK} strokeWidth={34} strokeLinecap="round" opacity={0} />
