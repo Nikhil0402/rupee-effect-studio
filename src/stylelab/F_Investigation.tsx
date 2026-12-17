@@ -13,7 +13,8 @@ const Shot: React.FC<{ t: number; a: number; b: number; children: React.ReactNod
   if (t < a || t >= b) return null;
   return (
     <AbsoluteFill style={{ background: DESK, overflow: "hidden" }}>
-      <AbsoluteFill style={{ transform: `scale(${1.04 + (t - a) * push})`, transformOrigin: `${ox} ${oy}` }}>{children}</AbsoluteFill>
+      <AbsoluteFill style={{ transform: `scale(${1.04 + (t - a) * push})`, transformOrigin: `${ox} ${oy}` }}>{React.Children.toArray(children).filter((c) => !(React.isValidElement(c) && c.type === Caption))}</AbsoluteFill>
+      {React.Children.toArray(children).filter((c) => React.isValidElement(c) && c.type === Caption)}
       <AbsoluteFill style={{ background: "#fff", opacity: Math.max(0, 0.85 - (t - a) * 8) }} />
     </AbsoluteFill>
   );
@@ -93,7 +94,7 @@ export const Investigation: React.FC = () => {
               {[["EMI 1/6 · ELECTRONICS", "₹16,667"], ["INTEREST", "₹0.00"], ["FUEL SURCHARGE", "₹0.00"]].map(([l, r]) => <Row key={l} l={l} r={r} size={40} />)}
               <div style={{ marginTop: 8 }}><Row l="██████ ██ ███" r={`₹${Math.round(meter796(t))}`} bold size={46} color={C.red} /></div>
             </div>
-            <Ring t={t} at={B.seven} x={980} y={262} w={240} h={70} />
+            <Ring t={t} at={B.seven} x={1040} y={262} w={200} h={70} />
           </Doc>
           <Exhibit t={t} at={B.rupees} label="UNEXPLAINED" x={1000} y={640} r={-6} />
           <Caption t={t} at={B.why + 0.2} kicker="EXHIBIT C · CARD STATEMENT" text="An amount you never agreed to." />

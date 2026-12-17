@@ -117,7 +117,7 @@ export const CaseFile: React.FC = () => {
             <div style={{ position: "absolute", left: -10, right: -10, top: 2, bottom: 0, background: C.highlighter, transformOrigin: "left", transform: `scaleX(${p(t, B.seven, 0.6)}) skewX(-8deg)` }} />
             <div style={{ position: "relative" }}><Row l="??????" r={`+₹${Math.round(Math.min(796, Math.max(0, ((t - B.seven) / (B.rupees - B.seven)) * 796)))}`} bold size={32} color={C.red} /></div>
           </div>
-          <Marker t={t} at={B.rupees} w={250} h={60} x={330} y={150} />
+          <Marker t={t} at={B.rupees} w={190} h={60} x={440} y={150} />
           <div style={{ position: "absolute", left: 120, top: 250, fontFamily: F.headline, fontSize: 60, color: C.red, border: `6px solid ${C.red}`, padding: "4px 20px", transform: `rotate(-12deg) scale(${popIn(t, B.never, 0.3)})`, opacity: t > B.never ? 0.9 : 0, whiteSpace: "nowrap" }}>NEVER AGREED</div>
         </Card>
 
