@@ -16,7 +16,7 @@ export type Look = {
   skinShade: string;
   hair: "quiff" | "sidepart";
   glasses: boolean;
-  beard: "full" | "none" | "stubble";
+  beard: "full" | "trim" | "none" | "stubble";
   moustache: boolean;
   headphones: boolean;
   outfit: "varsity" | "office";
@@ -25,7 +25,7 @@ export type Look = {
 const INK = "#16161A";
 const OUT = { stroke: INK, strokeWidth: 6, strokeLinejoin: "round" as const, strokeLinecap: "round" as const };
 
-export const NIKHIL: Look = { skin: "#E0A87E", skinShade: "#C98D62", hair: "quiff", glasses: true, beard: "full", moustache: true, headphones: true, outfit: "varsity" };
+export const NIKHIL: Look = { skin: "#E0A87E", skinShade: "#C98D62", hair: "quiff", glasses: true, beard: "trim", moustache: true, headphones: true, outfit: "varsity" };
 export const RAHUL: Look = { skin: "#B97B52", skinShade: "#A2663F", hair: "sidepart", glasses: false, beard: "stubble", moustache: true, headphones: false, outfit: "office" };
 
 // ---------- palette per outfit ----------
@@ -209,8 +209,11 @@ const Head: React.FC<{ pose: Pose; look: Look; blink?: boolean }> = ({ pose, loo
       {look.beard === "full" && (
         <path d="M 188 268 L 192 330 Q 206 420 300 430 Q 394 420 408 330 L 412 268 Q 402 300 392 318 Q 360 318 340 334 Q 300 322 260 334 Q 240 318 208 318 Q 198 300 188 268 Z" fill={beardFill} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
       )}
+      {look.beard === "trim" && (
+        <path d="M 190 306 Q 194 400 300 430 Q 406 400 410 306 Q 404 330 390 344 Q 372 380 300 392 Q 228 380 210 344 Q 196 330 190 306 Z" fill={beardFill} stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+      )}
       {look.beard === "stubble" && <path d="M 196 320 Q 210 412 300 420 Q 390 412 404 320 Q 380 380 300 386 Q 220 380 196 320 Z" fill={look.skinShade} opacity={0.55} />}
-      {look.moustache && <path d={look.beard === "full" ? "M 254 338 Q 300 316 346 338 Q 324 330 300 334 Q 276 330 254 338 Z" : "M 262 336 Q 300 320 338 336 Q 300 330 262 336 Z"} fill={beardFill} stroke={INK} strokeWidth={4} />}
+      {look.moustache && <path d={look.beard === "full" || look.beard === "trim" ? "M 254 338 Q 300 316 346 338 Q 324 330 300 334 Q 276 330 254 338 Z" : "M 262 336 Q 300 320 338 336 Q 300 330 262 336 Z"} fill={beardFill} stroke={INK} strokeWidth={4} />}
       {/* hair */}
       {look.hair === "quiff" ? (
         <path d="M 182 236 Q 166 140 210 96 Q 236 50 296 34 Q 360 22 396 52 Q 380 54 372 62 Q 432 92 420 236 Q 410 186 384 166 Q 344 154 300 150 Q 252 156 222 170 Q 194 190 182 236 Z" fill="#141417" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
