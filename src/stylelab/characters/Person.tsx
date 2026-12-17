@@ -257,7 +257,7 @@ const Torso: React.FC<{ look: Look }> = ({ look }) => {
           <circle key={y} cx={258} cy={y} r={7} fill={o.stripe} />
         ))}
         {/* ₹ chenille patch, our own mark instead of a letter */}
-        <g transform="translate(380 560) rotate(-6)">
+        <g transform="translate(352 590) rotate(-6) scale(0.85)">
           <rect x={-40} y={-46} width={80} height={92} rx={14} fill={o.sleeve} stroke={INK} strokeWidth={5} />
           <text x={0} y={26} textAnchor="middle" fontFamily={fonts.headline} fontSize={74} fill={INK}>₹</text>
         </g>
