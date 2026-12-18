@@ -169,3 +169,11 @@ export const Draw: React.FC<{ t: number; at: number; dur?: number; d: string; st
   if (k <= 0) return null;
   return <path d={d} pathLength={1} fill={fill} stroke={stroke} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" strokeDasharray="1 1" strokeDashoffset={1 - k} />;
 };
+
+// ---- game and doodle faces for N-W ----
+import { loadFont as loadPixel } from "@remotion/google-fonts/PressStart2P";
+import { loadFont as loadComic } from "@remotion/google-fonts/ComicNeue";
+export const PIXEL = `${loadPixel("normal", { weights: ["400"], subsets: ["latin"] }).fontFamily}, ${fonts.mono}`;
+export const COMIC = `${loadComic("normal", { weights: ["700"], subsets: ["latin"] }).fontFamily}, ${HAND}`;
+// typed text (chars per second)
+export const typed = (t: number, at: number, s: string, cps = 30) => s.slice(0, Math.max(0, Math.floor((t - at) * cps)));
