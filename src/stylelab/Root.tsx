@@ -17,6 +17,7 @@ import { BossBattle } from "./N_BossBattle";
 import { TwoRahuls } from "./O_TwoRahuls";
 import { SaanpSeedi } from "./P_SaanpSeedi";
 import { TrapOrNot } from "./Q_TrapOrNot";
+import { Explainer3D } from "./S19_Explainer3D";
 import { LAB_SECONDS } from "./shared";
 import { NikhilPoses, Duo, RahulPoses, Hero } from "./characters/Sheet";
 
@@ -41,6 +42,7 @@ export const StyleLabRoot: React.FC = () => (
     <Composition id="O-TwoRahuls" component={TwoRahuls} {...common} />
     <Composition id="P-SaanpSeedi" component={SaanpSeedi} {...common} />
     <Composition id="Q-TrapOrNot" component={TrapOrNot} {...common} />
+    <Composition id="S19-Explainer3D" component={Explainer3D} {...common} />
     <Composition id="Char-NikhilPoses" component={NikhilPoses} fps={30} width={1920} height={1080} durationInFrames={1} />
     <Composition id="Char-RahulPoses" component={RahulPoses} fps={30} width={1920} height={1080} durationInFrames={1} />
     <Composition id="Char-Hero" component={Hero} fps={30} width={1080} height={1350} durationInFrames={1} />
