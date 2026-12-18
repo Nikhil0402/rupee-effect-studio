@@ -15,6 +15,7 @@ import { ToScale } from "./M_ToScale";
 import { CaptionsShort } from "./K_CaptionsShort";
 import { BossBattle } from "./N_BossBattle";
 import { TwoRahuls } from "./O_TwoRahuls";
+import { SaanpSeedi } from "./P_SaanpSeedi";
 import { LAB_SECONDS } from "./shared";
 import { NikhilPoses, Duo, RahulPoses, Hero } from "./characters/Sheet";
 
@@ -37,6 +38,7 @@ export const StyleLabRoot: React.FC = () => (
     <Composition id="K-CaptionsShort" component={CaptionsShort} fps={30} width={1080} height={1920} durationInFrames={Math.round(LAB_SECONDS * 30)} />
     <Composition id="N-BossBattle" component={BossBattle} {...common} />
     <Composition id="O-TwoRahuls" component={TwoRahuls} {...common} />
+    <Composition id="P-SaanpSeedi" component={SaanpSeedi} {...common} />
     <Composition id="Char-NikhilPoses" component={NikhilPoses} fps={30} width={1920} height={1080} durationInFrames={1} />
     <Composition id="Char-RahulPoses" component={RahulPoses} fps={30} width={1920} height={1080} durationInFrames={1} />
     <Composition id="Char-Hero" component={Hero} fps={30} width={1080} height={1350} durationInFrames={1} />
