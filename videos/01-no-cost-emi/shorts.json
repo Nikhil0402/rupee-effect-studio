@@ -3,11 +3,71 @@
   {
    "id": "sh1",
    "type": "hook",
-   "title": "You paid zero interest. So why ₹796 more? #Shorts",
+   "title": "Interest wapas mila. Phir bhi ₹796 kyun? #Shorts",
    "segments": [
     {
      "from": "s01",
      "to": "s03"
+    },
+    {
+     "from": "s28",
+     "to": "s32"
+    }
+   ],
+   "opener": null
+  },
+  {
+   "id": "sh2",
+   "type": "clause",
+   "title": "RBI ne 2013 mein bola tha: zero percent interest hota hi nahi #Shorts",
+   "segments": [
+    {
+     "from": "s19",
+     "to": "s20"
+    },
+    {
+     "from": "s34",
+     "to": "s36"
+    }
+   ],
+   "opener": null
+  },
+  {
+   "id": "sh3",
+   "type": "maths",
+   "title": "EMI jaldi band ki? ₹2,389 ka charge #Shorts",
+   "segments": [
+    {
+     "from": "s37",
+     "to": "s41"
+    }
+   ],
+   "opener": null
+  },
+  {
+   "id": "sh4",
+   "type": "fix",
+   "title": "No-cost EMI lene se pehle yeh ek sawaal poocho #Shorts",
+   "segments": [
+    {
+     "from": "s49",
+     "to": "s53"
+    }
+   ],
+   "opener": null
+  },
+  {
+   "id": "sh5",
+   "type": "verdict",
+   "title": "No-cost EMI ko maine diye 10 mein se 5 #Shorts",
+   "segments": [
+    {
+     "from": "s44",
+     "to": "s46"
+    },
+    {
+     "from": "s57",
+     "to": "s58"
     }
    ],
    "opener": null

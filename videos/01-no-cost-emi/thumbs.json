@@ -3,31 +3,34 @@
   {
    "id": "t1",
    "words": [
-    "NOT",
-    "ZERO"
+    "FREE?",
+    "Bilkul",
+    "NAHI"
    ],
-   "highlight": "ZERO",
+   "highlight": "NAHI",
    "figure": "−₹796",
-   "visual": "phone-sticker"
+   "visual": "rahul-shock"
   },
   {
    "id": "t2",
    "words": [
-    "FREE?"
+    "Yeh",
+    "LINE",
+    "Dekhi?"
    ],
-   "highlight": "FREE?",
-   "figure": "−₹796",
-   "visual": "phone-sticker"
+   "highlight": "LINE",
+   "visual": "rahul-shock"
   },
   {
    "id": "t3",
    "words": [
-    "READ",
-    "THE",
-    "TAX"
+    "ZERO",
+    "Ka",
+    "Bill"
    ],
-   "highlight": "TAX",
-   "visual": "rahul-shock"
+   "highlight": "ZERO",
+   "figure": "−₹796",
+   "visual": "phone-sticker"
   }
  ]
 }
