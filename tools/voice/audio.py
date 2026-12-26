@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import re
+from pathlib import Path
 
 import numpy as np
 
@@ -98,6 +99,43 @@ def cap_pauses(x: np.ndarray, sr: int, longest: float = 0.35) -> np.ndarray:
         out += [x[pos:cut0], x[cut0:cut0 + fade] * ramp + x[cut1 - fade:cut1] * ramp[::-1]]
         pos = cut1
     return np.concatenate(out + [x[pos:]]) if out else x
+
+
+DEEP_FILTER = Path(__file__).resolve().parents[2] / "models" / "deep-filter"  # DeepFilterNet, downloaded by npm run setup:drama3
+
+
+def denoise(x: np.ndarray, sr: int) -> np.ndarray:
+    """Remove the room or fan noise the clone copies from the voice sample.
+
+    DeepFilterNet cleans the speech. It also takes out some laughs, breaths and whispers, so where it cut something that is
+    clearly louder than the noise, a gentle subtraction of the measured noise is used instead."""
+    import subprocess
+    import tempfile
+    import librosa
+    import soundfile as sf
+    from scipy.ndimage import gaussian_filter1d, uniform_filter
+    if not DEEP_FILTER.exists():
+        raise SystemExit("The noise cleaner is missing. Run: npm run setup:drama3")
+    raw = librosa.resample(x.astype(np.float32), orig_sr=sr, target_sr=48000)
+    with tempfile.TemporaryDirectory() as tmp:
+        src = Path(tmp) / "x.wav"
+        sf.write(str(src), np.concatenate([raw, np.zeros(4800, dtype=np.float32)]), 48000, subtype="FLOAT")  # the filter drops the last 30 ms
+        r = subprocess.run([str(DEEP_FILTER), "-D", "-o", str(Path(tmp) / "out"), str(src)], capture_output=True)
+        if r.returncode:
+            raise SystemExit("The noise cleaner failed: " + r.stderr.decode()[-400:])
+        clean = sf.read(str(Path(tmp) / "out" / "x.wav"), dtype="float32")[0][:len(raw)]
+    fft = {"n_fft": 2048, "hop_length": 480}
+    a, d = librosa.stft(raw, **fft), librosa.stft(clean, **fft)
+    power = np.abs(a) ** 2
+    db = 10 * np.log10(power.sum(0) + 1e-12)
+    noise = power[:, db <= np.percentile(db, 8)].mean(1, keepdims=True)
+    gentle = a * np.clip(1 - 1.6 * noise / np.maximum(uniform_filter(power, (5, 5)), 1e-12), 0.08, 1)
+    cut = db - 10 * np.log10((np.abs(d) ** 2).sum(0) + 1e-12)
+    keep = np.clip((cut - 3) / 4, 0, 1) * np.clip((db - 10 * np.log10(noise.sum() + 1e-12) - 9) / 5, 0, 1)
+    keep = np.clip(gaussian_filter1d(keep, 3), 0, 1)
+    y = librosa.istft(d * (1 - keep) + gentle * keep, hop_length=480, length=len(raw))
+    y = librosa.resample(y, orig_sr=48000, target_sr=sr)
+    return np.pad(y, (0, max(0, len(x) - len(y))))[:len(x)].astype(np.float32)
 
 
 def polish(x: np.ndarray, sr: int, tempo: float = 1.07) -> np.ndarray:

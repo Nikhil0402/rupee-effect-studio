@@ -20,7 +20,7 @@ from pathlib import Path
 import numpy as np
 
 from . import voicecopy
-from .audio import cap_pauses, envelope, estimate_words, level, polish, resample, silences, to_mono, trim
+from .audio import cap_pauses, denoise, envelope, estimate_words, level, polish, resample, silences, to_mono, trim
 from .normalize import normalize, sentences
 from .providers.base import Audio, get_provider
 
@@ -30,7 +30,7 @@ SENTENCE_GAP = 0.28  # seconds between sentences inside a scene
 
 
 # Raise this when the finishing in audio.py changes, so finished scenes are made again from the saved takes.
-FINISH = 3
+FINISH = 4
 
 
 def load_config(override: str | None = None) -> tuple[str, dict]:
@@ -173,7 +173,7 @@ def synth_scenes(a, name: str, cfg: dict) -> None:
     def ready(sid: str, au) -> None:
         s, say = spoken[sid], copy[sid]["say"]
         x = cap_pauses(trim(au.samples, au.sr), au.sr, float(cfg.get("maxPause", 0.35)))
-        x = level(polish(x, au.sr, float(cfg.get("tempo", 1.07))))
+        x = level(polish(denoise(x, au.sr), au.sr, float(cfg.get("tempo", 1.07))))
         write_wav(wav(sid), x, au.sr)
         timed, missed = time_words(x, au.sr, voicecopy.words(say), voicecopy.words(s["vo"]))
         sents, n = [], 0
@@ -342,7 +342,7 @@ def cmd_say(a) -> None:
         if bad:
             raise SystemExit("\n".join(bad))
         out = Path(a.out) if a.out else ROOT / "out" / "say.wav"
-        prov.synth_scenes([{"id": "say", "text": a.text, "seed": int(cfg.get("seed", 7))}], lambda _, au: write_wav(out, level(polish(cap_pauses(trim(au.samples, au.sr), au.sr), au.sr)), au.sr))
+        prov.synth_scenes([{"id": "say", "text": a.text, "seed": int(cfg.get("seed", 7))}], lambda _, au: write_wav(out, level(polish(denoise(cap_pauses(trim(au.samples, au.sr), au.sr), au.sr), au.sr)), au.sr))
         print("Wrote", out)
         return
     text = normalize(a.text, name)

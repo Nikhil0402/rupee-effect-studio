@@ -37,7 +37,7 @@ npm run voice -- import <slug> --dir ~/rec  # recordings: s01.wav, s02.wav, ... 
 ```
 Add `--provider kokoro` for the English test voice.
 
-Each scene is saved as soon as it is finished, so a stopped run continues where it was. Afterwards pauses are cut to 0.35 s, the finish of the approved clip is applied, and Whisper listens to find when each word is spoken. Words it couldn't hear clearly are listed at the end: listen to those first.
+Each scene is saved as soon as it is finished, so a stopped run continues where it was. Afterwards pauses are cut to 0.35 s, the fan noise the clone copies from the voice sample is removed, the finish of the approved clip is applied, and Whisper listens to find when each word is spoken. Words it couldn't hear clearly are listed at the end: listen to those first.
 
 ## Output
 `audio/scenes/<id>.wav`, `audio/voice.wav` (Gate 2 listen) and `audio/manifest.json`: durations, word timings in Roman, and the voice level that moves the mouths.
