@@ -32,7 +32,7 @@ Then in Claude Code, from the repo folder:
 |---|---|
 | `CLAUDE.md` | Rules every agent reads: facts policy, brand, pipeline, commands |
 | `bible/` | Channel Bible and retention template (agents can't edit) |
-| `docs/90-day-plan.md` | All 30 concepts with hooks, loops, resets, ladders, close lines |
+| `docs/90-day-plan.md` | All 33 concepts in Hinglish with cold opens, loops, resets, ladders, close lines |
 | `docs/plans/` | The published plan pages (90-day, pipeline, retention, monetization) |
 | `.claude/agents/` | The nine subagents |
 | `.claude/skills/make-video/` | The orchestrator with the four gates |
