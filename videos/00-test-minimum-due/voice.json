@@ -1,0 +1,18 @@
+{
+ "s01": {
+  "vo": "Rahul ke card ka bill aaya. Poore ek lakh rupaye! Par minimum due? Bas chhota sa amount. Toh usne wahi bhara, aur relax!",
+  "say": "राहुल के कार्ड का बिल आया। [shocked] पूरे एक लाख रुपये! [excited] पर मिनिमम ड्यू? बस छोटा सा अमाउंट! [sarcastic] तो उसने वही भरा, और रिलैक्स!"
+ },
+ "s02": {
+  "vo": "Rukiye, yahi toh catch hai! Bill ka thoda bhi hissa baaki raha, toh interest-free period khatam.",
+  "say": "[excited] रुकिए, यही तो कैच है! बिल का थोड़ा भी हिस्सा बाकी रहा, तो इंटरेस्ट-फ़्री पीरियड ख़तम!"
+ },
+ "s03": {
+  "vo": "Ab jo baaki hai, us par interest chalega. Aur dukaan se jo naya saamaan lenge, us par bhi!",
+  "say": "अब जो बाकी है, उस पर इंटरेस्ट चलेगा। [shocked] और दुकान से जो नया सामान लेंगे, उस पर भी!"
+ },
+ "s04": {
+  "vo": "Toh simple rule: poora bill bhariye. Aur agar nahi ho paaye, toh jitna zyada ho sake, utna bhariye.",
+  "say": "[warm] तो सिंपल रूल, पूरा बिल भरिए। और अगर नहीं हो पाए, तो जितना ज़्यादा हो सके, उतना भरिए।"
+ }
+}

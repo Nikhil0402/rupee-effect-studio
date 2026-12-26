@@ -1,0 +1,255 @@
+{
+ "slug": "00-test-minimum-due",
+ "title": "Test clip: Minimum Due (not a real video)",
+ "format": "decoder",
+ "scenes": [
+  {
+   "id": "s01",
+   "beat": "cold-open",
+   "vo": "Rahul ke card ka bill aaya. Poore ek lakh rupaye! Par minimum due? Bas chhota sa amount. Toh usne wahi bhara, aur relax!",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "camera": [
+     {
+      "shot": "wide"
+     },
+     {
+      "at": "w:minimum",
+      "shot": "mid:rahul@left"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "sofa",
+       "pose": "phone",
+       "look": "phone",
+       "expr": "neutral"
+      },
+      {
+       "at": "w:lakh",
+       "expr": "shock",
+       "look": "camera"
+      },
+      {
+       "at": "w:minimum",
+       "expr": "neutral",
+       "look": "phone"
+      },
+      {
+       "at": "w:relax",
+       "pose": "relax",
+       "expr": "happy",
+       "look": "camera"
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "c": "PhoneMock",
+     "slot": "right",
+     "at": "w:minimum",
+     "props": {
+      "screen": "statement",
+      "title": "Card ka bill",
+      "lines": [
+       {
+        "text": "Total due",
+        "amount": "₹1,00,000"
+       },
+       {
+        "text": "Minimum due",
+        "amount": "chhota sa",
+        "tone": "catch",
+        "glow": true,
+        "at": 0.6
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "beat": "machine",
+   "vo": "Rukiye, yahi toh catch hai! Bill ka thoda bhi hissa baaki raha, toh interest-free period khatam.",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "continue": true,
+    "camera": [
+     {
+      "at": 1.4,
+      "shot": "two"
+     },
+     {
+      "at": "w:khatam",
+      "shot": "two"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "off-right",
+       "pose": "rest",
+       "look": "rahul",
+       "expr": "point"
+      },
+      {
+       "at": 0.1,
+       "mark": "beside"
+      },
+      {
+       "at": 2.8,
+       "pose": "point-left",
+       "look": "rahul"
+      },
+      {
+       "at": "w:hissa",
+       "pose": "explain",
+       "look": "camera"
+      }
+     ],
+     "rahul": [
+      {
+       "at": 0.5,
+       "pose": "rest",
+       "expr": "smug",
+       "look": "nikhil"
+      },
+      {
+       "at": "w:baaki",
+       "expr": "worry"
+      },
+      {
+       "at": "w:khatam",
+       "expr": "shock",
+       "look": "camera"
+      }
+     ]
+    },
+    "mood": [
+     {
+      "at": "w:baaki",
+      "cold": 0.25
+     },
+     {
+      "at": "w:khatam",
+      "cold": 0.7
+     }
+    ]
+   },
+   "layers": [
+    {
+     "c": "Stamp",
+     "slot": "upper-left",
+     "at": "w:khatam",
+     "props": {
+      "text": "INTEREST-FREE KHATAM",
+      "tone": "cost"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "beat": "machine",
+   "vo": "Ab jo baaki hai, us par interest chalega. Aur dukaan se jo naya saamaan lenge, us par bhi!",
+   "room": {
+    "set": "phone-shop",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "wide"
+     },
+     {
+      "at": "w:dukaan",
+      "shot": "two"
+     }
+    ],
+    "cast": {
+     "shopkeeper": [
+      {
+       "mark": "behind-counter",
+       "pose": "counter",
+       "expr": "happy",
+       "look": "rahul"
+      }
+     ],
+     "rahul": [
+      {
+       "mark": "customer",
+       "pose": "phone",
+       "expr": "happy",
+       "look": "shopkeeper"
+      },
+      {
+       "at": "w:naya",
+       "pose": "shrug",
+       "expr": "worry",
+       "look": "camera"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s04",
+   "beat": "fix",
+   "vo": "Toh simple rule: poora bill bhariye. Aur agar nahi ho paaye, toh jitna zyada ho sake, utna bhariye.",
+   "room": {
+    "set": "flat",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "mid:nikhil@right"
+     },
+     {
+      "at": "w:agar",
+      "shot": "two"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "beside",
+       "pose": "explain-left",
+       "expr": "point",
+       "look": "camera"
+      },
+      {
+       "at": "w:agar",
+       "pose": "explain"
+      }
+     ],
+     "rahul": [
+      {
+       "mark": "sofa",
+       "pose": "phone",
+       "expr": "neutral",
+       "look": "nikhil"
+      },
+      {
+       "at": "w:zyada",
+       "expr": "happy"
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "c": "Sticker",
+     "slot": "upper-left",
+     "at": "w:poora",
+     "until": "w:jitna",
+     "props": {
+      "text": "Poora bill bhariye",
+      "tone": "fix"
+     }
+    }
+   ]
+  }
+ ]
+}

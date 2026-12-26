@@ -19,13 +19,18 @@ from pathlib import Path
 
 import numpy as np
 
-from .audio import estimate_words, level, resample, silences, to_mono, trim
+from . import voicecopy
+from .audio import cap_pauses, envelope, estimate_words, level, polish, resample, silences, to_mono, trim
 from .normalize import normalize, sentences
-from .providers.base import get_provider
+from .providers.base import Audio, get_provider
 
 ROOT = Path(__file__).resolve().parents[2]
 CONFIG = ROOT / "voice.config.json"
 SENTENCE_GAP = 0.28  # seconds between sentences inside a scene
+
+
+# Raise this when the finishing in audio.py changes, so finished scenes are made again from the saved takes.
+FINISH = 2
 
 
 def load_config(override: str | None = None) -> tuple[str, dict]:
@@ -63,8 +68,29 @@ def read_wav(path: Path) -> tuple[np.ndarray, int]:
 RISKY = re.compile(r"[0-9₹%$&@#/\\|<>=+×]|\b[A-Z]{2,}\b")
 
 
+def reads_copy(name: str) -> bool:
+    return name == "drama3"
+
+
+def check_copy(slug: str, scenes: list[dict]) -> dict:
+    """The voice copy, or stop with everything that is wrong with it."""
+    copy = voicecopy.load(video_dir(slug))
+    bad = [f"  {s['id']}: {p}" for s in scenes if (s.get("vo") or "").strip() for p in voicecopy.problems(s, copy)]
+    if bad:
+        raise SystemExit(f"Fix videos/{slug}/voice.json first:\n" + "\n".join(bad))
+    return copy
+
+
 def cmd_check(a) -> None:
     name, cfg = load_config(a.provider)
+    if reads_copy(name):
+        scenes = load_scenes(a.slug)
+        copy = check_copy(a.slug, scenes)
+        for s in scenes:
+            if (s.get("vo") or "").strip():
+                print(f"[{s['id']}] {s['vo']}\n      {copy[s['id']]['say']}\n")
+        print("Voice copy OK: every scene is up to date and matches its Roman line word for word.")
+        return
     flagged = 0
     for s in load_scenes(a.slug):
         if not s.get("vo"):
@@ -117,8 +143,76 @@ def concat_voice(slug: str, scenes: list[dict], entries: dict, sr: int) -> float
     return len(full) / sr
 
 
+def synth_scenes(a, name: str, cfg: dict) -> None:
+    """For providers that read whole scenes from voice.json (the voice clone)."""
+    from .align import time_words
+    scenes = load_scenes(a.slug)
+    copy = check_copy(a.slug, scenes)
+    prov = get_provider(name, cfg)
+    d = video_dir(a.slug)
+    only = set(a.only.split(",")) if a.only else None
+    entries = {e["id"]: e for e in read_manifest(a.slug)["scenes"]}
+    spoken = {s["id"]: s for s in scenes if (s.get("vo") or "").strip()}
+    entries = {k: v for k, v in entries.items() if k in spoken}
+    entries.update({s["id"]: {"id": s["id"], "file": None, "duration": 0, "sentences": []} for s in scenes if s["id"] not in spoken})
+    seeds = {i: int(copy[i].get("seed", cfg.get("seed", 7))) for i in spoken}
+    sha = lambda t: hashlib.sha1(t.encode()).hexdigest()[:16]
+    takes = {i: sha(f"{prov.cache_key()}|{seeds[i]}|{copy[i]['say']}") for i in spoken}  # what the model made
+    keys = {i: sha(f"{takes[i]}|{s['vo']}|{cfg.get('tempo', 1.07)}|{cfg.get('maxPause', 0.35)}|{FINISH}") for i, s in spoken.items()}  # ... and how it was finished
+    raw = lambda i: d / "audio" / "cache" / f"{takes[i]}.wav"
+    wav = lambda i: d / "audio" / "scenes" / f"{i}.wav"
+    if only and only - set(spoken):
+        raise SystemExit(f"No spoken scene called {', '.join(sorted(only - set(spoken)))}")
+    todo = [i for i in spoken if (only is None or i in only) and (a.force or entries.get(i, {}).get("key") != keys[i] or not wav(i).exists())]
+    fresh = [i for i in todo if a.force or not raw(i).exists()]  # the rest only need finishing again, which takes seconds
+    words = sum(len(voicecopy.words(spoken[i]["vo"])) for i in fresh)
+    rate = float(cfg.get("secondsPerWord", 9))
+    print(f"{len(todo)} of {len(spoken)} scenes to do, {len(fresh)} of them new ({words} words, about {round(words * rate / 60 + 0.5) if fresh else 0} min). Finished scenes are saved as they come.", flush=True)
+    t0, unclear = time.time(), []
+
+    def ready(sid: str, au) -> None:
+        s, say = spoken[sid], copy[sid]["say"]
+        x = cap_pauses(trim(au.samples, au.sr), au.sr, float(cfg.get("maxPause", 0.35)))
+        x = level(polish(x, au.sr, float(cfg.get("tempo", 1.07))))
+        write_wav(wav(sid), x, au.sr)
+        timed, missed = time_words(x, au.sr, voicecopy.words(say), voicecopy.words(s["vo"]))
+        sents, n = [], 0
+        for t in sentences(s["vo"]):
+            k = len(voicecopy.words(t))
+            if k:
+                sents.append({"text": t, "start": timed[n]["start"], "end": timed[n + k - 1]["end"], "words": timed[n:n + k]})
+            n += k
+        entries[sid] = {"id": sid, "file": f"audio/scenes/{sid}.wav", "duration": round(len(x) / au.sr, 3), "env": envelope(x, au.sr), "sentences": sents, "key": keys[sid]}
+        write_manifest(a.slug, name, prov.voice, au.sr, entries, scenes)
+        if missed:
+            unclear.append(f"  {sid}: {' '.join(missed)}")
+        print(f"  {sid}: {entries[sid]['duration']:.1f}s, {time.time() - t0:.0f}s so far", flush=True)
+
+    def made(sid: str, au) -> None:
+        write_wav(raw(sid), au.samples, au.sr)
+        ready(sid, au)
+
+    for i in todo:
+        if i not in fresh:
+            ready(i, Audio(*read_wav(raw(i))))
+    if fresh:
+        prov.synth_scenes([{"id": i, "text": copy[i]["say"], "seed": seeds[i]} for i in fresh], made)
+    gone = [i for i in spoken if i not in entries or not wav(i).exists()]
+    if gone:
+        print(f"Still to make: {', '.join(gone)}")
+        return
+    sr = read_manifest(a.slug)["sampleRate"]
+    total = concat_voice(a.slug, scenes, entries, sr)
+    write_manifest(a.slug, name, prov.voice, sr, entries, scenes)
+    print(f"\nTotal {int(total // 60)}:{total % 60:04.1f}. Listen: videos/{a.slug}/audio/voice.wav")
+    if unclear:
+        print("Listen to these words, the speech check didn't hear them clearly:\n" + "\n".join(unclear))
+
+
 def cmd_synth(a) -> None:
     name, cfg = load_config(a.provider)
+    if reads_copy(name):
+        return synth_scenes(a, name, cfg)
     scenes = load_scenes(a.slug)
     only = set(a.only.split(",")) if a.only else None
     prov = get_provider(name, cfg)
@@ -159,7 +253,7 @@ def cmd_synth(a) -> None:
         audio = level(np.concatenate(chunks[:-1]))
         write_wav(out, audio, sr)
         sr_out = sr
-        entry = {"id": sid, "file": f"audio/scenes/{sid}.wav", "duration": round(len(audio) / sr, 3), "sentences": timing, "key": key}
+        entry = {"id": sid, "file": f"audio/scenes/{sid}.wav", "duration": round(len(audio) / sr, 3), "env": envelope(audio, sr), "sentences": timing, "key": key}
         cache_dir.mkdir(parents=True, exist_ok=True)
         cached.write_text(json.dumps(entry, ensure_ascii=False), encoding="utf-8")
         entries[sid] = entry
@@ -231,7 +325,7 @@ def cmd_import(a) -> None:
             lens = np.array([len(t) for t in sents], dtype=float)
             edges = list(np.concatenate([[0], np.cumsum(lens) / lens.sum()]) * dur)
         timing = [{"text": t, "start": round(e0, 3), "end": round(e1, 3), "words": estimate_words(t, e0, e1)} for t, e0, e1 in zip(sents, edges[:-1], edges[1:])]
-        entries[sid] = {"id": sid, "file": f"audio/scenes/{sid}.wav", "duration": round(dur, 3), "sentences": timing}
+        entries[sid] = {"id": sid, "file": f"audio/scenes/{sid}.wav", "duration": round(dur, 3), "env": envelope(x, sr), "sentences": timing}
         print(f"  {sid}: {dur:.1f}s")
     write_manifest(a.slug, "recorded", "self", sr_out, entries, scenes)
     total = concat_voice(a.slug, scenes, entries, sr_out)
@@ -243,6 +337,14 @@ def cmd_say(a) -> None:
     if a.voice:
         cfg = {**cfg, "voice": a.voice}
     prov = get_provider(name, cfg)
+    if reads_copy(name):
+        bad = [p for p in voicecopy.problems({"id": "say", "vo": a.text}, {"say": {"vo": a.text, "say": a.text}}) if "cue" in p or "Latin" in p or "..." in p]
+        if bad:
+            raise SystemExit("\n".join(bad))
+        out = Path(a.out) if a.out else ROOT / "out" / "say.wav"
+        prov.synth_scenes([{"id": "say", "text": a.text, "seed": int(cfg.get("seed", 7))}], lambda _, au: write_wav(out, level(polish(cap_pauses(trim(au.samples, au.sr), au.sr), au.sr)), au.sr))
+        print("Wrote", out)
+        return
     text = normalize(a.text, name)
     print("Engine reads:", text)
     chunks, sr = [], None

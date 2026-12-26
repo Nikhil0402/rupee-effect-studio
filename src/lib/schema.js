@@ -29,13 +29,37 @@ export const CameraSchema = z.object({
   y: z.number().default(0),
 }).partial();
 
+// The 3D room behind a scene (see src/rooms/README.md for sets, marks, poses and shots).
+const Vec3 = z.tuple([z.number(), z.number(), z.number()]);
+export const EXPRESSIONS = ["neutral", "happy", "shock", "worry", "smug", "point"];
+export const RoomSchema = z.object({
+  set: z.string(),                     // a key of src/rooms/sets/layouts.js
+  time: z.string().optional(),         // the set's light, e.g. "night" or "day"
+  continue: z.boolean().optional(),    // same take as the previous scene: people and camera carry on from where they were
+  speaker: z.string().default("nikhil"), // whose mouth moves with the voice; "none" = nobody's
+  camera: z.array(z.union([
+    z.strictObject({ at: At.default(0), shot: z.string() }),
+    z.strictObject({ at: At.default(0), pos: Vec3, look: Vec3 }),
+  ])).default([]),
+  cast: z.partialRecord(z.enum(["rahul", "nikhil", "shopkeeper", "person1", "person2"]), z.array(z.strictObject({
+    at: At.default(0),
+    mark: z.string().optional(),       // where they are; a new mark = they walk there
+    pose: z.string().optional(),
+    expr: z.enum(EXPRESSIONS).optional(),
+    look: z.union([z.string(), z.tuple([z.number(), z.number()])]).optional(),
+    hide: z.boolean().optional(),
+  })).min(1)).default({}),
+  mood: z.array(z.strictObject({ at: At.default(0), cold: z.number().min(0).max(1) })).default([]),
+});
+
 export const SceneSchema = z.object({
   id: z.string().regex(/^s\d+[a-z]?$/),
   beat: z.string(),
   vo: z.string().default(""),          // spoken text exactly as in script.md (voice tool normalises it)
   notes: z.array(z.string()).default([]),
   layers: z.array(LayerSchema).default([]),
-  camera: CameraSchema.optional(),
+  camera: CameraSchema.optional(),     // 2D zoom/pan for the layers of a scene without a room
+  room: RoomSchema.optional(),
   minDuration: z.number().default(0),  // seconds; used for scenes without VO (sting)
   pauseAfter: z.number().default(0.25),// seconds of silence after the VO
   loops: z.object({ open: z.array(z.number()).default([]), paid: z.array(z.number()).default([]) }).partial().optional(),
@@ -49,6 +73,7 @@ export const VideoSchema = z.object({
   title: z.string(),
   format: z.enum(["investigation", "decoder"]),
   targetSeconds: z.number().optional(),
+  captions: z.boolean().default(true), // word captions in the 16:9 video (Shorts always have them)
   music: z.object({ src: z.string(), volume: z.number().default(0.08) }).optional(),
   endScreen: z.object({ next: z.string(), line: z.string().optional() }).optional(),
   scenes: z.array(SceneSchema),
@@ -83,6 +108,10 @@ export const ManifestSchema = z.object({
     id: z.string(),
     file: z.string().nullable(),       // relative to the video folder
     duration: z.number(),              // seconds of audio
+    env: z.string().optional(),        // voice level at 30 per second, one digit each (0-9), for mouth movement
     sentences: z.array(z.object({ text: z.string(), start: z.number(), end: z.number(), words: z.array(WordSchema) })).default([]),
   })),
 });
+
+// rooms/index.json, written by tools/render-rooms.mjs: which room clips exist and what they were rendered from
+export const RoomClipsSchema = z.record(z.string(), z.object({ file: z.string(), key: z.string(), code: z.string() })); // "s01-wide" -> clip

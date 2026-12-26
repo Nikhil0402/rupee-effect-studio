@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { VideoSchema, ManifestSchema, ShortsSchema } from "../src/lib/schema.js";
 import { buildTimeline, totalFrames, resolveAt, sceneRange } from "../src/lib/timeline.js";
+import { buildRuns, cameraAt, faceOnScreen } from "../src/rooms/plan.js";
 
 const slug = process.argv[2];
 const dir = path.join("videos", slug ?? "");
@@ -23,18 +24,66 @@ else minor.push("No audio/manifest.json yet: timings are estimated at 138 wpm.")
 const tl = buildTimeline(video, manifest, fps);
 const total = totalFrames(tl) / fps;
 
+// 1b. 3D rooms: names are valid, the camera stays slow, graphics keep off faces
+let rooms = new Map();
+try { rooms = buildRuns(tl, fps); } catch (e) { blocking.push(e.message); }
+const bare = video.scenes.filter((s) => s.vo && !s.room).map((s) => s.id);
+if (bare.length) minor.push(`${bare.length} spoken scene(s) have no 3D room (fine for full-screen cards): ${bare.slice(0, 12).join(", ")}${bare.length > 12 ? "…" : ""}`);
+const layoutSrc = fs.readFileSync("src/lib/layout.tsx", "utf8").split("  tall: {")[0];
+const SLOTS = Object.fromEntries([...layoutSrc.matchAll(/"?([\w-]+)"?: \{ x: (\d+), y: (\d+), w: (\d+), h: (\d+) \}/g)].map((m) => [m[1], { x: +m[2], y: +m[3], w: +m[4], h: +m[5] }]));
+const sizeOf = Object.fromEntries([...fs.readFileSync("src/components/registry.ts", "utf8").matchAll(/^\s+(\w+): \{ C: \w+, w: (\d+), h: (\d+)(, full: true)?/gm)].map((m) => [m[1], { w: +m[2], h: +m[3], full: !!m[4] }]));
+const MAX_CAMERA = 1.3; // metres per second
+for (const e of tl) {
+  const plan = rooms.get(e.scene.id);
+  if (!plan) continue;
+  let fastest = 0, prev = null;
+  for (let t = plan.start; t < plan.end; t += 0.2) {
+    const c = cameraAt(plan.run, t).pos;
+    if (prev) fastest = Math.max(fastest, Math.hypot(...c.map((v, i) => v - prev[i])) / 0.2);
+    prev = c;
+  }
+  if (fastest > MAX_CAMERA) blocking.push(`${e.scene.id}: camera moves at ${fastest.toFixed(1)} m/s (max ${MAX_CAMERA}); give the move more time or pick closer shots`);
+  for (const l of e.scene.layers) {
+    const size = sizeOf[l.c], slot = SLOTS[l.slot];
+    if (!size || size.full || !slot) continue;
+    const k = Math.min(slot.w / size.w, slot.h / size.h), w = size.w * k, h = size.h * k, x = slot.x + (slot.w - w) / 2, y = slot.y + (slot.h - h) / 2;
+    const from = (resolveAt(l.at ?? 0, e, fps) ?? 0) / fps + 0.5, to = l.until !== undefined ? (resolveAt(l.until, e, fps) ?? 0) / fps : plan.end - plan.start;
+    const hit = new Set();
+    for (let t = from; t < to; t += 0.25) for (const who of Object.keys(plan.run.cast)) {
+      const f = faceOnScreen(plan.run, who, plan.start + t);
+      if (!f) continue;
+      const fx = f.x * 1920, fy = f.y * 1080, r = f.r * 1080 * 0.5;
+      if (fx + r > x && fx - r < x + w && fy + r > y && fy - r < y + h && fx > 0 && fx < 1920 && fy > 0) hit.add(who);
+    }
+    for (const who of hit) blocking.push(`${e.scene.id}: ${l.c} in "${l.slot}" covers ${who}'s face. Move it, or frame them on the other side (mid:${who}@left or @right)`);
+  }
+}
+
+// 1c. a head cut off by the top of the frame, for more than a moment
+for (const e of tl) {
+  const plan = rooms.get(e.scene.id);
+  if (!plan) continue;
+  const cut = {};
+  for (let t = plan.start; t < plan.end; t += 0.1) for (const who of Object.keys(plan.run.cast)) {
+    const f = faceOnScreen(plan.run, who, t);
+    if (f && f.x > 0.05 && f.x < 0.95 && f.y > 0 && f.y - f.r < 0) cut[who] = (cut[who] ?? 0) + 0.1;
+  }
+  for (const [who, sec] of Object.entries(cut)) if (sec > 0.6) blocking.push(`${e.scene.id}: the top of the frame cuts ${who}'s head for ${sec.toFixed(1)}s. Use "two", "wide" or a mid: shot`);
+}
+
 // 2. components exist
 const reg = fs.readFileSync("src/components/registry.ts", "utf8");
 const known = new Set([...reg.matchAll(/^\s+(\w+): \{ C:/gm)].map((m) => m[1]));
 for (const s of video.scenes) for (const l of s.layers) if (!known.has(l.c)) blocking.push(`${s.id}: unknown component "${l.c}"`);
 
 // 3. animation coverage and visual-change cadence (Bible: every 30-45 s)
-const unanimated = video.scenes.filter((s) => !s.layers.length).map((s) => s.id);
-if (unanimated.length) (unanimated.length === video.scenes.length ? minor : blocking).push(`${unanimated.length} scene(s) have no layers: ${unanimated.slice(0, 12).join(", ")}${unanimated.length > 12 ? "…" : ""}`);
+const unanimated = video.scenes.filter((s) => !s.layers.length && !s.room).map((s) => s.id);
+if (unanimated.length) (unanimated.length === video.scenes.length ? minor : blocking).push(`${unanimated.length} scene(s) have no room and no layers: ${unanimated.slice(0, 12).join(", ")}${unanimated.length > 12 ? "…" : ""}`);
 const changes = [];
 for (const e of tl) {
   const base = e.startFrame / fps;
   if (e.scene.camera) changes.push(base);
+  if (e.scene.room) for (const k of [{ at: 0 }, ...e.scene.room.camera, ...Object.values(e.scene.room.cast).flat()]) changes.push(base + (resolveAt(k.at ?? 0, e, fps) ?? 0) / fps);
   for (const l of e.scene.layers) changes.push(base + (resolveAt(l.at ?? 0, e, fps) ?? 0) / fps);
   for (const l of e.scene.layers) for (const k of ["steps", "items", "arrows", "chips"]) {
     const arr = l.props?.[k];
@@ -111,7 +160,7 @@ for (const s of video.scenes) for (const l of s.layers) if (l.c === "RupeeMeter"
 if (/\[VERIFY/i.test(propText)) blocking.push("A [VERIFY] tag is in on-screen text");
 
 // 9. originality: 5-scene runs of beat+components shared with another video
-const sig = (v) => v.scenes.map((s) => `${s.beat}:${s.layers.map((l) => l.c).sort().join("+")}`);
+const sig = (v) => v.scenes.map((s) => `${s.beat}:${s.room ? `${s.room.set}(${(s.room.camera ?? []).map((k) => k.shot ?? "free").join(">")})` : ""}${(s.layers ?? []).map((l) => l.c).sort().join("+")}`);
 const mine = sig(video);
 for (const other of fs.readdirSync("videos")) {
   if (other === slug) continue;

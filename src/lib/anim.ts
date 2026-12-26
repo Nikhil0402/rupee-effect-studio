@@ -1,7 +1,8 @@
 import { interpolate, spring, Easing } from "remotion";
 
+// Entrances ease in with no overshoot (Bible §9: slow and smooth).
 export const pop = (frame: number, fps: number, delay = 0) =>
-  spring({ frame: frame - delay, fps, config: { damping: 14, stiffness: 160, mass: 0.7 } });
+  spring({ frame: frame - delay, fps, config: { damping: 200, stiffness: 120, mass: 0.9 } });
 
 export const ease = (frame: number, from: number, to: number, a = 0, b = 1) =>
   interpolate(frame, [from, to], [a, b], {

@@ -15,7 +15,7 @@ Read `CLAUDE.md`, `bible/channel-bible.md`, `videos/<slug>/script.md`, `claims.m
 4. **Sync.** Spot-check five ₹ reveals: the number appears within 0.5 s of being spoken (manifest word timings).
 5. **Originality.** Compare this video's sequence of beats+components with other `videos/*/scenes.json`. Flag any run of 5+ scenes that matches another video.
 6. **Language.** On-screen text is simple Hinglish in Roman script, one spelling per word, no textbook Hindi (Bible §2). Clauses stay in their original English.
-7. **Movement.** Camera is slow and smooth; no shakes, whip pans or snap zooms; graphics never cover a face.
+7. **Movement.** Camera is slow and smooth; no shakes, whip pans or snap zooms; graphics never cover a face. `npm run qa` measures both; confirm on the stills that people stand on the floor, sit on seats and don't pass through furniture.
 8. **Compliance.** No investment advice; bank names only in source tags; past offers labelled; end card and Trap Score present.
 
 ## Return exactly this

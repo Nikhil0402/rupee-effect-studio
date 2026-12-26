@@ -9,14 +9,15 @@ export const useLayout = () => useContext(LayoutCtx);
 
 type Box = { x: number; y: number; w: number; h: number };
 export const SLOT_BOXES: Record<LayoutKind, Record<string, Box>> = {
+  // 16:9: captions sit at y=940-1030, so graphics end above them.
   wide: {
     full: { x: 0, y: 0, w: 1920, h: 1080 },
-    center: { x: 210, y: 120, w: 1500, h: 840 },
-    left: { x: 90, y: 150, w: 840, h: 800 },
-    right: { x: 990, y: 150, w: 840, h: 800 },
+    center: { x: 210, y: 90, w: 1500, h: 810 },
+    left: { x: 90, y: 90, w: 840, h: 810 },
+    right: { x: 990, y: 90, w: 840, h: 810 },
     top: { x: 160, y: 50, w: 1600, h: 460 },
-    bottom: { x: 160, y: 560, w: 1600, h: 460 },
-    "lower-third": { x: 160, y: 850, w: 1600, h: 180 },
+    bottom: { x: 160, y: 500, w: 1600, h: 400 },
+    "lower-third": { x: 160, y: 780, w: 1600, h: 130 },
     "upper-left": { x: 70, y: 50, w: 640, h: 300 },
     "upper-right": { x: 1210, y: 50, w: 640, h: 300 },
   },

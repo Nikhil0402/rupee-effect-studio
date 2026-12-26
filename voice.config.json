@@ -1,8 +1,27 @@
 {
-  "_comment": "The locked voice is Nikhil's clone in Fish Audio Drama 3, not wired in yet. Kokoro is English-only and for tests. Recorded voice uses `npm run voice -- import`, no provider needed.",
-  "provider": "kokoro",
+  "_comment": "The voice is Nikhil's own clone in Fish Audio Drama 3. It needs ~16 GB of RAM, so it runs in a cloud thread (npm run setup:drama3). `reference` is his voice sample in the project's shared files; never commit it. kokoro is English-only, for timing tests.",
+  "provider": "drama3",
   "providers": {
-    "kokoro": { "voice": "am_michael", "speed": 1.0, "lang": "en-us", "model": "models/kokoro-v1.0.onnx", "voices": "models/voices-v1.0.bin" },
-    "azure": { "voice": "en-IN-PrabhatNeural", "speed": 1.0 }
+    "drama3": {
+      "voice": "nikhil-energetic",
+      "reference": "/mnt/project-files/voice/nikhil-ref.wav",
+      "model": "models/drama-3-backbone-8bit-experts-Q2_K.gguf",
+      "cli": "models/audio.cpp/build/linux-cpu-release/bin/audiocpp_cli",
+      "seed": 7,
+      "tempo": 1.07,
+      "maxPause": 0.35,
+      "secondsPerWord": 4.5
+    },
+    "kokoro": {
+      "voice": "am_michael",
+      "speed": 1.0,
+      "lang": "en-us",
+      "model": "models/kokoro-v1.0.onnx",
+      "voices": "models/voices-v1.0.bin"
+    },
+    "azure": {
+      "voice": "en-IN-PrabhatNeural",
+      "speed": 1.0
+    }
   }
 }

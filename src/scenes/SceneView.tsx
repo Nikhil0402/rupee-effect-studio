@@ -6,6 +6,7 @@ import { resolveAt } from "../lib/timeline.js";
 import { audioSrc } from "../lib/load";
 import { colors } from "../brand/tokens";
 import { fonts } from "../brand/fonts";
+import { RoomView, type SceneRoom } from "../rooms/RoomView";
 
 type Entry = ReturnType<typeof import("../lib/timeline.js").buildTimeline>[number];
 
@@ -20,13 +21,14 @@ const Camera: React.FC<{ cam?: { zoomFrom?: number; zoomTo?: number; x?: number;
   return <AbsoluteFill style={{ transform: `translate(${tx}px, ${ty}px) scale(${z})` }}>{children}</AbsoluteFill>;
 };
 
-// One scene: its layers on cue, and its voice clip.
-export const SceneView: React.FC<{ entry: Entry; slug: string; withAudio?: boolean; debug?: boolean }> = ({ entry, slug, withAudio = true, debug }) => {
+// One scene: its 3D room (if it has one), its layers on cue, and its voice clip.
+export const SceneView: React.FC<{ entry: Entry; slug: string; room?: SceneRoom; withAudio?: boolean; debug?: boolean }> = ({ entry, slug, room, withAudio = true, debug }) => {
   const { fps } = useVideoConfig();
   const dur = entry.durationInFrames;
   return (
     <AbsoluteFill>
-      <Camera cam={entry.scene.camera} dur={dur}>
+      {room && <RoomView {...room} />}
+      <Camera cam={room ? undefined : entry.scene.camera} dur={dur}>
         {entry.scene.layers.map((layer: any, i: number) => {
           const from = Math.min(dur - 1, resolveAt(layer.at ?? 0, entry, fps) ?? 0);
           const untilF = layer.until !== undefined ? resolveAt(layer.until, entry, fps) : dur;

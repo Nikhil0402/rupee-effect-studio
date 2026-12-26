@@ -1,46 +1,43 @@
 # Voice
 
-Provider-agnostic voiceover. The voice is decided: Nikhil's own clone in Fish Audio Drama 3 (Bible §9). It is **not wired in yet**, so `voice.config.json` still points to Kokoro, an English voice that can't read Hinglish. Use Kokoro for tests only.
+The voice is Nikhil's own clone in Fish Audio Drama 3 (Bible §9), wired in as the `drama3` provider. **Built with Fish Audio**: that credit goes in every description.
 
-| Provider | Cost | Runs | Status |
-|---|---|---|---|
-| `kokoro` (kokoro-onnx, Kokoro-82M, Apache-2.0) | free | CPU, ~4× faster than real time on 4 cores | default, tested |
-| `azure` (Azure AI Speech, en-IN neural voices) | free tier, then paid | cloud | adapter written, untested (needs `AZURE_SPEECH_KEY`, `AZURE_SPEECH_REGION`) |
-| recorded (your own voice) | free | `import` command | tested on synthetic input |
+| Provider | Runs | Use |
+|---|---|---|
+| `drama3` (default) | cloud thread only: Linux, ~16 GB of memory, no GPU | every real video |
+| recorded (`import`) | anywhere | Nikhil's own recordings |
+| `kokoro` | anywhere | English only, timing tests |
+| `azure` | cloud | untested |
 
-Switch with `"provider"` in `voice.config.json`. Every provider gets the same normalised text and produces the same outputs, so nothing downstream changes.
-
-## Setup (once)
+## Setup in a cloud thread (once per thread)
 ```
-npm run setup:voice        # .venv + kokoro-onnx + model files (~350 MB) into models/
-npm run voice -- say "Your CIBIL score, six EMIs, paid by UPI. ₹1,00,000 at 15%."
+npm install
+npm run setup:drama3      # builds audio.cpp, downloads the 16 GB model, checks it
 ```
+The voice sample is `/mnt/project-files/voice/nikhil-ref.wav` with its transcript in `nikhil-ref.txt`. It lives in the project's shared files and must never be committed or sent anywhere. Set `RUPEE_VOICE_REF` if it moves. The laptop has 12 GB of memory, so the clone doesn't run there.
+
+## The voice copy: `videos/<slug>/voice.json`
+The clone reads Devanagari; captions and `"at": "w:word"` stay in Roman. So each scene has both:
+```json
+{ "s01": { "vo": "Bill aaya. Poore ek lakh!", "say": "बिल आया। [shocked] पूरे एक लाख!" } }
+```
+- `vo` is copied exactly from `scenes.json`. If the script changes, the scene is reported as out of date.
+- `say` has **one Devanagari word for each Roman word**, in the same order. Join with a hyphen where Roman is one word: `EMI` → `ई-एम-आई`, `GST` → `जी-एस-टी`, `interest-free` → `इंटरेस्ट-फ़्री`.
+- Cues: `[laughs]` `[excited]` `[sarcastic]` `[shocked]` `[whispering]` `[sighs]` `[warm]`, only where the feeling changes. They never reach the captions.
+- No Latin letters, digits or `...`.
+- `"seed": 8` on a scene gives another take of the same words.
 
 ## Commands
 ```
-npm run voice -- check  <slug>            # what the engine will read; flags risky tokens
-npm run voice -- synth  <slug>            # all scenes (cached: only changed scenes re-run)
-npm run voice -- synth  <slug> --only s14 # one scene after a Gate 2 note
-npm run voice -- import <slug> --dir ~/rec   # your recordings: s01.wav, s02.wav, ...
-npm run voice -- import <slug> --file take.wav  # one long take, split on pauses
-npm run voice -- voices                   # list voices (kokoro)
+npm run voice -- check  <slug>              # is voice.json complete, current and word for word?
+npm run voice -- synth  <slug>              # all scenes; only changed ones are made again
+npm run voice -- synth  <slug> --only s14   # one scene
+npm run voice -- say    "बिल आया।"           # try a line -> out/say.wav
+npm run voice -- import <slug> --dir ~/rec  # recordings: s01.wav, s02.wav, ... (or --file take.wav)
 ```
+Add `--provider kokoro` for the English test voice.
 
-Outputs in `videos/<slug>/audio/`: `scenes/<id>.wav`, `voice.wav` (whole VO for the Gate 2 listen), `manifest.json` (scene durations, sentence and word timings; committed), `cache/`.
+Each scene is saved as soon as it is finished, so a stopped run continues where it was. Afterwards pauses are cut to 0.35 s, the finish of the approved clip is applied, and Whisper listens to find when each word is spoken. Words it couldn't hear clearly are listed at the end: listen to those first.
 
-## Pronunciation
-`tools/voice/normalize.py` runs before every provider:
-1. `×` → "times", `=` → "equals"; numbers to Indian English words (`₹1,00,000` → "one lakh rupees", `₹2,389` → "two thousand three hundred and eighty-nine rupees", `15%` → "fifteen percent", `2013` → "twenty thirteen", `4th` → "fourth").
-2. `pronunciations.json`: whole-word, case-sensitive respellings (EMI → "E M I", EMIs → "E M Eyes", UPI, KYC, IRDAI, CIBIL → "sibil", …). Per-provider overrides under `_providers` (an Indian-English voice may say "EMIs" fine as written).
-3. `GST/taxes` → "GST or taxes"; markdown and brackets stripped.
-
-Gate 2 loop: note the word → add a respelling → `say` to test → `synth --only <scene>`.
-
-## Recording your own voice
-- One file per scene named by scene id (see `scenes.json`), WAV or FLAC, any sample rate. Phone voice memos converted to WAV are fine; a quiet room matters more than the mic.
-- Or one long take with a clear 1-second pause between scenes: `--file`. Check the printed warnings; a cut that lands far from the expected boundary means a missed pause.
-- Leading/trailing silence is trimmed and levels are matched; final loudness is set on the render (-14 LUFS).
-- YouTube's altered/synthetic label: YouTube Help says cloning your own voice for a voiceover does not need it (read 26 Dec 2026, https://support.google.com/youtube/answer/14328491). Other AI voices: say yes.
-
-## Adding a provider
-Create `providers/<name>.py` with a `Provider` subclass implementing `synth(text) -> Audio(samples, sr)` (mono float32), include anything that changes the sound in `cache_key()`, and register it in `providers/base.py:get_provider`. Keep keys in env vars, never in the repo.
+## Output
+`audio/scenes/<id>.wav`, `audio/voice.wav` (Gate 2 listen) and `audio/manifest.json`: durations, word timings in Roman, and the voice level that moves the mouths.

@@ -1,13 +1,23 @@
-import { loadFont as loadArchivo } from "@remotion/google-fonts/ArchivoBlack";
-import { loadFont as loadInter } from "@remotion/google-fonts/Inter";
-import { loadFont as loadMono } from "@remotion/google-fonts/JetBrainsMono";
+import { loadFont } from "@remotion/fonts";
+import { staticFile } from "remotion";
 
-const archivo = loadArchivo("normal", { weights: ["400"], subsets: ["latin", "latin-ext"] });
-const inter = loadInter("normal", { weights: ["400", "600", "800"], subsets: ["latin", "latin-ext"] });
-const mono = loadMono("normal", { weights: ["400", "700"], subsets: ["latin", "latin-ext"] });
-
-export const fonts = {
-  headline: archivo.fontFamily,
-  body: inter.fontFamily,
-  mono: mono.fontFamily,
+// The brand fonts, stored in public/fonts so renders work offline. latin-ext holds the ₹ sign.
+const RANGES = {
+  latin: "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+  "latin-ext": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF",
 } as const;
+
+const load = (family: string, file: string, weight: string) =>
+  (Object.keys(RANGES) as (keyof typeof RANGES)[]).map((subset) =>
+    loadFont({ family, url: staticFile(`fonts/${file}-${subset}.woff2`), weight, unicodeRange: RANGES[subset] }));
+
+const loading = [
+  ...load("Archivo Black", "archivo-black", "400"),
+  ...load("Inter", "inter", "100 900"), // variable fonts: one file covers every weight
+  ...load("JetBrains Mono", "jetbrains-mono", "100 800"),
+];
+
+export const fonts = { headline: "Archivo Black", body: "Inter", mono: "JetBrains Mono" } as const;
+
+/** Resolves when every font is usable on a canvas (the 3D rooms paint their signs with them). */
+export const fontsReady = () => Promise.all(loading);
