@@ -20,7 +20,7 @@ from pathlib import Path
 import numpy as np
 
 from . import voicecopy
-from .audio import cap_pauses, denoise, envelope, estimate_words, level, polish, resample, silences, to_mono, trim
+from .audio import cap_pauses, denoise, envelope, estimate_words, faults, level, noisy, polish, resample, silences, tighten, to_mono, trim
 from .normalize import normalize, sentences
 from .providers.base import Audio, get_provider
 
@@ -30,7 +30,7 @@ SENTENCE_GAP = 0.28  # seconds between sentences inside a scene
 
 
 # Raise this when the finishing in audio.py changes, so finished scenes are made again from the saved takes.
-FINISH = 4
+FINISH = 5
 
 
 def load_config(override: str | None = None) -> tuple[str, dict]:
@@ -143,6 +143,14 @@ def concat_voice(slug: str, scenes: list[dict], entries: dict, sr: int) -> float
     return len(full) / sr
 
 
+def finish(x: np.ndarray, sr: int, cfg: dict) -> tuple[np.ndarray, list[str]]:
+    """From the clone's raw take to the finished scene, and what is still wrong with it."""
+    pause = float(cfg.get("maxPause", 0.25))
+    x = polish(denoise(cap_pauses(trim(x, sr), sr), sr), sr, float(cfg.get("tempo", 1.07)))
+    y = level(tighten(x, sr, pause))
+    return y, noisy(x, sr) + faults(y, sr, pause)
+
+
 def synth_scenes(a, name: str, cfg: dict) -> None:
     """For providers that read whole scenes from voice.json (the voice clone)."""
     from .align import time_words
@@ -158,7 +166,7 @@ def synth_scenes(a, name: str, cfg: dict) -> None:
     seeds = {i: int(copy[i].get("seed", cfg.get("seed", 7))) for i in spoken}
     sha = lambda t: hashlib.sha1(t.encode()).hexdigest()[:16]
     takes = {i: sha(f"{prov.cache_key()}|{seeds[i]}|{copy[i]['say']}") for i in spoken}  # what the model made
-    keys = {i: sha(f"{takes[i]}|{s['vo']}|{cfg.get('tempo', 1.07)}|{cfg.get('maxPause', 0.35)}|{FINISH}") for i, s in spoken.items()}  # ... and how it was finished
+    keys = {i: sha(f"{takes[i]}|{s['vo']}|{cfg.get('tempo', 1.07)}|{cfg.get('maxPause', 0.25)}|{FINISH}") for i, s in spoken.items()}  # ... and how it was finished
     raw = lambda i: d / "audio" / "cache" / f"{takes[i]}.wav"
     wav = lambda i: d / "audio" / "scenes" / f"{i}.wav"
     if only and only - set(spoken):
@@ -172,8 +180,7 @@ def synth_scenes(a, name: str, cfg: dict) -> None:
 
     def ready(sid: str, au) -> None:
         s, say = spoken[sid], copy[sid]["say"]
-        x = cap_pauses(trim(au.samples, au.sr), au.sr, float(cfg.get("maxPause", 0.35)))
-        x = level(polish(denoise(x, au.sr), au.sr, float(cfg.get("tempo", 1.07))))
+        x, wrong = finish(au.samples, au.sr, cfg)
         write_wav(wav(sid), x, au.sr)
         timed, missed = time_words(x, au.sr, voicecopy.words(say), voicecopy.words(s["vo"]))
         sents, n = [], 0
@@ -183,6 +190,8 @@ def synth_scenes(a, name: str, cfg: dict) -> None:
                 sents.append({"text": t, "start": timed[n]["start"], "end": timed[n + k - 1]["end"], "words": timed[n:n + k]})
             n += k
         entries[sid] = {"id": sid, "file": f"audio/scenes/{sid}.wav", "duration": round(len(x) / au.sr, 3), "env": envelope(x, au.sr), "sentences": sents, "key": keys[sid]}
+        if wrong:
+            entries[sid]["faults"] = wrong
         write_manifest(a.slug, name, prov.voice, au.sr, entries, scenes)
         if missed:
             unclear.append(f"  {sid}: {' '.join(missed)}")
@@ -205,6 +214,8 @@ def synth_scenes(a, name: str, cfg: dict) -> None:
     total = concat_voice(a.slug, scenes, entries, sr)
     write_manifest(a.slug, name, prov.voice, sr, entries, scenes)
     print(f"\nTotal {int(total // 60)}:{total % 60:04.1f}. Listen: videos/{a.slug}/audio/voice.wav")
+    wrong = [f"  {i}: {'; '.join(entries[i]['faults'])}" for i in spoken if entries[i].get("faults")]
+    print("Sound check FAILED, fix before anyone listens:\n" + "\n".join(wrong) if wrong else "Sound check OK: no noise behind the voice, no long pauses, no empty edges, no clipping.")
     if unclear:
         print("Listen to these words, the speech check didn't hear them clearly:\n" + "\n".join(unclear))
 
@@ -342,7 +353,7 @@ def cmd_say(a) -> None:
         if bad:
             raise SystemExit("\n".join(bad))
         out = Path(a.out) if a.out else ROOT / "out" / "say.wav"
-        prov.synth_scenes([{"id": "say", "text": a.text, "seed": int(cfg.get("seed", 7))}], lambda _, au: write_wav(out, level(polish(denoise(cap_pauses(trim(au.samples, au.sr), au.sr), au.sr), au.sr)), au.sr))
+        prov.synth_scenes([{"id": "say", "text": a.text, "seed": int(cfg.get("seed", 7))}], lambda _, au: write_wav(out, finish(au.samples, au.sr, cfg)[0], au.sr))
         print("Wrote", out)
         return
     text = normalize(a.text, name)

@@ -101,6 +101,44 @@ def cap_pauses(x: np.ndarray, sr: int, longest: float = 0.35) -> np.ndarray:
     return np.concatenate(out + [x[pos:]]) if out else x
 
 
+def quiet_spans(x: np.ndarray, sr: int, below: float = 30, win: float = 0.01) -> list[tuple[float, float]]:
+    """(start, end) seconds of every stretch where nothing is heard: `below` dB under the voice. For audio that is already cleaned."""
+    db = frame_db(x, sr, win)
+    q = np.concatenate([[False], db < np.percentile(db, 90) - below, [False]])
+    edges = np.flatnonzero(q[1:] != q[:-1])
+    return [(a * win, min(b * win, len(x) / sr)) for a, b in zip(edges[::2], edges[1::2])]
+
+
+def tighten(x: np.ndarray, sr: int, longest: float = 0.25, edge: float = 0.04) -> np.ndarray:
+    """Cut the empty start and end of a finished scene, and every pause inside it to about `longest` seconds.
+
+    Runs after the noise is gone: under the noise, quiet tails and long pauses look like sound and are missed.
+    A breath in the middle of a pause is kept whole, and the silence on each side of it is cut shorter instead."""
+    fade, end = int(0.01 * sr), len(x) / sr
+    silent = quiet_spans(x, sr)
+    gaps = quiet_spans(x, sr, 22)  # silence and breaths together
+    out, pos, stop = [], 0, len(x)
+    for a, b in silent:
+        gap = next(g for g in gaps if g[0] <= a and g[1] >= b)
+        inside = [s for s in silent if gap[0] <= s[0] and s[1] <= gap[1]]
+        room = longest if len(inside) == 1 else longest / 3
+        if gap[1] >= end - 0.02 and gap[0] > 0.02:  # the scene ends here: drop the silence and any breath after it
+            stop = min(stop, int((a + edge) * sr))
+            break
+        if a <= 0.02:
+            pos = max(0, int((b - edge) * sr))
+        elif b - a > room + 0.01:
+            cut0, cut1 = int((a + room * 0.6) * sr), int((b - room * 0.4) * sr)  # more room after a word, for its fade
+            ramp = np.linspace(1, 0, fade, dtype=np.float32)
+            out += [x[pos:cut0], x[cut0:cut0 + fade] * ramp + x[cut1 - fade:cut1] * ramp[::-1]]
+            pos = cut1
+    y = np.concatenate(out + [x[pos:stop]])
+    n = min(fade, len(y) // 2)
+    y[:n] *= np.linspace(0, 1, n, dtype=np.float32)
+    y[len(y) - n:] *= np.linspace(1, 0, n, dtype=np.float32)
+    return y
+
+
 DEEP_FILTER = Path(__file__).resolve().parents[2] / "models" / "deep-filter"  # DeepFilterNet, downloaded by npm run setup:drama3
 
 
@@ -147,6 +185,27 @@ def polish(x: np.ndarray, sr: int, tempo: float = 1.07) -> np.ndarray:
     if r.returncode:
         raise SystemExit("ffmpeg failed on the voice: " + r.stderr.decode()[-400:])
     return np.frombuffer(r.stdout, dtype=np.float32).copy()
+
+
+def noisy(x: np.ndarray, sr: int) -> list[str]:
+    """Is there noise behind the voice? Measured in its quietest moments, so ask before the pauses are cut."""
+    db = frame_db(x, sr)
+    clear = np.percentile(db, 90) - np.sort(db[1:-1])[2:8].mean()  # without the faded edges; noisy takes measured 28-34, clean ones 39 and up
+    return [f"noise behind the voice, only {clear:.0f} dB under it"] if clear < 37 else []
+
+
+def faults(x: np.ndarray, sr: int, longest: float = 0.25) -> list[str]:
+    """What is wrong with the timing or level of a finished scene."""
+    out, end = [], len(x) / sr
+    for a, b in quiet_spans(x, sr):
+        if (a <= 0.02 or b >= end - 0.02) and b - a > 0.1:
+            out.append(f"{b - a:.2f} s of silence at the {'start' if a <= 0.02 else 'end'}")
+    for a, b in quiet_spans(x, sr, 22):  # breaths count as pause here, so a pause may be a little longer
+        if a > 0.02 and b < end - 0.02 and b - a > longest + 0.2:
+            out.append(f"{b - a:.2f} s pause at {a:.1f} s")
+    if np.abs(x).max() >= 0.999:
+        out.append("clipping")
+    return out
 
 
 def envelope(x: np.ndarray, sr: int, fps: int = 30) -> str:
