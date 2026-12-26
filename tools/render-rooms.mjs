@@ -10,6 +10,7 @@ import path from "node:path";
 import { ManifestSchema, RoomClipsSchema, ShortsSchema, VideoSchema } from "../src/lib/schema.js";
 import { buildTimeline, sceneRange } from "../src/lib/timeline.js";
 import { buildRuns, planKey } from "../src/rooms/plan.js";
+import { layouts } from "../src/rooms/sets/layouts.js";
 
 const args = process.argv.slice(2);
 const [slug, list] = args.filter((a) => !a.startsWith("--"));
@@ -31,17 +32,21 @@ if (kind === "tall") {
 }
 if (list) ids = ids.filter((id) => list.split(",").includes(id));
 
-// the look of a set depends on its code too
+// the look of a set depends on its code too: the shared files, its own file and its own marks and shots (not the other sets)
 const files = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? files(path.join(d, e.name)) : [path.join(d, e.name)]));
-const code = crypto.createHash("sha1");
-for (const f of files("src/rooms").filter((f) => /\.(js|tsx)$/.test(f)).sort()) code.update(fs.readFileSync(f, "utf8").replace(/\r\n/g, "\n"));
-const codeKey = code.digest("hex").slice(0, 12);
+const isSet = (f) => path.basename(path.dirname(f)) === "sets";
+const shared = files("src/rooms").filter((f) => /\.(js|tsx)$/.test(f) && !isSet(f)).sort();
+const codeKey = (id) => {
+  const { set } = runs.get(id).run, own = path.join("src/rooms/sets", `${set}.js`), h = crypto.createHash("sha1").update(JSON.stringify(layouts[set]));
+  for (const f of fs.existsSync(own) ? [...shared, own] : shared) h.update(fs.readFileSync(f, "utf8").replace(/\r\n/g, "\n"));
+  return h.digest("hex").slice(0, 12);
+};
 
 const roomDir = path.join(dir, "rooms"), indexFile = path.join(roomDir, "index.json");
 const index = RoomClipsSchema.parse(json("rooms/index.json") ?? {});
 const stale = ids.filter((id) => {
   const c = index[`${id}-${kind}`];
-  return has("force") || !c || c.key !== planKey(runs.get(id)) || c.code !== codeKey || !fs.existsSync(path.join(dir, c.file));
+  return has("force") || !c || c.key !== planKey(runs.get(id)) || c.code !== codeKey(id) || !fs.existsSync(path.join(dir, c.file));
 });
 const seconds = (id) => runs.get(id).end - runs.get(id).start;
 const total = stale.reduce((n, id) => n + seconds(id), 0);
@@ -63,7 +68,7 @@ for (const id of stale) {
   fs.writeFileSync(props, JSON.stringify({ slug, scene: id, kind }));
   if (!remotion(["render", bundle, "Room", tmp, `--props=${props}`, "--codec=h264", "--crf=15", "--jpeg-quality=92", "--muted", "--log=error", ...browser])) { console.error(`FAILED ${name}. Finished clips are kept.`); process.exit(1); }
   fs.renameSync(tmp, path.join(roomDir, `${name}.mp4`));
-  index[name] = { file: `rooms/${name}.mp4`, key: planKey(runs.get(id)), code: codeKey };
+  index[name] = { file: `rooms/${name}.mp4`, key: planKey(runs.get(id)), code: codeKey(id) };
   fs.writeFileSync(indexFile, JSON.stringify(index, null, 1));
   done += seconds(id);
   const spent = (Date.now() - t0) / 1000;

@@ -19,6 +19,7 @@ export const PhoneMock: React.FC<{
 }> = ({ screen, title, price, sticker, lines = [], query = "", body = "", tilt = 0 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const big = screen === "statement" && lines.length <= 4 && lines.every((l) => l.amount && l.amount.length <= 10); // few lines: large, readable on a phone
   const enter = pop(frame, fps);
   const typed = query.slice(0, Math.floor(interpolate(frame, [10, 11 + query.length * 4], [0, query.length], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })));
   return (
@@ -38,7 +39,21 @@ export const PhoneMock: React.FC<{
             <div style={{ marginTop: 30, height: 80, borderRadius: 16, background: colors.ink, color: colors.paper, display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 800, fontSize: 32 }}>Buy now</div>
           </div>
         )}
-        {(screen === "statement" || screen === "portal") &&
+        {big && (
+          <div>
+            {lines.map((l, i) => {
+              const p = ease(frame, (l.at ?? 0.3 + i * 0.25) * fps, (l.at ?? 0.3 + i * 0.25) * fps + 10);
+              const col = l.tone ? toneColor(l.tone) : colors.highlighter;
+              return (
+                <div key={i} style={{ padding: "20px 22px", marginBottom: 20, borderRadius: 20, background: l.glow ? `${col}88` : "#E9E5DA", opacity: p }}>
+                  <div style={{ fontSize: 32, fontWeight: 600 }}>{l.text}</div>
+                  <div style={{ fontFamily: fonts.headline, fontSize: 62, lineHeight: 1.2 }}>{l.amount}</div>
+                </div>
+              );
+            })}
+          </div>
+        )}
+        {!big && (screen === "statement" || screen === "portal") &&
           lines.map((l, i) => {
             const p = ease(frame, (l.at ?? 0.3 + i * 0.25) * fps, (l.at ?? 0.3 + i * 0.25) * fps + 10);
             const col = l.tone ? toneColor(l.tone) : undefined;

@@ -59,6 +59,18 @@ for (const e of tl) {
   }
 }
 
+// 1c. a head cut off by the top of the frame, for more than a moment
+for (const e of tl) {
+  const plan = rooms.get(e.scene.id);
+  if (!plan) continue;
+  const cut = {};
+  for (let t = plan.start; t < plan.end; t += 0.1) for (const who of Object.keys(plan.run.cast)) {
+    const f = faceOnScreen(plan.run, who, t);
+    if (f && f.x > 0.05 && f.x < 0.95 && f.y > 0 && f.y - f.r < 0) cut[who] = (cut[who] ?? 0) + 0.1;
+  }
+  for (const [who, sec] of Object.entries(cut)) if (sec > 0.6) blocking.push(`${e.scene.id}: the top of the frame cuts ${who}'s head for ${sec.toFixed(1)}s. Use "two", "wide" or a mid: shot`);
+}
+
 // 2. components exist
 const reg = fs.readFileSync("src/components/registry.ts", "utf8");
 const known = new Set([...reg.matchAll(/^\s+(\w+): \{ C:/gm)].map((m) => m[1]));

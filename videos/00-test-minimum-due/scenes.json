@@ -166,7 +166,7 @@
      },
      {
       "at": "w:dukaan",
-      "shot": "counter"
+      "shot": "two"
      }
     ],
     "cast": {
@@ -189,22 +189,6 @@
        "at": "w:naya",
        "pose": "shrug",
        "expr": "worry",
-       "look": "camera"
-      }
-     ],
-     "nikhil": [
-      {
-       "mark": "off-right",
-       "expr": "point",
-       "look": "rahul"
-      },
-      {
-       "at": 0.1,
-       "mark": "right"
-      },
-      {
-       "at": "w:interest",
-       "pose": "explain",
        "look": "camera"
       }
      ]

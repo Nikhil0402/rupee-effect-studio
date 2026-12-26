@@ -146,7 +146,13 @@ function shotFrame(run, key, kind) {
     const xs = ps.map((p) => p.x), cx = (Math.min(...xs) + Math.max(...xs)) / 2, z = Math.max(...ps.map((p) => p.z));
     const width = Math.max(...xs) - Math.min(...xs) + 1.5, d = Math.max(width / 2 / tan / ASPECT[kind], 1.95 / 2 / tan);
     const top = Math.max(...ps.map((p) => p.y)); // look higher when someone is standing, to leave room above the head
-    return { pos: [cx + 0.25, top - 0.1, Math.min(1.2, z + d)], look: [cx, top - 0.44, z] };
+    const cz = Math.min(1.2, z + d);
+    if (kind === "tall") { // narrow frame: centre on where people appear, as whoever stands nearer sits further from the middle
+      const L = ps.reduce((a, b) => (b.x < a.x ? b : a)), R = ps.reduce((a, b) => (b.x > a.x ? b : a)), dl = cz - L.z, dr = cz - R.z;
+      const mid = (R.x * dl + L.x * dr) / (dl + dr);
+      return { pos: [mid, top - 0.1, cz], look: [mid, top - 0.44, z] };
+    }
+    return { pos: [cx + 0.25, top - 0.1, cz], look: [cx, top - 0.44, z] };
   }
   const s = L.shots[key.shot];
   if (!s) throw new Error(`${run.set}: unknown shot "${key.shot}". Known: ${Object.keys(L.shots).join(", ")}, two, close:/mid:/full:<who>[@left|@right]`);
