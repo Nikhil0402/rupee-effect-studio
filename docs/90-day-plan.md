@@ -1,564 +1,573 @@
-# 90-day plan: 30 concepts
+# 90-day plan: 33 concepts, Hinglish
 
-> **Old English version.** The topics stand. The titles, hooks, timings (13:45 and 10:00) and dates are from before 26 Dec 2026, when the channel moved to Hinglish and 8 to 10 minute videos. Follow the Bible for language and length. This plan gets rewritten after video 1.
+Rewritten 26 Dec 2026 to match the Channel Bible: simple Hinglish, 8 to 10 minutes, economic history inside The Big Picture. Same content as the published plan (https://claude.ai/artifact/6NKZYeoyP9EiTsTgFCVtWR, source `docs/plans/90-day-plan.html`), which is the living version.
 
-Exported from the published plan (https://claude.ai/artifact/6NKZYeoyP9EiTsTgFCVtWR, source `docs/plans/90-day-plan.html`) on 16 Dec 2026, after the retention rewire of 15 Dec. The artifact is the living version.
-
-Two long videos a week from Monday 21 December 2026 to Sunday 21 March 2027: 26 scheduled (10 Investigations, 16 Decoders) plus 4 backups. Every ₹ figure is a worked ₹1 lakh example; anything marked VERIFY must be checked against the bank, insurer or RBI page before scripting. Investigations run 13:45, Decoders 10:00.
-
-Open choices noted in the plan: keep the weeks 1–3 Decoders (drop 2, 4, 6 to match the Bible's one-Investigation-a-week start), and swap video 14 (Budget, 1 Feb, 48-hour turnaround) for video 24 if that week is too tight.
+- 26 scheduled (10 Investigations at 9:30, 16 Decoders at 8:40) over 13 weeks, plus 7 backups. **No launch date is set**, so weeks are numbered, not dated.
+- **Numbers changed on 26 Dec 2026.** "Was" gives the number in the old English plan.
+- Loop times are "opens → answered". Mid-video reset: 4:45 in an Investigation, 4:20 in a Decoder.
+- Anything marked VERIFY must be checked against the bank, insurer, IRDAI, NPCI or RBI page before Gate 1. Rates in the ₹ examples are examples, not quotes.
+- The ₹ figures here use digits; the voiceover says them in words.
 
 ## Schedule
 
-| # | Week | Type | Pillar | Title | Trigger |
+| # | Week | Type | Pillar | Title | Was |
 |---|---|---|---|---|---|
-| 1 | 1 (21 Dec) | Investigation | Loan & EMI Math | No-Cost EMI Was Never Free (obviously) | Curiosity gap |
-| 2 | 1 (21 Dec) | Decoder | Loan & EMI Math | Repo Rate Hike EMI: The Quiet Way Your Loan Gets Longer | Real-time trend |
-| 3 | 2 (28 Dec) | Investigation | Loan & EMI Math | Why Every App in India Wants to Lend to You | Polarizing angle |
-| 4 | 2 (28 Dec) | Decoder | Know Your Rights | Loan App RBI Registered or Not: The 60-Second Check | Authority |
-| 5 | 3 (4 Jan) | Investigation | Policy Gaps | The Business of Rejecting Your Insurance Claim | Polarizing angle |
-| 6 | 3 (4 Jan) | Decoder | Policy Gaps | Room Rent Capping in Health Insurance: Why ₹1 Lakh Pays ₹62,500 | Curiosity gap |
-| 7 | 4 (11 Jan) | Investigation | Card Traps | Your Bank Wants You to Pay the Minimum | Polarizing angle |
-| 8 | 4 (11 Jan) | Decoder | Card Traps | Credit Card Late Payment Charges: What Banks Can't Charge You | Authority |
-| 9 | 5 (18 Jan) | Decoder | Card Traps | How to Increase CIBIL Score: What Actually Moves It | Pattern disruption |
-| 10 | 5 (18 Jan) | Investigation | Loan & EMI Math | Pre-Approved Loans Aren't a Compliment | Polarizing angle |
-| 11 | 6 (25 Jan) | Decoder | Loan & EMI Math | Reduce EMI or Tenure: The Choice Worth ₹3 Lakh | Curiosity gap |
-| 12 | 6 (25 Jan) | Decoder | Know Your Rights | UPI Fraud Complaint: What to Do in the First Hour | Authority |
-| 13 | 7 (1 Feb) | Investigation | Know Your Rights | Recovery Agents Have Rules. They Hope You Don't Know Them | Polarizing angle |
-| 14 | 7 (1 Feb) | Decoder | The Big Picture | Budget 2027 Income Tax: What Changes for Your Salary | Real-time trend |
-| 15 | 8 (8 Feb) | Decoder | Policy Gaps | Health Insurance Waiting Period: When Your Cover Really Starts | Pattern disruption |
-| 16 | 8 (8 Feb) | Investigation | Card Traps | Reward Points That Cost You Money | Pattern disruption |
-| 17 | 9 (15 Feb) | Decoder | Card Traps | Closing a Credit Card and CIBIL Score: Do This First | Authority |
-| 18 | 9 (15 Feb) | Decoder | Loan & EMI Math | BNPL and CIBIL Score: Pay Later Is a Loan | Pattern disruption |
-| 19 | 10 (22 Feb) | Investigation | Policy Gaps | The 'Free' Insurance on Your Credit Card (read the clause) | Curiosity gap |
-| 20 | 10 (22 Feb) | Decoder | Know Your Rights | How to Dispute a Credit Card Transaction (Before Interest Hits) | Authority |
-| 21 | 11 (1 Mar) | Decoder | Know Your Rights | RBI Ombudsman Complaint: The Step Banks Hope You Skip | Authority |
-| 22 | 11 (1 Mar) | Investigation | Policy Gaps | The Loan Insurance You Never Asked For | Curiosity gap |
-| 23 | 12 (8 Mar) | Decoder | Loan & EMI Math | Personal Loan Foreclosure Charges: What's Fair, What's Not | Pattern disruption |
-| 24 | 12 (8 Mar) | Decoder | Policy Gaps | Free Look Period: How to Return an Insurance Policy | Real-time trend |
-| 25 | 13 (15 Mar) | Investigation | The Big Picture | Why Your 8% Hike Is Really 2% (roughly) | Real-time trend |
-| 26 | 13 (15 Mar) | Decoder | Card Traps | Credit Card Annual Fee Waiver: What to Say to Your Bank | Authority |
-| 27 | backup | Investigation | Card Traps | Your Bank Raised Your Card Limit. Did You Say Yes? | Polarizing angle |
-| 28 | backup | Decoder | Card Traps | Credit Card Cash Withdrawal Charges: The Costliest ₹10,000 | Pattern disruption |
-| 29 | backup | Decoder | Know Your Rights | Money Sent to Wrong UPI ID: How to Get It Back | Authority |
-| 30 | backup | Decoder | Policy Gaps | Term Insurance Claim Rejected: The Form Answer That Decides It | Curiosity gap |
+| 1 | 1 | Investigation | Loan & EMI Math | No-Cost EMI Kabhi Free Thi Hi Nahi (obviously) | 1 |
+| 2 | 1 | Investigation | Loan & EMI Math | Har App Aapko Loan Kyun Dena Chahta Hai? | 3 |
+| 3 | 2 | Investigation | Policy Gaps | Insurance Claim Reject Karne Ka Business | 5 |
+| 4 | 2 | Decoder | Loan & EMI Math | Repo Rate Badha Toh EMI Ya Tenure? Bank Ka Quiet Option | 2 |
+| 5 | 3 | Decoder | Know Your Rights | Loan App RBI Registered Hai Ya Nahi? 60 Second Check | 4 |
+| 6 | 3 | Investigation | The Big Picture | Rupaya Girta Hai Toh Aapka Kya Jaata Hai? (1991) | new |
+| 7 | 4 | Decoder | Policy Gaps | Room Rent Limit in Health Insurance: ₹3,000 Ka ₹37,500 | 6 |
+| 8 | 4 | Decoder | The Big Picture | Budget 2027 Income Tax: Aapki Salary Mein Kya Badla? | 14 |
+| 9 | 5 | Investigation | Card Traps | Bank Chahta Hai Aap Sirf Minimum Due Bharo | 7 |
+| 10 | 5 | Decoder | Card Traps | Credit Card Late Payment Charges: 3 Din Ka RBI Rule | 8 |
+| 11 | 6 | Decoder | Loan & EMI Math | Prepayment: EMI Kam Karein Ya Tenure? ₹3.4 Lakh Ka Farak | 11 |
+| 12 | 6 | Investigation | The Big Picture | UPI Roz Ki Aadat Kaise Bani? Asli Kahani 2016 Ki | new |
+| 13 | 7 | Decoder | Card Traps | CIBIL Score Kaise Badhaye: 3 Cheezein Jo Kaam Karti Hain | 9 |
+| 14 | 7 | Decoder | Know Your Rights | UPI Fraud Complaint: Pehle 1 Ghante Mein Kya Karein | 12 |
+| 15 | 8 | Investigation | Know Your Rights | Recovery Agents Ke Bhi Rules Hain (woh batate nahi) | 13 |
+| 16 | 8 | Decoder | Know Your Rights | RBI Ombudsman Complaint Kaise Kare: Yeh Step Mat Chhodo | 21 |
+| 17 | 9 | Decoder | Policy Gaps | Health Insurance Waiting Period: Cover Asal Mein Kab Shuru? | 15 |
+| 18 | 9 | Investigation | The Big Picture | Sarkari Bank Pe Itna Trust Kyun? (1969 se samjho) | new |
+| 19 | 10 | Decoder | Loan & EMI Math | Pay Later Se CIBIL Score Pe Asar: Yeh Loan Hai | 18 |
+| 20 | 10 | Decoder | Know Your Rights | Credit Card Wrong Transaction: Dispute Kaise Kare | 20 |
+| 21 | 11 | Investigation | Policy Gaps | Loan Ke Saath Insurance? Aapne Maanga Kab Tha? | 22 |
+| 22 | 11 | Decoder | Card Traps | Credit Card Close Karne Se CIBIL Score Girta Hai? | 17 |
+| 23 | 12 | Decoder | Policy Gaps | Free Look Period: Insurance Policy Wapas Kaise Kare | 24 |
+| 24 | 12 | Investigation | The Big Picture | 8% Ka Hike Asal Mein 2% Kyun Hai (roughly) | 25 |
+| 25 | 13 | Decoder | Loan & EMI Math | Personal Loan Foreclosure Charges: Jaldi Band Karna Sahi? | 23 |
+| 26 | 13 | Decoder | Card Traps | Credit Card Annual Fee Kaise Hataye: Bank Ko Kya Bolna Hai | 26 |
+| 27 | backup | Investigation | Card Traps | Card Limit Badh Gayi. Aapne Haan Bola Tha? | 27 |
+| 28 | backup | Decoder | Card Traps | Credit Card Se Cash Nikalne Ka Charge: Day 1 Se Interest | 28 |
+| 29 | backup | Decoder | Know Your Rights | Galat UPI ID Pe Paisa Bhej Diya? Wapas Kaise Laye | 29 |
+| 30 | backup | Decoder | Policy Gaps | Term Insurance Claim Reject Kyun? Form Ka Ek Answer | 30 |
+| 31 | backup | Investigation | Card Traps | Reward Points Jo Aapka Hi Paisa Khaate Hain | 16 |
+| 32 | backup | Investigation | Loan & EMI Math | Pre-Approved Loan Compliment Nahi Hai | 10 |
+| 33 | backup | Investigation | Policy Gaps | Credit Card Ka 'Free' Insurance (clause toh padho) | 19 |
+
+## Timing
+
+- **Video 8 (Budget 2027, expected 1 Feb):** publish within 48 hours of the speech, whatever number is due then. If the channel isn't live by then, drop it and use backup 29.
+- **Video 4 (repo rate):** best before the RBI meeting of 3 to 5 Feb 2027; after that, update the rate.
+- **Video 23 (free look):** before 31 March. **Video 24 (8% hike):** March or April, when appraisal letters come. If launch slips, swap each with another video of the same type.
+- Calculator (True EMI Cost) in week 4. Reviews after videos 10 and 20.
+
+## Rules that changed since the old plan
+
+- **UPI aur card fraud (video 14, 20):** 1 January 2027 se: third-party fraud 5 calendar din mein report karna hai (pehle plan mein 3 working days tha). ₹50,000 tak ke fraud mein ek baar 85% ya ₹25,000, jo kam ho. Sirf commercial banks. https://www.rbi.org.in/scripts/notificationuser.aspx?Id=13543
+- **Recovery agents (video 15):** 1 January 2027 se commercial banks ke liye naye rules: 8 am se 7 pm, call recording, pehli visit se 1 din pehle batana. https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13665
+- **Loan ke saath insurance (video 21):** 1 January 2027 se zabardasti bundling band, aur mis-selling prove hui toh poora paisa wapas. Isliye yeh video main list mein hi rakha. https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13485
+- **RBI Ombudsman (video 16):** 1 July 2026 ki nayi scheme: ₹30 lakh tak aur ₹3 lakh tak. Purane plan mein ₹20 lakh aur ₹1 lakh tha. Yeh ek bank ke page se check hua, RBI ka original khul nahi paya, toh VERIFY. https://www.canarabank.bank.in/documents/d/guest/salient-features-of-the-scheme-2026
+- **Card rules (video 1, 9, 10, 20, 22, 27):** Ab RBI ke 2025 card directions lagte hain, 2022 wale nahi. No-cost EMI wali line isi mein hai. https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13155
+- **CIBIL (video 13):** Lenders ab har hafte data bhejte hain, 15 din mein nahi. Start date do news pages pe alag hai (1 April ya 1 July 2026), toh VERIFY. https://www.taxmann.com/post/blog/rbi-amends-credit-information-reporting-directions-to-mandate-weekly-credit-data-submission/
 
 ## Concepts
 
-### 1. No-Cost EMI Was Never Free (obviously)
+### 1. No-Cost EMI Kabhi Free Thi Hi Nahi (obviously)
 
-- **Format / pillar:** Investigation · Loan & EMI Math · week 1 (21 Dec)
-- **Hook:** You paid zero interest on your phone, so why does your statement show ₹796 you never agreed to?
-- **Trigger:** Curiosity gap
-- **The clause / mechanism:** Interest is charged, then given back as a discount; GST at 18% on the interest and a processing fee are not given back. RBI's 2013 circular on 0% EMI schemes. VERIFY circular wording.
-- **₹ example:** ₹1 lakh phone, 6 months at 15%: ₹4,420 interest refunded as discount, but about ₹796 GST on it plus the processing fee stay on your bill, and the cash discount you gave up.
-- **Beats:** Zero-interest contradiction · GST line on the statement · ₹796 on screen · Ask for the cash price · Trap Score
-- **End screen:** Video 2; later 11
-- **Hook type:** Promise vs reality
-- **Cold open:** The ad said zero interest. You paid zero interest. So why does your statement show ₹796 you never agreed to? By the end you'll know where it came from, and the one question that gets you a better deal at the counter.
-- **Countable promise:** 3 hidden costs, from easiest to spot to hardest
-- **Open loops:** 0:25 “Where did the ₹796 come from?” → paid 8:00; 4:45 “The interest isn't the part that costs you” → paid 7:30; 9:00 “Who really pays the bank its interest, and why” → paid 10:30
-- **Mid-video reset:** Pause-and-check at 6:45: open your last card statement and find the GST-on-interest line
-- **Escalation ladder:** GST on interest (₹796) → processing fee → the cash discount you never saw
-- **Close line:** No-cost EMI is a discount you can't see. Ask for the cash price first.
+- **Format / pillar:** Investigation · Loan & EMI Math · week 1 (was 1)
+- **Hook type / trigger:** Promise vs reality · Curiosity gap
+- **Cold open:** Tag pe likha tha no-cost EMI. Interest zero! Toh card statement mein yeh ₹796 kahan se aaye? Aaj no-cost EMI ke teen charges dekhenge, aasaan se mushkil tak. Aur woh ek sawaal, jo payment se pehle shop pe poochna hai.
+- **Countable promise:** 3 charges, 1 sawaal
+- **Open loops:** 0:25 → 6:20 "Yeh ₹796 aaye kahan se?"; 3:20 → 7:30 "Woh kaunsa discount hai jo aapko mila hi nahi?"; 7:25 → 9:20 "Shop pe kaunsa ek sawaal poochna hai?"
+- **Mid-video reset:** Pause karo. Apna card statement kholo aur GST wali line dhoondho.
+- **Escalation ladder:** Processing fee (₹353) → interest pe GST (₹796) → jaldi band karne ka charge (₹2,389)
+- **Close line:** Free nahi. Bas sasti, agar check karo.
+- **Core clause:** RBI card rules 2025, para 12(3): "EMI conversion with interest component shall not be camouflaged as zero-interest / no-cost EMI." Statement mein principal, interest aur discount alag-alag dikhna chahiye.
+- **₹ example:** ₹1 lakh ka phone, 6 mahine, 15% rate: ₹4,420 interest discount ban ke wapas aata hai, lekin ₹796 GST aur ₹353 processing fee aapki jeb se jaate hain. Jaldi band karna bada nuksaan nahi hai: charge ₹2,389, lekin lagbhag ₹2,504 interest aur GST bach bhi sakta hai.
+- **End screen:** Channel page (abhi koi aur video live nahi); later 4, phir 11
+- **Shorts:** Zero interest, phir bhi ₹796 · Statement ki GST wali line · ₹796 ka hisaab · Shop pe yeh poocho · Trap Score: 5/10
 
-### 2. Repo Rate Hike EMI: The Quiet Way Your Loan Gets Longer
+### 2. Har App Aapko Loan Kyun Dena Chahta Hai?
 
-- **Format / pillar:** Decoder · Loan & EMI Math · week 1 (21 Dec)
-- **Hook:** RBI raised rates on 4 December, and your bank may not touch your EMI at all; it may quietly add two years to your loan instead.
-- **Trigger:** Real-time trend
-- **Search phrases:** repo rate hike emi · home loan emi increase
-- **₹ example:** Per ₹1 lakh over 20 years, 8.5% to 9%: EMI up ₹32 a month, or the bank keeps the EMI and adds about 27 months, costing about ₹23,600 more. RBI's 2023 reset rules let you choose EMI, tenure or prepayment. VERIFY your bank's spread.
-- **Beats:** RBI raised rates, here's your EMI · The tenure trick · ₹32 vs 27 months · Ask for these 3 options
-- **End screen:** Video 1
-- **Hook type:** Authority trigger
-- **Cold open:** On 4 December RBI raised the repo rate. Your EMI may not change at all, and that's the problem: your bank may have added two years to your loan instead. Here's the 2-minute check, and the 3 options RBI says your bank must give you.
-- **Countable promise:** 3 options; one costs about ₹23,600 more per lakh
-- **Open loops:** 0:25 “Which option did your bank pick without asking?” → paid 5:30; 2:30 “₹32 a month or 27 more months: guess which costs more” → paid 4:30; 6:00 “The one message to send your bank” → paid 8:30
-- **Mid-video reset:** Quiz card at 5:00: viewer guesses before the ₹ meter answers
-- **Escalation ladder:** EMI up ₹32 → tenure up about 27 months → about ₹23,600 more interest per lakh
-- **Close line:** A rate hike is a bigger EMI or a longer loan. Make your bank tell you which, in writing.
+- **Format / pillar:** Investigation · Loan & EMI Math · week 1 (was 3)
+- **Hook type / trigger:** You've noticed · Polarizing angle
+- **Cold open:** Apna phone kholo aur gino: is mahine kitne apps ne aapko loan offer kiya? Shopping app, payment app, cab app bhi. Yeh pyaar nahi hai, business hai. Aaj ek ₹1 lakh ke loan ko follow karenge, tap se lekar aapke account tak, aur dekhenge raaste mein kis-kis ne apna hissa liya.
+- **Countable promise:** 1 loan, 3 log: app, lender aur aap
+- **Open loops:** 0:25 → 6:20 "₹1 lakh mein se account mein asal mein kitna aata hai?"; 3:20 → 7:30 "App toh lender hai hi nahi. Phir paisa kaun de raha hai, aur app ko kya milta hai?"; 7:25 → 9:20 "Loan lene se pehle kaunsa ek number dekhna hai?"
+- **Mid-video reset:** Screen walkthrough: ek asli KFS kholte hain aur APR wali line highlight karte hain.
+- **Escalation ladder:** Ad wala rate → fee aur GST jo pehle hi kat jaata hai → KFS mein likha asli APR
+- **Close line:** Loan app sirf dukaan hai, paisa kisi aur ka hai. Banner nahi, lender ka KFS padho.
+- **Core clause:** RBI ke digital lending rules: Key Fact Statement (KFS) mein saari fees jod ke APR dikhana zaroori hai. VERIFY: para number aur exact wording.
+- **₹ example:** ₹1 lakh ka loan, 2% processing fee: GST ke saath ₹2,360 pehle hi kat gaya, haath mein aaye ₹97,640. EMI poore ₹1 lakh pe. VERIFY: ek asli app ka KFS.
+- **End screen:** video 1; later 5
+- **Shorts:** 5 apps, 5 loan offers. Kyun? · KFS ki APR line · ₹1 lakh maanga, ₹97,640 mila · Tap karne se pehle KFS dekho
 
-### 3. Why Every App in India Wants to Lend to You
+### 3. Insurance Claim Reject Karne Ka Business
 
-- **Format / pillar:** Investigation · Loan & EMI Math · week 2 (28 Dec)
-- **Hook:** Five apps on your phone offered you a loan this month, and none of them did it to be nice.
-- **Trigger:** Polarizing angle
-- **The clause / mechanism:** The Key Fact Statement must show the all-in APR, fees included, under RBI's digital lending rules. Who benefits: the lender, the app and the partner bank's fee split.
-- **₹ example:** Borrow ₹1 lakh, receive less: processing fee and GST come off before the money lands. VERIFY with a real app's KFS before quoting the amount.
-- **Beats:** Why 5 apps offered you a loan · The APR line · What actually hits your account · Check the KFS first
-- **End screen:** Video 4
-- **Hook type:** You've noticed
-- **Cold open:** Count the loan offers on your phone this month. Five apps, maybe more, and none of them did it to be nice. Today we follow one ₹1 lakh loan from the tap to the money that lands, and see who gets paid on the way.
-- **Countable promise:** 1 loan, followed through 3 hands: app, lender, you
-- **Open loops:** 0:25 “How much of the ₹1 lakh actually lands?” → paid 6:30; 2:30 “The app isn't the lender. So who is?” → paid 4:30; 9:00 “Where the fee you paid ends up” → paid 10:30
-- **Mid-video reset:** Mode change at 6:45: screen-recorded walk through a real KFS, highlighter on the APR line
-- **Escalation ladder:** Advertised rate → fee and GST taken before payout → the APR in the KFS
-- **Close line:** A loan app is a shop window for a lender. Read the lender's KFS, not the app's banner.
+- **Format / pillar:** Investigation · Policy Gaps · week 2 (was 5)
+- **Hook type / trigger:** Promise vs reality · Polarizing angle
+- **Cold open:** Hospital ka bill ₹1 lakh. Insurance ne diye ₹62,500. Kisi se galti nahi hui. Aapki policy ki ek line ne wahi kiya jiske liye woh likhi gayi thi. Aaj woh teen clauses jo claim kaat-te hain, sabse khatarnak last mein. Aur ek 5 saal ka rule, jo aapke side mein hai.
+- **Countable promise:** 3 clauses jo claim kaat-te hain, 1 rule jo aapko bachata hai
+- **Open loops:** 0:25 → 6:20 "₹1 lakh ka bill ₹62,500 kaise ban gaya?"; 3:20 → 7:30 "Yeh clause policy mein hai kyun, aur isse fayda kisko hai?"; 7:25 → 9:20 "Woh 5 saal wala rule kya hai jo aapke side mein hai?"
+- **Mid-video reset:** 15 second ki skit: hospital ka billing desk, Rahul, aur insurance wale ka call.
+- **Escalation ladder:** Purani bimari nahi batayi → waiting period → proportionate deduction (₹1 lakh pe ₹37,500 aapke)
+- **Close line:** Insurance brochure pe nahi, policy wording pe paisa deta hai. Zaroorat padne se pehle padh lo.
+- **Core clause:** Non-disclosure, waiting period aur proportionate deduction. IRDAI ka moratorium rule: 60 mahine lagataar cover ke baad claim sirf fraud pe challenge ho sakta hai. VERIFY: IRDAI ki exact wording.
+- **₹ example:** ₹1 lakh ka bill, ₹62,500 mile, ₹37,500 aapki jeb se. Poora hisaab video 7 mein.
+- **End screen:** video 2; later 7
+- **Shorts:** Claim kata kyun? · Policy ki woh ek line · ₹37,500 aapki jeb se · 5 saal wala rule · Reject hua? Yahan complaint karo
 
-### 4. Loan App RBI Registered or Not: The 60-Second Check
+### 4. Repo Rate Badha Toh EMI Ya Tenure? Bank Ka Quiet Option
 
-- **Format / pillar:** Decoder · Know Your Rights · week 2 (28 Dec)
-- **Hook:** One RBI page tells you in 60 seconds whether the app offering you ₹1 lakh is even allowed to lend.
-- **Trigger:** Authority
-- **Search phrases:** rbi approved loan apps list · check loan app rbi registered
-- **₹ example:** RBI's own directory of digital lending apps. A ₹1 lakh loan from an unlisted app has no KFS, no grievance officer and no Ombudsman route.
-- **Beats:** The 60-second check · Unlisted app red flags · Where to report it · Who to complain to
-- **End screen:** Video 3
-- **Hook type:** Authority trigger
-- **Cold open:** Before you take ₹1 lakh from any app, one RBI page tells you in 60 seconds whether it's even allowed to lend. Here's the check, 3 red flags, and where to report it.
-- **Countable promise:** 1 check, 3 red flags, 1 place to complain
-- **Open loops:** 0:20 “What you lose if the app isn't on the list” → paid 2:30; 3:00 “The red flag that's hardest to spot, saved for last” → paid 6:00; 6:30 “Already borrowed? Where to complain” → paid 8:00
-- **Mid-video reset:** Live demo at 4:30: search RBI's directory on screen
-- **Escalation ladder:** No KFS → no grievance officer → no Ombudsman route
-- **Close line:** If RBI's list doesn't name the lender, you're not a borrower, you're a target.
+- **Format / pillar:** Decoder · Loan & EMI Math · week 2 (was 2)
+- **Hook type / trigger:** Authority trigger · Real-time trend
+- **Cold open:** December mein RBI ne repo rate badhaya. Ho sakta hai aapki EMI same rahe, aur loan do saal lamba ho jaaye. Lekin ek catch hai jo zyadatar log miss karte hain: option chunne ka right aapka hai. Teen options hain, aur ek ₹23,600 mehenga padta hai.
+- **Countable promise:** 3 options, ek ₹23,600 mehenga (har ₹1 lakh pe)
+- **Open loops:** 0:20 → 4:25 "Aapke bank ne aapke liye kaunsa option chuna?"; 4:15 → 6:10 "₹32 mahina zyada, ya 27 mahine extra? Kaunsi galti sabse mehengi hai?"; 6:05 → 7:45 "Bank ko exactly kya likhna hai?"
+- **Mid-video reset:** Quiz card: ₹32 mahina ya 27 mahine extra? Meter chalne se pehle guess karo.
+- **Escalation ladder:** EMI ₹32 badhi → ya tenure 27 mahine badha → ₹23,600 zyada interest
+- **Close line:** Rate badha toh ya EMI badi hogi, ya loan lamba. Bank se likhwa ke poocho, kaunsa.
+- **Search phrases:** repo rate hike emi · home loan emi increase · emi ya tenure
+- **₹ example:** Har ₹1 lakh pe, 20 saal, rate 8.5% se 9%: EMI ₹32 badhegi. EMI same rakhi toh loan 27 mahine lamba, aur kul ₹23,600 zyada. RBI ke 2023 ke rules EMI, tenure ya prepayment ka option dete hain. VERIFY: current wording.
+- **End screen:** video 1; later 11
+- **Shorts:** RBI ne rate badhaya, aapka kya? · EMI same, loan 2 saal lamba · ₹32 vs 27 mahine · Bank ko yeh message bhejo
 
-### 5. The Business of Rejecting Your Insurance Claim
+### 5. Loan App RBI Registered Hai Ya Nahi? 60 Second Check
 
-- **Format / pillar:** Investigation · Policy Gaps · week 3 (4 Jan)
-- **Hook:** Your claim wasn't rejected by accident; it was rejected by a clause you signed years ago.
-- **Trigger:** Polarizing angle
-- **The clause / mechanism:** Non-disclosure, waiting periods and proportionate deduction. IRDAI's moratorium: after 60 months of continuous cover a claim can't be contested except for fraud.
-- **₹ example:** ₹1 lakh hospital bill, ₹62,500 paid: one room-rent clause does it (worked in video 6).
-- **Beats:** Why your claim was cut · The disclosure trap · The 5-year rule · Grievance then Bima Bharosa · Trap Score
-- **End screen:** Video 6
-- **Hook type:** Promise vs reality
-- **Cold open:** ₹1 lakh hospital bill. The insurer pays ₹62,500. Nobody made a mistake: a clause you signed years ago did exactly what it was written to do. Today, the 3 clauses that cut claims, scored worst last, and the 5-year rule that shifts power back to you.
-- **Countable promise:** 3 clauses scored, plus 1 rule that protects you
-- **Open loops:** 0:30 “The 5-year rule” → paid 11:30; 4:45 “The worst clause doesn't reject your claim. It shrinks it.” → paid 8:00; 9:00 “Who the clause protects, from the insurer's own wording” → paid 10:30
-- **Mid-video reset:** 15-second skit at 6:45: the hospital billing desk call
-- **Escalation ladder:** Non-disclosure → waiting period → proportionate deduction (₹37,500 on ₹1 lakh)
-- **Close line:** Insurance pays what the wording says, not what the brochure says. Read it before you need it.
+- **Format / pillar:** Decoder · Know Your Rights · week 3 (was 4)
+- **Hook type / trigger:** Authority trigger · Authority
+- **Cold open:** Loan app asli hai ya nahi, yeh RBI ki website pe 60 second mein check ho jaata hai. Lekin ek catch hai jo zyadatar log miss karte hain: app ka naam list mein hona kaafi nahi, lender ka naam bhi dekhna hai. Ek check, teen red flags, aur complaint ki ek jagah.
+- **Countable promise:** 1 check, 3 red flags, 1 complaint ki jagah
+- **Open loops:** 0:20 → 4:25 "App ka naam list mein hai, phir bhi risk kyun?"; 4:15 → 6:10 "Teen red flags mein sabse chhupa hua kaunsa hai?"; 6:05 → 7:45 "Loan le chuke ho? Ab complaint kahan karni hai?"
+- **Mid-video reset:** Live demo: RBI ki list screen pe kholte hain aur ek app search karte hain.
+- **Escalation ladder:** KFS nahi diya → complaint officer ka naam nahi → lender ka naam hi nahi
+- **Close line:** Lender ka naam nahi mila? Toh loan mat lo.
+- **Search phrases:** loan app rbi registered hai ya nahi · rbi approved loan app list
+- **₹ example:** ₹1 lakh ka loan lene se pehle 60 second. App ne lender ka naam aur KFS nahi diya, toh aapko pata hi nahi ki complaint kiske khilaaf karni hai. VERIFY: RBI list kya cover karti hai aur kya nahi.
+- **End screen:** video 2; later 15
+- **Shorts:** 60 second ka check · Sabse chhupa red flag · Lender ka naam kahan likha hota hai · Complaint yahan karo
 
-### 6. Room Rent Capping in Health Insurance: Why ₹1 Lakh Pays ₹62,500
+### 6. Rupaya Girta Hai Toh Aapka Kya Jaata Hai? (1991)
 
-- **Format / pillar:** Decoder · Policy Gaps · week 3 (4 Jan)
-- **Hook:** Take a ₹8,000 room on a ₹5,000 cap and the insurer cuts the whole bill, not just the room.
-- **Trigger:** Curiosity gap
-- **Search phrases:** room rent capping health insurance · proportionate deduction
-- **₹ example:** ₹5 lakh cover with a 1% cap allows ₹5,000 a day. Take an ₹8,000 room and associated charges are paid at 62.5%: ₹37,500 out of pocket on a ₹1 lakh bill. VERIFY which charges IRDAI exempts (ICU, pharmacy, implants).
-- **Beats:** 1% of what? · ₹37,500 on screen · Ask the room price first · Pick no-cap cover
-- **End screen:** Video 5
-- **Hook type:** In medias res
-- **Cold open:** You're at the admission desk. ₹5,000 room or ₹8,000 room. Your cap is ₹5,000, so you pick the nicer room and expect to pay the ₹3,000 a day difference. You'll pay ₹37,500.
-- **Countable promise:** 1 cap, 1 formula, ₹37,500 on a ₹1 lakh bill
-- **Open loops:** 0:20 “How ₹3,000 a day becomes ₹37,500” → paid 3:30; 4:00 “Which charges escape the cut, and which don't” → paid 5:30; 6:30 “The question to ask at the desk before you sign” → paid 8:30
-- **Mid-video reset:** Quiz card at 5:00: guess the out-of-pocket before the meter runs
-- **Escalation ladder:** Room difference → cut on associated charges → ₹37,500 total
-- **Close line:** The cap isn't on your room. It's on your whole bill.
+- **Format / pillar:** Investigation · The Big Picture · week 3 (new)
+- **Hook type / trigger:** Promise vs reality · Curiosity gap
+- **Cold open:** Rahul ka naya laptop pichhle saal se mehenga hai. Model wahi, dukaan wahi. Toh badla kya? Ek wajah hai rupaya. Aur isko samjhne ke liye 1991 mein chalte hain, jab desh ko apna gold bahar bhejna pada tha. Aaj dekhenge rupaya girne se aapke teen kharche kaise badhte hain, aur aap kya kar sakte ho.
+- **Countable promise:** 1 kahani, aapke 3 kharche, 3 kaam
+- **Open loops:** 0:25 → 6:20 "Laptop mehenga hua, lekin iska 1991 se kya lena-dena?"; 3:20 → 7:30 "Rupaya girta hai toh fayda kisko hota hai?"; 7:25 → 9:20 "Dollar wala kharcha karne se pehle kya check karna hai?"
+- **Mid-video reset:** Split screen: ek hi laptop ka bill, dollar sasta aur dollar mehenga.
+- **Escalation ladder:** Import wali cheezein (phone, laptop) → bahar ki fees aur trip → petrol, jisse baaki sab mehenga hota hai
+- **Close line:** Rupaya aapke control mein nahi. Dollar wale kharche ki timing aur card ki fee, woh hai.
+- **Core clause:** History: RBI ne July 1991 mein 46.91 tonne gold Bank of England bheja (Finance Minister, Lok Sabha, 18 July 1991). 1 aur 3 July ko rupaya do step mein gira, dollar ke saamne kul lagbhag 18% (RBI). Aaj ka clause: card ka foreign currency markup. VERIFY: gold ke figures original record se, aur card ka MITC.
+- **₹ example:** ₹1 lakh ki foreign fees: dollar 5% mehenga hua toh ₹5,000 zyada. Card pe 3.5% markup aur GST ho toh ₹4,130 aur. VERIFY: asli card ka markup.
+- **End screen:** video 4; later 24
+- **Shorts:** Laptop mehenga kyun hua? · Jab desh ka gold bahar gaya · ₹1 lakh ki fees pe ₹5,000 extra · Card ka foreign markup check karo
 
-### 7. Your Bank Wants You to Pay the Minimum
+### 7. Room Rent Limit in Health Insurance: ₹3,000 Ka ₹37,500
 
-- **Format / pillar:** Investigation · Card Traps · week 4 (11 Jan)
-- **Hook:** Paying the minimum on ₹1 lakh can take 21 years and cost ₹3.5 lakh, and it's the number your bank prints in bold.
-- **Trigger:** Polarizing angle
-- **The clause / mechanism:** Paying less than the total due ends the interest-free period on the whole balance, and interest runs from each transaction date. VERIFY your card's MITC.
-- **₹ example:** ₹1 lakh balance at 3.75% a month, paying 5% each month (floor ₹200): about 21 years and ₹3.5 lakh paid. ₹5,000 a month clears it in 38 months for about ₹1.88 lakh. VERIFY the min-due formula.
-- **Beats:** 21 years for ₹1 lakh · The interest-free period you lose · ₹3.5 lakh on screen · Pay total due, not minimum
-- **End screen:** Video 8
-- **Hook type:** Stat plus scoreboard
-- **Cold open:** Your statement prints the minimum due in bold. Pay only that on ₹1 lakh and it can take about 21 years and ₹3.5 lakh to clear. Today: why that's the number made easiest to see, and the one setting that fixes it.
-- **Countable promise:** 3 things the minimum switches off, 1 payment that switches them back
-- **Open loops:** 0:25 “Why ₹3.5 lakh on a ₹1 lakh balance?” → paid 7:30; 2:30 “The free period you lose by paying ₹1 less than the total” → paid 5:30; 9:00 “21 years or 38 months: one setting in your app” → paid 11:30
-- **Mid-video reset:** Split screen at 6:45: Rahul A pays the minimum, Rahul B pays ₹5,000; two ₹ meters race
-- **Escalation ladder:** Interest-free period lost → interest from each transaction date → 21 years and ₹3.5 lakh
-- **Close line:** The minimum due is the minimum for the bank, not for you. Autopay the total.
+- **Format / pillar:** Decoder · Policy Gaps · week 4 (was 6)
+- **Hook type / trigger:** In medias res · Curiosity gap
+- **Cold open:** Room rent limit se upar ka room liya, toh insurance sirf room ka nahi, poore bill ka hissa kaat sakta hai. Limit ₹5,000, room ₹8,000. Laga ₹3,000 roz ka farak hai. Gaye ₹37,500. Lekin ek catch hai jo zyadatar log miss karte hain: kuch charges is cut se bache hote hain.
+- **Countable promise:** 1 limit, 1 formula, 3 galtiyan
+- **Open loops:** 0:20 → 4:25 "₹3,000 ka farak ₹37,500 kaise ban gaya?"; 4:15 → 6:10 "Kaunsi galti log admission desk pe hi kar dete hain?"; 6:05 → 7:45 "Sign karne se pehle hospital se kya poochna hai?"
+- **Mid-video reset:** Quiz card: ₹1 lakh ke bill mein aapki jeb se kitna? Guess karo, phir meter chalega.
+- **Escalation ladder:** Room ka farak → doctor aur OT charges mein bhi cut → ₹1 lakh pe ₹37,500
+- **Close line:** Limit sirf room pe nahi hai. Poore bill pe hai.
+- **Search phrases:** room rent limit in health insurance · room rent capping kya hota hai · proportionate deduction
+- **₹ example:** ₹5 lakh ka cover, 1% limit = ₹5,000 roz. ₹8,000 ka room liya toh 62.5% hi milega: ₹1 lakh pe ₹37,500 aapke. Yeh tab jab poora bill cut mein aaye. VERIFY: IRDAI kaunse charges bahar rakhta hai (ICU, dawai, implants).
+- **End screen:** video 3; later 17
+- **Shorts:** ₹8,000 ka room, ₹37,500 ka jhatka · 1% kiska? · Admission desk pe yeh poocho · Room limit ke bina policy
 
-### 8. Credit Card Late Payment Charges: What Banks Can't Charge You
+### 8. Budget 2027 Income Tax: Aapki Salary Mein Kya Badla?
 
-- **Format / pillar:** Decoder · Card Traps · week 4 (11 Jan)
-- **Hook:** Paid two days late? Under RBI's rules your bank shouldn't have charged a late fee at all.
-- **Trigger:** Authority
-- **Search phrases:** credit card late payment charges
-- **₹ example:** RBI: late charges only once payment is more than 3 days past due, and on the outstanding amount after the due date. On ₹1 lakh, the late fee slab plus GST plus interest. VERIFY bank slab.
-- **Beats:** The 3-day rule · Your bank's slab · Reverse a first late fee · Set autopay to total due
-- **End screen:** Video 7
-- **Hook type:** Authority trigger
-- **Cold open:** Paid your card bill two days late? Under RBI's rules your bank shouldn't have charged a late fee at all. Here's the 3-day rule, what the fee can be charged on, and the message that gets a wrong one reversed.
-- **Countable promise:** 1 rule, 1 formula, 1 message
-- **Open loops:** 0:20 “What 'past due' actually means” → paid 2:30; 3:00 “What the fee can be charged on, and what it can't” → paid 5:30; 6:00 “The message to send if you were charged anyway” → paid 8:00
-- **Mid-video reset:** Calendar animation at 5:00: due date, then days 1, 2, 3; the fee stamp lands only after day 3
-- **Escalation ladder:** Late fee slab → GST on the fee → interest on the balance
-- **Close line:** Three days is your buffer, not your habit. Set autopay to the total due.
-
-### 9. How to Increase CIBIL Score: What Actually Moves It
-
-- **Format / pillar:** Decoder · Card Traps · week 5 (18 Jan)
-- **Hook:** The same ₹1 lakh loan costs ₹8,700 more with a weaker score, and most viral score tips don't move it.
-- **Trigger:** Pattern disruption
-- **Search phrases:** how to increase cibil score
-- **₹ example:** Lenders now report to credit bureaus fortnightly (VERIFY start date). A ₹1 lakh personal loan over 3 years at 11% vs 16% costs about ₹8,700 more in interest. Example rates; VERIFY bank rate bands.
-- **Beats:** The ₹8,700 score gap · Utilisation under 30% · Why checking your own score is fine · 3 fixes in 30 days
-- **End screen:** Video 7; later 10
-- **Hook type:** Stat plus scoreboard
-- **Cold open:** Same ₹1 lakh loan. One borrower pays ₹8,700 more in interest, and the only difference is a credit score. Most viral score tips don't move it. Here are the 3 that do.
-- **Countable promise:** 3 myths out, 3 fixes in 30 days
-- **Open loops:** 0:20 “Why the weaker score costs ₹8,700” → paid 2:30; 3:00 “The myth that scares people most is harmless” → paid 4:30; 6:00 “The fix that shows up fastest” → paid 8:30
-- **Mid-video reset:** Myth-or-fact rapid fire at 5:00: three cards in 30 seconds
-- **Escalation ladder:** Checking your own score (harmless) → utilisation over 30% → a missed payment
-- **Close line:** Your score is a record of behaviour. Change what the record sees.
-
-### 10. Pre-Approved Loans Aren't a Compliment
-
-- **Format / pillar:** Investigation · Loan & EMI Math · week 5 (18 Jan)
-- **Hook:** 'Pre-approved' means the lender studied your spending and picked the moment you're most likely to say yes.
-- **Trigger:** Polarizing angle
-- **The clause / mechanism:** The KFS: processing fee, insurance add-on and APR. Who benefits: lenders using your transaction data to sell at a time you're likely to say yes.
-- **₹ example:** ₹1 lakh pre-approved: a 2% processing fee plus GST is ₹2,360 off the top before any interest. VERIFY lender's fee.
-- **Beats:** Why you're 'pre-approved' · ₹2,360 before interest · The one-tap trap · Compare APR, not rate
-- **End screen:** Video 9
-- **Hook type:** Promise vs reality
-- **Cold open:** "Congratulations, you're pre-approved for ₹1 lakh." It feels like a compliment. It means the lender has already looked at your data and decided you're worth selling to. Before any interest, that one tap can cost ₹2,360.
-- **Countable promise:** 3 lines in the offer: fee, add-on, APR
-- **Open loops:** 0:25 “What 'pre-approved' checked, and what it skipped” → paid 4:30; 5:00 “The ₹2,360 that leaves before the money lands” → paid 6:30; 9:00 “Why one tap is the product, not a convenience” → paid 10:30
-- **Mid-video reset:** Mode change at 6:45: the one-tap flow slowed to ten screens, each showing what was skipped
-- **Escalation ladder:** Processing fee plus GST (₹2,360) → insurance add-on → APR against the headline rate
-- **Close line:** Pre-approved means pre-priced. Compare the APR before you tap.
-
-### 11. Reduce EMI or Tenure: The Choice Worth ₹3 Lakh
-
-- **Format / pillar:** Decoder · Loan & EMI Math · week 6 (25 Jan)
-- **Hook:** Same ₹1 lakh prepayment, two options: one saves ₹1.16 lakh of interest, the other ₹4.58 lakh.
-- **Trigger:** Curiosity gap
-- **Search phrases:** prepayment reduce emi or tenure
-- **₹ example:** ₹1 lakh prepaid on a ₹30 lakh, 20-year loan at 9%: cutting tenure saves about ₹4.58 lakh of interest, cutting EMI about ₹1.16 lakh. RBI's 2025 directions bar prepayment charges on floating-rate loans to individuals.
-- **Beats:** ₹4.58L vs ₹1.16L · The default your bank picks · No prepayment fee on floating loans · The exact request
-- **End screen:** Video 1; later 23
-- **Hook type:** Promise vs reality
-- **Cold open:** Same ₹1 lakh prepayment. Two buttons. One saves ₹1.16 lakh of interest, the other ₹4.58 lakh. Unless you ask, your bank may choose for you.
-- **Countable promise:** 2 options, 1 default, 1 request
-- **Open loops:** 0:20 “Which one your bank defaults to” → paid 5:30; 2:30 “Why the tenure option wins by about ₹3.4 lakh” → paid 4:30; 6:00 “When reducing the EMI is the smarter call” → paid 7:30
-- **Mid-video reset:** Two loan timelines shrink side by side at 5:00
-- **Escalation ladder:** ₹1.16 lakh saved → ₹4.58 lakh saved → no prepayment fee on floating loans
-- **Close line:** Prepay to shorten the loan, not to soften the EMI, unless cash flow is tight.
-
-### 12. UPI Fraud Complaint: What to Do in the First Hour
-
-- **Format / pillar:** Decoder · Know Your Rights · week 6 (25 Jan)
-- **Hook:** After UPI fraud, the clock that decides whether you get your money back starts in minutes, not days.
-- **Trigger:** Authority
-- **Search phrases:** upi fraud complaint · what to do after upi fraud
-- **₹ example:** Call 1930 and file on cybercrime.gov.in. RBI's zero-liability rule covers unauthorised transactions reported within 3 working days; a payment you approved yourself is a different fight. VERIFY current RBI wording.
-- **Beats:** The first 10 minutes · 1930 and the portal · Why '3 days' matters · Approved vs unauthorised
-- **End screen:** Video 3
-- **Hook type:** In medias res
-- **Cold open:** ₹1 lakh just left your account and you didn't approve it. The clock that decides whether you get it back has already started. Here's what to do in the first 10 minutes, the first hour and the first 3 days.
-- **Countable promise:** 3 clocks: 10 minutes, 1 hour, 3 working days
-- **Open loops:** 0:20 “Why '3 working days' matters” → paid 4:00; 2:30 “The question that decides which rules protect you: did you approve it?” → paid 5:30; 6:30 “What to write so the complaint can't be brushed off” → paid 8:00
-- **Mid-video reset:** Countdown timer resets between each clock
-- **Escalation ladder:** Call 1930 → file on cybercrime.gov.in → tell the bank in writing
-- **Close line:** Speed is your strongest right. Save 1930 in your phone tonight.
-
-### 13. Recovery Agents Have Rules. They Hope You Don't Know Them
-
-- **Format / pillar:** Investigation · Know Your Rights · week 7 (1 Feb)
-- **Hook:** A recovery call at 9 pm already breaks RBI's rules, and the agent is counting on you not knowing.
-- **Trigger:** Polarizing angle
-- **The clause / mechanism:** RBI's fair practices: calls only between 8 am and 7 pm, no threats, no calls to your contacts. Who benefits: lenders who outsource collection and its pressure.
-- **₹ example:** A ₹1 lakh overdue loan: settling for less closes the account but marks it 'settled' on your report. VERIFY how long it stays.
-- **Beats:** The 7 pm rule · What they cannot say · Settled vs closed · Complain here
-- **End screen:** Video 12; later 21
-- **Hook type:** In medias res
-- **Cold open:** It's 9 pm and your phone rings. It's a recovery agent. That call already breaks RBI's rules, and the agent is counting on you not knowing. Today: what agents can't do, why lenders outsource the pressure, and settled vs closed.
-- **Countable promise:** 4 lines they can't cross, 1 word that stays on your report
-- **Open loops:** 0:25 “The 7 pm rule” → paid 5:30; 2:30 “Why the lender isn't the one calling” → paid 4:30; 9:00 “'Settled' sounds like the end. On your report it isn't.” → paid 10:30
-- **Mid-video reset:** Clock animation at 6:45: 8 am to 7 pm in green, everything else red
-- **Escalation ladder:** Call timings → threats and calls to your contacts → 'settled' on your credit report
-- **Close line:** You owe the money. You don't owe them your fear. Complain in writing.
-
-### 14. Budget 2027 Income Tax: What Changes for Your Salary
-
-- **Format / pillar:** Decoder · The Big Picture · week 7 (1 Feb)
-- **Hook:** What the Budget actually changes in your monthly in-hand pay at ₹6, ₹10 and ₹15 LPA.
-- **Trigger:** Real-time trend
-- **Search phrases:** budget 2027 income tax · new tax regime 2027
-- **₹ example:** Today no tax under the new regime up to ₹12 lakh income (₹12.75 lakh for salaried with standard deduction). Script the before/after on ₹6, ₹10 and ₹15 LPA once the Budget speech is out.
-- **Beats:** What changed at ₹10 LPA · New vs old in one line · Monthly in-hand change · What didn't change
-- **End screen:** Video 1; later 25
-- **Hook type:** Authority trigger
-- **Cold open:** The Budget is out. Here's what it does to your monthly in-hand pay at ₹6, ₹10 and ₹15 LPA, one line each, and what didn't change.
-- **Countable promise:** 3 salaries, 1 line each
-- **Open loops:** 0:20 “The change that matters most at ₹10 LPA” → paid 2:30; 3:00 “New or old regime: the one number that decides” → paid 5:30; 6:30 “What didn't change, and why it matters” → paid 8:00
-- **Mid-video reset:** Three payslips side by side, a ₹ meter on each
+- **Format / pillar:** Decoder · The Big Picture · week 4 (was 14)
+- **Hook type / trigger:** Authority trigger · Real-time trend
+- **Cold open:** Budget aa gaya. ₹6, ₹10 aur ₹15 LPA pe har mahine haath mein kitna aayega, seedha bataata hoon. Lekin ek catch hai jo zyadatar log miss karte hain: jo nahi badla, woh bhi aapka paisa kaat raha hai. Teen salaries, teen seedhe answers.
+- **Countable promise:** 3 salaries, 3 answers
+- **Open loops:** 0:20 → 4:25 "₹10 LPA pe sabse bada farak kis line se aata hai?"; 4:15 → 6:10 "New ya old regime: galat chuna toh kitna jaayega?"; 6:05 → 7:45 "HR ko ab kya batana hai?"
+- **Mid-video reset:** Teen payslips saath mein, har ek pe apna ₹ meter.
 - **Escalation ladder:** ₹6 LPA → ₹10 LPA → ₹15 LPA
-- **Close line:** Read the Budget in rupees per month, not in slabs.
+- **Close line:** Budget ko slabs mein nahi, mahine ke rupaye mein padho.
+- **Search phrases:** budget 2027 income tax · new tax regime 2027 · salary pe tax
+- **₹ example:** Abhi new regime mein ₹12 lakh tak ki income pe tax nahi (salaried ke liye ₹12.75 lakh). Naya hisaab speech ke baad hi banega. VERIFY: Budget ke documents.
+- **End screen:** video 1; later 24
+- **Shorts:** ₹10 LPA pe kya badla · New vs old, ek line mein · Mahine ka farak · Kya nahi badla
 
-### 15. Health Insurance Waiting Period: When Your Cover Really Starts
+### 9. Bank Chahta Hai Aap Sirf Minimum Due Bharo
 
-- **Format / pillar:** Decoder · Policy Gaps · week 8 (8 Feb)
-- **Hook:** Your policy started today; your cover for that surgery may not start for three years.
-- **Trigger:** Pattern disruption
+- **Format / pillar:** Investigation · Card Traps · week 5 (was 7)
+- **Hook type / trigger:** Stat plus scoreboard · Polarizing angle
+- **Cold open:** ₹1 lakh ka card bill. Har mahine sirf minimum due bharo, toh khatam hone mein 21 saal se zyada lag sakte hain. Aur kul paisa jaayega lagbhag ₹3.5 lakh. Aaj dekhenge minimum due bharte hi kaunsi teen cheezein chup-chaap badal jaati hain, aur app ki ek setting jo yeh rok deti hai.
+- **Countable promise:** 3 cheezein jo badal jaati hain, 1 setting
+- **Open loops:** 0:25 → 6:20 "₹1 lakh ka bill ₹3.5 lakh kaise ban gaya?"; 3:20 → 7:30 "Minimum itna chhota rakha kyun jaata hai, aur kamata kaun hai?"; 7:25 → 9:20 "21 saal ya 38 mahine: kaunsi setting yeh farak laati hai?"
+- **Mid-video reset:** Split screen: ek Rahul minimum bharta hai, doosra ₹5,000. Dono ke ₹ meter saath chalte hain.
+- **Escalation ladder:** Interest-free period khatam → har kharche pe usi din se interest → 21 saal, ₹3.5 lakh
+- **Close line:** Minimum due bank ke liye theek hai, aapke liye nahi. Autopay 'total due' pe lagao.
+- **Core clause:** RBI card rules 2025, para 23(6): poora bill nahi bhara toh interest-free period khatam, aur interest transaction ki date se lagta hai. Para 23(3): statement pe minimum due ki warning zaroori hai. VERIFY: asli card ka MITC.
+- **₹ example:** ₹1 lakh, 3.75% mahina, har mahine 5% bharo (kam se kam ₹200): 21 saal 8 mahine, kul ₹3.54 lakh. Har mahine ₹5,000 bharo: 38 mahine, ₹1.88 lakh. VERIFY: bank ka minimum due formula.
+- **End screen:** video 4; later 10
+- **Shorts:** ₹1 lakh, 21 saal · Statement ki warning wali line · ₹3.54 lakh vs ₹1.88 lakh · Autopay ki yeh setting badlo · Trap Score
+
+### 10. Credit Card Late Payment Charges: 3 Din Ka RBI Rule
+
+- **Format / pillar:** Decoder · Card Traps · week 5 (was 8)
+- **Hook type / trigger:** Authority trigger · Authority
+- **Cold open:** Card ka bill do din late bhara aur late fee lag gayi? RBI ke rule mein teen din tak late fee nahi lagni chahiye. Lekin ek catch hai jo zyadatar log miss karte hain: interest ka rule alag hai. Ek rule, ek formula, aur ek message jo galat fee wapas maangta hai.
+- **Countable promise:** 1 rule, 1 formula, 1 message
+- **Open loops:** 0:20 → 4:25 "Late fee nahi lagi, phir bhi interest kyun laga?"; 4:15 → 6:10 "Late fee kis amount pe lag sakti hai, aur log kahan galti karte hain?"; 6:05 → 7:45 "Fee wapas maangne ke liye kya likhna hai?"
+- **Mid-video reset:** Calendar animation: due date, phir din 1, 2, 3. Late fee ka stamp teesre din ke baad hi lagta hai.
+- **Escalation ladder:** Late fee → us fee pe GST → bache hue bill pe interest
+- **Close line:** Teen din safety hai, aadat nahi. Autopay 'total due' pe lagao.
+- **Search phrases:** credit card late payment charges · credit card late fee kaise hataye
+- **₹ example:** ₹1 lakh ke bill mein ₹90,000 bhar diye: late fee bache hue ₹10,000 ke hisaab se lagni chahiye, ₹1 lakh ke nahi (RBI para 23(5)). VERIFY: bank ka fee slab.
+- **End screen:** video 9; later 20
+- **Shorts:** 3 din ka rule · Late fee kis amount pe? · Pehli late fee wapas maango · Autopay total due pe
+
+### 11. Prepayment: EMI Kam Karein Ya Tenure? ₹3.4 Lakh Ka Farak
+
+- **Format / pillar:** Decoder · Loan & EMI Math · week 6 (was 11)
+- **Hook type / trigger:** Promise vs reality · Curiosity gap
+- **Cold open:** Loan jaldi chukana hai toh tenure kam karwao, EMI nahi. Wahi ₹1 lakh, ek option mein ₹1.16 lakh bachte hain, doosre mein ₹4.58 lakh. Lekin ek catch hai jo zyadatar log miss karte hain: aap nahi bologe, toh option bank chun sakta hai. Do options, ek request.
+- **Countable promise:** 2 options, 1 request
+- **Open loops:** 0:20 → 4:25 "Same ₹1 lakh, toh ₹3.4 lakh ka farak kaise?"; 4:15 → 6:10 "Prepayment ke time sabse mehengi galti kaunsi hai?"; 6:05 → 7:45 "Bank ko exactly kya likhna hai?"
+- **Mid-video reset:** Do loan timelines saath mein chhoti hoti hain. Kaunsi zyada?
+- **Escalation ladder:** EMI kam: ₹1.16 lakh bache → tenure kam: ₹4.58 lakh bache → floating loan pe prepayment fee bhi nahi
+- **Close line:** Prepay karo toh loan chhota karo. EMI tabhi kam karo jab mahina tight ho.
+- **Search phrases:** prepayment reduce emi or tenure · emi kam kare ya tenure
+- **₹ example:** ₹30 lakh ka loan, 20 saal, 9%, shuru mein ₹1 lakh prepay: tenure kam karne pe ₹4.58 lakh interest bacha, EMI kam karne pe ₹1.16 lakh. RBI ke 2025 ke rules: individual ke floating loan pe prepayment charge nahi. VERIFY: aapke loan pe lagu hai ya nahi.
+- **End screen:** video 1; later 25
+- **Shorts:** Ek ₹1 lakh, do result · Bank ne kya chuna? · ₹4.58 lakh vs ₹1.16 lakh · Yeh request bhejo
+
+### 12. UPI Roz Ki Aadat Kaise Bani? Asli Kahani 2016 Ki
+
+- **Format / pillar:** Investigation · The Big Picture · week 6 (new)
+- **Hook type / trigger:** You've noticed · Pattern disruption
+- **Cold open:** Chai ₹20, auto ₹80, snacks ₹60. Sab UPI. Mahine ke end mein paisa gaya kahan, yaad nahi. Yeh aadat bani kaise? Zyadatar log kehte hain notebandi se. Lekin UPI usse pehle aa chuka tha. Aaj asli kahani, aur aapke UPI app ki teen settings jo aaj raat check karni hain.
+- **Countable promise:** 1 kahani, 3 settings
+- **Open loops:** 0:25 → 6:20 "UPI notebandi se pehle aaya, toh notebandi ne kya badla?"; 3:20 → 7:30 "UPI aapke liye free hai, toh apps kamate kaise hain?"; 7:25 → 9:20 "Kaunsi teen settings aaj raat check karni hain?"
+- **Mid-video reset:** Pause karo. UPI app kholo aur gino: kal kitni payments ki thi?
+- **Escalation ladder:** Chhote kharche jo yaad nahi rehte → autopay jo bhool gaye → galat payment request jo approve ho gayi
+- **Close line:** UPI ne paisa dena aasan kiya. Dhyan rakhna abhi bhi aapka kaam hai.
+- **Core clause:** History: UPI 11 April 2016 ko launch hua (NPCI). ₹500 aur ₹1,000 ke note 8 November 2016 ko band hue (RBI). Kabhi mat bolna ki notebandi ne UPI banaya. Aaj ka clause: UPI autopay ki terms. VERIFY: autopay rules aur 2016 se aaj tak ke NPCI numbers.
+- **₹ example:** Roz ₹275 ke chhote UPI kharche = saal mein ₹1 lakh (₹275 × 365 = ₹1,00,375).
+- **End screen:** video 5; later 14
+- **Shorts:** Kal kitni baar UPI kiya? · UPI notebandi se pehle aaya tha · Roz ₹275 = saal ka ₹1 lakh · Autopay list yahan check karo
+
+### 13. CIBIL Score Kaise Badhaye: 3 Cheezein Jo Kaam Karti Hain
+
+- **Format / pillar:** Decoder · Card Traps · week 7 (was 9)
+- **Hook type / trigger:** Stat plus scoreboard · Pattern disruption
+- **Cold open:** CIBIL score badhana hai? Time pe payment, card limit ka kam use, aur report ki galtiyan theek karna. Bas. Lekin ek catch hai jo zyadatar log miss karte hain: weak score har ₹1 lakh ke loan pe ₹8,700 tak mehenga pad sakta hai. Teen myths hatao, teen fixes lagao.
+- **Countable promise:** 3 myths out, 3 fixes in
+- **Open loops:** 0:20 → 4:25 "Score se ₹8,700 ka farak kaise aata hai?"; 4:15 → 6:10 "Kaunsi galti score ko sabse zyada maarti hai?"; 6:05 → 7:45 "Kaunsa fix report mein sabse pehle dikhta hai?"
+- **Mid-video reset:** Myth ya fact? 30 second mein teen cards.
+- **Escalation ladder:** Apna score check karna (isse kuch nahi hota) → card limit ka zyada use → ek missed payment
+- **Close line:** Score aapki aadat ka record hai. Aadat badlo, record badlega.
+- **Search phrases:** cibil score kaise badhaye · how to increase cibil score
+- **₹ example:** ₹1 lakh ka personal loan, 3 saal: 11% vs 16% mein ₹8,700 ka farak. Lenders ab credit bureau ko har hafte data bhejte hain. VERIFY: weekly rule ki start date aur banks ke rate.
+- **End screen:** video 9; later 22
+- **Shorts:** ₹8,700 ka score · Apna score check karna safe hai · Limit ka kitna use karein · 30 din mein 3 fixes
+
+### 14. UPI Fraud Complaint: Pehle 1 Ghante Mein Kya Karein
+
+- **Format / pillar:** Decoder · Know Your Rights · week 7 (was 12)
+- **Hook type / trigger:** In medias res · Authority
+- **Cold open:** UPI fraud hua? Pehle 1930 pe call karo, phir cybercrime.gov.in, phir bank ko likh ke batao. Abhi. Lekin ek catch hai jo zyadatar log miss karte hain: naye RBI rules mein 5 din ki deadline hai. Teen clocks chal rahe hain: 10 minute, 1 ghanta, 5 din.
+- **Countable promise:** 3 clocks: 10 minute, 1 ghanta, 5 din
+- **Open loops:** 0:20 → 4:25 "Paanch din ke baad kya badal jaata hai?"; 4:15 → 6:10 "OTP ya PIN aapne khud diya tha, toh bank kya bolega?"; 6:05 → 7:45 "Complaint mein kya likhna hai ki koi taal na sake?"
+- **Mid-video reset:** Countdown timer har clock ke baad reset hota hai.
+- **Escalation ladder:** 1930 pe call → cybercrime.gov.in pe report → bank ko likh ke complaint
+- **Close line:** Yahan speed hi aapka sabse bada right hai. 1930 aaj raat hi phone mein save karo.
+- **Search phrases:** upi fraud complaint kaise kare · upi fraud ke baad kya kare · 1930 complaint
+- **₹ example:** RBI ke naye rules (1 January 2027 se, commercial banks): ₹50,000 tak ke fraud mein ek baar 85% ya ₹25,000, jo kam ho, mil sakta hai. ₹40,000 gaye toh ₹25,000. ₹1 lakh gaye toh is rule se zero. Condition: 5 din mein 1930 ya portal, aur bank, dono ko report. VERIFY: khud approve ki hui payment cover hoti hai ya nahi.
+- **End screen:** video 12; later 16
+- **Shorts:** Pehle 10 minute · 5 din ki deadline · ₹40,000 gaye, ₹25,000 wapas? · 1930 abhi save karo
+
+### 15. Recovery Agents Ke Bhi Rules Hain (woh batate nahi)
+
+- **Format / pillar:** Investigation · Know Your Rights · week 8 (was 13)
+- **Hook type / trigger:** In medias res · Polarizing angle
+- **Cold open:** Raat ke 9 baje phone bajta hai. Recovery agent. Woh aapko dara raha hai, lekin rule woh khud tod raha hai: RBI ke hisaab se call subah 8 se shaam 7 tak. Aaj woh chaar lines jo agent cross nahi kar sakta, aur ek word jo aapki credit report mein reh jaata hai.
+- **Countable promise:** 4 lines jo agent cross nahi kar sakta, 1 word
+- **Open loops:** 0:25 → 6:20 "Agent ne rule toda, toh proof kiske paas hai?"; 3:20 → 7:30 "Call bank ka hai, toh awaaz kisi aur company ki kyun?"; 7:25 → 9:20 "'Settled' aur 'closed' mein farak kya hai?"
+- **Mid-video reset:** Clock animation: subah 8 se shaam 7 green, baaki sab red.
+- **Escalation ladder:** Galat time pe call → dhamki, ya family aur office ko pareshan karna → report mein 'settled'
+- **Close line:** Paisa dena hai toh dena hai. Lekin darna nahi hai. Complaint likh ke karo.
+- **Core clause:** RBI ke naye recovery rules (6 August 2026 ko aaye, commercial banks ke liye 1 January 2027 se): sirf 8 am se 7 pm, call recording zaroori, pehli visit se 1 din pehle agency ki details. VERIFY: NBFC aur loan apps ke alag rules.
+- **₹ example:** ₹1 lakh ka loan ₹60,000 mein settle: ₹40,000 bache, lekin report mein 'settled' likha aata hai. VERIFY: kitne saal rehta hai.
+- **End screen:** video 14; later 16
+- **Shorts:** Raat 9 baje ka call · Call record hona zaroori hai · Settled ya closed? · Agent ko yeh bolo · Complaint yahan karo
+
+### 16. RBI Ombudsman Complaint Kaise Kare: Yeh Step Mat Chhodo
+
+- **Format / pillar:** Decoder · Know Your Rights · week 8 (was 21)
+- **Hook type / trigger:** Authority trigger · Authority
+- **Cold open:** Bank nahi sun raha? RBI Ombudsman mein complaint free hai, online hai, lawyer nahi chahiye. Lekin ek catch hai jo zyadatar log miss karte hain: pehle bank ko likh ke complaint karni padti hai, warna yahan reject ho sakti hai. Ek step pehle, 30 din, phir ek form.
+- **Countable promise:** 1 step pehle, 30 din, 1 form
+- **Open loops:** 0:20 → 4:25 "Complaint reject kyun ho jaati hai?"; 4:15 → 6:10 "Ombudsman kitna paisa dilwa sakta hai, aur log kahan galti karte hain?"; 6:05 → 7:45 "Complaint mein kya likhna hai?"
+- **Mid-video reset:** Screen walkthrough: cms.rbi.org.in, step by step.
+- **Escalation ladder:** Bank ko complaint → 30 din wait → cms.rbi.org.in pe form
+- **Close line:** Ombudsman free hai. Bas ek baar likho, lekin theek se likho.
+- **Search phrases:** rbi ombudsman complaint kaise kare · bank ki complaint kaha kare · cms.rbi.org.in
+- **₹ example:** 2026 ki scheme mein nuksaan ke liye ₹30 lakh tak, aur pareshani ke liye ₹3 lakh tak ka compensation ho sakta hai. Yeh maximum hai, guarantee nahi. Bank ne ₹1 lakh galat kaata toh complaint ki fee zero. VERIFY: scheme ka original text.
+- **End screen:** video 15; later 18
+- **Shorts:** Free complaint, lawyer nahi · 30 din ka rule · Kitna compensation? · Complaint ka draft
+
+### 17. Health Insurance Waiting Period: Cover Asal Mein Kab Shuru?
+
+- **Format / pillar:** Decoder · Policy Gaps · week 9 (was 15)
+- **Hook type / trigger:** Promise vs reality · Pattern disruption
+- **Cold open:** Health policy aaj li, matlab sab kuch aaj se cover nahi. Pehle 30 din, aur purani bimari ke liye 3 saal tak ka wait ho sakta hai. Lekin ek catch hai jo zyadatar log miss karte hain: policy badalne pe yeh clock zero nahi hona chahiye. Teen clocks, ek limit, ek move.
+- **Countable promise:** 3 clocks, 1 limit, 1 move
+- **Open loops:** 0:20 → 4:25 "Day one pe kya cover hai, aur kya nahi?"; 4:15 → 6:10 "Kaunsi galti clock ko wapas zero kar deti hai?"; 6:05 → 7:45 "Company badalni hai toh kaise badlein?"
+- **Mid-video reset:** Teen stopwatch ek saath shuru: 30 din, kuch khaas bimariyan, purani bimari.
+- **Escalation ladder:** 30 din ka wait → kuch khaas bimariyon ka wait → purani bimari ka wait
+- **Close line:** Policy zaroorat se pehle lo. Aur badalni ho toh port karo, nayi mat lo.
 - **Search phrases:** health insurance waiting period · pre existing disease waiting period
-- **₹ example:** 30-day initial wait, then the pre-existing disease wait (capped at 3 years by IRDAI's 2024 rules; VERIFY). A ₹1 lakh surgery in year 2 can be ₹1 lakh out of pocket.
-- **Beats:** Day 1 isn't covered · The 3-year cap · Port, don't restart · Disclose everything
-- **End screen:** Video 5
-- **Hook type:** Promise vs reality
-- **Cold open:** Your policy started today. Your cover for that surgery may not start for three years. Here are the 3 waiting periods, the cap IRDAI put on them, and the move that keeps your clock running.
-- **Countable promise:** 3 clocks, 1 cap, 1 move
-- **Open loops:** 0:20 “What day one covers, and what it doesn't” → paid 2:30; 3:00 “The 3-year cap” → paid 5:00; 6:00 “Why porting beats restarting” → paid 8:00
-- **Mid-video reset:** Three stopwatches start together at 5:00
-- **Escalation ladder:** 30-day initial wait → specific-disease wait → pre-existing disease wait (₹1 lakh surgery paid by you in year 2)
-- **Close line:** Buy cover before you need it, and port, never restart.
+- **₹ example:** Doosre saal mein ₹1 lakh ki surgery, aur waiting period chal raha hai: poora ₹1 lakh aapka. IRDAI ne purani bimari ka wait 3 saal pe cap kiya hai. VERIFY: IRDAI 2024 circular.
+- **End screen:** video 3; later 23
+- **Shorts:** Policy li, cover nahi · 3 saal ki limit · Port karo, restart nahi · Form mein sab batao
 
-### 16. Reward Points That Cost You Money
+### 18. Sarkari Bank Pe Itna Trust Kyun? (1969 se samjho)
 
-- **Format / pillar:** Investigation · Card Traps · week 8 (8 Feb)
-- **Hook:** You spent ₹1 lakh to earn points worth a few hundred rupees, then paid a fee to use them.
-- **Trigger:** Pattern disruption
-- **The clause / mechanism:** Points expiry, redemption fees, devaluations and excluded categories (rent, fuel, wallet loads). VERIFY each card's terms.
-- **₹ example:** ₹1 lakh spent for points worth a few hundred rupees, minus the redemption fee. Work it for one real card's published point value. VERIFY.
-- **Beats:** What a point is really worth · The redemption fee · Categories that earn nothing · Cashback vs points
-- **End screen:** Video 9; later 26
-- **Hook type:** Stat plus scoreboard
-- **Cold open:** You spent ₹1 lakh to earn points worth a few hundred rupees, then paid a fee to use them. Today we price one point in real rupees, and see why the bank is happy to hand them out.
-- **Countable promise:** 4 leaks: value, fee, expiry, excluded spends
-- **Open loops:** 0:25 “What one point is actually worth” → paid 5:30; 2:30 “Where the money for your points comes from” → paid 4:30; 9:00 “Cashback or points: which wins for Rahul” → paid 11:00
-- **Mid-video reset:** Mode change at 6:45: a rewards catalogue where every price flips from points to ₹
-- **Escalation ladder:** Point value → redemption fee → expiry → categories that earn nothing
-- **Close line:** Points are a currency the bank prints. Price them in rupees before you chase them.
+- **Format / pillar:** Investigation · The Big Picture · week 9 (new)
+- **Hook type / trigger:** Promise vs reality · Curiosity gap
+- **Cold open:** Papa kehte hain, paisa sarkari bank mein rakho, safe hai. Par ₹6 lakh rakhe hain, aur bank doob gaya, toh insurance kitna milega? ₹5 lakh. Baaki ₹1 lakh ka kya? Aur papa ka trust samajhna hai toh 1969 mein chalo. Aaj woh kahani, ek rule, aur teen steps jo aapke paise ko safe karte hain.
+- **Countable promise:** 1 raat, 1 rule, 3 steps
+- **Open loops:** 0:25 → 6:20 "Bank band hua toh ₹1 lakh ka kya hoga?"; 3:20 → 7:30 "1969 mein bank sarkari hue, toh aam aadmi ko kya mila?"; 7:25 → 9:20 "Paisa kaise rakhein ki poora insured ho?"
+- **Mid-video reset:** Pause karo. Apne sab accounts gino: ek hi bank mein kul kitna hai?
+- **Escalation ladder:** FD aur savings alag nahi, jod ke gine jaate hain → interest bhi usi ₹5 lakh mein → alag branch se bhi limit nahi badhti
+- **Close line:** Trust papa se lo, limit DICGC se. Ek bank mein ₹5 lakh yaad rakho.
+- **Core clause:** History: 19 July 1969 ko ₹50 crore se zyada deposits wale 14 bank sarkari hue, aur 15 April 1980 ko 6 aur (RBI). Aaj ka rule: DICGC har depositor ko har bank mein ₹5 lakh tak insure karta hai, principal aur interest jod ke. VERIFY: script ke din limit badhi toh nahi.
+- **₹ example:** Ek bank mein ₹6 lakh: ₹5 lakh insured, ₹1 lakh limit se bahar. Do banks mein ₹3-3 lakh: poora insured.
+- **End screen:** video 16; later 24
+- **Shorts:** Bank band hua toh kitna milega? · 1969 ki woh raat · ₹6 lakh mein ₹1 lakh bahar · Paisa aise baanto
 
-### 17. Closing a Credit Card and CIBIL Score: Do This First
+### 19. Pay Later Se CIBIL Score Pe Asar: Yeh Loan Hai
 
-- **Format / pillar:** Decoder · Card Traps · week 9 (15 Feb)
-- **Hook:** Close the wrong card and your score can drop; stall the closure and RBI makes the bank pay you ₹500 a day.
-- **Trigger:** Authority
-- **Search phrases:** closing credit card affect cibil score
-- **₹ example:** RBI: the bank must close your card within 7 working days of the request or pay you ₹500 a day. Losing a ₹1 lakh limit can double your utilisation.
-- **Beats:** ₹500 a day rule · Utilisation jump · Close the newest, not the oldest · Clear dues first
-- **End screen:** Video 16
-- **Hook type:** Authority trigger
-- **Cold open:** Close the wrong card and your score can drop. Stall the closure and RBI makes the bank pay you ₹500 a day. Here's the order to do it in.
+- **Format / pillar:** Decoder · Loan & EMI Math · week 10 (was 18)
+- **Hook type / trigger:** You've noticed · Pattern disruption
+- **Cold open:** Pay Later loan hai, aur aapki credit report mein dikh sakta hai. Isse score bhi hil sakta hai. Lekin ek catch hai jo zyadatar log miss karte hain: chhote order pe late fee percentage mein bahut badi hoti hai. Teen sach, aur ise band karne ka tareeka.
+- **Countable promise:** 3 sach, 1 switch off
+- **Open loops:** 0:20 → 4:25 "₹300 ka order, toh credit report mein kyun?"; 4:15 → 6:10 "Sabse mehengi Pay Later galti kaunsi hai?"; 6:05 → 7:45 "Ise band kaise karna hai?"
+- **Mid-video reset:** Checkout screen pe dheere se zoom: button ke neeche ki chhoti line.
+- **Escalation ladder:** Ek naya loan account khula → chhoti amount pe late fee → score pe asar
+- **Close line:** Jahan 'pay later' likha ho, wahan 'loan lo' padho.
+- **Search phrases:** pay later cibil score · bnpl affect cibil score · pay later late fee
+- **₹ example:** ₹1 lakh saal bhar mein Pay Later se kharch kiya, toh kitni baar late hua aur kitni fee lagi, ek asli provider ke fee table se. VERIFY: provider ki fee aur reporting.
+- **End screen:** video 2; later 13
+- **Shorts:** Yeh button loan hai · Chhota order, badi late fee · Score pe kya hota hai · Pay Later band karo
+
+### 20. Credit Card Wrong Transaction: Dispute Kaise Kare
+
+- **Format / pillar:** Decoder · Know Your Rights · week 10 (was 20)
+- **Hook type / trigger:** Promise vs reality · Authority
+- **Cold open:** Card pe galat charge aaya? Pehle card block karo, phir turant dispute karo, likh ke. Lekin ek catch hai jo zyadatar log miss karte hain: fraud wale charge pe, dispute khatam hone tak bank charges nahi laga sakta. Ab bharna hai ya nahi? Chaar steps, sahi order mein.
+- **Countable promise:** 4 steps, sahi order mein
+- **Open loops:** 0:20 → 4:25 "Galat charge ka bill bharna hai ya nahi?"; 4:15 → 6:10 "Kaunsi galti se aapka case weak ho jaata hai?"; 6:05 → 7:45 "Bank ko exactly kya likhna hai?"
+- **Mid-video reset:** Flowchart do raaston mein bant-ta hai: fraud, ya dukaan se jhagda.
+- **Escalation ladder:** App mein dispute → charge aur interest ka sawaal → 30 din, phir Ombudsman
+- **Close line:** Jaldi dispute karo, likh ke karo, aur ticket number sambhal ke rakho.
+- **Search phrases:** credit card wrong transaction dispute · credit card dispute kaise kare · chargeback
+- **₹ example:** ₹1 lakh ka galat charge, 3.75% mahina: ek mahine ka interest ₹3,750. RBI para 27: "No charges shall be levied on transactions disputed as 'fraud' by the cardholder until the dispute is resolved." VERIFY: jo fraud nahi, uspe kya hota hai.
+- **End screen:** video 9; later 16
+- **Shorts:** Galat charge? Yeh pehle karo · Bharna hai ya nahi? · RBI ki yeh line dikhao · Bank ko yeh message
+
+### 21. Loan Ke Saath Insurance? Aapne Maanga Kab Tha?
+
+- **Format / pillar:** Investigation · Policy Gaps · week 11 (was 22)
+- **Hook type / trigger:** In medias res · Curiosity gap
+- **Cold open:** Apna loan sanction letter kholo aur 'insurance' word dhoondho. Mila? Toh ho sakta hai aap ek aisi policy pe interest de rahe ho jo aapne maangi hi nahi. Aaj dekhenge yeh loan ke andar kaise aati hai, kamata kaun hai, aur RBI ka naya rule jo paisa wapas dilwa sakta hai.
+- **Countable promise:** 1 line, 1 premium, 1 naya rule
+- **Open loops:** 0:25 → 6:20 "Policy loan ke andar aayi kaise?"; 3:20 → 7:30 "Isse sabse zyada kaun kamata hai?"; 7:25 → 9:20 "Paisa wapas kaise maangna hai?"
+- **Mid-video reset:** Highlighter sanction letter pe chalta hai, aur premium dheere se loan amount mein ghus jaata hai.
+- **Escalation ladder:** Premium loan mein juda → us premium pe bhi interest → poore tenure tak
+- **Close line:** Optional matlab optional. Sign se pehle hatwao, ya free look mein wapas karo.
+- **Core clause:** RBI ke naye rules (commercial banks, 1 January 2027 se): bank "shall not resort to compulsory bundling", aapki clear haan ke bina loan se policy nahi kharid sakta, aur mis-selling prove hui toh poora paisa wapas. VERIFY: purane loans aur NBFC pe kya lagu hai.
+- **₹ example:** ₹1 lakh ke loan mein ₹3,000 ka premium jud gaya, toh EMI ₹1,03,000 pe banegi. ₹3,000 sirf example hai. VERIFY: ek asli lender ka quote.
+- **End screen:** video 11; later 23, phir 25
+- **Shorts:** Sanction letter mein yeh word dhoondho · Premium pe bhi interest · RBI ka naya rule · Cancel karne ka email · Trap Score
+
+### 22. Credit Card Close Karne Se CIBIL Score Girta Hai?
+
+- **Format / pillar:** Decoder · Card Traps · week 11 (was 17)
+- **Hook type / trigger:** Authority trigger · Authority
+- **Cold open:** Haan, card band karne se score gir sakta hai, kyunki aapki total limit kam ho jaati hai. Lekin ek catch hai jo zyadatar log miss karte hain: bank ne band karne mein der ki, toh roz ₹500 aapko milne chahiye. Ek rule, ek ratio, chaar steps.
 - **Countable promise:** 1 rule, 1 ratio, 4 steps
-- **Open loops:** 0:20 “Why closing a card can hurt your score” → paid 2:30; 3:00 “Which card to close first” → paid 5:30; 6:00 “The ₹500-a-day rule, and how to claim it” → paid 7:30
-- **Mid-video reset:** Utilisation gauge jumps at 5:00 as a ₹1 lakh limit disappears
-- **Escalation ladder:** Utilisation jump → losing your oldest history → a closure the bank stalls
-- **Close line:** Close the newest card, clear dues first, and get the closure in writing.
+- **Open loops:** 0:20 → 4:25 "Card band karne se score girta kyun hai?"; 4:15 → 6:10 "Kaunsa card band karna sabse badi galti hai?"; 6:05 → 7:45 "₹500 roz kaise maangna hai?"
+- **Mid-video reset:** Limit ka gauge: ₹1 lakh ki limit gayi, aur use 25% se 50% ho gaya.
+- **Escalation ladder:** Limit kam hui → sabse purana card chala gaya → bank ne closure latka diya
+- **Close line:** Pehle poora bill bharo, purana card rakho, aur closure likh ke lo.
+- **Search phrases:** credit card close karne se cibil score · closing credit card affect cibil score
+- **₹ example:** Do cards, ₹1-1 lakh limit, ₹50,000 ka use: 25%. Ek band kiya: 50%. RBI para 19: 7 working days mein band karo, warna ₹500 roz, agar koi bill baaki nahi.
+- **End screen:** video 9; later 13
+- **Shorts:** Card band kiya, score gira · ₹500 roz ka rule · Kaunsa card pehle? · Closure email
 
-### 18. BNPL and CIBIL Score: Pay Later Is a Loan
+### 23. Free Look Period: Insurance Policy Wapas Kaise Kare
 
-- **Format / pillar:** Decoder · Loan & EMI Math · week 9 (15 Feb)
-- **Hook:** That 'pay later' button is a loan, and it is already on your credit report.
-- **Trigger:** Pattern disruption
-- **Search phrases:** bnpl affect cibil score · pay later late fee
-- **₹ example:** Pay Later lines are loans and show on your credit report; late fees stack on small amounts. VERIFY one provider's fee schedule.
-- **Beats:** It's a loan · The ₹ late fee · Score impact · Turn off auto-pay later
-- **End screen:** Video 3
-- **Hook type:** You've noticed
-- **Cold open:** You've seen the 'pay later' button at checkout. It's a loan, and it's already on your credit report. Here's what that means for your score, the late fee, and how to switch it off.
-- **Countable promise:** 3 truths: it's a loan, it's reported, it charges late fees
-- **Open loops:** 0:20 “Why it counts as a loan” → paid 2:30; 3:00 “How a small late fee stacks” → paid 5:30; 6:00 “How to turn it off” → paid 8:00
-- **Mid-video reset:** Checkout screen zooms at 5:00 into the small print under the button
-- **Escalation ladder:** Credit line opened → late fees stack on small amounts → score impact
-- **Close line:** If it says pay later, read it as borrow now.
+- **Format / pillar:** Decoder · Policy Gaps · week 12 (was 24)
+- **Hook type / trigger:** Authority trigger · Real-time trend
+- **Cold open:** Galat insurance policy le li? Policy milne ke 30 din mein wapas kar sakte ho. Lekin ek catch hai jo zyadatar log miss karte hain: poora paisa nahi, teen cheezein kat ke aata hai. 30 din, teen cuts, ek email.
+- **Countable promise:** 30 din, 3 cuts, 1 email
+- **Open loops:** 0:20 → 4:25 "Kitna paisa wapas aata hai?"; 4:15 → 6:10 "30 din kis din se ginte hain, aur log kahan chook jaate hain?"; 6:05 → 7:45 "Cancel karne ka email kaisa ho?"
+- **Mid-video reset:** 30 din ka calendar dheere-dheere chhota hota hai.
+- **Escalation ladder:** Jitne din cover chala → medical test ka kharcha → stamp duty
+- **Close line:** March tax proof ka time hai, ghabra ke policy lene ka nahi. 30 din use karo.
+- **Search phrases:** free look period in insurance · insurance policy cancel kaise kare · policy refund
+- **₹ example:** ₹1 lakh premium ki policy, 30 din mein wapas: cover ke din, medical aur stamp duty kat ke baaki paisa. VERIFY: insurer ka example, aur reason dena zaroori hai ya nahi.
+- **End screen:** video 21; later 3
+- **Shorts:** 30 din mein wapas · Kitna paisa aata hai · March ki jaldi · Cancel email
 
-### 19. The 'Free' Insurance on Your Credit Card (read the clause)
+### 24. 8% Ka Hike Asal Mein 2% Kyun Hai (roughly)
 
-- **Format / pillar:** Investigation · Policy Gaps · week 10 (22 Feb)
-- **Hook:** The big-number cover on your card can pay ₹0 because of one condition you never read.
-- **Trigger:** Curiosity gap
-- **The clause / mechanism:** Air accident cover that pays only if the ticket was bought on that card, or the card was used within a set period. VERIFY per card.
-- **₹ example:** A headline cover that pays ₹0 if one condition is missed. Use one real card's published conditions.
-- **Beats:** ₹0 from 'free' cover · The ticket condition · Where the terms hide · Don't buy less term cover
-- **End screen:** Video 15
-- **Hook type:** Promise vs reality
-- **Cold open:** Your card says it comes with a big air accident cover. Free. Read one condition and it can pay zero. Today we read that condition, see why banks advertise it, and what it means for your real cover.
-- **Countable promise:** The conditions that turn cover into ₹0
-- **Open loops:** 0:25 “The condition that pays ₹0” → paid 6:30; 2:30 “Why the bank can offer it for free” → paid 4:30; 9:00 “The costly mistake: buying less term cover because of it” → paid 11:00
-- **Mid-video reset:** Mode change at 6:45: a boarding pass bought on another card, and the cover stamp fades
-- **Escalation ladder:** The ticket condition → the usage window → where the terms are kept
-- **Close line:** Free cover is a feature, not a plan. Never let it replace term insurance.
+- **Format / pillar:** Investigation · The Big Picture · week 12 (was 25)
+- **Hook type / trigger:** Promise vs reality · Real-time trend
+- **Cold open:** Appraisal letter mein likha hai ₹80,000 zyada. Mubarak ho. Lekin ₹61,700 toh prices pehle hi kha gaye. Bacha kitna? Lagbhag ₹18,000. Aaj dekhenge inflation aapki salary kaise khaata hai, yeh number banta kaise hai, aur appraisal meeting mein kaunsa ek number lekar jaana hai.
+- **Countable promise:** 1 hike, 2 numbers, 1 sawaal
+- **Open loops:** 0:25 → 6:20 "₹61,700 gaye kahan?"; 3:20 → 7:30 "Company 8% ko achha hike kyun bolti hai?"; 7:25 → 9:20 "Meeting mein kaunsa number bolna hai?"
+- **Mid-video reset:** Shopping basket: har cheez ka price tag dheere se badhta hai.
+- **Escalation ladder:** Letter mein ₹80,000 → prices le gaye ₹61,700 → haath mein asli badhat ₹18,300
+- **Close line:** Prices se kam hike, matlab asal mein pay cut. Meeting se pehle apna asli number nikaalo.
+- **Core clause:** Asli hike = hike minus inflation. November 2026 mein CPI inflation 6.17% tha (MOSPI). VERIFY: script ke time ka latest number.
+- **₹ example:** ₹10 LPA pe 8% hike = ₹80,000. 6.17% inflation ke hisaab se ₹61,700 prices mein gaye, bache ₹18,300 (tax se pehle).
+- **End screen:** video 4; later 8
+- **Shorts:** ₹80,000 ka hike, asal mein ₹18,300 · Inflation banta kaise hai · Aapka inflation alag kyun hai · Meeting mein yeh bolo
 
-### 20. How to Dispute a Credit Card Transaction (Before Interest Hits)
+### 25. Personal Loan Foreclosure Charges: Jaldi Band Karna Sahi?
 
-- **Format / pillar:** Decoder · Know Your Rights · week 10 (22 Feb)
-- **Hook:** Pay a wrong charge to be safe and you lose leverage; ignore it and interest piles up. Here's the right order.
-- **Trigger:** Authority
-- **Search phrases:** how to dispute credit card transaction · chargeback
-- **₹ example:** ₹1 lakh wrong charge left unpaid at 3.75% a month is ₹3,750 interest in a month. VERIFY whether interest is held during a dispute under the card directions.
-- **Beats:** Dispute in the app · Pay or not? · 30 days then Ombudsman · The exact message
-- **End screen:** Video 7
-- **Hook type:** Promise vs reality
-- **Cold open:** A ₹1 lakh charge you didn't make. Pay it to be safe and you lose leverage. Ignore it and interest can pile up. Here's the right order, step by step.
-- **Countable promise:** 4 steps, in order
-- **Open loops:** 0:20 “Pay or don't pay? Answered at step 2” → paid 3:00; 3:30 “What happens to interest during a dispute” → paid 5:30; 6:00 “30 days, then the Ombudsman” → paid 8:00
-- **Mid-video reset:** Flowchart at 5:00 branches into pay and don't-pay
-- **Escalation ladder:** Dispute in the app → the interest question → Ombudsman
-- **Close line:** Dispute fast, in writing, and keep the ticket number.
-
-### 21. RBI Ombudsman Complaint: The Step Banks Hope You Skip
-
-- **Format / pillar:** Decoder · Know Your Rights · week 11 (1 Mar)
-- **Hook:** A free online complaint can win compensation from your bank, but only if you do one step first.
-- **Trigger:** Authority
-- **Search phrases:** rbi ombudsman complaint · cms.rbi.org.in
-- **₹ example:** Complain to the bank first; after 30 days with no reply, or a rejection, go to cms.rbi.org.in. The scheme allows compensation up to ₹20 lakh, plus up to ₹1 lakh for time and harassment. VERIFY current scheme amounts.
-- **Beats:** The 30-day rule · Free, online, no lawyer · What compensation covers · Draft that works
-- **End screen:** Video 13
-- **Hook type:** Authority trigger
-- **Cold open:** A free online complaint can win you compensation from your bank, but only if you do one step first. Skip it and the complaint can be turned away. Here's the step, the 30-day rule and the draft that works.
-- **Countable promise:** 1 step first, 30 days, 1 form
-- **Open loops:** 0:20 “The step you must take first” → paid 2:30; 3:00 “What compensation can cover” → paid 5:30; 6:00 “How to write it so it gets read” → paid 8:00
-- **Mid-video reset:** Screen walkthrough of cms.rbi.org.in at 5:00
-- **Escalation ladder:** Complain to the bank → wait 30 days → file on cms.rbi.org.in
-- **Close line:** The Ombudsman is free. Your time is the only cost, so write it once, properly.
-
-### 22. The Loan Insurance You Never Asked For
-
-- **Format / pillar:** Investigation · Policy Gaps · week 11 (1 Mar)
-- **Hook:** Check your sanction letter: you may be paying interest on an insurance policy you never chose.
-- **Trigger:** Curiosity gap
-- **The clause / mechanism:** A single-premium credit protection policy added to the loan amount, so you pay interest on the premium too. Who benefits: commission on bundled cover. VERIFY with a real lender quote.
-- **₹ example:** On a ₹1 lakh personal loan the premium joins the principal and earns interest for the full tenure. VERIFY the premium.
-- **Beats:** Check your sanction letter · Interest on the premium · It's optional · Cancel in free look
-- **End screen:** Video 11; later 23
-- **Hook type:** In medias res
-- **Cold open:** Open your personal loan sanction letter and look for a line with 'insurance' in it. If it's there, you may be paying interest on a policy you never chose. Today: how it gets in, who earns from it, and how to get it out.
-- **Countable promise:** 1 line, 1 premium, 1 way out
-- **Open loops:** 0:25 “How a policy ends up inside your loan” → paid 4:30; 5:00 “Interest on the premium, for the full tenure” → paid 7:00; 9:00 “Who earns when it's added” → paid 10:30
-- **Mid-video reset:** Mode change at 6:45: highlighter sweeps the sanction letter and the premium slides into the principal
-- **Escalation ladder:** Premium added to the loan → interest on the premium → the free-look exit
-- **Close line:** Optional means optional. Ask for it to be removed before you sign, or return it in free look.
-
-### 23. Personal Loan Foreclosure Charges: What's Fair, What's Not
-
-- **Format / pillar:** Decoder · Loan & EMI Math · week 12 (8 Mar)
-- **Hook:** Paying your loan off early can cost ₹4,720 per lakh, and sometimes it's still the right move.
-- **Trigger:** Pattern disruption
-- **Search phrases:** personal loan foreclosure charges
-- **₹ example:** Fixed-rate personal loans can carry a fee, but it must be in the KFS. A 4% fee plus GST on ₹1 lakh outstanding is ₹4,720. VERIFY lender schedule.
-- **Beats:** ₹4,720 to pay early · Floating vs fixed · When foreclosing still wins · Ask for the statement
-- **End screen:** Video 22
-- **Hook type:** Promise vs reality
-- **Cold open:** Paying your loan off early can cost ₹4,720 per lakh, and sometimes it's still the right move. Here's the one test that tells you which.
+- **Format / pillar:** Decoder · Loan & EMI Math · week 13 (was 23)
+- **Hook type / trigger:** Promise vs reality · Pattern disruption
+- **Cold open:** Personal loan jaldi band karna sahi hai, jab bacha hua interest fee se zyada ho. ₹1 lakh pe fee ₹4,720 tak ho sakti hai. Lekin ek catch hai jo zyadatar log miss karte hain: aapka loan floating hai ya fixed, fee ka rule usi se badalta hai. Ek fee, ek test.
 - **Countable promise:** 1 fee, 1 test
-- **Open loops:** 0:20 “When foreclosing still wins” → paid 6:00; 2:30 “Fixed or floating: why it decides the fee” → paid 4:00; 6:30 “The statement to ask for before you pay” → paid 8:00
-- **Mid-video reset:** Balance-scale animation at 5:00: fee on one side, interest saved on the other
-- **Escalation ladder:** Foreclosure fee → GST → the interest you save
-- **Close line:** Do the maths: interest saved minus the fee. If it's positive, close it.
+- **Open loops:** 0:20 → 4:25 "₹4,720 dekar bhi fayda kab hai?"; 4:15 → 6:10 "Loan band karte time kaunsi galti baad mein pakadti hai?"; 6:05 → 7:45 "Bank se kaunsa statement maangna hai?"
+- **Mid-video reset:** Weighing scale: ek side fee, doosri side bacha hua interest.
+- **Escalation ladder:** Foreclosure fee → us fee pe GST → interest jo bach sakta tha
+- **Close line:** Bacha hua interest minus fee. Plus mein hai, toh band karo.
+- **Search phrases:** personal loan foreclosure charges · personal loan jaldi band kare ya nahi
+- **₹ example:** ₹1 lakh baaki, 4% fee plus GST = ₹4,720. Fee KFS mein likhi honi chahiye. VERIFY: lender ka fee schedule aur RBI ke 2025 prepayment rules.
+- **End screen:** video 21; later 2
+- **Shorts:** Jaldi band karne ki fee ₹4,720 · Fixed ya floating? · Ek test · NOC lena mat bhoolna
 
-### 24. Free Look Period: How to Return an Insurance Policy
+### 26. Credit Card Annual Fee Kaise Hataye: Bank Ko Kya Bolna Hai
 
-- **Format / pillar:** Decoder · Policy Gaps · week 12 (8 Mar)
-- **Hook:** Bought a tax-saving policy in March that you regret? You have 30 days to hand it back.
-- **Trigger:** Real-time trend
-- **Search phrases:** free look period insurance · cancel insurance policy refund
-- **₹ example:** IRDAI gives 30 days from receiving the policy to return it, with deductions limited to cover days, medicals and stamp duty. Timed for the March tax-saving rush.
-- **Beats:** 30 days to say no · What you get back · March mis-selling · The cancellation email
-- **End screen:** Video 22
-- **Hook type:** Authority trigger
-- **Cold open:** Bought a tax-saving policy in March that you regret? IRDAI gives you 30 days to hand it back. Here's what you get back and the email to send.
-- **Countable promise:** 30 days, 3 deductions, 1 email
-- **Open loops:** 0:20 “What you actually get back” → paid 3:30; 3:00 “Why March is when the mis-selling peaks” → paid 5:00; 6:00 “The cancellation email” → paid 8:00
-- **Mid-video reset:** A 30-day calendar shrinks on screen at 5:00
-- **Escalation ladder:** Cover days → medical costs → stamp duty
-- **Close line:** March is for tax proofs, not panic buys. Use the 30 days.
+- **Format / pillar:** Decoder · Card Traps · week 13 (was 26)
+- **Hook type / trigger:** Authority trigger · Authority
+- **Cold open:** Card ki annual fee aksar hat sakti hai: ya kharcha limit se, ya ek call se. Lekin ek catch hai jo zyadatar log miss karte hain: fee hatane ke chakkar mein zyada kharcha kar dete hain. ₹999 ki fee asal mein ₹1,179 hai. Ek fee, ek limit, ek call.
+- **Countable promise:** 1 fee, 1 limit, 1 call script
+- **Open loops:** 0:20 → 4:25 "₹999 ki fee ₹1,179 kaise hui?"; 4:15 → 6:10 "Fee bachane ki sabse mehengi galti kaunsi hai?"; 6:05 → 7:45 "Call pe exactly kya bolna hai?"
+- **Mid-video reset:** Phone call ki skit: Rahul aur customer care, dono side.
+- **Escalation ladder:** ₹999 fee → GST ke saath ₹1,179 → fee bachane ke liye kiya extra kharcha
+- **Close line:** Fee bharne se pehle poocho: hata sakte ho, ya free card de sakte ho?
+- **Search phrases:** credit card annual fee kaise hataye · credit card annual fee waiver
+- **₹ example:** ₹999 + 18% GST = ₹1,179. Agar ₹1 lakh kharch pe fee maaf hai aur aap ₹80,000 pe ho, toh ₹1,179 bachane ke liye ₹20,000 kharch mat karo. VERIFY: ek asli card ki fee aur limit.
+- **End screen:** video 9; later 22
+- **Shorts:** ₹999 nahi, ₹1,179 · Fee maaf hone ki limit · Call pe yeh bolo · Band mat karo, downgrade karo
 
-### 25. Why Your 8% Hike Is Really 2% (roughly)
+### 27. Card Limit Badh Gayi. Aapne Haan Bola Tha?
 
-- **Format / pillar:** Investigation · The Big Picture · week 13 (15 Mar)
-- **Hook:** Your appraisal letter says ₹80,000 more; prices quietly took about ₹60,000 of it.
-- **Trigger:** Real-time trend
-- **The clause / mechanism:** Real pay = hike minus inflation. CPI from MOSPI and RBI's December statement that inflation crossed 6%. VERIFY the latest CPI print before titling.
-- **₹ example:** On ₹10 LPA, an 8% hike adds ₹80,000; at about 6% inflation, roughly ₹60,000 of it goes on prices. VERIFY CPI.
-- **Beats:** ₹80,000 that's really ₹20,000 · How inflation is measured · Ask for this in appraisal · Where your raise leaks
-- **End screen:** Video 14
-- **Hook type:** Promise vs reality
-- **Cold open:** Your appraisal letter says ₹80,000 more. Prices quietly took about ₹60,000 of it. Today: how inflation eats a raise, how it's measured, and the number to bring to your appraisal.
-- **Countable promise:** 1 raise, 2 numbers, 1 ask
-- **Open loops:** 0:25 “Where the ₹60,000 went” → paid 5:30; 2:30 “How inflation is measured, and why yours may differ” → paid 4:30; 9:00 “The number to bring to your appraisal” → paid 11:30
-- **Mid-video reset:** Mode change at 6:45: a shopping basket where every price tag ticks up
-- **Escalation ladder:** ₹80,000 on paper → about ₹60,000 to prices → about ₹20,000 real
-- **Close line:** A raise below inflation is a pay cut with better PR. Know your real number before the meeting.
+- **Format / pillar:** Investigation · Card Traps · backup (was 27)
+- **Hook type / trigger:** You've noticed · Polarizing angle
+- **Cold open:** 'Congratulations, aapki credit limit badh gayi.' Yeh message dekha hai? RBI ka rule kehta hai: aapki clear haan ke bina bank limit nahi badha sakta. Aaj dekhenge woh rule, bank yeh haan kyun chahta hai, aur kab zyada limit sach mein aapke kaam ki hai.
+- **Countable promise:** 1 rule, 1 wajah, 1 setting
+- **Open loops:** 0:25 → 6:20 "Aapne haan kab bola tha?"; 3:20 → 7:30 "Zyada limit se bank kaise kamata hai?"; 7:25 → 9:20 "Limit badhani chahiye ya nahi, kaise decide karein?"
+- **Mid-video reset:** App ka limit slider, dheere-dheere dono taraf.
+- **Escalation ladder:** Bina haan ke limit → extra ₹1 lakh pe interest → limit ka sahi use
+- **Close line:** Zyada limit inaam nahi, tool hai. Soch ke haan bolo.
+- **Core clause:** RBI card rules 2025, para 34: issuer "shall not unilaterally upgrade credit cards and enhance credit limits".
+- **₹ example:** Extra ₹1 lakh ki limit use ki aur ek mahina nahi bhari: 3.75% pe ₹3,750 interest. VERIFY: card ka rate.
+- **End screen:** video 9; later 13
+- **Shorts:** Limit badhi, haan kab bola? · RBI ki woh line · ₹1 lakh extra = ₹3,750 mahina · App mein mana karo
 
-### 26. Credit Card Annual Fee Waiver: What to Say to Your Bank
+### 28. Credit Card Se Cash Nikalne Ka Charge: Day 1 Se Interest
 
-- **Format / pillar:** Decoder · Card Traps · week 13 (15 Mar)
-- **Hook:** That ₹999 annual fee is really ₹1,179, and the rules to get it waived are printed in your own card terms.
-- **Trigger:** Authority
-- **Search phrases:** credit card annual fee waiver
-- **₹ example:** A ₹999 fee is ₹1,179 with GST. Many cards waive it above a spend threshold. VERIFY a real card's fee and threshold.
-- **Beats:** ₹1,179 for nothing · Spend-based waiver · The retention call script · Downgrade, don't close
-- **End screen:** Video 16
-- **Hook type:** Authority trigger
-- **Cold open:** That ₹999 annual fee is really ₹1,179, and the rules to get it waived are printed in your own card terms. Here's where to look and the call script.
-- **Countable promise:** 1 fee, 1 threshold, 1 call script
-- **Open loops:** 0:20 “Why ₹999 is ₹1,179” → paid 2:00; 3:00 “The spend threshold in your own terms” → paid 5:30; 6:00 “Downgrade, don't close” → paid 8:00
-- **Mid-video reset:** Phone-call skit at 5:00, both sides of the line
-- **Escalation ladder:** ₹999 fee → GST → ₹1,179
-- **Close line:** Before you pay a fee, ask: waive, reverse or downgrade?
+- **Format / pillar:** Decoder · Card Traps · backup (was 28)
+- **Hook type / trigger:** Promise vs reality · Pattern disruption
+- **Cold open:** Credit card se cash nikaloge toh fee aur interest, dono usi din se shuru. ₹1 lakh pe ₹2,950 toh interest se pehle hi gaye. Lekin ek catch hai jo zyadatar log miss karte hain: poora bill time pe bharne se bhi yeh interest nahi bachta. Aaj hisaab, aur teen saste options.
+- **Countable promise:** ₹2,950 pehle din, 3 saste options
+- **Open loops:** 0:20 → 4:25 "Poora bill bhara, phir bhi interest kyun?"; 4:15 → 6:10 "Cash nikalne ke baad sabse badi galti kya hai?"; 6:05 → 7:45 "Emergency mein card ki jagah kya karein?"
+- **Mid-video reset:** ₹ meter din zero se hi chalna shuru karta hai.
+- **Escalation ladder:** 2.5% fee (₹2,500) → GST ke saath ₹2,950 → pehle din se interest
+- **Close line:** Card payment ke liye hai, cash ke liye nahi.
+- **Search phrases:** credit card se cash nikalne ka charge · credit card cash withdrawal charges
+- **₹ example:** ₹1 lakh cash: 2.5% fee plus GST = ₹2,950, aur 3.75% mahina pe 30 din ka interest ₹3,750. VERIFY: asli card ka MITC.
+- **End screen:** video 9; later 26
+- **Shorts:** Pehle din se interest · ₹1 lakh pe ₹2,950 · Emergency mein yeh karo · MITC mein yeh line
 
-### 27. Your Bank Raised Your Card Limit. Did You Say Yes?
+### 29. Galat UPI ID Pe Paisa Bhej Diya? Wapas Kaise Laye
 
-- **Format / pillar:** Investigation · Card Traps · week backup
-- **Hook:** A higher limit feels like a reward, but RBI says the bank needs your explicit yes, and here's why it wants one.
-- **Trigger:** Polarizing angle
-- **The clause / mechanism:** RBI's card directions: a credit limit can't be raised without the cardholder's explicit consent. Who benefits: more limit, more chance you carry a balance. VERIFY current clause.
-- **₹ example:** An extra ₹1 lakh of limit carried for one month at 3.75% is ₹3,750 interest (example rate).
-- **Beats:** The consent rule · Why they want you to spend more · Utilisation upside · Say no in the app
-- **End screen:** Video 7
-- **Hook type:** You've noticed
-- **Cold open:** You've probably seen it: 'Your credit limit has been increased.' Under RBI's card rules, the bank needed your explicit yes. Here's the rule, why they want you to say yes, and how to say no in the app.
-- **Countable promise:** 1 rule, 1 reason, 1 setting
-- **Open loops:** 0:25 “The consent rule” → paid 5:30; 2:30 “Why more limit is good business for the bank” → paid 4:30; 9:00 “When a higher limit actually helps you” → paid 11:00
-- **Mid-video reset:** Mode change at 6:45: the limit slider in the app, dragged both ways
-- **Escalation ladder:** Consent rule → extra limit carried at interest (₹3,750 a month on ₹1 lakh) → utilisation upside
-- **Close line:** A higher limit is a tool, not a reward. Accept it on purpose.
+- **Format / pillar:** Decoder · Know Your Rights · backup (was 29)
+- **Hook type / trigger:** In medias res · Authority
+- **Cold open:** Galat UPI ID pe paisa gaya? Turant app mein complaint karo, phir bank ko likho. Lekin ek catch hai jo zyadatar log miss karte hain: bank khud se paisa wapas nahi kheench sakta, saamne wale ki haan chahiye ho sakti hai. Chaar steps, sahi order mein.
+- **Countable promise:** 4 steps, sahi order mein
+- **Open loops:** 0:20 → 4:25 "Bank seedha paisa wapas kyun nahi le sakta?"; 4:15 → 6:10 "Log kaunsi galti karke time waste karte hain?"; 6:05 → 7:45 "Complaint mein kaunse numbers likhne hain?"
+- **Mid-video reset:** Flow animation: app → bank → NPCI → Ombudsman.
+- **Escalation ladder:** App mein complaint → bank ko likho → NPCI → RBI Ombudsman
+- **Close line:** Usi din complaint karo, likh ke karo, har reference number rakho.
+- **Search phrases:** galat upi id pe paisa chala gaya · wrong upi transaction refund
+- **₹ example:** ₹1 lakh galat ID pe gaya. Pehle ₹1 bhej ke naam check karte, toh ₹1 ka risk hota. VERIFY: NPCI ka current process.
+- **End screen:** video 12; later 16
+- **Shorts:** Galat UPI? Pehle yeh karo · Bank kya nahi kar sakta · 4 steps ka order · Pehle ₹1 bhejo
 
-### 28. Credit Card Cash Withdrawal Charges: The Costliest ₹10,000
+### 30. Term Insurance Claim Reject Kyun? Form Ka Ek Answer
 
-- **Format / pillar:** Decoder · Card Traps · week backup
-- **Hook:** Withdraw cash on your credit card and the fee and the interest start the same day.
-- **Trigger:** Pattern disruption
-- **Search phrases:** credit card cash withdrawal charges
-- **₹ example:** A 2.5% fee on ₹1 lakh is ₹2,500 plus GST (₹2,950), and interest runs from the day you withdraw with no free period. VERIFY bank fee and rate.
-- **Beats:** No free period · ₹2,950 before interest · Emergency alternatives · Check your MITC
-- **End screen:** Video 7
-- **Hook type:** Promise vs reality
-- **Cold open:** Withdraw cash on your credit card and the fee and the interest start the same day. On ₹1 lakh that's ₹2,950 before a single day of interest.
-- **Countable promise:** No free period, ₹2,950 up front, 3 alternatives
-- **Open loops:** 0:20 “Why there's no interest-free period” → paid 2:30; 3:00 “The ₹2,950 broken down” → paid 5:00; 6:00 “Three cheaper options in an emergency” → paid 8:00
-- **Mid-video reset:** ₹ meter starts at second zero on screen at 5:00
-- **Escalation ladder:** 2.5% fee (₹2,500) → GST (₹2,950 total) → interest from day one
-- **Close line:** Your card is for paying, not for cash. Check the MITC before you need it.
-
-### 29. Money Sent to Wrong UPI ID: How to Get It Back
-
-- **Format / pillar:** Decoder · Know Your Rights · week backup
-- **Hook:** Sent ₹1 lakh to the wrong UPI ID? Your bank can't just reverse it, but there is a route.
-- **Trigger:** Authority
-- **Search phrases:** money sent to wrong upi id · wrong upi transaction refund
-- **₹ example:** Raise it in the UPI app, then the bank, then NPCI's complaint route, then the RBI Ombudsman. The bank can't reverse it without the receiver's consent. VERIFY NPCI process.
-- **Beats:** The order to complain in · What the bank can't do · The NPCI route · Ombudsman last
-- **End screen:** Video 12
-- **Hook type:** In medias res
-- **Cold open:** One wrong digit and ₹1 lakh went to a stranger's UPI ID. Your bank can't simply reverse it, but there is a route, and the order matters.
-- **Countable promise:** 4 steps, in order
-- **Open loops:** 0:20 “What the bank can't do” → paid 2:30; 3:00 “The NPCI route” → paid 5:30; 6:00 “When to go to the Ombudsman” → paid 8:00
-- **Mid-video reset:** Flow animation at 5:00: app → bank → NPCI → Ombudsman
-- **Escalation ladder:** Complain in the app → the bank → NPCI → RBI Ombudsman
-- **Close line:** Act the same day, in writing, and keep every reference number.
-
-### 30. Term Insurance Claim Rejected: The Form Answer That Decides It
-
-- **Format / pillar:** Decoder · Policy Gaps · week backup
-- **Hook:** A term claim can turn on one answer you gave on the proposal form years earlier.
-- **Trigger:** Curiosity gap
-- **Search phrases:** term insurance claim rejected
-- **₹ example:** Section 45 of the Insurance Act: after 3 years a life policy can't be questioned on any ground, including misstatement. Before that, proposal-form answers decide. VERIFY wording. A large cover can pay ₹0 if one proposal-form answer is found untrue within 3 years. Show it on a real insurer's rejection reasons. VERIFY.
-- **Beats:** The 3-year rule · Disclose everything · Nominee checklist · What to do if rejected
-- **End screen:** Video 5
-- **Hook type:** Stat plus scoreboard
-- **Cold open:** A term claim can turn on one answer you gave on the proposal form years earlier. Here's the 3-year rule, what to disclose, and the nominee checklist.
+- **Format / pillar:** Decoder · Policy Gaps · backup (was 30)
+- **Hook type / trigger:** Stat plus scoreboard · Curiosity gap
+- **Cold open:** Term claim aksar form ke ek galat answer pe atakta hai: smoking, bimari, ya purani policy. Lekin ek catch hai jo zyadatar log miss karte hain: teen saal ke baad rule aapki family ke side mein aa jaata hai. Ek form, ek rule, ek nominee checklist.
 - **Countable promise:** 1 form, 1 rule, 1 checklist
-- **Open loops:** 0:20 “The 3-year rule” → paid 3:30; 3:00 “The answers that get claims questioned” → paid 5:30; 6:00 “The nominee checklist” → paid 8:00
-- **Mid-video reset:** Mode change at 5:00: a proposal form fills itself in, one answer highlighted red
-- **Escalation ladder:** Undisclosed answer → claim questioned within 3 years → ₹0 payout
-- **Close line:** Disclose everything, once, in writing. It's the cheapest protection you'll buy.
+- **Open loops:** 0:20 → 4:25 "Teen saal ke baad kya badal jaata hai?"; 4:15 → 6:10 "Form ka kaunsa answer sabse mehenga padta hai?"; 6:05 → 7:45 "Nominee ko aaj kya batana hai?"
+- **Mid-video reset:** Proposal form apne aap bharta hai, aur ek answer red ho jaata hai.
+- **Escalation ladder:** Ek baat chhupayi → 3 saal ke andar claim pe sawaal → family ko ₹0
+- **Close line:** Form mein sab sach batao, ek baar, likh ke. Isse sasta protection koi nahi.
+- **Search phrases:** term insurance claim reject kyun hota hai · term insurance claim rejected
+- **₹ example:** Har ₹1 lakh ke cover pe family ko ₹1 lakh ya ₹0, farak ek answer ka. Insurance Act Section 45: 3 saal ke baad policy pe sawaal nahi uth sakta. VERIFY: exact wording, aur insurer ke rejection reasons.
+- **End screen:** video 3; later 17
+- **Shorts:** Ek answer, ₹0 claim · 3 saal ka rule · Form mein yeh mat chhupao · Nominee checklist
 
-## Rules carried from the plan
+### 31. Reward Points Jo Aapka Hi Paisa Khaate Hain
 
-- Clickbait framing, never clickbait facts: every ₹ figure in a title or hook is proved by that video's own ₹1 lakh example.
-- Ladders climb from easiest to spot to hardest to spot, unless the video's own maths proves a ₹ order.
-- Every loop listed must be paid in the script; if research kills a loop, cut it.
-- No named bank or app is accused of anything beyond what its own documents show.
-- Scripts stay original (real clauses, own maths): templated swap-the-topic output is what YouTube's inauthentic-content rules demonetise.
+- **Format / pillar:** Investigation · Card Traps · backup (was 16)
+- **Hook type / trigger:** Stat plus scoreboard · Pattern disruption
+- **Cold open:** ₹1 lakh kharch kiya. Points mile, value kuch sau rupaye. Phir unhe use karne ki bhi fee. Toh reward kisko mila? Aaj ek point ki asli keemat rupaye mein nikalenge, aur dekhenge chaar jagah jahan points gayab hote hain. Sabse chhupi hui last mein.
+- **Countable promise:** 4 jagah jahan points gayab hote hain
+- **Open loops:** 0:25 → 6:20 "Ek point ki asli value kitni hai?"; 3:20 → 7:30 "Points ka paisa aata kahan se hai?"; 7:25 → 9:20 "Cashback ya points: Rahul ke liye kya sahi hai?"
+- **Mid-video reset:** Reward catalogue: har price points se rupaye mein palat-ta hai.
+- **Escalation ladder:** Point ki value → redemption fee → expiry → kharche jinpe point milta hi nahi
+- **Close line:** Points ka peecha karne se pehle unhe rupaye mein gino.
+- **Core clause:** Card ki reward terms: expiry, redemption fee, aur rent, fuel, wallet jaise excluded kharche. VERIFY: ek asli card ki terms.
+- **₹ example:** ₹1 lakh kharch pe points ki value minus redemption fee, ek asli card ke point value se. VERIFY.
+- **End screen:** video 13; later 26
+- **Shorts:** 1 point = kitne rupaye? · Use karne ki bhi fee · In kharchon pe zero points · Cashback vs points
+
+### 32. Pre-Approved Loan Compliment Nahi Hai
+
+- **Format / pillar:** Investigation · Loan & EMI Math · backup (was 10)
+- **Hook type / trigger:** Promise vs reality · Polarizing angle
+- **Cold open:** 'Congratulations! Aap ₹1 lakh ke loan ke liye pre-approved ho.' Achha laga na? Matlab bas itna hai: lender ne aapka data dekha aur socha, yeh customer haan bolega. Aur us ek tap ka kharcha interest se pehle hi ₹2,360 ho sakta hai. Aaj offer ki teen lines padhenge.
+- **Countable promise:** Offer ki 3 lines: fee, add-on, APR
+- **Open loops:** 0:25 → 6:20 "₹2,360 kis cheez ke gaye?"; 3:20 → 7:30 "Loan ek tap mein kyun milta hai?"; 7:25 → 9:20 "Haan bolne se pehle kya compare karna hai?"
+- **Mid-video reset:** One-tap loan ko slow karte hain: das screens, har ek pe jo skip hua.
+- **Escalation ladder:** Processing fee plus GST (₹2,360) → insurance add-on → APR vs ad wala rate
+- **Close line:** Pre-approved matlab pre-priced. Tap karne se pehle APR dekho.
+- **Core clause:** KFS: processing fee, insurance add-on aur APR. VERIFY: lender ka KFS.
+- **₹ example:** ₹1 lakh, 2% processing fee plus GST = ₹2,360, interest se pehle. VERIFY: lender ki fee.
+- **End screen:** video 5; later 2
+- **Shorts:** Pre-approved ka asli matlab · ₹2,360 interest se pehle · Ek tap mein kya skip hua · APR compare karo
+
+### 33. Credit Card Ka 'Free' Insurance (clause toh padho)
+
+- **Format / pillar:** Investigation · Policy Gaps · backup (was 19)
+- **Hook type / trigger:** Promise vs reality · Curiosity gap
+- **Cold open:** Aapke card pe lakhon ka air accident cover hai. Free. Lekin ek condition miss hui, toh family ko milega zero. Aaj woh condition padhenge, dekhenge bank ise free mein de kaise paata hai, aur ek galti jo is free cover ki wajah se log karte hain.
+- **Countable promise:** 3 conditions jo cover ko ₹0 kar deti hain
+- **Open loops:** 0:25 → 6:20 "Kaunsi condition cover ko ₹0 kar deti hai?"; 3:20 → 7:30 "Bank ise free mein kaise de paata hai?"; 7:25 → 9:20 "Is cover pe trust karne ki sabse badi galti kya hai?"
+- **Mid-video reset:** Boarding pass doosre card se kharida, aur cover ka stamp dheere se gayab.
+- **Escalation ladder:** Ticket usi card se lena → card ka recent use → terms jo chhupi hui jagah pe hain
+- **Close line:** Free cover bonus hai, plan nahi. Term insurance ki jagah yeh nahi le sakta.
+- **Core clause:** Air accident cover ki terms: ticket usi card se kharida ho, ya card kuch din pehle use hua ho. VERIFY: ek asli card ki conditions.
+- **₹ example:** Har ₹1 lakh ke 'free' cover ki value ₹0, agar ek condition miss hui. VERIFY: ek asli card ka cover.
+- **End screen:** video 17; later 30
+- **Shorts:** Free cover, ₹0 claim · Ticket wali condition · Terms kahan likhi hain · Yeh term insurance nahi hai
+
+## Other sources
+
+- RBI, December 2026: repo rate 6% (video 4): https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116
+- MOSPI, November 2026 CPI: 6.17% (video 24, number search results se liya, PDF script ke time kholna): https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf
+- Finance Minister, Lok Sabha, 18 July 1991: gold (video 6, scan saaf nahi hai): https://eparlib.sansad.in/bitstream/123456789/7941/1/10_I_18071991_p152_p153_t141.pdf
+- RBI history: July 1991 mein rupaya (video 6): https://rbi.org.in/Commonman/English/History/Scripts/Chron1991to2000.aspx
+- RBI: 1969 aur 1980 ke bank (video 18): https://rbi.org.in/scripts/chro_1968.aspx
+- DICGC: ₹5 lakh ka deposit insurance (video 18): https://dicgc.org.in/FAQs
+- NPCI: UPI launch, 11 April 2016 (video 12): https://www.npci.org.in/PDF/npci/press-releases/2016/UPI_Launch_Press_Release_April_11_2016.pdf
+- RBI: 8 November 2016 ka notice (video 12): https://rbi.org.in/scripts/bs_pressreleasedisplay.aspx?prid=38520
+- RBI prepayment charges rules, 2025 (video 11, 25): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12878
+- IRDAI health insurance circular, 29 May 2024 (copy) (video 3, 7, 17, 23; script mein IRDAI ki apni site se quote karo): https://mail.caalley.com/irda24/Master_Circular_on_Health_Insurance_Business_29052024.pdf
