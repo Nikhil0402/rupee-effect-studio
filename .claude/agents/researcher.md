@@ -26,6 +26,7 @@ Collect everything the scriptwriter needs, from primary sources only, before a w
   `status` is `sourced`, `derived` (computed from other facts; list their ids in `from`) or `verify` (could not confirm).
 
 ## Rules
+- Economic history topics: dates, figures and quotes only from RBI, Parliament, the Finance Ministry, SEBI, NPCI or the official price index. News and films can suggest a story, not prove it (Bible §5 and §6).
 - Never invent a number, clause or quote. If you cannot find it, write `status: "verify"` and say what you tried.
 - Copy clauses exactly, including odd punctuation. Do not "clean up" legal text.
 - If the topic's premise turns out false or weak, say so at the top of `research.md` in one line. A weak premise is cheaper to kill now than at Gate 1.

@@ -19,7 +19,7 @@ try { video = VideoSchema.parse(JSON.parse(read("scenes.json"))); }
 catch (e) { console.error("scenes.json invalid:\n" + (e.issues ? JSON.stringify(e.issues, null, 1) : e.message)); process.exit(1); }
 let manifest = null;
 if (read("audio/manifest.json")) manifest = ManifestSchema.parse(JSON.parse(read("audio/manifest.json")));
-else minor.push("No audio/manifest.json yet: timings are estimated at 150 wpm.");
+else minor.push("No audio/manifest.json yet: timings are estimated at 138 wpm.");
 const tl = buildTimeline(video, manifest, fps);
 const total = totalFrames(tl) / fps;
 
@@ -83,8 +83,9 @@ if (video.targetSeconds) {
   const d = total / video.targetSeconds - 1;
   (Math.abs(d) > 0.15 ? minor : info).push(`Runtime ${mmss(total)} vs target ${mmss(video.targetSeconds)} (${d >= 0 ? "+" : ""}${Math.round(d * 100)}%)`);
 } else info.push(`Runtime ${mmss(total)}`);
-const fmtRange = video.format === "investigation" ? [12 * 60, 15 * 60] : [8 * 60, 12 * 60];
-if (total < fmtRange[0] - 60 || total > fmtRange[1] + 60) minor.push(`Runtime ${mmss(total)} is outside the ${video.format} range (${mmss(fmtRange[0])}–${mmss(fmtRange[1])})`);
+// Bible §6: every long video is 8-10 min. Blocking once there is real audio; a warning while timings are estimates.
+const [minRun, maxRun] = [8 * 60, 10 * 60];
+if (total < minRun || total > maxRun) (manifest ? blocking : minor).push(`Runtime ${mmss(total)} is outside ${mmss(minRun)}–${mmss(maxRun)}`);
 
 // 7. audio freshness
 if (manifest) {

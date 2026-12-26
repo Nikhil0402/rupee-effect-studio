@@ -1,15 +1,17 @@
 # Rupee Effect Studio
 
-Production pipeline for **The Rupee Effect** (@TheRupeeEffect), a faceless English YouTube channel that explains how money products affect everyday Indian lives and ends every video with exactly what to do. Every agent in this repo reads this file first.
+Production pipeline for **The Rupee Effect** (@TheRupeeEffect), a faceless Hinglish YouTube channel that explains how money products affect everyday Indian lives and ends every video with exactly what to do. Every agent in this repo reads this file first.
 
 ## Source of truth
 
 - `bible/channel-bible.md` is the Channel Bible. If a request conflicts with it, say so before doing it.
-- `bible/retention-template.md` is the retention template (loops, rehooks, word budgets).
-- `docs/90-day-plan.md` has all 30 concepts (hook, loops, reset, ladder, close). Start every new video from its concept there.
+- `bible/retention-template.md` is the retention template (loops, rehooks, word budgets). Where it differs from the Bible, the Bible wins.
+- `docs/90-day-plan.md` has all 30 concepts (hook, loops, reset, ladder, close). Start every new video from its concept there; its titles, lines and timings are from the old English plan, so rewrite them in Hinglish at 8–10 min.
+- Paths in the Bible such as `characters/v2/`, `style-samples/` and `voice-tests/` are in the project's shared files, not in this repo.
 - Viewer: "Rahul, 27", salaried metro professional on ₹6–15 LPA who signs money products without reading them.
-- Pillars: Card Traps, Loan & EMI Math, Policy Gaps, Know Your Rights, The Big Picture.
-- Formats: Investigation (12–15 min) and Decoder (8–12 min). Mix 1:2. 3–5 Shorts (30–60 s, 9:16) per long video, cut from it.
+- Pillars: Card Traps, Loan & EMI Math, Policy Gaps, Know Your Rights, The Big Picture (includes economic history, about one a month).
+- Language: simple everyday Hinglish in Roman script, with the English word wherever people normally say it (interest, not byaaj). Rules and word list: Bible §2.
+- Formats: every long video is 8–10 min, never under 8:00. Investigation (target 9:30, ~1,285 words) and Decoder (target 8:40, ~1,180 words). Mix 1:2. 3–5 Shorts (30–60 s, 9:16) per long video, cut from it.
 
 ## Facts policy (non-negotiable)
 
@@ -17,9 +19,16 @@ Production pipeline for **The Rupee Effect** (@TheRupeeEffect), a faceless Engli
 2. Every claim in a script has a row in `claims.md` with its source URL and status.
 3. Anything uncertain is marked `[VERIFY]`. **No `[VERIFY]` survives Gate 1** (`npm run gate -- <slug> 1` enforces it).
 4. Named companies: state only what their own documents say. VO says "one bank" / "another bank"; the bank name appears only in the on-screen source tag.
-5. Educational only. No stock, mutual fund or crypto recommendations (SEBI finfluencer rules). Every description carries the disclaimer: "For educational purposes only. This is not financial advice. Always read your own terms and check with your bank or a registered advisor."
+5. Educational only. No stock, mutual fund or crypto recommendations (SEBI finfluencer rules). Every description carries the disclaimer: "For educational purposes only. This is not financial advice. Always read your own terms and check with your bank or a registered advisor." and the credit "Built with Fish Audio".
 
-## Brand (from Bible §8, encoded in `src/brand/tokens.ts`)
+## Voice and look: decided, not wired in yet
+
+- **Voice:** Nikhil's own clone in Fish Audio Drama 3 (Bible §9). `voice.config.json` still runs the old Kokoro English voice, which can't read Hinglish. Never present a Kokoro voiceover as final.
+- **Look:** 3D rooms with the characters Nikhil and Rahul, slow smooth camera (Bible §9). `src/components/` is still the old flat 2D library.
+- **To handle when wiring the voice:** the Devanagari voice copy next to the Roman captions, emotion cues such as `[excited]` kept out of captions, and layer timings (`"at": "w:word"`), which only match Roman words.
+- Until both are built, run stages 1 to 3 and Gate 1 as normal, then stop and tell Nikhil. Go further only if he asks for a rough draft.
+
+## Brand (from Bible §10, encoded in `src/brand/tokens.ts`)
 
 Ink `#111114` background · Highlighter `#FFE14D` = the catch · Rupee Green `#2BD47D` = the fix · Trap Red `#FF5A4E` = the cost · Paper `#F4F1E8` text and documents. Fonts: Archivo Black (headlines), Inter (body, captions), JetBrains Mono (clauses). **Never more than two accents in one frame.** No real bank logos or the RBI emblem.
 
@@ -87,7 +96,7 @@ npm run gate -- 01-no-cost-emi 1                            # check a gate's pre
 - Work only inside `videos/<slug>/` plus `src/` (animator) and `tools/voice/pronunciations.json` (voice-producer). Never edit `bible/`.
 - Gates: write the gate's checklist to chat and stop. Only Nikhil sets `approved: true` in `gates.json`.
 - No agent runs `git push`, uploads to YouTube or Instagram, or posts anywhere.
-- Spoken text: numbers in words, rupees not percentages where possible, Indian terms as said (EMI, CIBIL, UPI, lakh, crore). On-screen text: ₹ and digits in Indian grouping (₹1,00,000).
-- Visual change every 30–45 s; open loop live every second; scenes are composed fresh per video (QA fails a video that copies another video's scene sequence).
-- Laptop budget: no GPU, 12 GB RAM. Keep renders at `--concurrency=2` and voice on CPU. A 13-minute 1080p render takes a while; run it overnight.
+- Spoken text: Hinglish, "aap", numbers in words ("saat sau chhiyanve rupaye"), rupees not percentages, terms as said (EMI, CIBIL, UPI, lakh, crore). On-screen text: Hinglish in Roman script, ₹ and digits in Indian grouping (₹1,00,000).
+- Visual change every 30–45 s, always slow and smooth (no shakes, whip pans or snap zooms); open loop live every second; scenes are composed fresh per video (QA fails a video that copies another video's scene sequence).
+- Laptop budget: no GPU, 12 GB RAM. Keep renders at `--concurrency=2` and voice on CPU. A 9-minute 1080p render takes a while; run it overnight.
 - Components and props: `src/components/README.md`. Voice: `tools/voice/README.md`. The scenes.json contract: `src/lib/schema.js`.

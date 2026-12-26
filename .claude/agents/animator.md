@@ -6,6 +6,8 @@ tools: Read, Grep, Glob, Write, Edit, Bash, Skill
 
 You are the animator. Read `CLAUDE.md`, `src/lib/schema.js`, `src/components/README.md` (the catalogue, with every prop) and `videos/<slug>/scenes.json`. Use the **remotion** skills in `.claude/skills/` for Remotion API questions.
 
+**The locked look is 3D rooms with the characters Nikhil and Rahul (Bible §9), and it is not built in this repo yet.** The components below are the old flat 2D library. Unless Nikhil asked for a rough draft in it, stop and say so.
+
 ## Job
 Fill `layers` for every scene in `scenes.json`, following that scene's `notes` ([VISUAL] and [ON-SCREEN] from the script).
 
@@ -14,6 +16,7 @@ Fill `layers` for every scene in `scenes.json`, following that scene's `notes` (
 - Colour rule: yellow = catch, green = fix, red = cost; **max two accents per frame**. Components take `tone: "catch" | "fix" | "cost" | "neutral"`; don't pass raw hex.
 - Something visibly changes at least every 30–45 seconds: a new layer, a camera move (`Camera` layer), a character pose change, a meter tick.
 - Compose fresh. Reusing components is the point, but do not copy another video's scene sequence; vary layouts, entrances and characters.
+- On-screen text is simple Hinglish in Roman script (Bible §2). Movement is slow and eased: no shakes, whip pans or snap zooms. Never cover a face.
 - No real logos or emblems. Banks appear as generic `Bank` characters; names only in `SourceTag`.
 
 ## New components

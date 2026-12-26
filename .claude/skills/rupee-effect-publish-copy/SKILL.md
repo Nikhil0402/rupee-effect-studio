@@ -1,11 +1,13 @@
 ---
 name: "rupee-effect-publish-copy"
-description: "Write the YouTube description, tags, pinned comment, and Shorts/Reels captions and hashtags for a finished Rupee Effect video."
+description: "Write the Hinglish YouTube description, tags, pinned comment, and Shorts/Reels captions and hashtags for a finished Rupee Effect video."
 ---
 
 # Rupee Effect publish copy
 
 Read the Channel Bible (`bible/channel-bible.md`) first. Input: the final script (or summary), title, sources, and calculator link if one exists.
+
+**Language:** Hinglish in Roman script for everything viewers read, following section 2 of the Bible ("aap", everyday words, fixed spellings). Exceptions: the disclaimer, credit line, source names and end card below stay in English.
 
 ## YouTube description (long video)
 1. **First 2 lines (shown above the fold):** the search phrase plus the hook, under 150 characters. Decoders lead with the exact searched phrase.
@@ -15,15 +17,16 @@ Read the Channel Bible (`bible/channel-bible.md`) first. Input: the final script
 5. **Sources:** every bank, insurer, RBI or IRDAI page used, with URLs. Required by the Bible.
 6. **Related video** link placeholder.
 7. **Disclaimer:** "For educational purposes only. This is not financial advice. Always read your own terms and check with your bank or a registered advisor."
-8. Affiliate disclosure if any affiliate link is present.
-9. 3 hashtags at the end, e.g. #CreditCard #PersonalFinanceIndia #TheRupeeEffect.
+8. Credit line, always: "Built with Fish Audio" (required by the voice tool's licence).
+9. Affiliate disclosure if any affiliate link is present.
+10. 3 hashtags at the end, e.g. #CreditCard #PersonalFinanceIndia #TheRupeeEffect.
 Keep it in Inter-style plain text, no walls of emoji (one per section header at most).
 
 ## Tags
-10 to 15 tags: exact search phrases Rahul types ("is no cost emi really free"), product names, Hinglish-free English variants, channel name.
+10 to 15 tags: exact search phrases Rahul types, in Roman Hinglish ("no cost emi sach mein free hai kya") and in English ("is no cost emi really free"), product names, channel name.
 
 ## Pinned comment
-One question that invites replies ("What Trap Score would you give it?") plus the calculator link.
+One question that invites replies ("Aap ise kitna Trap Score doge?") plus the calculator link.
 
 ## Shorts and Reels (one per Short from the script's cut list)
 For each:
@@ -33,8 +36,8 @@ For each:
 
 ## Rules
 - Never promise a number or outcome the video doesn't prove.
-- No stock or fund recommendations.
+- No stock, mutual fund or crypto recommendations.
 - Rupees, not percentages, where a number is used.
 
 ## Output
-One block per item, ready to paste, in this order: title options (3), description, tags (comma-separated), pinned comment, then each Short/Reel.
+One block per item, ready to paste, in this order: title options (5, Hinglish, under 60 characters), description, tags (comma-separated), pinned comment, then each Short/Reel.

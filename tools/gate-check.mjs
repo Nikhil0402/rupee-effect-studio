@@ -53,6 +53,7 @@ if (n === 1) {
   for (const f of ["upload-kit.md", "captions.srt"]) if (!read(f)) fails.push(`${f} missing`);
   const kit = read("upload-kit.md") ?? "";
   if (kit && !/not financial advice/i.test(kit)) fails.push("upload-kit.md has no disclaimer");
+  if (kit && !/Built with Fish Audio/i.test(kit)) fails.push('upload-kit.md has no "Built with Fish Audio" credit');
 }
 
 console.log(fails.length ? `Gate ${n}: NOT READY\n` + fails.map((f) => "- " + f).join("\n") : `Gate ${n}: ready for Nikhil's review`);

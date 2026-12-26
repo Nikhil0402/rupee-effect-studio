@@ -12,6 +12,10 @@ You are the orchestrator. You call the subagents in `.claude/agents/`, save thei
 2. Read `videos/<slug>/gates.json`. Resume at the first stage whose gate isn't approved, unless Nikhil said `from <stage>`.
 3. Post the stage checklist (below) and keep it updated.
 
+## Not wired in yet
+
+The locked voice (Fish Audio Drama 3) and look (3D rooms) are not in this repo yet. After Gate 1, stop and tell Nikhil, unless he asks for a rough draft with the old voice and 2D components.
+
 ## Stages
 
 | # | Stage | How |
@@ -39,6 +43,7 @@ At a gate: run `npm run gate -- <slug> <n>` (mechanical preconditions), then pos
 **Gate 1 · script + facts (45–60 min)**
 - Read `script.md` and `claims.md`. Every ₹ figure, clause and rule has a PASS row, or is cut. `npm run gate` fails while any `[VERIFY]` or FAIL remains.
 - Rewrite at least a few lines in your own words (this is what keeps the channel yours). Tell me which lines you changed, or edit `script.md` directly.
+- Check it sounds like simple everyday Hinglish and lands between 8:00 and 10:00.
 - Reply "approve gate 1" or give notes.
 
 **Gate 2 · voice (15 min)**
@@ -53,7 +58,7 @@ At a gate: run `npm run gate -- <slug> <n>` (mechanical preconditions), then pos
 
 **Gate 4 · final watch + upload (30 min)**
 - Watch `out/<slug>/long.mp4` at 1.5×, check Shorts in `out/<slug>/shorts/` and thumbnails in `out/<slug>/thumbs/`.
-- Follow the upload checklist in `upload-kit.md` in YouTube Studio yourself (synthetic-content disclosure if the voice is AI).
+- Follow the upload checklist in `upload-kit.md` in YouTube Studio yourself (it says when the AI label is needed).
 - Reply "approve gate 4" once it's scheduled. Then append the video to `videos/LOG.md` (slug, title, publish date, voice provider).
 
 ## Rules

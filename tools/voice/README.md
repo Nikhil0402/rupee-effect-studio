@@ -1,6 +1,6 @@
 # Voice
 
-Provider-agnostic voiceover. The voice is **not decided yet**; Kokoro is the free working default.
+Provider-agnostic voiceover. The voice is decided: Nikhil's own clone in Fish Audio Drama 3 (Bible §9). It is **not wired in yet**, so `voice.config.json` still points to Kokoro, an English voice that can't read Hinglish. Use Kokoro for tests only.
 
 | Provider | Cost | Runs | Status |
 |---|---|---|---|
@@ -40,7 +40,7 @@ Gate 2 loop: note the word → add a respelling → `say` to test → `synth --o
 - One file per scene named by scene id (see `scenes.json`), WAV or FLAC, any sample rate. Phone voice memos converted to WAV are fine; a quiet room matters more than the mic.
 - Or one long take with a clear 1-second pause between scenes: `--file`. Check the printed warnings; a cut that lands far from the expected boundary means a missed pause.
 - Leading/trailing silence is trimmed and levels are matched; final loudness is set on the render (-14 LUFS).
-- YouTube's altered/synthetic disclosure is not needed for your own unaltered voice; it is for Kokoro or any clone.
+- YouTube's altered/synthetic label: YouTube Help says cloning your own voice for a voiceover does not need it (read 26 Dec 2026, https://support.google.com/youtube/answer/14328491). Other AI voices: say yes.
 
 ## Adding a provider
 Create `providers/<name>.py` with a `Provider` subclass implementing `synth(text) -> Audio(samples, sr)` (mono float32), include anything that changes the sound in `cache_key()`, and register it in `providers/base.py:get_provider`. Keep keys in env vars, never in the repo.

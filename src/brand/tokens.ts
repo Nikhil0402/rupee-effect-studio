@@ -1,4 +1,4 @@
-// Brand kit from bible/channel-bible.md §8. Components use tones, never raw hex.
+// Brand kit from bible/channel-bible.md §10. Components use tones, never raw hex.
 export const colors = {
   ink: "#111114",
   inkSoft: "#1C1C22",
