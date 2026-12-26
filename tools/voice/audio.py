@@ -61,8 +61,17 @@ def level(x: np.ndarray, target_db: float = -18.0, peak: float = 0.95) -> np.nda
         return x
     cur = 20 * np.log10(np.mean(10 ** (voiced / 20)))
     y = x * (10 ** ((target_db - cur) / 20))
-    m = np.abs(y).max()
-    return (y * (peak / m) if m > peak else y).astype(np.float32)
+    return limit(y, peak).astype(np.float32)
+
+
+def limit(x: np.ndarray, peak: float, hold: int = 480) -> np.ndarray:
+    """Turn down only the moments that are too loud (a laugh, a shout), so one peak can't make its whole scene quieter."""
+    from scipy.ndimage import minimum_filter1d, uniform_filter1d
+    need = np.minimum(1.0, peak / np.maximum(np.abs(x), 1e-9)).astype(np.float64)
+    if need.min() >= 1:
+        return x
+    # the lowest gain needed nearby, averaged over a shorter window: smooth, and never above what a peak needs
+    return x * np.minimum(uniform_filter1d(minimum_filter1d(need, 2 * hold + 1), hold), need)
 
 
 def estimate_words(text: str, start: float, end: float) -> list[dict]:

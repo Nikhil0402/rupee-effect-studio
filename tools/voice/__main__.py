@@ -30,7 +30,7 @@ SENTENCE_GAP = 0.28  # seconds between sentences inside a scene
 
 
 # Raise this when the finishing in audio.py changes, so finished scenes are made again from the saved takes.
-FINISH = 2
+FINISH = 3
 
 
 def load_config(override: str | None = None) -> tuple[str, dict]:
