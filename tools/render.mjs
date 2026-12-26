@@ -26,18 +26,26 @@ const loudnorm = (file) => {
   if (r.status === 0) fs.renameSync(tmp, file);
   console.log(`loudness normalised: ${file}`);
 };
+// The 3D rooms are rendered to clips first; only scenes that changed take time.
+const rooms = (...flags) => {
+  const r = spawnSync(process.execPath, ["tools/render-rooms.mjs", slug, ...flags], { stdio: "inherit" });
+  if (r.status !== 0) process.exit(r.status ?? 1);
+};
 const props = (o) => `--props=${JSON.stringify(o)}`;
 
 if (mode === "long") {
   const f = path.join(outDir, "long.mp4");
+  rooms();
   run(["render", "src/index.ts", "LongVideo", f, props({ slug }), "--codec=h264", "--crf=18"]);
   loudnorm(f);
 } else if (mode === "preview") {
   const f = path.join(outDir, "preview.mp4");
+  rooms();
   run(["render", "src/index.ts", "LongVideo", f, props({ slug, debug: true }), "--scale=0.5", "--crf=28"]);
 } else if (mode === "shorts") {
   const { shorts } = JSON.parse(fs.readFileSync(path.join("videos", slug, "shorts.json"), "utf8"));
   fs.mkdirSync(path.join(outDir, "shorts"), { recursive: true });
+  rooms("--tall");
   for (const s of shorts) {
     const f = path.join(outDir, "shorts", `${s.id}.mp4`);
     run(["render", "src/index.ts", "Short", f, props({ slug, short: s.id }), "--codec=h264", "--crf=20"]);

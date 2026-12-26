@@ -8,6 +8,8 @@ __pycache__/
 videos/*/audio/cache/
 .env
 .DS_Store
+# 3D room clips are rendered again from scenes.json
+videos/*/rooms/
 # voice audio is regenerated locally (cached); keep only the timing manifest
 videos/*/audio/scenes/
 videos/*/audio/voice.wav

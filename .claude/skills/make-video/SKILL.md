@@ -12,9 +12,9 @@ You are the orchestrator. You call the subagents in `.claude/agents/`, save thei
 2. Read `videos/<slug>/gates.json`. Resume at the first stage whose gate isn't approved, unless Nikhil said `from <stage>`.
 3. Post the stage checklist (below) and keep it updated.
 
-## Not wired in yet
+## Where to run it
 
-The locked voice (Fish Audio Drama 3) and look (3D rooms) are not in this repo yet. After Gate 1, stop and tell Nikhil, unless he asks for a rough draft with the old voice and 2D components.
+Stages 1 to 3 run anywhere. The voice (stage 5) and the final renders (stage 9) need a cloud thread of the project: the voice clone takes ~16 GB of memory. On the laptop, stop after the scene skeleton and tell Nikhil to continue in a cloud thread. There, run `npm install` and `npm run setup:drama3` first. Voice and room renders take hours for a full video and save after every scene, so run them in pieces and carry on.
 
 ## Stages
 

@@ -73,3 +73,38 @@ def estimate_words(text: str, start: float, end: float) -> list[dict]:
     weights = np.array([len(re.sub(r"\W", "", w)) + 1.5 for w in words], dtype=float)
     edges = start + (end - start) * np.concatenate([[0], np.cumsum(weights) / weights.sum()])
     return [{"w": re.sub(r"^[^\w₹]+|[^\w%]+$", "", w), "start": round(float(edges[i]), 3), "end": round(float(edges[i + 1]), 3)} for i, w in enumerate(words)]
+
+
+def cap_pauses(x: np.ndarray, sr: int, longest: float = 0.35) -> np.ndarray:
+    """Shorten every pause to at most `longest` seconds, with a tiny crossfade so the cut can't click."""
+    fade = int(0.01 * sr)
+    out, pos = [], 0
+    # the clone's pauses carry a little room noise and breath, so "quiet" is measured from the voice's own level
+    quiet = float(np.percentile(frame_db(x, sr), 90)) - 18
+    for a, b in silences(x, sr, longest + 0.04, quiet):
+        cut0, cut1 = int((a + longest / 2) * sr), int((b - longest / 2) * sr)
+        if cut1 - cut0 <= fade:
+            continue
+        ramp = np.linspace(1, 0, fade, dtype=np.float32)
+        out += [x[pos:cut0], x[cut0:cut0 + fade] * ramp + x[cut1 - fade:cut1] * ramp[::-1]]
+        pos = cut1
+    return np.concatenate(out + [x[pos:]]) if out else x
+
+
+def polish(x: np.ndarray, sr: int, tempo: float = 1.07) -> np.ndarray:
+    """The finish of the approved clip: slightly faster, a little presence, gentle compression. Needs ffmpeg."""
+    import subprocess
+    chain = f"highpass=f=70,atempo={tempo},equalizer=f=3500:t=q:w=1.0:g=2.5,equalizer=f=250:t=q:w=1.0:g=-1.5,acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=2"
+    r = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-af", chain, "-f", "f32le", "-ar", str(sr), "-ac", "1", "-"],
+                       input=x.astype(np.float32).tobytes(), capture_output=True)
+    if r.returncode:
+        raise SystemExit("ffmpeg failed on the voice: " + r.stderr.decode()[-400:])
+    return np.frombuffer(r.stdout, dtype=np.float32).copy()
+
+
+def envelope(x: np.ndarray, sr: int, fps: int = 30) -> str:
+    """Voice level per video frame as digits 0-9, for mouth movement."""
+    hop = sr / fps
+    v = np.array([np.sqrt(np.mean(x[int(i * hop): int((i + 1) * hop)] ** 2) + 1e-12) for i in range(int(len(x) / hop))])
+    top = np.percentile(v, 92) if len(v) else 1
+    return "".join(str(int(d)) for d in np.clip((v / max(top, 1e-6)) ** 0.8 * 8.5 - 0.6, 0, 9))

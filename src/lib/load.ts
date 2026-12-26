@@ -1,6 +1,6 @@
 import { staticFile } from "remotion";
-import { VideoSchema, ManifestSchema, ShortsSchema, ThumbsSchema } from "./schema.js";
-import type { Video, Manifest, Shorts, Thumbs } from "./types";
+import { VideoSchema, ManifestSchema, ShortsSchema, ThumbsSchema, RoomClipsSchema } from "./schema.js";
+import type { Video, Manifest, RoomClips, Shorts, Thumbs } from "./types";
 
 // public/videos is a link to ../videos (made by `npm run stage`), so these read videos/<slug>/*.
 const getJson = async (path: string, optional = false) => {
@@ -19,6 +19,7 @@ export const loadVideo = async (slug: string): Promise<{ video: Video; manifest:
   return { video, manifest };
 };
 
+export const loadRoomClips = async (slug: string): Promise<RoomClips> => RoomClipsSchema.parse((await getJson(`videos/${slug}/rooms/index.json`, true)) ?? {}) as RoomClips;
 export const loadShorts = async (slug: string): Promise<Shorts> => ShortsSchema.parse(await getJson(`videos/${slug}/shorts.json`)) as Shorts;
 export const loadThumbs = async (slug: string): Promise<Thumbs> => ThumbsSchema.parse(await getJson(`videos/${slug}/thumbs.json`)) as Thumbs;
 

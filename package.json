@@ -6,12 +6,14 @@
   "type": "module",
   "scripts": {
     "setup": "npm install && node tools/setup-voice.mjs && node tools/stage.mjs",
+    "setup:drama3": "node tools/setup-drama3.mjs",
     "setup:voice": "node tools/setup-voice.mjs",
     "studio": "node tools/stage.mjs && remotion studio src/index.ts",
     "new-video": "node tools/new-video.mjs",
     "scenes:skeleton": "node tools/script-to-scenes.mjs",
     "stage": "node tools/stage.mjs",
     "voice": "node tools/py.mjs -m tools.voice",
+    "render:rooms": "node tools/render-rooms.mjs",
     "render:preview": "node tools/render.mjs preview",
     "render:long": "node tools/render.mjs long",
     "render:shorts": "node tools/render.mjs shorts",
@@ -24,11 +26,12 @@
   },
   "dependencies": {
     "@remotion/cli": "4.0.550",
-    "@remotion/google-fonts": "4.0.550",
+    "@remotion/fonts": "4.0.550",
     "@remotion/media": "4.0.550",
     "react": "19.2.0",
     "react-dom": "19.2.0",
     "remotion": "4.0.550",
+    "three": "0.185.0",
     "zod": "4.6.7"
   },
   "devDependencies": {

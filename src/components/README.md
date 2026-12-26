@@ -31,7 +31,9 @@ Slots (16:9 → 9:16): `full`, `center`, `left`, `right`, `top`, `bottom`, `lowe
 | `Sting` | 3 s channel sting (slot ignored, full frame) | none |
 | `EndCard` | `mode: "long"` end-screen backdrop; `"short"` is added to Shorts automatically | `mode`, `next`, `line` |
 
-Scene-level: `camera: {"zoomFrom": 1, "zoomTo": 1.08, "x": 0.3, "y": 0}` slowly pushes in over the scene (a cheap visual change).
+These sit over the 3D room (`src/rooms/README.md`). They must never cover a face: QA checks it. Captions take the bottom of the frame.
+
+Scene-level, only for scenes without a room: `camera: {"zoomFrom": 1, "zoomTo": 1.08, "x": 0.3, "y": 0}` slowly pushes in over the scene (a cheap visual change).
 
 Layer timing: `"at": 2.5` (seconds into the scene) or `"at": "w:seven"` (first spoken "seven"; `"w:seven#2"` for the second). Same for `until`. Word times come from `audio/manifest.json` (estimated within each sentence, accurate to about 0.3 s).
 
