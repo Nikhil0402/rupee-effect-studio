@@ -1,5 +1,7 @@
 # 90-day plan: 30 concepts
 
+> **Old English version.** The topics stand. The titles, hooks, timings (13:45 and 10:00) and dates are from before 26 Dec 2026, when the channel moved to Hinglish and 8 to 10 minute videos. Follow the Bible for language and length. This plan gets rewritten after video 1.
+
 Exported from the published plan (https://claude.ai/artifact/6NKZYeoyP9EiTsTgFCVtWR, source `docs/plans/90-day-plan.html`) on 16 Dec 2026, after the retention rewire of 15 Dec. The artifact is the living version.
 
 Two long videos a week from Monday 21 December 2026 to Sunday 21 March 2027: 26 scheduled (10 Investigations, 16 Decoders) plus 4 backups. Every ₹ figure is a worked ₹1 lakh example; anything marked VERIFY must be checked against the bank, insurer or RBI page before scripting. Investigations run 13:45, Decoders 10:00.

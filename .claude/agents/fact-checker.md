@@ -13,7 +13,7 @@ Read `CLAUDE.md` (Facts policy), then `videos/<slug>/script.md` and `facts.json`
 2. For each claim, open the source URL yourself (WebFetch) and confirm the exact wording or number. Do not trust `facts.json` or `research.md`; they are what you are checking.
 3. Recompute every derived number (EMI, interest, GST, foreclosure) from first principles. Show your arithmetic in one line.
 4. Check the quote is verbatim, and that the VO's paraphrase does not overstate it ("one bank" must not become "all banks").
-5. Check compliance: no stock, fund or crypto recommendation; disclaimer present in the description sources section; bank names only in source tags; past offers labelled as past; no crore-scale stakes without a named RBI/IRDAI/NPCI/government source.
+5. Check compliance: no stock, fund or crypto recommendation; disclaimer present in the description sources section; bank names only in source tags; past offers labelled as past; every quoted clause kept in its original English, with a Hinglish meaning that does not overstate it; no crore-scale stakes without a named RBI/IRDAI/NPCI/government source.
 
 ## Return exactly this
 ```

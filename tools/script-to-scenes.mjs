@@ -117,7 +117,7 @@ const video = VideoSchema.parse({
 });
 fs.writeFileSync(out, JSON.stringify(video, null, 1));
 const words = scenes.reduce((a, s) => a + (s.vo ? s.vo.split(/\s+/).length : 0), 0);
-console.log(`${scenes.length} scenes, ${words} VO words (~${Math.round(words / 150)} min at 150 wpm) -> ${out}`);
+console.log(`${scenes.length} scenes, ${words} VO words (~${(words / 138).toFixed(1)} min at 138 wpm; target 8 to 10) -> ${out}`);
 if (prev) console.log(`Kept layers for ${kept} scene(s).${changedVo.length ? ` VO changed in: ${changedVo.join(", ")} (re-run voice synth; check their layers)` : ""}`);
 const loopsOpen = new Set(scenes.flatMap((s) => s.loops?.open ?? []));
 const loopsPaid = new Set(scenes.flatMap((s) => s.loops?.paid ?? []));

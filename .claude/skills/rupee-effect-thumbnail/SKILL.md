@@ -1,6 +1,6 @@
 ---
 name: "rupee-effect-thumbnail"
-description: "Create high-click thumbnail concepts and title pairings for a Rupee Effect video, within the Channel Bible thumbnail and brand rules."
+description: "Create high-click thumbnail concepts and title pairings in Hinglish for a Rupee Effect video, within the Channel Bible thumbnail and brand rules."
 ---
 
 # Rupee Effect thumbnails
@@ -8,21 +8,22 @@ description: "Create high-click thumbnail concepts and title pairings for a Rupe
 Read the Channel Bible (`bible/channel-bible.md`) first. Rule: clickbait framing, never clickbait facts. A thumbnail may provoke, but every word and number must be true to the video. If asked for something false or fear-only, flag it and offer an honest version that clicks just as hard.
 
 ## Hard rules (from the Bible)
+- Text and titles in Hinglish, Roman script, with the spellings from section 2 of the Bible.
 - Four words or fewer; exactly one word on the yellow highlighter (#FFE14D).
 - One red −₹ figure (#FF5A4E) when the video reveals a cost; use the real number from the script.
-- One illustration or product on the right (card, phone with loan app, policy document, EMI bill).
+- One subject on the right: a product (card, phone with loan app, policy document, EMI bill), or Rahul or Nikhil with a big clear expression.
 - Trap Score badge, same corner, on Decoders.
 - Text never repeats the title; it adds the emotion the title leaves out.
 - Ink #111114 background, Archivo Black text, max two accents per frame.
 
 ## What makes Rahul click
 Pick one psychological trigger per concept:
-- **Betrayal:** something trusted is working against you ("They LIED", "Not FREE").
+- **Betrayal:** something trusted is working against you ("FREE? Bilkul NAHI").
 - **Personal loss:** a red −₹ number he could be losing right now.
 - **Curiosity gap:** a half-revealed clause, the highlighter on one word.
-- **Insider reveal:** "Banks LOVE this".
-- **Self-check:** "Check your STATEMENT".
-Mobile first: readable at 120 px wide, high contrast, one focal point, faces are not used (faceless channel), but an illustrated shocked character or a hand holding a card works.
+- **Insider reveal:** "Bank ka asli KHEL".
+- **Self-check:** "Apna STATEMENT dekho".
+Mobile first: readable at 120 px wide, high contrast, one focal point, no real faces (faceless channel). Use the animated characters from section 9 of the Bible: Rahul shocked or worried, Nikhil suspicious or pointing at the catch. For history videos, show today's problem first and the old event as the second element.
 
 ## Process
 1. Get the title, format and the script's key cost or clause.

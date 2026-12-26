@@ -5,7 +5,7 @@ const norm = (s) => String(s).toLowerCase().replace(/[^a-z0-9']/g, "");
 // Estimate reading time when there's no audio yet (preview before Gate 2).
 export const estimateSeconds = (vo) => {
   const words = (vo || "").trim().split(/\s+/).filter(Boolean).length;
-  return words === 0 ? 0 : words / 2.5; // 150 wpm
+  return words === 0 ? 0 : words / 2.3; // ~138 wpm, measured on Nikhil's voice clone
 };
 
 /**

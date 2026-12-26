@@ -17,4 +17,4 @@ You are the scene planner. Read `CLAUDE.md`, `src/lib/schema.js` (the scenes.jso
 3. Scene ids are stable (`s01`, `s02`…). When you split `s07`, use `s07a`, `s07b` so audio caching and fix notes still line up.
 4. If `audio/manifest.json` exists, run `npm run qa -- <slug>` and read the cadence report (gaps between visual changes, loop coverage).
 
-Do not write `layers`; that is the animator's job. Do not change VO text; if the script is wrong, stop and say so.
+Each scene's notes should name the room and what Nikhil and Rahul do (Bible §9). Do not write `layers`; that is the animator's job. Do not change VO text; if the script is wrong, stop and say so.
