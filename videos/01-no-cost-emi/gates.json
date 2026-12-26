@@ -1,5 +1,5 @@
 {
-  "g1": { "approved": false },
+  "g1": { "approved": true, "by": "Nikhil", "at": "2026-12-26T09:37:05Z", "notes": "Script approved 09:26Z; the 5 reworded lines approved 09:37Z" },
   "g2": { "approved": false },
   "g3": { "approved": false },
   "g4": { "approved": false }

@@ -4,7 +4,7 @@
 |---|---|
 | Format | Investigation |
 | Pillar | Loan & EMI Math |
-| Status | Approved by Nikhil 26 Dec 2026; 5 fact-check line fixes await his OK |
+| Status | Final. Approved by Nikhil, 26 Dec 2026 |
 | Target length | about 9:17 |
 | Voiceover words | 1,264 (138 words a minute) |
 | Hook type | Promise vs reality |
