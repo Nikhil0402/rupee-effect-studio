@@ -16,11 +16,15 @@ export const PhoneMock: React.FC<{
   query?: string;            // search: typed text
   body?: string;             // message: email or chat text
   tilt?: number;
-}> = ({ screen, title, price, sticker, lines = [], query = "", body = "", tilt = 0 }) => {
+  glowLine?: number;         // statement: this line (from 0) is highlighted at glowAt seconds
+  glowAt?: number;
+  carryIn?: boolean;         // already on screen in the scene before
+  carryOut?: boolean;
+}> = ({ screen, title, price, sticker, lines = [], query = "", body = "", tilt = 0, glowLine, glowAt = 0, carryIn }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const big = screen === "statement" && lines.length <= 4 && lines.every((l) => l.amount && l.amount.length <= 10); // few lines: large, readable on a phone
-  const enter = pop(frame, fps);
+  const enter = carryIn ? 1 : pop(frame, fps);
   const typed = query.slice(0, Math.floor(interpolate(frame, [10, 11 + query.length * 4], [0, query.length], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })));
   return (
     <div style={{ width: 520, height: 1000, borderRadius: 64, background: "#0A0A0C", border: `10px solid ${colors.inkLine}`, padding: 26, transform: `translateY(${(1 - enter) * 120}px) rotate(${tilt}deg)`, opacity: enter, boxShadow: "0 40px 90px rgba(0,0,0,.5)" }}>
@@ -58,7 +62,7 @@ export const PhoneMock: React.FC<{
             const p = ease(frame, (l.at ?? 0.3 + i * 0.25) * fps, (l.at ?? 0.3 + i * 0.25) * fps + 10);
             const col = l.tone ? toneColor(l.tone) : undefined;
             return (
-              <div key={i} style={{ display: "flex", justifyContent: "space-between", padding: "16px 12px", borderBottom: "2px solid #E0DCD0", fontSize: 28, opacity: p, background: l.glow ? `${col ?? colors.highlighter}55` : undefined, borderRadius: l.glow ? 10 : 0 }}>
+              <div key={i} style={{ display: "flex", justifyContent: "space-between", padding: `${lines.length <= 6 ? 32 : 18}px 12px`, borderBottom: "2px solid #E0DCD0", fontSize: 36, opacity: p, background: l.glow ? `${col ?? colors.highlighter}55` : undefined, borderRadius: l.glow ? 10 : 0, ...(i === glowLine ? { borderRadius: 10, background: `linear-gradient(${colors.highlighter}, ${colors.highlighter}) no-repeat 0 0 / ${100 * ease(frame, glowAt * fps, glowAt * fps + 24)}% 100%`, fontWeight: 800 } : {}) }}>
                 <span style={{ fontFamily: fonts.mono }}>{l.text}</span>
                 {l.amount && <span style={{ fontWeight: 800, color: l.tone === "cost" ? "#C0392B" : l.tone === "fix" ? "#1E8E57" : colors.ink }}>{l.amount}</span>}
               </div>
@@ -78,7 +82,7 @@ export const PhoneMock: React.FC<{
           </div>
         )}
         {screen === "message" && (
-          <div style={{ fontSize: 30, lineHeight: 1.45, padding: 22, borderRadius: 20, background: "#E6F7EE", border: `3px solid ${colors.green}` }}>{body}</div>
+          <div style={{ fontSize: 46, fontWeight: 600, lineHeight: 1.36, padding: 28, borderRadius: 20, background: "#E6F7EE", border: `3px solid ${colors.green}` }}>{body}</div>
         )}
       </div>
     </div>

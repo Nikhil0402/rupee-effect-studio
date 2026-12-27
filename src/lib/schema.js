@@ -36,7 +36,7 @@ export const RoomSchema = z.object({
   set: z.string(),                     // a key of src/rooms/sets/layouts.js
   time: z.string().optional(),         // the set's light, e.g. "night" or "day"
   continue: z.boolean().optional(),    // same take as the previous scene: people and camera carry on from where they were
-  speaker: z.string().default("nikhil"), // whose mouth moves with the voice; "none" = nobody's
+  speaker: z.union([z.string(), z.array(z.strictObject({ at: At.default(0), who: z.string() }))]).default("nikhil"), // whose mouth moves with the voice; "none" = nobody's
   camera: z.array(z.union([
     z.strictObject({ at: At.default(0), shot: z.string() }),
     z.strictObject({ at: At.default(0), pos: Vec3, look: Vec3 }),
@@ -48,7 +48,13 @@ export const RoomSchema = z.object({
     expr: z.enum(EXPRESSIONS).optional(),
     look: z.union([z.string(), z.tuple([z.number(), z.number()])]).optional(),
     hide: z.boolean().optional(),
+    hold: z.string().optional(),       // in the hand on screen right: box, slip, book, bag, notes, calc, cup; "bag:1.4" = bigger; "" = put away
+    holdLeft: z.string().optional(),
+    shade: z.boolean().optional(),     // only an outline: someone we don't know yet
   })).min(1)).default({}),
+  // name tags above people and money moving between them. They follow the camera and are drawn over the clip.
+  tags: z.array(z.strictObject({ who: z.string(), text: z.string(), tone: z.enum(TONES).default("neutral"), at: At.default(0), until: At.optional() })).default([]),
+  flows: z.array(z.strictObject({ from: z.string(), to: z.string(), text: z.string(), tone: z.enum(TONES).default("catch"), at: At.default(0), until: At.optional() })).default([]),
   mood: z.array(z.strictObject({ at: At.default(0), cold: z.number().min(0).max(1) })).default([]),
 });
 
@@ -60,6 +66,7 @@ export const SceneSchema = z.object({
   layers: z.array(LayerSchema).default([]),
   camera: CameraSchema.optional(),     // 2D zoom/pan for the layers of a scene without a room
   room: RoomSchema.optional(),
+  sounds: z.array(z.strictObject({ src: z.string(), at: At.default(0), volume: z.number().default(0.3), fadeIn: z.number().default(0), rise: z.object({ at: At, volume: z.number() }).optional(), fadeOut: z.number().default(0) })).default([]), // files in public/; rise = louder from there (after the voice)
   minDuration: z.number().default(0),  // seconds; used for scenes without VO (sting)
   pauseAfter: z.number().default(0.25),// seconds of silence after the VO
   loops: z.object({ open: z.array(z.number()).default([]), paid: z.array(z.number()).default([]) }).partial().optional(),

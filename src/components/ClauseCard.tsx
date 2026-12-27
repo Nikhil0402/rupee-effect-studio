@@ -18,7 +18,9 @@ export const ClauseCard: React.FC<{
   variant?: "card" | "letter";
   blurUntil?: number;        // letter variant: seconds the text stays blurred
   fontSize?: number;
-}> = ({ text, label, highlights = [], tone = "catch", border, source, sweepAt = 1, sweepGap = 0.8, variant = "card", blurUntil, fontSize = 40 }) => {
+  meaning?: string;          // the clause in one Hinglish line, below it
+  meaningAt?: number;
+}> = ({ text, label, highlights = [], tone = "catch", border, source, sweepAt = 1, sweepGap = 0.8, variant = "card", blurUntil, fontSize = 40, meaning, meaningAt = 2.5 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const enter = pop(frame, fps);
@@ -51,7 +53,10 @@ export const ClauseCard: React.FC<{
           <HighlightText text={text} phrases={highlights} progress={progress} tone={tone} />
         </div>
         {source && (
-          <div style={{ marginTop: 26, fontFamily: fonts.body, fontSize: 24, color: "#6B675E" }}>Source: {source}</div>
+          <div style={{ marginTop: 26, fontFamily: fonts.body, fontSize: 26, color: "#6B675E" }}>Source: {source}</div>
+        )}
+        {meaning && (
+          <div style={{ margin: "26px -56px -44px", padding: "26px 56px 30px", borderRadius: "0 0 12px 12px", background: colors.ink, fontFamily: fonts.body, fontWeight: 800, fontSize: fontSize * 1.15, lineHeight: 1.25, color: colors.paper }}><span style={{ opacity: ease(frame, meaningAt * fps, meaningAt * fps + 12) }}>{meaning}</span></div>
         )}
       </div>
     </div>

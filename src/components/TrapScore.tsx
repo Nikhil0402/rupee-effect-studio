@@ -12,7 +12,7 @@ export const TrapScore: React.FC<{ score: number; verdict?: string; compact?: bo
   const shown = Math.round(interpolate(frame, [6, 30], [1, score], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
   const tone = score >= 7 ? "cost" : score >= 4 ? "catch" : "fix";
   const col = toneColor(tone);
-  const size = compact ? 300 : 440;
+  const size = compact ? 300 : 580;
   return (
     <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
       <div style={{ width: size, height: size, borderRadius: "50%", border: `${size * 0.05}px solid ${col}`, background: colors.inkSoft, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", transform: `scale(${s}) rotate(${(1 - s) * -200}deg)` }}>

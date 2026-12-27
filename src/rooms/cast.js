@@ -39,7 +39,7 @@ export class Card {
     this.group.position.set(a.x, a.y, a.z);
     this.pivot.rotation.y = Math.atan2(camera.position.x - a.x, camera.position.z - a.z);
     this.mat.color.setRGB(1 - 0.22 * cold, 1 - 0.15 * cold, 1);
-    const o = { sit: a.sit, expr: a.expr, armB: a.left, armF: a.right, look: a.look, blink: a.blink, talk: a.talk, breath: a.breath, tilt: a.tilt, walk: a.walk, glow: a.glow, noShadow: 1 };
+    const o = { sit: a.sit, expr: a.expr, armB: a.left, armF: a.right, look: a.look, blink: a.blink, talk: a.talk, breath: a.breath, tilt: a.tilt, lean: a.lean, walk: a.walk, glow: a.glow, noShadow: 1, shade: a.shade };
     const key = JSON.stringify(o, (_, v) => (typeof v === "number" ? Math.round(v * 200) / 200 : v));
     if (key === this.key) return;
     this.key = key;
@@ -66,6 +66,7 @@ export class Card {
       p.addColorStop(0, `rgba(150,215,255,${0.22 * o.glow})`); p.addColorStop(1, "rgba(150,215,255,0)");
       g.fillStyle = p; g.fillRect(0, 0, CW, CH);
     }
+    if (o.shade > 0.01) { g.fillStyle = `rgba(16,14,26,${0.97 * o.shade})`; g.fillRect(0, 0, CW, CH); } // an unknown person: only the outline
     g.globalCompositeOperation = "source-over";
     this.tex.needsUpdate = true;
   }

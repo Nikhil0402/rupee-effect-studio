@@ -42,7 +42,7 @@ export const RupeeMeter: React.FC<{
         <div style={{ width: `${(value / max) * 100}%`, height: "100%", background: col, borderRadius: 9 }} />
       </div>
       <div style={{ height: 50, marginTop: 18, fontFamily: fonts.body, fontWeight: 600, fontSize: 36, color: colors.paper }}>{activeLabel ?? ""}</div>
-      {formula && <div style={{ fontFamily: fonts.mono, fontSize: 32, color: colors.paperDim }}>{formula}</div>}
+      {formula && <div style={{ fontFamily: fonts.mono, fontSize: 38, color: colors.paperDim }}>{formula}</div>}
     </div>
   );
 };
