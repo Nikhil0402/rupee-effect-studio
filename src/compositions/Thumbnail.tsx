@@ -38,7 +38,7 @@ const Person: React.FC<{ who: "rahul" | "nikhil"; pose: string }> = ({ who, pose
     // feet far below the frame: the head and chest fill it
     body(ctx, who, 590, 1645, 1.55, { ...(ARMS[pose] ?? ARMS.shock), expr: pose, noShadow: true });
   }, [who, pose]);
-  return <canvas ref={ref} width={PERSON.w * 2} height={PERSON.h * 2} style={{ width: PERSON.w, height: PERSON.h }} />;
+  return <canvas ref={ref} width={PERSON.w * 2} height={PERSON.h * 2} style={{ display: "block", width: PERSON.w, height: PERSON.h }} />;
 };
 
 // Bible: max two accents. Yellow highlight + red figure already uses both, so the sticker goes neutral.

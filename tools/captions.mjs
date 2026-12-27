@@ -20,24 +20,30 @@ const ts = (s, sep = ",") => {
   return `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}${sep}${String(ms % 1000).padStart(3, "0")}`;
 };
 
-// SRT: one cue per ~7 words / sentence piece, max 42 chars a line
+// SRT: each sentence is split into even cues of up to ~40 characters, so no cue is one leftover word
 const cues = [];
 for (const e of tl) {
   const base = e.startFrame / fps;
   for (const s of e.audio?.sentences ?? []) {
-    let chunk = [];
-    const flush = () => {
-      if (!chunk.length) return;
-      cues.push({ a: base + chunk[0].start, b: base + chunk[chunk.length - 1].end, t: chunk.map((w) => w.w).join(" ") });
-      chunk = [];
-    };
-    for (const w of s.words) {
+    const total = s.words.map((w) => w.w).join(" ").length, pieces = Math.ceil(total / 40), goal = total / pieces;
+    let chunk = [], used = 0, cut = 1;
+    s.words.forEach((w, i) => {
       chunk.push(w);
-      if (chunk.map((x) => x.w).join(" ").length > 36 || /[.,?!:;]$/.test(w.w)) flush();
-    }
-    flush();
+      used += w.w.length + 1;
+      const next = s.words[i + 1];
+      if (next && (cut === pieces || used + next.w.length / 2 < goal)) return;
+      cues.push({ a: base + chunk[0].start, b: base + w.end, t: chunk.map((x) => x.w).join(" ") });
+      chunk = [];
+      used = 0;
+      cut++;
+    });
   }
 }
+// hold each cue until the next one when the gap is short, and at least a second when there is room
+cues.forEach((c, i) => {
+  const next = cues[i + 1]?.a ?? c.b + 1;
+  c.b = next - c.b < 0.4 ? next : Math.min(next, Math.max(c.b, c.a + 1));
+});
 // restore punctuation from the original sentence text is not needed for YouTube; keep words clean
 const srt = cues.map((c, i) => `${i + 1}\n${ts(c.a)} --> ${ts(c.b)}\n${c.t}\n`).join("\n");
 fs.writeFileSync(path.join(dir, "captions.srt"), srt);
