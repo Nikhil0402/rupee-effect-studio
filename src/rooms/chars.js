@@ -90,13 +90,13 @@ export function head(ctx, who, x, y, s = 1, ex = 'neutral', o = {}) {
   path(() => { g.moveTo(-4, 6); g.quadraticCurveTo(-16, 36, -12, 42); g.quadraticCurveTo(0, 48, 14, 40); g.quadraticCurveTo(4, 40, 2, 30); }, L.skinSh);
   // mouth
   g.lineCap = 'round'; const my = 68; if (N) ell(0, my + 4, 34, 18, L.skinSh);
-  if (o.talk > 0.08) {} else if (e.mouth === 'smile') { path(() => { g.moveTo(-32, my - 6); g.quadraticCurveTo(0, my + 34, 32, my - 6); g.quadraticCurveTo(0, my + 6, -32, my - 6); }, '#6B2A22'); path(() => { g.moveTo(-26, my - 3); g.quadraticCurveTo(0, my + 8, 26, my - 3); g.lineTo(22, my + 4); g.quadraticCurveTo(0, my + 12, -22, my + 4); }, '#FFFFFF'); }
+  if (o.talk > 0.08) {} else if (e.mouth === 'smile') { path(() => { g.moveTo(-32, my - 6); g.quadraticCurveTo(0, my + 34, 32, my - 6); g.quadraticCurveTo(0, my + 6, -32, my - 6); }, '#6B2A22'); path(() => { g.moveTo(-20, my - 2.5); g.quadraticCurveTo(0, my + 2.5, 20, my - 2.5); g.lineTo(16, my + 3); g.quadraticCurveTo(0, my + 10, -16, my + 3); }, '#FFFFFF'); }
   else if (e.mouth === 'o') { ell(0, my + 6, 14, 20, '#5A211B'); ell(0, my + 16, 9, 7, '#C9564A'); }
   else if (e.mouth === 'wobble') { g.strokeStyle = '#6B2A22'; g.lineWidth = 6; g.beginPath(); g.moveTo(-24, my + 6); g.bezierCurveTo(-12, my - 4, -4, my + 10, 6, my + 2); g.bezierCurveTo(14, my - 4, 20, my + 6, 26, my + 8); g.stroke(); }
   else if (e.mouth === 'smirk') { g.strokeStyle = '#6B2A22'; g.lineWidth = 6; g.beginPath(); g.moveTo(-20, my + 6); g.quadraticCurveTo(10, my + 10, 30, my - 6); g.stroke(); }
   if (o.talk > 0.08) { const h = 6 + 24 * Math.min(1, o.talk); ell(0, my + 8, 20, h, '#5A211B'); ell(0, my + 8 + h * 0.5, 12, h * 0.35, '#C9564A'); }
   else if (e.mouth === 'talk') { path(() => { g.moveTo(-26, my); g.quadraticCurveTo(0, my + 26, 26, my); g.quadraticCurveTo(0, my + 6, -26, my); }, '#5A211B'); }
-  else { g.strokeStyle = '#6B2A22'; g.lineWidth = 6; g.beginPath(); g.moveTo(-20, my + 2); g.quadraticCurveTo(0, my + 8, 20, my + 2); g.stroke(); }
+  else if (e.mouth === 'flat') { g.strokeStyle = '#6B2A22'; g.lineWidth = 6; g.beginPath(); g.moveTo(-20, my + 2); g.quadraticCurveTo(0, my + 8, 20, my + 2); g.stroke(); }
   // hair (front)
   if (N) {
     for (const sd of [-1, 1]) path(() => { g.moveTo(sd * 92, -10); g.bezierCurveTo(sd * 96, -70, sd * 70, -96, sd * 40, -100); g.lineTo(sd * 70, -60); g.bezierCurveTo(sd * 84, -50, sd * 88, -30, sd * 90, -10); }, '#3A2C22');

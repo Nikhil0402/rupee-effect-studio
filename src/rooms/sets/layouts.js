@@ -4,8 +4,9 @@ export const layouts = {
   flat: {
     about: "Rahul's flat: sofa under a big window, floor lamp, side table with chai. Times: night, day.",
     marks: {
-      sofa: { x: -0.75, z: -4.72, sit: true },
-      "sofa-right": { x: 0.35, z: -4.72, sit: true },
+      // seats sit clear of the cushion edge: people turn towards the camera, and nearer than this the sofa cuts into them
+      sofa: { x: -0.75, z: -4.56, sit: true },
+      "sofa-right": { x: 0.35, z: -4.56, sit: true },
       beside: { x: 0.85, z: -4.15 },
       rug: { x: -0.2, z: -3.7 },
       "rug-left": { x: -1.7, z: -3.9 },

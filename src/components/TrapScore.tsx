@@ -5,8 +5,8 @@ import { fonts } from "../brand/fonts";
 import { ease, pop } from "../lib/anim";
 
 // Trap Score badge: spins in and counts to the score. Same badge, same corner, every video.
-export const TrapScore: React.FC<{ score: number; verdict?: string; compact?: boolean }> = ({ score, verdict, compact }) => {
-  const frame = useCurrentFrame();
+export const TrapScore: React.FC<{ score: number; verdict?: string; compact?: boolean; carryIn?: boolean; carryOut?: boolean }> = ({ score, verdict, compact, carryIn }) => {
+  const frame = useCurrentFrame() + (carryIn ? 90 : 0); // carryIn: the badge has already landed in the scene before
   const { fps } = useVideoConfig();
   const s = pop(frame, fps);
   const shown = Math.round(interpolate(frame, [6, 30], [1, score], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
