@@ -7,13 +7,21 @@ import { ease, pop } from "../lib/anim";
 type Row = { text: string; value?: string; tone?: Tone; at?: number; tick?: boolean; strike?: boolean };
 
 // The everyday card beside a person: a title, then rows that arrive one at a time. Made for the left and right slots.
-export const NoteCard: React.FC<{ title?: string; rows: Row[]; note?: string; noteAt?: number; source?: string; tone?: Tone; size?: number; across?: boolean; carryIn?: boolean; carryOut?: boolean }> = ({ title, rows, note, noteAt = 0.6, source, tone, size = 54, across, carryIn }) => {
+export const NoteCard: React.FC<{ title?: string; rows: Row[]; note?: string; noteAt?: number; source?: string; tone?: Tone; size?: number; across?: boolean; ring?: number; carryIn?: boolean; carryOut?: boolean }> = ({ title, rows, note, noteAt = 0.6, source, tone, size = 54, across, ring, carryIn }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const left = ring ? Math.max(0, ring - frame / fps) : 0; // a countdown ring for "pause and check"
   const enter = carryIn ? 1 : pop(frame, fps); // carryIn: the same card was already there in the scene before
   return (
     <div style={{ width: "100%", height: "100%", display: "flex", alignItems: "center" }}>
-      <div style={{ width: "100%", background: "rgba(17,17,20,.93)", borderRadius: 30, borderTop: tone ? `12px solid ${toneColor(tone)}` : undefined, padding: "38px 46px 40px", boxShadow: "0 30px 80px rgba(0,0,0,.4)", opacity: enter, transform: `translateY(${(1 - enter) * 40}px)` }}>
+      <div style={{ position: "relative", width: "100%", background: "rgba(17,17,20,.93)", borderRadius: 30, borderTop: tone ? `12px solid ${toneColor(tone)}` : undefined, padding: "38px 46px 40px", boxShadow: "0 30px 80px rgba(0,0,0,.4)", opacity: enter, transform: `translateY(${(1 - enter) * 40}px)` }}>
+        {ring && (
+          <svg width={130} height={130} viewBox="0 0 130 130" style={{ position: "absolute", right: 34, top: 28 }}>
+            <circle cx={65} cy={65} r={54} fill="none" stroke={colors.inkLine} strokeWidth={12} />
+            <circle cx={65} cy={65} r={54} fill="none" stroke={colors.highlighter} strokeWidth={12} strokeLinecap="round" pathLength={1} strokeDasharray={`${left / ring} 1`} transform="rotate(-90 65 65)" />
+            <text x={65} y={85} textAnchor="middle" fontFamily={fonts.headline} fontSize={56} fill={colors.paper}>{Math.ceil(left) || "✓"}</text>
+          </svg>
+        )}
         {title && <div style={{ fontFamily: fonts.body, fontWeight: 800, fontSize: 40, color: colors.paperDim, marginBottom: 14 }}>{title}</div>}
         <div style={across ? { display: "flex", gap: 60, justifyContent: "space-between" } : undefined}>
         {rows.map((r, i) => {

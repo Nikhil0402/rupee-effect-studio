@@ -504,6 +504,7 @@
       "text": "\"the very concept of zero percent interest is non-existent\"",
       "highlights": [],
       "blurUntil": 60,
+      "question": true,
       "fontSize": 52
      }
     }
@@ -744,7 +745,7 @@
        }
       ],
       "note": "Example: ₹1,00,000, 6 mahine, 15% saal ka",
-      "source": "DBS Bank, credit card EMI offer terms"
+      "source": "DBS Bank. Purana offer: 2 Oct se 26 Dec 2026"
      }
     }
    ],
@@ -845,7 +846,7 @@
         "at": 0.1
        }
       ],
-      "note": "₹1,00,000 × 15%, 6 mahine",
+      "note": "Example: ₹1,00,000, 6 mahine, 15% saal ka",
       "noteAt": 0.5
      }
     }
@@ -1610,7 +1611,7 @@
       ],
       "sweepAt": 3.34,
       "fontSize": 42,
-      "source": "DBS Bank, offer 2 Oct se 26 Dec 2026",
+      "source": "DBS Bank. Purana offer: 2 Oct se 26 Dec 2026",
       "meaning": "Matlab: fee aur GST aap doge",
       "meaningAt": 6.5200000000000005
      }
@@ -1760,52 +1761,24 @@
      "c": "NoteCard",
      "slot": "left",
      "at": 3.42,
-     "until": 6.48,
      "props": {
       "title": "Quick check",
       "tone": "catch",
       "size": 70,
+      "ring": 5,
       "rows": [
        {
         "text": "PAUSE karo",
         "tone": "catch",
-        "at": 0.2
+        "at": 0.1
        },
        {
         "text": "Statement kholo",
         "at": 1.58
-       }
-      ]
-     }
-    },
-    {
-     "c": "PhoneMock",
-     "slot": "left",
-     "at": 6.58,
-     "props": {
-      "screen": "statement",
-      "title": "Card statement",
-      "carryOut": true,
-      "lines": [
-       {
-        "text": "Phone EMI",
-        "at": 0.1
        },
        {
-        "text": "Khana order",
-        "at": 0.2
-       },
-       {
-        "text": "Cab",
-        "at": 0.3
-       },
-       {
-        "text": "GST",
-        "at": 0.4
-       },
-       {
-        "text": "Mobile recharge",
-        "at": 0.5
+        "text": "GST dhoondho",
+        "at": 3.46
        }
       ]
      }
@@ -1863,31 +1836,30 @@
     {
      "c": "PhoneMock",
      "slot": "left",
+     "at": 0.05,
      "props": {
-      "carryIn": true,
       "screen": "statement",
       "title": "Card statement",
       "lines": [
        {
         "text": "Phone EMI",
-        "at": -1
+        "at": 0.1
        },
        {
         "text": "Khana order",
-        "at": -1
+        "at": 0.18
        },
        {
         "text": "Cab",
-        "at": -1
+        "at": 0.26
        },
        {
         "text": "GST",
-        "at": -1,
-        "glow": false
+        "at": 0.34
        },
        {
         "text": "Mobile recharge",
-        "at": -1
+        "at": 0.42
        }
       ],
       "glowAt": 0.8800000000000001,
@@ -2461,7 +2433,7 @@
     {
      "c": "NoteCard",
      "slot": "left",
-     "at": 1.84,
+     "at": 2.88,
      "props": {
       "title": "Convert karne se pehle dikhana hai",
       "tone": "fix",
@@ -2469,22 +2441,22 @@
       "rows": [
        {
         "text": "Principal",
-        "at": 2.68,
+        "at": 1.64,
         "tick": true
        },
        {
         "text": "Interest",
-        "at": 3.86,
+        "at": 2.82,
         "tick": true
        },
        {
         "text": "Discount",
-        "at": 4.88,
+        "at": 3.84,
         "tick": true
        }
       ],
       "note": "Aur card bill mein bhi, alag se",
-      "noteAt": 4.66,
+      "noteAt": 3.62,
       "source": "RBI Card Directions 2025, para 12(3)"
      }
     }
@@ -2848,27 +2820,26 @@
     {
      "c": "NoteCard",
      "slot": "left",
-     "at": 1.6,
+     "at": 5.04,
      "props": {
       "title": "Jaldi band kiya toh",
       "size": 62,
-      "tone": "catch",
       "rows": [
        {
         "text": "Bachega",
         "value": "₹2,504",
         "tone": "fix",
-        "at": 3.64
+        "at": 0.1
        },
        {
         "text": "Charge",
         "value": "₹2,389",
         "tone": "cost",
-        "at": 7.76
+        "at": 4.12
        }
       ],
       "note": "Bachat tab, jab aage ka interest + GST ruk jaaye aur discount wapas na liya jaaye.",
-      "noteAt": 3.4
+      "noteAt": 0.7
      }
     }
    ],
@@ -2880,11 +2851,29 @@
     "time": "day",
     "camera": [
      {
-      "shot": "pair-right"
+      "pos": [
+       -0.15,
+       1.25,
+       -0.3
+      ],
+      "look": [
+       0.05,
+       1.05,
+       -4.0
+      ]
      },
      {
       "at": 11,
-      "shot": "pair-right"
+      "pos": [
+       -0.15,
+       1.25,
+       -0.4
+      ],
+      "look": [
+       0.07,
+       1.05,
+       -4.0
+      ]
      }
     ],
     "cast": {
@@ -3048,21 +3037,21 @@
     "tags": [
      {
       "who": "person1",
-      "text": "Interest + fee"
+      "text": "Bank: interest, fee"
      },
      {
       "who": "person2",
-      "text": "GST",
+      "text": "Govt: GST",
       "at": 3.68
      },
      {
       "who": "shopkeeper",
-      "text": "Sale",
+      "text": "Shop: sale",
       "at": 5.2
      },
      {
       "who": "rahul",
-      "text": "6 mahine",
+      "text": "Aap: 6 mahine",
       "tone": "catch",
       "at": 9.76
      }
@@ -3393,7 +3382,7 @@
      "slot": "left",
      "at": 3.26,
      "props": {
-      "title": "Iska screenshot le lo",
+      "title": "Aapka fix",
       "tone": "fix",
       "size": 74,
       "rows": [
@@ -3577,7 +3566,7 @@
      "slot": "left",
      "at": 0.1,
      "props": {
-      "title": "3 check, EMI lene se pehle",
+      "title": "Iska screenshot le lo",
       "tone": "fix",
       "size": 62,
       "rows": [
@@ -3625,7 +3614,7 @@
      "c": "NoteCard",
      "slot": "left",
      "props": {
-      "title": "3 check, EMI lene se pehle",
+      "title": "Iska screenshot le lo",
       "tone": "fix",
       "size": 62,
       "rows": [
@@ -3677,7 +3666,7 @@
      "c": "NoteCard",
      "slot": "left",
      "props": {
-      "title": "3 check, EMI lene se pehle",
+      "title": "Iska screenshot le lo",
       "tone": "fix",
       "size": 62,
       "rows": [
@@ -3904,7 +3893,7 @@
     {
      "c": "TrapScore",
      "slot": "right",
-     "at": 0.1,
+     "at": 2.78,
      "props": {
       "score": 5,
       "verdict": "No-cost EMI"
@@ -4185,7 +4174,7 @@
      "volume": 0.07,
      "fadeIn": 1.5,
      "rise": {
-      "at": 8.2,
+      "at": 6.8,
       "volume": 0.4
      },
      "fadeOut": 2.5

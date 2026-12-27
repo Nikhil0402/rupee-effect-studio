@@ -7,7 +7,7 @@ import { audioSrc } from "../lib/load";
 import { colors } from "../brand/tokens";
 import { fonts } from "../brand/fonts";
 import { RoomView, type SceneRoom } from "../rooms/RoomView";
-import { RoomTags } from "../rooms/RoomTags";
+import { RoomTags } from "../components/RoomTags";
 
 type Entry = ReturnType<typeof import("../lib/timeline.js").buildTimeline>[number];
 
