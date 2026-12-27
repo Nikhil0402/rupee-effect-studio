@@ -9,7 +9,7 @@ import { makeStage } from "./stage.js";
 
 export type RoomPlan = { run: any; start: number; end: number };
 
-const RES = 0.6; // the 3D is drawn at 60% size and scaled up: the look Nikhil approved, and ~3x faster
+const RES = 0.6; // live rooms in Studio are drawn at 60% size to stay quick; the clips for the video are full size (render-rooms.mjs)
 
 // Draws one scene's 3D room live. Used by `npm run render:rooms` and as the Studio preview.
 export const RoomLive: React.FC<{ plan: RoomPlan; res?: number }> = ({ plan, res = RES }) => {

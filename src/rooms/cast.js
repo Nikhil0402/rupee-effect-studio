@@ -4,7 +4,7 @@ import { body } from "./chars.js";
 
 const RIG = { rahul: "rahul", nikhil: "nikhil", shopkeeper: "shop", person1: "cust", person2: "cust2" };
 const CW = 1400, CH = 2048, FEET = 2000, SCALE = 1.6, PX = 912; // card pixels; PX = pixels per metre
-const DRAW = 0.6; // the card is drawn at this fraction of full size (sharp enough for a close shot, much cheaper to upload)
+const DRAW = 1.1; // the card's drawing size: about 1,000 pixels a metre, so faces stay sharp in a close shot at 1080p
 
 export class Card {
   constructor(who) {

@@ -30,7 +30,7 @@ The locked look (Bible §9): Nikhil and Rahul in 3D rooms, one slow camera, no c
 - `two`: everyone in the room.
 - `{ "pos": [x, y, z], "look": [x, y, z] }` in metres, only when nothing else works.
 - The camera glides from one key to the next for the whole time between them. Leave 2 seconds or more per move; QA fails anything faster than 1.3 m/s.
-- 9:16 is framed on its own from the same keys.
+- 9:16 (Shorts) is framed on its own from the same keys: faces sit just below the middle, the card goes above them, captions below. Add `"tall": "two"` or `"tall": "mid:rahul"` to a camera key when the 9:16 version needs another shot; a `pos`/`look` key becomes `two`. Look at stills of every Shorts scene before rendering with `--tall`.
 
 ## Cast
 - `rahul`, `nikhil`, `shopkeeper`, `person1`, `person2`.

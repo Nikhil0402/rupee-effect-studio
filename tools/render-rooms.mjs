@@ -66,7 +66,7 @@ let done = 0;
 for (const id of stale) {
   const name = `${id}-${kind}`, props = path.resolve("out", ".room-props.json"), tmp = path.join(roomDir, `${name}.part.mp4`);
   fs.writeFileSync(props, JSON.stringify({ slug, scene: id, kind }));
-  if (!remotion(["render", bundle, "Room", tmp, `--props=${props}`, "--codec=h264", "--crf=15", "--jpeg-quality=92", "--muted", "--log=error", ...browser])) { console.error(`FAILED ${name}. Finished clips are kept.`); process.exit(1); }
+  if (!remotion(["render", bundle, "Room", tmp, `--props=${props}`, "--codec=h264", "--crf=15", "--jpeg-quality=95", "--muted", "--log=error", ...browser])) { console.error(`FAILED ${name}. Finished clips are kept.`); process.exit(1); }
   fs.renameSync(tmp, path.join(roomDir, `${name}.mp4`));
   index[name] = { file: `rooms/${name}.mp4`, key: planKey(runs.get(id)), code: codeKey(id) };
   fs.writeFileSync(indexFile, JSON.stringify(index, null, 1));

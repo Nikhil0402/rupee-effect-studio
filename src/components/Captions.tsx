@@ -25,7 +25,7 @@ export const Captions: React.FC<{ words: Word[]; offsetSeconds?: number; y?: num
       {shown.map((w, i) => {
         const active = startIdx + i === cur;
         return (
-          <span key={i} style={{ fontFamily: fonts.headline, fontSize: size, lineHeight: 1.15, color: active ? colors.ink : colors.paper, background: active ? colors.highlighter : "transparent", padding: "0 12px", borderRadius: 10, textShadow: active ? "none" : "0 4px 16px rgba(0,0,0,.8)" }}>
+          <span key={i} style={{ fontFamily: fonts.headline, fontSize: size, lineHeight: 1.15, color: active ? colors.ink : colors.paper, background: active ? colors.highlighter : "transparent", padding: "0 12px", borderRadius: 10, textShadow: active ? "none" : "0 0 10px rgba(0,0,0,.95), 0 0 22px rgba(0,0,0,.75), 0 4px 6px rgba(0,0,0,.9)" }}>
             {w.w}
           </span>
         );

@@ -21,13 +21,13 @@ export const SLOT_BOXES: Record<LayoutKind, Record<string, Box>> = {
     "upper-left": { x: 70, y: 50, w: 640, h: 300 },
     "upper-right": { x: 1210, y: 50, w: 640, h: 300 },
   },
-  // 9:16: visuals live in the top two thirds; captions sit around y=1400-1650.
+  // 9:16: one card at a time, above the faces (they sit just below the middle); captions sit around y=1400-1650.
   tall: {
     full: { x: 0, y: 0, w: 1080, h: 1920 },
     center: { x: 50, y: 330, w: 980, h: 980 },
-    left: { x: 60, y: 260, w: 960, h: 560 },
-    right: { x: 60, y: 840, w: 960, h: 520 },
-    top: { x: 50, y: 240, w: 980, h: 600 },
+    left: { x: 50, y: 110, w: 980, h: 790 },
+    right: { x: 50, y: 110, w: 980, h: 790 },
+    top: { x: 50, y: 110, w: 980, h: 790 },
     bottom: { x: 50, y: 860, w: 980, h: 480 },
     "lower-third": { x: 50, y: 1160, w: 980, h: 200 },
     "upper-left": { x: 60, y: 110, w: 460, h: 220 },

@@ -51,7 +51,8 @@
        0.35,
        1.2,
        -3.6
-      ]
+      ],
+      "tall": "mid:rahul"
      },
      {
       "at": 4.74,
@@ -1243,12 +1244,9 @@
       "rows": [
        {
         "text": "Interest",
-        "at": 0.1,
-        "tick": true
-       },
-       {
-        "text": "discount ne cover kiya",
-        "at": 0.5
+        "value": "cover hua",
+        "tone": "fix",
+        "at": 0.1
        },
        {
         "text": "Uske upar ka hissa",
@@ -2003,12 +2001,9 @@
       "rows": [
        {
         "text": "Interest",
-        "at": 0.1,
-        "tick": true
-       },
-       {
-        "text": "discount ne cover kiya",
-        "at": 0.4
+        "value": "cover hua",
+        "tone": "fix",
+        "at": 0.1
        },
        {
         "text": "Interest ka GST",
@@ -2325,7 +2320,7 @@
         "text": "Total ≈",
         "amount": "₹796",
         "tone": "cost",
-        "at": 7.34
+        "at": 6.69
        }
       ]
      }
@@ -2411,7 +2406,8 @@
     "time": "night",
     "camera": [
      {
-      "shot": "wide"
+      "shot": "wide",
+      "tall": "two"
      },
      {
       "at": 4,
@@ -2606,7 +2602,8 @@
     "time": "day",
     "camera": [
      {
-      "shot": "wide"
+      "shot": "wide",
+      "tall": "mid:rahul"
      },
      {
       "at": 4.2,
@@ -3440,7 +3437,8 @@
     "time": "day",
     "camera": [
      {
-      "shot": "wide"
+      "shot": "wide",
+      "tall": "two"
      },
      {
       "at": 5.8,

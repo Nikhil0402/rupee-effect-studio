@@ -38,8 +38,8 @@ export const RoomSchema = z.object({
   continue: z.boolean().optional(),    // same take as the previous scene: people and camera carry on from where they were
   speaker: z.union([z.string(), z.array(z.strictObject({ at: At.default(0), who: z.string() }))]).default("nikhil"), // whose mouth moves with the voice; "none" = nobody's
   camera: z.array(z.union([
-    z.strictObject({ at: At.default(0), shot: z.string() }),
-    z.strictObject({ at: At.default(0), pos: Vec3, look: Vec3 }),
+    z.strictObject({ at: At.default(0), shot: z.string(), tall: z.string().optional() }), // tall = another shot for the 9:16 version
+    z.strictObject({ at: At.default(0), pos: Vec3, look: Vec3, tall: z.string().optional() }),
   ])).default([]),
   cast: z.partialRecord(z.enum(["rahul", "nikhil", "shopkeeper", "person1", "person2"]), z.array(z.strictObject({
     at: At.default(0),

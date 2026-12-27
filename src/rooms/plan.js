@@ -143,30 +143,34 @@ export const actorAt = (run, who, t) => {
 
 // "mid:rahul@left" = a mid shot of Rahul with him on the left third (room for a graphic on the right).
 // "two" = everyone on set. "wide" or any other name = a shot from the set's own list.
+// `tall` on a camera key names a different shot for the 9:16 version. In 9:16 faces sit just below the middle: the card goes
+// above them and the captions below.
 function shotFrame(run, key, kind) {
+  if (kind === "tall" && (key.tall || key.pos)) key = { t: key.t, shot: key.tall ?? "two" };
   const L = layouts[run.set], fov = FOV[kind], tan = Math.tan((fov * Math.PI) / 360);
   if (key.pos) return { pos: key.pos, look: key.look };
   const m = /^(close|mid|full):([a-z0-9]+)(?:@(left|right))?$/.exec(key.shot);
-  const place = (who) => { const ks = run.cast[who]; if (!ks) throw new Error(`Shot "${key.shot}": ${who} is not in this room`); const M = L.marks[ks[keyAt(ks, key.t)].mark]; return { x: M.x, z: M.z, y: (M.y ?? 0) + (M.sit ? HEAD.sit : HEAD.stand) }; };
+  const place = (who, _i, _all, t = key.t) => { const ks = run.cast[who]; if (!ks) throw new Error(`Shot "${key.shot}": ${who} is not in this room`); const M = L.marks[ks[keyAt(ks, t)].mark]; return { x: M.x, z: M.z, y: (M.y ?? 0) + (M.sit ? HEAD.sit : HEAD.stand) }; };
   if (m) {
-    const s = place(m[2]), tall = SIZES[m[1]], d = tall / 2 / tan;
+    const s = place(m[2]), tall = SIZES[m[1]] * (kind === "tall" ? 1.35 : 1), d = tall / 2 / tan;
     const side = kind === "tall" ? 0 : { left: 1, right: -1 }[m[3]] ?? 0;
-    const off = side * tall * ASPECT[kind] * 0.2, ly = s.y - tall * { close: 0.12, mid: 0.2, full: 0.24 }[m[1]];
+    const off = side * tall * ASPECT[kind] * 0.2, ly = s.y + tall * (kind === "tall" ? 0.1 : { close: -0.12, mid: -0.2, full: -0.24 }[m[1]]);
     // the camera stands a little to one side, so the room has depth behind the character
     return { pos: [s.x + off * 1.0 + (side || 0.5) * d * 0.14, ly + 0.12, s.z + d], look: [s.x + off, ly, s.z] };
   }
   // a wide named shot would cut people off in 9:16, so without its own tall version it becomes "two"
   if (key.shot === "two" || (kind === "tall" && L.shots[key.shot] && !L.shots[key.shot].tall && Object.keys(run.cast).length)) {
-    const ps = Object.keys(run.cast).filter((w) => !run.cast[w][keyAt(run.cast[w], key.t)].hide && run.cast[w][0].t <= key.t + 3).map(place);
+    const ps = Object.keys(run.cast).filter((w) => !run.cast[w][keyAt(run.cast[w], key.t)].hide && run.cast[w][0].t <= key.t + 3).map((w) => place(w, 0, 0, kind === "tall" ? key.t + 1.5 : key.t));
     if (!ps.length) return shotFrame(run, { ...key, shot: "wide" }, kind);
     const xs = ps.map((p) => p.x), cx = (Math.min(...xs) + Math.max(...xs)) / 2, z = Math.max(...ps.map((p) => p.z));
-    const width = Math.max(...xs) - Math.min(...xs) + 1.5, d = Math.max(width / 2 / tan / ASPECT[kind], 1.95 / 2 / tan);
+    const width = Math.max(...xs) - Math.min(...xs) + (kind === "tall" ? 1.15 : 1.5), d = Math.max(width / 2 / tan / ASPECT[kind], 1.95 / 2 / tan);
     const top = Math.max(...ps.map((p) => p.y)); // look higher when someone is standing, to leave room above the head
     const cz = Math.min(1.2, z + d);
     if (kind === "tall") { // narrow frame: centre on where people appear, as whoever stands nearer sits further from the middle
       const L = ps.reduce((a, b) => (b.x < a.x ? b : a)), R = ps.reduce((a, b) => (b.x > a.x ? b : a)), dl = cz - L.z, dr = cz - R.z;
       const mid = (R.x * dl + L.x * dr) / (dl + dr);
-      return { pos: [mid, top - 0.1, cz], look: [mid, top - 0.44, z] };
+      const h = (cz - z) * 2 * tan;
+      return { pos: [mid, top + h * 0.08 + 0.1, cz], look: [mid, top + h * 0.08, z] };
     }
     return { pos: [cx + 0.25, top - 0.1, cz], look: [cx, top - 0.44, z] };
   }
