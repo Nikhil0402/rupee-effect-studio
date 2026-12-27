@@ -101,6 +101,8 @@ export const ThumbSchema = z.object({
   highlight: z.string(),
   figure: z.string().optional(),       // e.g. "−₹796" (red)
   visual: z.string().default("phone"), // see src/compositions/Thumbnail.tsx
+  rows: z.array(z.tuple([z.string(), z.string()])).max(4).optional(), // lines of the "bill" visual; the last is ringed in red
+  clause: z.boolean().optional(),      // a strip of fine print under the words
   score: z.number().min(1).max(10).optional(), // Trap Score badge (Decoders)
 });
 export const ThumbsSchema = z.object({ thumbs: z.array(ThumbSchema).min(1) });
