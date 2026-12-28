@@ -35,6 +35,7 @@ Slots (16:9 → 9:16): `full`, `center`, `left`, `right`, `top`, `bottom`, `lowe
 | `Stamp` | "SCREENSHOT THIS", "NOT FREE" | `text`, `tone`, `rotate` |
 | `Checklist` | The fix, with stamp | `title`, `items` [{`text`, `sub`, `at`}], `stamp`, `stampAt` |
 | `TrapScore` | The badge | `score` (1–10), `verdict`, `compact` |
+| `TrapPending` | The same badge still empty ("?"), small in the top-right corner, to keep the loop open before the reveal | `carryIn`/`carryOut` |
 | `Logo` | ₹ mark | `size` |
 | `Sting` | 3 s channel sting (slot ignored, full frame) | none |
 | `EndCard` | `mode: "long"` end-screen backdrop; `"short"` is added to Shorts automatically | `mode`, `next`, `line` |

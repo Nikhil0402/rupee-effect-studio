@@ -7,6 +7,7 @@ import { RupeeMeter } from "./RupeeMeter";
 import { Character } from "./Character";
 import { MoneyFlow } from "./MoneyFlow";
 import { TrapScore } from "./TrapScore";
+import { TrapPending } from "./TrapPending";
 import { Checklist } from "./Checklist";
 import { SplitCompare } from "./SplitCompare";
 import { Sting } from "./Sting";
@@ -54,6 +55,7 @@ export const registry: Record<string, { C: React.FC<any>; w: number; h: number; 
   KfsPage: { C: KfsPage, w: 840, h: 810 },
   FeeBounce: { C: FeeBounce, w: 840, h: 810 },
   Sting: { C: Sting, w: 1920, h: 1080, full: true },
+  TrapPending: { C: TrapPending, w: 1920, h: 1080, full: true },
   EndCard: { C: EndCard, w: 1920, h: 1080, full: true },
 };
 
