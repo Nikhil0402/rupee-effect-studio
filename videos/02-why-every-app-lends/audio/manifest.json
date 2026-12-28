@@ -2,13 +2,13 @@
  "provider": "drama3",
  "voice": "nikhil-energetic",
  "sampleRate": 44100,
- "generated": "2026-12-28T08:53:20",
+ "generated": "2026-12-28T11:47:05",
  "scenes": [
   {
    "id": "s01",
    "file": "audio/scenes/s01.wav",
-   "duration": 5.83,
-   "env": "019999757677655310587401343753000677412545776200586445787765544534310000000056006877876225788433676667664100024366000047687677687755665456666400044166544344024232332433222210",
+   "duration": 5.72,
+   "env": "032688876676668730357763135537651000576312877765100377766777775446665442000000003640347777620488434677762000013435300028887676788620065477772100065776564771055544333223210",
    "sentences": [
     {
      "text": "Rahul ne app se ek lakh ka loan liya.",
@@ -28,100 +28,100 @@
       {
        "w": "app",
        "start": 0.58,
-       "end": 0.8
+       "end": 0.86
       },
       {
        "w": "se",
-       "start": 0.8,
-       "end": 1.02
+       "start": 0.86,
+       "end": 1.12
       },
       {
        "w": "ek",
-       "start": 1.02,
-       "end": 1.3
+       "start": 1.12,
+       "end": 1.38
       },
       {
        "w": "lakh",
-       "start": 1.3,
-       "end": 1.56
+       "start": 1.38,
+       "end": 1.7
       },
       {
        "w": "ka",
-       "start": 1.56,
-       "end": 1.74
+       "start": 1.7,
+       "end": 1.88
       },
       {
        "w": "loan",
-       "start": 1.74,
-       "end": 1.98
+       "start": 1.88,
+       "end": 2.08
       },
       {
        "w": "liya",
-       "start": 1.98,
+       "start": 2.08,
        "end": 2.38
       }
      ]
     },
     {
      "text": "Account mein aaye, sattaanve hazaar chhe sau chaalees.",
-     "start": 2.52,
-     "end": 5.74,
+     "start": 2.64,
+     "end": 5.64,
      "words": [
       {
        "w": "Account",
-       "start": 2.52,
-       "end": 2.96
+       "start": 2.64,
+       "end": 3.06
       },
       {
        "w": "mein",
-       "start": 2.96,
-       "end": 3.18
+       "start": 3.06,
+       "end": 3.28
       },
       {
        "w": "aaye",
-       "start": 3.18,
-       "end": 3.44
+       "start": 3.28,
+       "end": 3.5
       },
       {
        "w": "sattaanve",
-       "start": 3.44,
-       "end": 4.34
+       "start": 3.94,
+       "end": 4.36
       },
       {
        "w": "hazaar",
-       "start": 4.34,
-       "end": 4.76
+       "start": 4.36,
+       "end": 4.72
       },
       {
        "w": "chhe",
-       "start": 4.76,
-       "end": 4.97
+       "start": 4.72,
+       "end": 4.94
       },
       {
        "w": "sau",
-       "start": 4.97,
-       "end": 5.18
+       "start": 4.94,
+       "end": 5.16
       },
       {
        "w": "chaalees",
-       "start": 5.18,
-       "end": 5.74
+       "start": 5.16,
+       "end": 5.64
       }
      ]
     }
    ],
-   "key": "7192ce3a2a5fa3c6"
+   "key": "0e40826598573ce1"
   },
   {
    "id": "s02",
    "file": "audio/scenes/s02.wav",
-   "duration": 2.32,
-   "env": "005651000157888765676410000000057463552000001377212656775037246432210",
+   "duration": 2.621,
+   "env": "036865500018777776667787740000025777740000387774125678776022135766753000000000",
    "sentences": [
     {
      "text": "[shocked] Aur EMI?",
      "start": 0.0,
-     "end": 0.84,
+     "end": 0.78,
      "words": [
       {
        "w": "Aur",
@@ -131,39 +131,39 @@
       {
        "w": "EMI",
        "start": 0.26,
-       "end": 0.84
+       "end": 0.78
       }
      ]
     },
     {
      "text": "Poore ek lakh pe!",
-     "start": 0.84,
-     "end": 2.32,
+     "start": 0.78,
+     "end": 2.26,
      "words": [
       {
        "w": "Poore",
-       "start": 0.84,
-       "end": 1.38
+       "start": 0.78,
+       "end": 1.4
       },
       {
        "w": "ek",
-       "start": 1.38,
+       "start": 1.4,
        "end": 1.7
       },
       {
        "w": "lakh",
        "start": 1.7,
-       "end": 1.98
+       "end": 2.0
       },
       {
        "w": "pe",
-       "start": 1.98,
-       "end": 2.32
+       "start": 2.0,
+       "end": 2.26
       }
      ]
     }
    ],
-   "key": "ffd85d3c61edafb5"
+   "key": "f48059d43535f753"
   },
   {
    "id": "s03",
@@ -498,10 +498,8186 @@
    "key": "21dc5b84d7b8b831"
   },
   {
+   "id": "s05",
+   "file": "audio/scenes/s05.wav",
+   "duration": 6.71,
+   "env": "013325766531216400047309831475444321000000003214776764056002665554235752213433322220000000005666996424499788400000053876670001187654300000000067667787653477732462474313465334427431059866877754225534410",
+   "sentences": [
+    {
+     "text": "Scene sabko pata hai.",
+     "start": 0.0,
+     "end": 1.16,
+     "words": [
+      {
+       "w": "Scene",
+       "start": 0.0,
+       "end": 0.36
+      },
+      {
+       "w": "sabko",
+       "start": 0.62,
+       "end": 0.72
+      },
+      {
+       "w": "pata",
+       "start": 0.72,
+       "end": 1.02
+      },
+      {
+       "w": "hai",
+       "start": 1.02,
+       "end": 1.16
+      }
+     ]
+    },
+    {
+     "text": "Goa ka plan chal raha hai.",
+     "start": 1.48,
+     "end": 3.02,
+     "words": [
+      {
+       "w": "Goa",
+       "start": 1.48,
+       "end": 1.78
+      },
+      {
+       "w": "ka",
+       "start": 1.78,
+       "end": 1.92
+      },
+      {
+       "w": "plan",
+       "start": 1.92,
+       "end": 2.2
+      },
+      {
+       "w": "chal",
+       "start": 2.2,
+       "end": 2.4
+      },
+      {
+       "w": "raha",
+       "start": 2.4,
+       "end": 2.6
+      },
+      {
+       "w": "hai",
+       "start": 2.6,
+       "end": 3.02
+      }
+     ]
+    },
+    {
+     "text": "Aur is baar, chamatkaar!",
+     "start": 3.02,
+     "end": 4.48,
+     "words": [
+      {
+       "w": "Aur",
+       "start": 3.02,
+       "end": 3.22
+      },
+      {
+       "w": "is",
+       "start": 3.22,
+       "end": 3.38
+      },
+      {
+       "w": "baar",
+       "start": 3.38,
+       "end": 3.68
+      },
+      {
+       "w": "chamatkaar",
+       "start": 4.14,
+       "end": 4.48
+      }
+     ]
+    },
+    {
+     "text": "Plan WhatsApp group se bahar aa gaya.",
+     "start": 4.48,
+     "end": 6.68,
+     "words": [
+      {
+       "w": "Plan",
+       "start": 4.48,
+       "end": 5.02
+      },
+      {
+       "w": "WhatsApp",
+       "start": 5.02,
+       "end": 5.54
+      },
+      {
+       "w": "group",
+       "start": 5.54,
+       "end": 5.76
+      },
+      {
+       "w": "se",
+       "start": 5.76,
+       "end": 5.94
+      },
+      {
+       "w": "bahar",
+       "start": 5.94,
+       "end": 6.3
+      },
+      {
+       "w": "aa",
+       "start": 6.3,
+       "end": 6.3
+      },
+      {
+       "w": "gaya",
+       "start": 6.3,
+       "end": 6.68
+      }
+     ]
+    }
+   ],
+   "key": "0c4252cc39979ae2"
+  },
+  {
+   "id": "s06",
+   "file": "audio/scenes/s06.wav",
+   "duration": 8.43,
+   "env": "023466571239855630039757710167675033754410000000376895420036664066433956445534311344443200000000176658886426677652764176776775431000000003564935640003884026677630036755566766545975377664533100000000477265865431000000002677756983964445663345554264443100",
+   "sentences": [
+    {
+     "text": "Bas budget thoda tight hai.",
+     "start": 0.0,
+     "end": 1.74,
+     "words": [
+      {
+       "w": "Bas",
+       "start": 0.0,
+       "end": 0.24
+      },
+      {
+       "w": "budget",
+       "start": 0.24,
+       "end": 0.64
+      },
+      {
+       "w": "thoda",
+       "start": 0.64,
+       "end": 1.08
+      },
+      {
+       "w": "tight",
+       "start": 1.08,
+       "end": 1.447
+      },
+      {
+       "w": "hai",
+       "start": 1.447,
+       "end": 1.74
+      }
+     ]
+    },
+    {
+     "text": "Tabhi phone pe banner aata hai.",
+     "start": 1.74,
+     "end": 2.908,
+     "words": [
+      {
+       "w": "Tabhi",
+       "start": 1.74,
+       "end": 2.0
+      },
+      {
+       "w": "phone",
+       "start": 2.0,
+       "end": 2.0
+      },
+      {
+       "w": "pe",
+       "start": 2.0,
+       "end": 2.42
+      },
+      {
+       "w": "banner",
+       "start": 2.42,
+       "end": 2.608
+      },
+      {
+       "w": "aata",
+       "start": 2.608,
+       "end": 2.758
+      },
+      {
+       "w": "hai",
+       "start": 2.758,
+       "end": 2.908
+      }
+     ]
+    },
+    {
+     "text": "\"Congratulations Rahul!",
+     "start": 2.908,
+     "end": 3.809,
+     "words": [
+      {
+       "w": "Congratulations",
+       "start": 2.908,
+       "end": 3.547
+      },
+      {
+       "w": "Rahul",
+       "start": 3.547,
+       "end": 3.809
+      }
+     ]
+    },
+    {
+     "text": "Aapka ek lakh ka loan ready hai.",
+     "start": 3.809,
+     "end": 5.943,
+     "words": [
+      {
+       "w": "Aapka",
+       "start": 3.809,
+       "end": 3.997
+      },
+      {
+       "w": "ek",
+       "start": 3.997,
+       "end": 4.11
+      },
+      {
+       "w": "lakh",
+       "start": 4.11,
+       "end": 4.26
+      },
+      {
+       "w": "ka",
+       "start": 4.26,
+       "end": 4.9
+      },
+      {
+       "w": "loan",
+       "start": 4.9,
+       "end": 5.221
+      },
+      {
+       "w": "ready",
+       "start": 5.221,
+       "end": 5.622
+      },
+      {
+       "w": "hai",
+       "start": 5.622,
+       "end": 5.943
+      }
+     ]
+    },
+    {
+     "text": "Interest, chaudah percent se shuru.\"",
+     "start": 5.943,
+     "end": 8.43,
+     "words": [
+      {
+       "w": "Interest",
+       "start": 5.943,
+       "end": 6.745
+      },
+      {
+       "w": "chaudah",
+       "start": 6.745,
+       "end": 7.146
+      },
+      {
+       "w": "percent",
+       "start": 7.146,
+       "end": 7.708
+      },
+      {
+       "w": "se",
+       "start": 7.708,
+       "end": 7.949
+      },
+      {
+       "w": "shuru",
+       "start": 7.949,
+       "end": 8.43
+      }
+     ]
+    }
+   ],
+   "key": "3f97d9bb4e107167"
+  },
+  {
+   "id": "s07",
+   "file": "audio/scenes/s07.wav",
+   "duration": 6.697,
+   "env": "02334654244555400356665667764100000056898777665665365213766663013366520000000046686300965314841687667730044764100000000343369976786466401000000001986724502766551033000000000097765527874057666427344420",
+   "sentences": [
+    {
+     "text": "Na bank ki line, na manager ke nakhre, na papa ka lecture.",
+     "start": 0.0,
+     "end": 3.7,
+     "words": [
+      {
+       "w": "Na",
+       "start": 0.0,
+       "end": 0.28
+      },
+      {
+       "w": "bank",
+       "start": 0.28,
+       "end": 0.68
+      },
+      {
+       "w": "ki",
+       "start": 0.68,
+       "end": 0.68
+      },
+      {
+       "w": "line",
+       "start": 0.68,
+       "end": 0.92
+      },
+      {
+       "w": "na",
+       "start": 1.14,
+       "end": 1.36
+      },
+      {
+       "w": "manager",
+       "start": 1.36,
+       "end": 1.78
+      },
+      {
+       "w": "ke",
+       "start": 1.78,
+       "end": 1.9
+      },
+      {
+       "w": "nakhre",
+       "start": 1.9,
+       "end": 2.28
+      },
+      {
+       "w": "na",
+       "start": 2.6,
+       "end": 2.8
+      },
+      {
+       "w": "papa",
+       "start": 2.8,
+       "end": 3.12
+      },
+      {
+       "w": "ka",
+       "start": 3.12,
+       "end": 3.26
+      },
+      {
+       "w": "lecture",
+       "start": 3.26,
+       "end": 3.7
+      }
+     ]
+    },
+    {
+     "text": "Do minute, paanch tap, paisa account mein.",
+     "start": 3.92,
+     "end": 6.66,
+     "words": [
+      {
+       "w": "Do",
+       "start": 3.92,
+       "end": 4.24
+      },
+      {
+       "w": "minute",
+       "start": 4.24,
+       "end": 4.58
+      },
+      {
+       "w": "paanch",
+       "start": 4.8,
+       "end": 5.08
+      },
+      {
+       "w": "tap",
+       "start": 5.08,
+       "end": 5.4
+      },
+      {
+       "w": "paisa",
+       "start": 5.72,
+       "end": 6.1
+      },
+      {
+       "w": "account",
+       "start": 6.1,
+       "end": 6.44
+      },
+      {
+       "w": "mein",
+       "start": 6.44,
+       "end": 6.66
+      }
+     ]
+    }
+   ],
+   "key": "ea6c9f6cc02e2962"
+  },
+  {
+   "id": "s08",
+   "file": "audio/scenes/s08.wav",
+   "duration": 6.52,
+   "env": "001456420026877500003520036873004176646776556776310000000045667776766462674458767620255556643100000000099977565510000000000000000483005997108967658510007740036863006851287753477777777664410274330",
+   "sentences": [
+    {
+     "text": "[sarcastic] Aur app kitna caring hai!",
+     "start": 0.0,
+     "end": 1.68,
+     "words": [
+      {
+       "w": "Aur",
+       "start": 0.0,
+       "end": 0.28
+      },
+      {
+       "w": "app",
+       "start": 0.28,
+       "end": 0.6
+      },
+      {
+       "w": "kitna",
+       "start": 0.6,
+       "end": 1.02
+      },
+      {
+       "w": "caring",
+       "start": 1.02,
+       "end": 1.44
+      },
+      {
+       "w": "hai",
+       "start": 1.44,
+       "end": 1.68
+      }
+     ]
+    },
+    {
+     "text": "Naam se bulata hai.",
+     "start": 1.98,
+     "end": 3.12,
+     "words": [
+      {
+       "w": "Naam",
+       "start": 1.98,
+       "end": 2.3
+      },
+      {
+       "w": "se",
+       "start": 2.3,
+       "end": 2.48
+      },
+      {
+       "w": "bulata",
+       "start": 2.48,
+       "end": 2.92
+      },
+      {
+       "w": "hai",
+       "start": 2.92,
+       "end": 3.12
+      }
+     ]
+    },
+    {
+     "text": "Itni izzat toh office mein bhi nahi milti.",
+     "start": 4.0,
+     "end": 6.4,
+     "words": [
+      {
+       "w": "Itni",
+       "start": 4.0,
+       "end": 4.6
+      },
+      {
+       "w": "izzat",
+       "start": 4.6,
+       "end": 4.98
+      },
+      {
+       "w": "toh",
+       "start": 4.98,
+       "end": 5.2
+      },
+      {
+       "w": "office",
+       "start": 5.2,
+       "end": 5.58
+      },
+      {
+       "w": "mein",
+       "start": 5.58,
+       "end": 5.82
+      },
+      {
+       "w": "bhi",
+       "start": 5.82,
+       "end": 5.88
+      },
+      {
+       "w": "nahi",
+       "start": 5.88,
+       "end": 6.1
+      },
+      {
+       "w": "milti",
+       "start": 6.1,
+       "end": 6.4
+      }
+     ]
+    }
+   ],
+   "key": "2c655d63e183e68c"
+  },
+  {
+   "id": "s09",
+   "file": "audio/scenes/s09.wav",
+   "duration": 5.0,
+   "env": "068877765666469856300000000033366531368761247765553200000000205112555305567454353333200000000204200266885000177200346100007967574896258756666554344300",
+   "sentences": [
+    {
+     "text": "Aur yahi woh chahte hain ki aap sochein.",
+     "start": 0.0,
+     "end": 2.78,
+     "words": [
+      {
+       "w": "Aur",
+       "start": 0.0,
+       "end": 0.22
+      },
+      {
+       "w": "yahi",
+       "start": 0.22,
+       "end": 0.64
+      },
+      {
+       "w": "woh",
+       "start": 0.64,
+       "end": 1.18
+      },
+      {
+       "w": "chahte",
+       "start": 1.18,
+       "end": 1.54
+      },
+      {
+       "w": "hain",
+       "start": 1.54,
+       "end": 1.78
+      },
+      {
+       "w": "ki",
+       "start": 1.78,
+       "end": 2.16
+      },
+      {
+       "w": "aap",
+       "start": 2.16,
+       "end": 2.38
+      },
+      {
+       "w": "sochein",
+       "start": 2.38,
+       "end": 2.78
+      }
+     ]
+    },
+    {
+     "text": "Ki app aapko paisa de raha hai.",
+     "start": 2.86,
+     "end": 4.9,
+     "words": [
+      {
+       "w": "Ki",
+       "start": 2.86,
+       "end": 3.24
+      },
+      {
+       "w": "app",
+       "start": 3.58,
+       "end": 3.78
+      },
+      {
+       "w": "aapko",
+       "start": 3.78,
+       "end": 3.9
+      },
+      {
+       "w": "paisa",
+       "start": 3.9,
+       "end": 4.4
+      },
+      {
+       "w": "de",
+       "start": 4.4,
+       "end": 4.72
+      },
+      {
+       "w": "raha",
+       "start": 4.72,
+       "end": 4.72
+      },
+      {
+       "w": "hai",
+       "start": 4.72,
+       "end": 4.9
+      }
+     ]
+    }
+   ],
+   "key": "ffb6e953dc568ae2"
+  },
+  {
+   "id": "s10",
+   "file": "audio/scenes/s10.wav",
+   "duration": 11.794,
+   "env": "06763598500007575365022000000001851000057458733486686000175544664220267640001566562046662016666764315555431000000015558877872374366662666676205730146445677763444300000000013478305875687644654430000000054457666787656666655775105741365420166675000022267775107853168864264555014443300000000577637887118730002878740123873136788755786676557424424201200000000",
+   "sentences": [
+    {
+     "text": "Ab ek twist.",
+     "start": 0.0,
+     "end": 0.78,
+     "words": [
+      {
+       "w": "Ab",
+       "start": 0.0,
+       "end": 0.2
+      },
+      {
+       "w": "ek",
+       "start": 0.2,
+       "end": 0.38
+      },
+      {
+       "w": "twist",
+       "start": 0.38,
+       "end": 0.78
+      }
+     ]
+    },
+    {
+     "text": "Ek bahut badi payment app ki apni terms mein, loan ke baare mein ek line hai.",
+     "start": 0.78,
+     "end": 5.42,
+     "words": [
+      {
+       "w": "Ek",
+       "start": 0.78,
+       "end": 1.22
+      },
+      {
+       "w": "bahut",
+       "start": 1.22,
+       "end": 1.56
+      },
+      {
+       "w": "badi",
+       "start": 1.56,
+       "end": 1.76
+      },
+      {
+       "w": "payment",
+       "start": 1.76,
+       "end": 2.24
+      },
+      {
+       "w": "app",
+       "start": 2.24,
+       "end": 2.48
+      },
+      {
+       "w": "ki",
+       "start": 2.48,
+       "end": 2.64
+      },
+      {
+       "w": "apni",
+       "start": 2.64,
+       "end": 2.98
+      },
+      {
+       "w": "terms",
+       "start": 2.98,
+       "end": 3.36
+      },
+      {
+       "w": "mein",
+       "start": 3.36,
+       "end": 3.84
+      },
+      {
+       "w": "loan",
+       "start": 3.84,
+       "end": 4.14
+      },
+      {
+       "w": "ke",
+       "start": 4.14,
+       "end": 4.3
+      },
+      {
+       "w": "baare",
+       "start": 4.3,
+       "end": 4.54
+      },
+      {
+       "w": "mein",
+       "start": 4.54,
+       "end": 4.74
+      },
+      {
+       "w": "ek",
+       "start": 4.74,
+       "end": 4.9
+      },
+      {
+       "w": "line",
+       "start": 4.9,
+       "end": 5.28
+      },
+      {
+       "w": "hai",
+       "start": 5.28,
+       "end": 5.42
+      }
+     ]
+    },
+    {
+     "text": "Woh padhoge, toh samajh aayega ki jisko aap thank you bol rahe the, usne toh ek rupaya bhi nahi diya.",
+     "start": 5.42,
+     "end": 11.48,
+     "words": [
+      {
+       "w": "Woh",
+       "start": 5.42,
+       "end": 5.92
+      },
+      {
+       "w": "padhoge",
+       "start": 5.92,
+       "end": 6.38
+      },
+      {
+       "w": "toh",
+       "start": 6.38,
+       "end": 6.78
+      },
+      {
+       "w": "samajh",
+       "start": 6.78,
+       "end": 7.44
+      },
+      {
+       "w": "aayega",
+       "start": 7.44,
+       "end": 7.44
+      },
+      {
+       "w": "ki",
+       "start": 7.44,
+       "end": 7.62
+      },
+      {
+       "w": "jisko",
+       "start": 7.62,
+       "end": 7.98
+      },
+      {
+       "w": "aap",
+       "start": 7.98,
+       "end": 8.16
+      },
+      {
+       "w": "thank",
+       "start": 8.16,
+       "end": 8.447
+      },
+      {
+       "w": "you",
+       "start": 8.447,
+       "end": 8.62
+      },
+      {
+       "w": "bol",
+       "start": 8.62,
+       "end": 8.86
+      },
+      {
+       "w": "rahe",
+       "start": 8.86,
+       "end": 9.08
+      },
+      {
+       "w": "the",
+       "start": 9.08,
+       "end": 9.38
+      },
+      {
+       "w": "usne",
+       "start": 9.38,
+       "end": 9.88
+      },
+      {
+       "w": "toh",
+       "start": 9.88,
+       "end": 10.08
+      },
+      {
+       "w": "ek",
+       "start": 10.08,
+       "end": 10.4
+      },
+      {
+       "w": "rupaya",
+       "start": 10.4,
+       "end": 10.8
+      },
+      {
+       "w": "bhi",
+       "start": 10.8,
+       "end": 10.94
+      },
+      {
+       "w": "nahi",
+       "start": 10.94,
+       "end": 11.2
+      },
+      {
+       "w": "diya",
+       "start": 11.2,
+       "end": 11.48
+      }
+     ]
+    }
+   ],
+   "key": "4a01fa9410525563"
+  },
+  {
    "id": "s11",
    "file": null,
    "duration": 0,
    "sentences": []
+  },
+  {
+   "id": "s12",
+   "file": "audio/scenes/s12.wav",
+   "duration": 11.882,
+   "env": "04976689644458999989996566644300000000057763013467832027654455510000000055776545856410430154002444555563465200155553000035666530001633325543002575326400056556788400363414533034323431014333104321000000002355535764000000157873444420000006653105744673125421354432210000000015762576577878632457656764010000000075745785000026772000095562046750089679988865553120",
+   "sentences": [
+    {
+     "text": "Toh woh line yeh rahi.",
+     "start": 0.0,
+     "end": 0.98,
+     "words": [
+      {
+       "w": "Toh",
+       "start": 0.0,
+       "end": 0.16
+      },
+      {
+       "w": "woh",
+       "start": 0.16,
+       "end": 0.3
+      },
+      {
+       "w": "line",
+       "start": 0.3,
+       "end": 0.6
+      },
+      {
+       "w": "yeh",
+       "start": 0.6,
+       "end": 0.76
+      },
+      {
+       "w": "rahi",
+       "start": 0.76,
+       "end": 0.98
+      }
+     ]
+    },
+    {
+     "text": "App bolta hai, main bas \"a technology platform for display of Loan Facility offers\" hoon.",
+     "start": 1.26,
+     "end": 6.74,
+     "words": [
+      {
+       "w": "App",
+       "start": 1.26,
+       "end": 1.5
+      },
+      {
+       "w": "bolta",
+       "start": 1.5,
+       "end": 1.94
+      },
+      {
+       "w": "hai",
+       "start": 1.94,
+       "end": 2.18
+      },
+      {
+       "w": "main",
+       "start": 2.42,
+       "end": 2.62
+      },
+      {
+       "w": "bas",
+       "start": 2.62,
+       "end": 2.8
+      },
+      {
+       "w": "a",
+       "start": 2.8,
+       "end": 2.94
+      },
+      {
+       "w": "technology",
+       "start": 2.94,
+       "end": 3.6
+      },
+      {
+       "w": "platform",
+       "start": 3.6,
+       "end": 4.2
+      },
+      {
+       "w": "for",
+       "start": 4.2,
+       "end": 4.42
+      },
+      {
+       "w": "display",
+       "start": 4.42,
+       "end": 4.86
+      },
+      {
+       "w": "of",
+       "start": 4.86,
+       "end": 5.06
+      },
+      {
+       "w": "Loan",
+       "start": 5.06,
+       "end": 5.4
+      },
+      {
+       "w": "Facility",
+       "start": 5.4,
+       "end": 5.9
+      },
+      {
+       "w": "offers",
+       "start": 5.9,
+       "end": 6.28
+      },
+      {
+       "w": "hoon",
+       "start": 6.28,
+       "end": 6.74
+      }
+     ]
+    },
+    {
+     "text": "Yaani, main sirf offer dikhata hoon.",
+     "start": 6.74,
+     "end": 8.96,
+     "words": [
+      {
+       "w": "Yaani",
+       "start": 6.74,
+       "end": 7.06
+      },
+      {
+       "w": "main",
+       "start": 7.06,
+       "end": 7.48
+      },
+      {
+       "w": "sirf",
+       "start": 7.48,
+       "end": 7.72
+      },
+      {
+       "w": "offer",
+       "start": 7.72,
+       "end": 8.12
+      },
+      {
+       "w": "dikhata",
+       "start": 8.12,
+       "end": 8.56
+      },
+      {
+       "w": "hoon",
+       "start": 8.56,
+       "end": 8.96
+      }
+     ]
+    },
+    {
+     "text": "Aur loan agreement?",
+     "start": 8.96,
+     "end": 9.98,
+     "words": [
+      {
+       "w": "Aur",
+       "start": 8.96,
+       "end": 9.18
+      },
+      {
+       "w": "loan",
+       "start": 9.18,
+       "end": 9.46
+      },
+      {
+       "w": "agreement",
+       "start": 9.46,
+       "end": 9.98
+      }
+     ]
+    },
+    {
+     "text": "Usme app party hi nahi hai!",
+     "start": 10.32,
+     "end": 11.78,
+     "words": [
+      {
+       "w": "Usme",
+       "start": 10.32,
+       "end": 10.54
+      },
+      {
+       "w": "app",
+       "start": 10.54,
+       "end": 10.82
+      },
+      {
+       "w": "party",
+       "start": 10.82,
+       "end": 11.2
+      },
+      {
+       "w": "hi",
+       "start": 11.2,
+       "end": 11.4
+      },
+      {
+       "w": "nahi",
+       "start": 11.4,
+       "end": 11.7
+      },
+      {
+       "w": "hai",
+       "start": 11.7,
+       "end": 11.78
+      }
+     ]
+    }
+   ],
+   "key": "07c0e98744492191"
+  },
+  {
+   "id": "s13",
+   "file": "audio/scenes/s13.wav",
+   "duration": 3.232,
+   "env": "017521274105300011111110000000000445135643210067776216878766530000005256530798779868776543225542",
+   "sentences": [
+    {
+     "text": "[laughs] Matlab app hai, rishte wali aunty!",
+     "start": 0.88,
+     "end": 3.14,
+     "words": [
+      {
+       "w": "Matlab",
+       "start": 0.88,
+       "end": 1.48
+      },
+      {
+       "w": "app",
+       "start": 1.48,
+       "end": 1.78
+      },
+      {
+       "w": "hai",
+       "start": 1.78,
+       "end": 1.98
+      },
+      {
+       "w": "rishte",
+       "start": 1.98,
+       "end": 2.18
+      },
+      {
+       "w": "wali",
+       "start": 2.18,
+       "end": 2.84
+      },
+      {
+       "w": "aunty",
+       "start": 2.84,
+       "end": 3.14
+      }
+     ]
+    }
+   ],
+   "key": "e83becd4a4ded439"
+  },
+  {
+   "id": "s14",
+   "file": "audio/scenes/s14.wav",
+   "duration": 12.078,
+   "env": "01122455224542000003554115210067346535413551034332200000000142576235530000000023338679954761241887775201567664410000000001135688124466673157766865544332000000002434779688315777304457773203575642014323220000000033476410176100771000246521000004556512850239964653210000000009634422045643751353201554157502786688888888875200000000047655316521752066500067777779977300",
+   "sentences": [
+    {
+     "text": "Socho.",
+     "start": 0.0,
+     "end": 0.44,
+     "words": [
+      {
+       "w": "Socho",
+       "start": 0.0,
+       "end": 0.44
+      }
+     ]
+    },
+    {
+     "text": "Aunty photo dikhati hai.",
+     "start": 0.58,
+     "end": 1.7,
+     "words": [
+      {
+       "w": "Aunty",
+       "start": 0.58,
+       "end": 0.92
+      },
+      {
+       "w": "photo",
+       "start": 0.92,
+       "end": 1.22
+      },
+      {
+       "w": "dikhati",
+       "start": 1.22,
+       "end": 1.6
+      },
+      {
+       "w": "hai",
+       "start": 1.6,
+       "end": 1.7
+      }
+     ]
+    },
+    {
+     "text": "\"Beta, bahut achha rishta hai, haath se nikal jaayega!\"",
+     "start": 2.0,
+     "end": 5.06,
+     "words": [
+      {
+       "w": "Beta",
+       "start": 2.0,
+       "end": 2.34
+      },
+      {
+       "w": "bahut",
+       "start": 2.64,
+       "end": 2.98
+      },
+      {
+       "w": "achha",
+       "start": 2.98,
+       "end": 3.22
+      },
+      {
+       "w": "rishta",
+       "start": 3.22,
+       "end": 3.56
+      },
+      {
+       "w": "hai",
+       "start": 3.56,
+       "end": 3.72
+      },
+      {
+       "w": "haath",
+       "start": 4.0,
+       "end": 4.32
+      },
+      {
+       "w": "se",
+       "start": 4.32,
+       "end": 4.46
+      },
+      {
+       "w": "nikal",
+       "start": 4.46,
+       "end": 4.7
+      },
+      {
+       "w": "jaayega",
+       "start": 4.7,
+       "end": 5.06
+      }
+     ]
+    },
+    {
+     "text": "Dono taraf baat karati hai.",
+     "start": 5.4,
+     "end": 6.72,
+     "words": [
+      {
+       "w": "Dono",
+       "start": 5.4,
+       "end": 5.68
+      },
+      {
+       "w": "taraf",
+       "start": 5.68,
+       "end": 5.92
+      },
+      {
+       "w": "baat",
+       "start": 5.92,
+       "end": 6.2
+      },
+      {
+       "w": "karati",
+       "start": 6.2,
+       "end": 6.38
+      },
+      {
+       "w": "hai",
+       "start": 6.6,
+       "end": 6.72
+      }
+     ]
+    },
+    {
+     "text": "Rishta pakka, aunty khush.",
+     "start": 7.0,
+     "end": 8.7,
+     "words": [
+      {
+       "w": "Rishta",
+       "start": 7.0,
+       "end": 7.38
+      },
+      {
+       "w": "pakka",
+       "start": 7.38,
+       "end": 7.82
+      },
+      {
+       "w": "aunty",
+       "start": 8.04,
+       "end": 8.34
+      },
+      {
+       "w": "khush",
+       "start": 8.34,
+       "end": 8.7
+      }
+     ]
+    },
+    {
+     "text": "Par shaadi kiske saath nibhani hai?",
+     "start": 8.96,
+     "end": 10.54,
+     "words": [
+      {
+       "w": "Par",
+       "start": 8.96,
+       "end": 9.14
+      },
+      {
+       "w": "shaadi",
+       "start": 9.14,
+       "end": 9.52
+      },
+      {
+       "w": "kiske",
+       "start": 9.52,
+       "end": 9.84
+      },
+      {
+       "w": "saath",
+       "start": 9.84,
+       "end": 10.04
+      },
+      {
+       "w": "nibhani",
+       "start": 10.04,
+       "end": 10.42
+      },
+      {
+       "w": "hai",
+       "start": 10.42,
+       "end": 10.54
+      }
+     ]
+    },
+    {
+     "text": "Aunty ke saath toh nahi!",
+     "start": 10.82,
+     "end": 12.04,
+     "words": [
+      {
+       "w": "Aunty",
+       "start": 10.82,
+       "end": 11.2
+      },
+      {
+       "w": "ke",
+       "start": 11.2,
+       "end": 11.36
+      },
+      {
+       "w": "saath",
+       "start": 11.36,
+       "end": 11.56
+      },
+      {
+       "w": "toh",
+       "start": 11.56,
+       "end": 11.68
+      },
+      {
+       "w": "nahi",
+       "start": 11.68,
+       "end": 12.04
+      }
+     ]
+    }
+   ],
+   "key": "8b719da7f72980f2"
+  },
+  {
+   "id": "s15",
+   "file": "audio/scenes/s15.wav",
+   "duration": 12.713,
+   "env": "012454354457400067776543442255420000000003577412100000000046665450196400000000034117775642200000000157653100473000000004576544013354330242000000002588788840000024789999767530000000003488444277687721066766555899876247543154332200000000435555573000175656365554322000000002455653551000689888777776643533201333332000000000267745566037766666787778730067644433567740000544678768766543430",
+   "sentences": [
+    {
+     "text": "Yahan bhi teen log hain.",
+     "start": 0.0,
+     "end": 1.08,
+     "words": [
+      {
+       "w": "Yahan",
+       "start": 0.0,
+       "end": 0.22
+      },
+      {
+       "w": "bhi",
+       "start": 0.22,
+       "end": 0.46
+      },
+      {
+       "w": "teen",
+       "start": 0.46,
+       "end": 0.7
+      },
+      {
+       "w": "log",
+       "start": 0.7,
+       "end": 0.92
+      },
+      {
+       "w": "hain",
+       "start": 0.92,
+       "end": 1.08
+      }
+     ]
+    },
+    {
+     "text": "Ek, aap.",
+     "start": 1.34,
+     "end": 2.22,
+     "words": [
+      {
+       "w": "Ek",
+       "start": 1.34,
+       "end": 1.64
+      },
+      {
+       "w": "aap",
+       "start": 1.64,
+       "end": 2.22
+      }
+     ]
+    },
+    {
+     "text": "Do, app, yaani aunty.",
+     "start": 2.22,
+     "end": 4.62,
+     "words": [
+      {
+       "w": "Do",
+       "start": 2.22,
+       "end": 2.96
+      },
+      {
+       "w": "app",
+       "start": 2.96,
+       "end": 3.64
+      },
+      {
+       "w": "yaani",
+       "start": 3.64,
+       "end": 4.08
+      },
+      {
+       "w": "aunty",
+       "start": 4.08,
+       "end": 4.62
+      }
+     ]
+    },
+    {
+     "text": "Teen, lender.",
+     "start": 4.86,
+     "end": 5.84,
+     "words": [
+      {
+       "w": "Teen",
+       "start": 4.86,
+       "end": 5.22
+      },
+      {
+       "w": "lender",
+       "start": 5.22,
+       "end": 5.84
+      }
+     ]
+    },
+    {
+     "text": "Woh bank ya loan company, jiska paisa hai, jisko EMI jaati hai, aur jiska naam aapne shayad padha hi nahi.",
+     "start": 6.1,
+     "end": 12.68,
+     "words": [
+      {
+       "w": "Woh",
+       "start": 6.1,
+       "end": 6.22
+      },
+      {
+       "w": "bank",
+       "start": 6.22,
+       "end": 6.62
+      },
+      {
+       "w": "ya",
+       "start": 6.62,
+       "end": 6.72
+      },
+      {
+       "w": "loan",
+       "start": 6.72,
+       "end": 7.08
+      },
+      {
+       "w": "company",
+       "start": 7.08,
+       "end": 7.58
+      },
+      {
+       "w": "jiska",
+       "start": 7.8,
+       "end": 8.08
+      },
+      {
+       "w": "paisa",
+       "start": 8.08,
+       "end": 8.54
+      },
+      {
+       "w": "hai",
+       "start": 8.54,
+       "end": 8.76
+      },
+      {
+       "w": "jisko",
+       "start": 8.98,
+       "end": 9.3
+      },
+      {
+       "w": "EMI",
+       "start": 9.3,
+       "end": 9.82
+      },
+      {
+       "w": "jaati",
+       "start": 9.82,
+       "end": 10.16
+      },
+      {
+       "w": "hai",
+       "start": 10.16,
+       "end": 10.32
+      },
+      {
+       "w": "aur",
+       "start": 10.6,
+       "end": 10.74
+      },
+      {
+       "w": "jiska",
+       "start": 10.74,
+       "end": 11.04
+      },
+      {
+       "w": "naam",
+       "start": 11.04,
+       "end": 11.36
+      },
+      {
+       "w": "aapne",
+       "start": 11.36,
+       "end": 11.64
+      },
+      {
+       "w": "shayad",
+       "start": 11.64,
+       "end": 11.98
+      },
+      {
+       "w": "padha",
+       "start": 11.98,
+       "end": 12.3
+      },
+      {
+       "w": "hi",
+       "start": 12.3,
+       "end": 12.44
+      },
+      {
+       "w": "nahi",
+       "start": 12.44,
+       "end": 12.68
+      }
+     ]
+    }
+   ],
+   "key": "cf625e8fcca3bcb3"
+  },
+  {
+   "id": "s16",
+   "file": "audio/scenes/s16.wav",
+   "duration": 16.867,
+   "env": "01442210377575223405430044431134452000157755677656455400105455534200000000787433434200001678742105766653773146677755200000000775314643201666655410246776554567663010764125587535641145565430000000007975420000000005812413576888875213677124200652134006776565688876401565414577653666686411465665410000000019539951751000001111110000479987774021864695148558630036775403642234001787667632278632550277356433006776568887750146455531000000000000047561169888676556877638651055566667442007865444656533674466546555634300",
+   "sentences": [
+    {
+     "text": "Ek badi shopping app bhi yahi likhti hai.",
+     "start": 0.0,
+     "end": 2.14,
+     "words": [
+      {
+       "w": "Ek",
+       "start": 0.0,
+       "end": 0.14
+      },
+      {
+       "w": "badi",
+       "start": 0.14,
+       "end": 0.5
+      },
+      {
+       "w": "shopping",
+       "start": 0.5,
+       "end": 0.92
+      },
+      {
+       "w": "app",
+       "start": 0.92,
+       "end": 1.22
+      },
+      {
+       "w": "bhi",
+       "start": 1.22,
+       "end": 1.44
+      },
+      {
+       "w": "yahi",
+       "start": 1.44,
+       "end": 1.66
+      },
+      {
+       "w": "likhti",
+       "start": 1.66,
+       "end": 2.0
+      },
+      {
+       "w": "hai",
+       "start": 2.0,
+       "end": 2.14
+      }
+     ]
+    },
+    {
+     "text": "Hum sirf platform dete hain, paisa bank ya loan company deti hai.",
+     "start": 2.44,
+     "end": 6.2,
+     "words": [
+      {
+       "w": "Hum",
+       "start": 2.44,
+       "end": 2.56
+      },
+      {
+       "w": "sirf",
+       "start": 2.56,
+       "end": 2.86
+      },
+      {
+       "w": "platform",
+       "start": 2.86,
+       "end": 3.4
+      },
+      {
+       "w": "dete",
+       "start": 3.4,
+       "end": 3.7
+      },
+      {
+       "w": "hain",
+       "start": 3.7,
+       "end": 3.84
+      },
+      {
+       "w": "paisa",
+       "start": 4.1,
+       "end": 4.4
+      },
+      {
+       "w": "bank",
+       "start": 4.4,
+       "end": 5.02
+      },
+      {
+       "w": "ya",
+       "start": 5.02,
+       "end": 5.02
+      },
+      {
+       "w": "loan",
+       "start": 5.02,
+       "end": 5.34
+      },
+      {
+       "w": "company",
+       "start": 5.34,
+       "end": 5.76
+      },
+      {
+       "w": "deti",
+       "start": 5.76,
+       "end": 6.08
+      },
+      {
+       "w": "hai",
+       "start": 6.08,
+       "end": 6.2
+      }
+     ]
+    },
+    {
+     "text": "Haan, kuch loan apps ki apni loan company bhi hoti hai.",
+     "start": 6.5,
+     "end": 9.68,
+     "words": [
+      {
+       "w": "Haan",
+       "start": 6.5,
+       "end": 6.88
+      },
+      {
+       "w": "kuch",
+       "start": 7.02,
+       "end": 7.2
+      },
+      {
+       "w": "loan",
+       "start": 7.2,
+       "end": 7.6
+      },
+      {
+       "w": "apps",
+       "start": 7.6,
+       "end": 7.9
+      },
+      {
+       "w": "ki",
+       "start": 7.9,
+       "end": 8.06
+      },
+      {
+       "w": "apni",
+       "start": 8.06,
+       "end": 8.36
+      },
+      {
+       "w": "loan",
+       "start": 8.36,
+       "end": 8.68
+      },
+      {
+       "w": "company",
+       "start": 8.68,
+       "end": 9.08
+      },
+      {
+       "w": "bhi",
+       "start": 9.08,
+       "end": 9.24
+      },
+      {
+       "w": "hoti",
+       "start": 9.24,
+       "end": 9.54
+      },
+      {
+       "w": "hai",
+       "start": 9.54,
+       "end": 9.68
+      }
+     ]
+    },
+    {
+     "text": "Yaani kabhi-kabhi aunty apne hi bete ka rishta le aati hai!",
+     "start": 10.56,
+     "end": 14.0,
+     "words": [
+      {
+       "w": "Yaani",
+       "start": 10.56,
+       "end": 11.16
+      },
+      {
+       "w": "kabhi-kabhi",
+       "start": 11.46,
+       "end": 11.72
+      },
+      {
+       "w": "aunty",
+       "start": 11.72,
+       "end": 12.14
+      },
+      {
+       "w": "apne",
+       "start": 12.14,
+       "end": 12.48
+      },
+      {
+       "w": "hi",
+       "start": 12.48,
+       "end": 12.62
+      },
+      {
+       "w": "bete",
+       "start": 12.62,
+       "end": 12.92
+      },
+      {
+       "w": "ka",
+       "start": 12.92,
+       "end": 13.06
+      },
+      {
+       "w": "rishta",
+       "start": 13.06,
+       "end": 13.4
+      },
+      {
+       "w": "le",
+       "start": 13.4,
+       "end": 13.6
+      },
+      {
+       "w": "aati",
+       "start": 13.6,
+       "end": 13.88
+      },
+      {
+       "w": "hai",
+       "start": 13.88,
+       "end": 14.0
+      }
+     ]
+    },
+    {
+     "text": "Isliye lender ka naam padhna zaroori hai.",
+     "start": 14.0,
+     "end": 16.76,
+     "words": [
+      {
+       "w": "Isliye",
+       "start": 14.0,
+       "end": 14.88
+      },
+      {
+       "w": "lender",
+       "start": 14.88,
+       "end": 15.34
+      },
+      {
+       "w": "ka",
+       "start": 15.34,
+       "end": 15.52
+      },
+      {
+       "w": "naam",
+       "start": 15.52,
+       "end": 15.78
+      },
+      {
+       "w": "padhna",
+       "start": 15.78,
+       "end": 16.16
+      },
+      {
+       "w": "zaroori",
+       "start": 16.16,
+       "end": 16.62
+      },
+      {
+       "w": "hai",
+       "start": 16.62,
+       "end": 16.76
+      }
+     ]
+    }
+   ],
+   "key": "bbad128aff6a6230"
+  },
+  {
+   "id": "s17",
+   "file": "audio/scenes/s17.wav",
+   "duration": 7.82,
+   "env": "057755101167766667888766233875577675568427744316320000000035577550289860006757767567762275006764527765555555545752223664443267538987764000257640468775433556543334352443334320000000001456620003787630358876434246632105787643776554344320",
+   "sentences": [
+    {
+     "text": "Aur RBI ka rule bhi dekho.",
+     "start": 0.0,
+     "end": 1.64,
+     "words": [
+      {
+       "w": "Aur",
+       "start": 0.0,
+       "end": 0.22
+      },
+      {
+       "w": "RBI",
+       "start": 0.22,
+       "end": 0.68
+      },
+      {
+       "w": "ka",
+       "start": 0.8,
+       "end": 0.98
+      },
+      {
+       "w": "rule",
+       "start": 0.98,
+       "end": 1.18
+      },
+      {
+       "w": "bhi",
+       "start": 1.18,
+       "end": 1.32
+      },
+      {
+       "w": "dekho",
+       "start": 1.32,
+       "end": 1.64
+      }
+     ]
+    },
+    {
+     "text": "Aam taur pe loan ka paisa lender se seedha aapke account mein aana chahiye, app ke account se ghoom ke nahi.",
+     "start": 1.88,
+     "end": 7.8,
+     "words": [
+      {
+       "w": "Aam",
+       "start": 1.88,
+       "end": 2.16
+      },
+      {
+       "w": "taur",
+       "start": 2.16,
+       "end": 2.38
+      },
+      {
+       "w": "pe",
+       "start": 2.38,
+       "end": 2.64
+      },
+      {
+       "w": "loan",
+       "start": 2.64,
+       "end": 2.86
+      },
+      {
+       "w": "ka",
+       "start": 2.86,
+       "end": 3.04
+      },
+      {
+       "w": "paisa",
+       "start": 3.04,
+       "end": 3.34
+      },
+      {
+       "w": "lender",
+       "start": 3.34,
+       "end": 3.76
+      },
+      {
+       "w": "se",
+       "start": 3.76,
+       "end": 3.98
+      },
+      {
+       "w": "seedha",
+       "start": 3.98,
+       "end": 4.38
+      },
+      {
+       "w": "aapke",
+       "start": 4.38,
+       "end": 4.7
+      },
+      {
+       "w": "account",
+       "start": 4.7,
+       "end": 5.06
+      },
+      {
+       "w": "mein",
+       "start": 5.06,
+       "end": 5.22
+      },
+      {
+       "w": "aana",
+       "start": 5.22,
+       "end": 5.42
+      },
+      {
+       "w": "chahiye",
+       "start": 5.42,
+       "end": 5.76
+      },
+      {
+       "w": "app",
+       "start": 6.0,
+       "end": 6.3
+      },
+      {
+       "w": "ke",
+       "start": 6.3,
+       "end": 6.48
+      },
+      {
+       "w": "account",
+       "start": 6.48,
+       "end": 6.88
+      },
+      {
+       "w": "se",
+       "start": 6.88,
+       "end": 7.02
+      },
+      {
+       "w": "ghoom",
+       "start": 7.02,
+       "end": 7.02
+      },
+      {
+       "w": "ke",
+       "start": 7.02,
+       "end": 7.48
+      },
+      {
+       "w": "nahi",
+       "start": 7.48,
+       "end": 7.8
+      }
+     ]
+    }
+   ],
+   "key": "291ddc7e5a5e8400"
+  },
+  {
+   "id": "s18",
+   "file": "audio/scenes/s18.wav",
+   "duration": 9.265,
+   "env": "0141004643761573455444367412321100000000053215666765213444433344102222200000454555444444643795455543245210220000000000011674200035552002620156877654467567210228842595455455433421000000005557777864578861342130123232122110000000042589879954331976553321000000001555898349349976431",
+   "sentences": [
+    {
+     "text": "Toh paisa lender ka.",
+     "start": 0.0,
+     "end": 1.16,
+     "words": [
+      {
+       "w": "Toh",
+       "start": 0.0,
+       "end": 0.14
+      },
+      {
+       "w": "paisa",
+       "start": 0.14,
+       "end": 0.5
+      },
+      {
+       "w": "lender",
+       "start": 0.5,
+       "end": 0.88
+      },
+      {
+       "w": "ka",
+       "start": 0.88,
+       "end": 1.16
+      }
+     ]
+    },
+    {
+     "text": "Agreement lender ka.",
+     "start": 1.32,
+     "end": 2.4,
+     "words": [
+      {
+       "w": "Agreement",
+       "start": 1.32,
+       "end": 1.8
+      },
+      {
+       "w": "lender",
+       "start": 1.8,
+       "end": 2.18
+      },
+      {
+       "w": "ka",
+       "start": 2.18,
+       "end": 2.4
+      }
+     ]
+    },
+    {
+     "text": "EMI bhi lender ki.",
+     "start": 2.4,
+     "end": 3.7,
+     "words": [
+      {
+       "w": "EMI",
+       "start": 2.4,
+       "end": 2.92
+      },
+      {
+       "w": "bhi",
+       "start": 2.92,
+       "end": 3.1
+      },
+      {
+       "w": "lender",
+       "start": 3.1,
+       "end": 3.5
+      },
+      {
+       "w": "ki",
+       "start": 3.5,
+       "end": 3.7
+      }
+     ]
+    },
+    {
+     "text": "Phir app itni mehnat kyun kar raha hai?",
+     "start": 3.7,
+     "end": 5.96,
+     "words": [
+      {
+       "w": "Phir",
+       "start": 3.7,
+       "end": 4.18
+      },
+      {
+       "w": "app",
+       "start": 4.18,
+       "end": 4.5
+      },
+      {
+       "w": "itni",
+       "start": 4.5,
+       "end": 4.8
+      },
+      {
+       "w": "mehnat",
+       "start": 4.8,
+       "end": 5.2
+      },
+      {
+       "w": "kyun",
+       "start": 5.2,
+       "end": 5.38
+      },
+      {
+       "w": "kar",
+       "start": 5.38,
+       "end": 5.56
+      },
+      {
+       "w": "raha",
+       "start": 5.56,
+       "end": 5.78
+      },
+      {
+       "w": "hai",
+       "start": 5.78,
+       "end": 5.96
+      }
+     ]
+    },
+    {
+     "text": "Roz notification, roz banner, muft mein?",
+     "start": 5.96,
+     "end": 9.24,
+     "words": [
+      {
+       "w": "Roz",
+       "start": 5.96,
+       "end": 6.52
+      },
+      {
+       "w": "notification",
+       "start": 6.52,
+       "end": 7.28
+      },
+      {
+       "w": "roz",
+       "start": 7.52,
+       "end": 7.94
+      },
+      {
+       "w": "banner",
+       "start": 7.94,
+       "end": 8.34
+      },
+      {
+       "w": "muft",
+       "start": 8.62,
+       "end": 9.0
+      },
+      {
+       "w": "mein",
+       "start": 9.0,
+       "end": 9.24
+      }
+     ]
+    }
+   ],
+   "key": "53d66381760ed9d2"
+  },
+  {
+   "id": "s19",
+   "file": "audio/scenes/s19.wav",
+   "duration": 3.29,
+   "env": "02740026410001000111000005788751256530000000077886300037766665310047597027404769873106777421675520",
+   "sentences": [
+    {
+     "text": "Aunty muft mein rishta karati hai kya?",
+     "start": 0.0,
+     "end": 3.2,
+     "words": [
+      {
+       "w": "Aunty",
+       "start": 0.0,
+       "end": 1.22
+      },
+      {
+       "w": "muft",
+       "start": 1.22,
+       "end": 1.84
+      },
+      {
+       "w": "mein",
+       "start": 1.84,
+       "end": 2.18
+      },
+      {
+       "w": "rishta",
+       "start": 2.18,
+       "end": 2.52
+      },
+      {
+       "w": "karati",
+       "start": 2.52,
+       "end": 2.9
+      },
+      {
+       "w": "hai",
+       "start": 2.9,
+       "end": 2.98
+      },
+      {
+       "w": "kya",
+       "start": 2.98,
+       "end": 3.2
+      }
+     ]
+    }
+   ],
+   "key": "314bc3d22d9d8303"
+  },
+  {
+   "id": "s20",
+   "file": "audio/scenes/s20.wav",
+   "duration": 10.243,
+   "env": "0134443035115751016510464003787777776410000144978777765686449877854554342220000000015750023765418956656630023996268510678876665553034455012533430323333104432000000002579910363553101244443320000000556225750045556778765000000002446658646322216976689663355451000146776434665544424557423610877537754301234444320",
+   "sentences": [
+    {
+     "text": "Aunty ki fee kitni hai, woh number bhi mila hai.",
+     "start": 0.0,
+     "end": 2.56,
+     "words": [
+      {
+       "w": "Aunty",
+       "start": 0.0,
+       "end": 0.34
+      },
+      {
+       "w": "ki",
+       "start": 0.34,
+       "end": 0.5
+      },
+      {
+       "w": "fee",
+       "start": 0.5,
+       "end": 0.74
+      },
+      {
+       "w": "kitni",
+       "start": 0.74,
+       "end": 1.06
+      },
+      {
+       "w": "hai",
+       "start": 1.06,
+       "end": 1.26
+      },
+      {
+       "w": "woh",
+       "start": 1.46,
+       "end": 1.58
+      },
+      {
+       "w": "number",
+       "start": 1.58,
+       "end": 1.94
+      },
+      {
+       "w": "bhi",
+       "start": 1.94,
+       "end": 2.06
+      },
+      {
+       "w": "mila",
+       "start": 2.06,
+       "end": 2.32
+      },
+      {
+       "w": "hai",
+       "start": 2.32,
+       "end": 2.56
+      }
+     ]
+    },
+    {
+     "text": "Ek company ne khud apne investors ko bataya tha.",
+     "start": 2.76,
+     "end": 5.28,
+     "words": [
+      {
+       "w": "Ek",
+       "start": 2.76,
+       "end": 2.96
+      },
+      {
+       "w": "company",
+       "start": 2.96,
+       "end": 3.38
+      },
+      {
+       "w": "ne",
+       "start": 3.38,
+       "end": 3.54
+      },
+      {
+       "w": "khud",
+       "start": 3.54,
+       "end": 3.8
+      },
+      {
+       "w": "apne",
+       "start": 3.8,
+       "end": 4.06
+      },
+      {
+       "w": "investors",
+       "start": 4.06,
+       "end": 4.54
+      },
+      {
+       "w": "ko",
+       "start": 4.54,
+       "end": 4.68
+      },
+      {
+       "w": "bataya",
+       "start": 4.68,
+       "end": 5.04
+      },
+      {
+       "w": "tha",
+       "start": 5.04,
+       "end": 5.28
+      }
+     ]
+    },
+    {
+     "text": "Us pe aate hain.",
+     "start": 5.5,
+     "end": 6.24,
+     "words": [
+      {
+       "w": "Us",
+       "start": 5.5,
+       "end": 5.66
+      },
+      {
+       "w": "pe",
+       "start": 5.66,
+       "end": 5.82
+      },
+      {
+       "w": "aate",
+       "start": 5.82,
+       "end": 6.12
+      },
+      {
+       "w": "hain",
+       "start": 6.12,
+       "end": 6.24
+      }
+     ]
+    },
+    {
+     "text": "Lekin pehle, aapke do hazaar teen sau saath rupaye dhoondhte hain.",
+     "start": 6.48,
+     "end": 10.12,
+     "words": [
+      {
+       "w": "Lekin",
+       "start": 6.48,
+       "end": 6.84
+      },
+      {
+       "w": "pehle",
+       "start": 6.84,
+       "end": 7.44
+      },
+      {
+       "w": "aapke",
+       "start": 7.44,
+       "end": 7.86
+      },
+      {
+       "w": "do",
+       "start": 7.86,
+       "end": 8.01
+      },
+      {
+       "w": "hazaar",
+       "start": 8.01,
+       "end": 8.31
+      },
+      {
+       "w": "teen",
+       "start": 8.31,
+       "end": 8.51
+      },
+      {
+       "w": "sau",
+       "start": 8.51,
+       "end": 8.66
+      },
+      {
+       "w": "saath",
+       "start": 8.66,
+       "end": 8.86
+      },
+      {
+       "w": "rupaye",
+       "start": 8.86,
+       "end": 10.04
+      },
+      {
+       "w": "dhoondhte",
+       "start": 10.04,
+       "end": 10.04
+      },
+      {
+       "w": "hain",
+       "start": 10.04,
+       "end": 10.12
+      }
+     ]
+    }
+   ],
+   "key": "44dc649df2dbf5ea"
+  },
+  {
+   "id": "s21",
+   "file": "audio/scenes/s21.wav",
+   "duration": 3.063,
+   "env": "0001115577763016866367600467655332000000001777588656443466200000166410156224400588877654321",
+   "sentences": [
+    {
+     "text": "Fine Print Scan.",
+     "start": 0.0,
+     "end": 0.912,
+     "words": [
+      {
+       "w": "Fine",
+       "start": 0.0,
+       "end": 0.274
+      },
+      {
+       "w": "Print",
+       "start": 0.274,
+       "end": 0.593
+      },
+      {
+       "w": "Scan",
+       "start": 0.593,
+       "end": 0.912
+      }
+     ]
+    },
+    {
+     "text": "Pehla number, haath mein kitna aaya.",
+     "start": 0.912,
+     "end": 3.0,
+     "words": [
+      {
+       "w": "Pehla",
+       "start": 0.912,
+       "end": 1.14
+      },
+      {
+       "w": "number",
+       "start": 1.14,
+       "end": 1.98
+      },
+      {
+       "w": "haath",
+       "start": 1.98,
+       "end": 2.32
+      },
+      {
+       "w": "mein",
+       "start": 2.32,
+       "end": 2.5
+      },
+      {
+       "w": "kitna",
+       "start": 2.5,
+       "end": 2.78
+      },
+      {
+       "w": "aaya",
+       "start": 2.78,
+       "end": 3.0
+      }
+     ]
+    }
+   ],
+   "key": "ceef000778feaa1d"
+  },
+  {
+   "id": "s22",
+   "file": "audio/scenes/s22.wav",
+   "duration": 9.31,
+   "env": "035740246566776567631570066554467435467400064536200376767762000000001668416542556300366411278761056621554454554146664400000000357868788730057766300002587743585338635750127510067666776565577753344565533202100000000468677500048777425775577883254000776466899887600000597031487755410",
+   "sentences": [
+    {
+     "text": "Ek loan app apni website pe likhta hai, processing fee do percent se shuru.",
+     "start": 0.0,
+     "end": 3.92,
+     "words": [
+      {
+       "w": "Ek",
+       "start": 0.0,
+       "end": 0.24
+      },
+      {
+       "w": "loan",
+       "start": 0.24,
+       "end": 0.54
+      },
+      {
+       "w": "app",
+       "start": 0.54,
+       "end": 0.7
+      },
+      {
+       "w": "apni",
+       "start": 0.7,
+       "end": 0.92
+      },
+      {
+       "w": "website",
+       "start": 0.92,
+       "end": 1.18
+      },
+      {
+       "w": "pe",
+       "start": 1.18,
+       "end": 1.36
+      },
+      {
+       "w": "likhta",
+       "start": 1.36,
+       "end": 1.82
+      },
+      {
+       "w": "hai",
+       "start": 1.82,
+       "end": 2.0
+      },
+      {
+       "w": "processing",
+       "start": 2.22,
+       "end": 2.78
+      },
+      {
+       "w": "fee",
+       "start": 2.78,
+       "end": 2.9
+      },
+      {
+       "w": "do",
+       "start": 2.9,
+       "end": 3.14
+      },
+      {
+       "w": "percent",
+       "start": 3.14,
+       "end": 3.54
+      },
+      {
+       "w": "se",
+       "start": 3.54,
+       "end": 3.64
+      },
+      {
+       "w": "shuru",
+       "start": 3.64,
+       "end": 3.92
+      }
+     ]
+    },
+    {
+     "text": "Aur yeh fee, \"will be deducted from your loan amount.\"",
+     "start": 4.18,
+     "end": 7.02,
+     "words": [
+      {
+       "w": "Aur",
+       "start": 4.18,
+       "end": 4.38
+      },
+      {
+       "w": "yeh",
+       "start": 4.38,
+       "end": 4.54
+      },
+      {
+       "w": "fee",
+       "start": 4.54,
+       "end": 4.76
+      },
+      {
+       "w": "will",
+       "start": 4.76,
+       "end": 5.12
+      },
+      {
+       "w": "be",
+       "start": 5.12,
+       "end": 5.3
+      },
+      {
+       "w": "deducted",
+       "start": 5.3,
+       "end": 5.78
+      },
+      {
+       "w": "from",
+       "start": 5.78,
+       "end": 6.1
+      },
+      {
+       "w": "your",
+       "start": 6.1,
+       "end": 6.1
+      },
+      {
+       "w": "loan",
+       "start": 6.1,
+       "end": 6.4
+      },
+      {
+       "w": "amount",
+       "start": 6.4,
+       "end": 7.02
+      }
+     ]
+    },
+    {
+     "text": "Yaani paisa aane se pehle hi, kat gaya.",
+     "start": 7.1,
+     "end": 9.28,
+     "words": [
+      {
+       "w": "Yaani",
+       "start": 7.1,
+       "end": 7.32
+      },
+      {
+       "w": "paisa",
+       "start": 7.32,
+       "end": 7.76
+      },
+      {
+       "w": "aane",
+       "start": 7.76,
+       "end": 8.0
+      },
+      {
+       "w": "se",
+       "start": 8.0,
+       "end": 8.12
+      },
+      {
+       "w": "pehle",
+       "start": 8.12,
+       "end": 8.5
+      },
+      {
+       "w": "hi",
+       "start": 8.5,
+       "end": 8.66
+      },
+      {
+       "w": "kat",
+       "start": 8.66,
+       "end": 8.92
+      },
+      {
+       "w": "gaya",
+       "start": 8.92,
+       "end": 9.28
+      }
+     ]
+    }
+   ],
+   "key": "16cdb99246165e44"
+  },
+  {
+   "id": "s23",
+   "file": "audio/scenes/s23.wav",
+   "duration": 7.577,
+   "env": "01476340144455310106544424765457536433200000000452005644234000220335785873065563478753154776644302123200000000002987615876300000000312169763466446766000004976542416644441432200200000000365599989963897567632678777510046544242210",
+   "sentences": [
+    {
+     "text": "Ek lakh pe do hazaar.",
+     "start": 0.0,
+     "end": 1.26,
+     "words": [
+      {
+       "w": "Ek",
+       "start": 0.0,
+       "end": 0.26
+      },
+      {
+       "w": "lakh",
+       "start": 0.26,
+       "end": 0.56
+      },
+      {
+       "w": "pe",
+       "start": 0.56,
+       "end": 0.72
+      },
+      {
+       "w": "do",
+       "start": 0.72,
+       "end": 0.882
+      },
+      {
+       "w": "hazaar",
+       "start": 0.882,
+       "end": 1.26
+      }
+     ]
+    },
+    {
+     "text": "Upar se atharah percent GST.",
+     "start": 1.26,
+     "end": 3.3,
+     "words": [
+      {
+       "w": "Upar",
+       "start": 1.26,
+       "end": 1.84
+      },
+      {
+       "w": "se",
+       "start": 1.84,
+       "end": 2.0
+      },
+      {
+       "w": "atharah",
+       "start": 2.0,
+       "end": 2.339
+      },
+      {
+       "w": "percent",
+       "start": 2.339,
+       "end": 2.735
+      },
+      {
+       "w": "GST",
+       "start": 2.735,
+       "end": 3.3
+      }
+     ]
+    },
+    {
+     "text": "Total, do hazaar teen sau saath.",
+     "start": 3.3,
+     "end": 6.0,
+     "words": [
+      {
+       "w": "Total",
+       "start": 3.3,
+       "end": 4.1
+      },
+      {
+       "w": "do",
+       "start": 4.1,
+       "end": 4.371
+      },
+      {
+       "w": "hazaar",
+       "start": 4.371,
+       "end": 4.914
+      },
+      {
+       "w": "teen",
+       "start": 4.914,
+       "end": 5.276
+      },
+      {
+       "w": "sau",
+       "start": 5.276,
+       "end": 5.548
+      },
+      {
+       "w": "saath",
+       "start": 5.548,
+       "end": 6.0
+      }
+     ]
+    },
+    {
+     "text": "Yeh raha woh gayab paisa!",
+     "start": 6.0,
+     "end": 7.5,
+     "words": [
+      {
+       "w": "Yeh",
+       "start": 6.0,
+       "end": 6.44
+      },
+      {
+       "w": "raha",
+       "start": 6.44,
+       "end": 6.64
+      },
+      {
+       "w": "woh",
+       "start": 6.64,
+       "end": 6.82
+      },
+      {
+       "w": "gayab",
+       "start": 6.82,
+       "end": 7.18
+      },
+      {
+       "w": "paisa",
+       "start": 7.18,
+       "end": 7.5
+      }
+     ]
+    }
+   ],
+   "key": "f4d7da37d544e4fe"
+  },
+  {
+   "id": "s24",
+   "file": "audio/scenes/s24.wav",
+   "duration": 6.957,
+   "env": "0488954982000011221100000257741676776445765557777642000000696643588776457351104677654100000000436978845696577757664203675144311666543021256321554233332100000000367542012259555620026755652002966522527641375320",
+   "sentences": [
+    {
+     "text": "Yeh toh waisa hua, pizza order kiya, delivery wala ek slice kha ke aaya, aur bill poore pizza ka!",
+     "start": 0.0,
+     "end": 6.88,
+     "words": [
+      {
+       "w": "Yeh",
+       "start": 0.0,
+       "end": 1.0
+      },
+      {
+       "w": "toh",
+       "start": 1.0,
+       "end": 1.12
+      },
+      {
+       "w": "waisa",
+       "start": 1.12,
+       "end": 1.38
+      },
+      {
+       "w": "hua",
+       "start": 1.38,
+       "end": 1.58
+      },
+      {
+       "w": "pizza",
+       "start": 1.58,
+       "end": 2.22
+      },
+      {
+       "w": "order",
+       "start": 2.22,
+       "end": 2.48
+      },
+      {
+       "w": "kiya",
+       "start": 2.48,
+       "end": 2.92
+      },
+      {
+       "w": "delivery",
+       "start": 3.16,
+       "end": 3.54
+      },
+      {
+       "w": "wala",
+       "start": 3.54,
+       "end": 3.82
+      },
+      {
+       "w": "ek",
+       "start": 3.82,
+       "end": 4.08
+      },
+      {
+       "w": "slice",
+       "start": 4.08,
+       "end": 4.44
+      },
+      {
+       "w": "kha",
+       "start": 4.44,
+       "end": 4.64
+      },
+      {
+       "w": "ke",
+       "start": 4.64,
+       "end": 4.8
+      },
+      {
+       "w": "aaya",
+       "start": 4.8,
+       "end": 5.12
+      },
+      {
+       "w": "aur",
+       "start": 5.34,
+       "end": 5.52
+      },
+      {
+       "w": "bill",
+       "start": 5.52,
+       "end": 5.84
+      },
+      {
+       "w": "poore",
+       "start": 5.84,
+       "end": 6.12
+      },
+      {
+       "w": "pizza",
+       "start": 6.12,
+       "end": 6.7
+      },
+      {
+       "w": "ka",
+       "start": 6.7,
+       "end": 6.88
+      }
+     ]
+    }
+   ],
+   "key": "45bd88e09e1c1ef0"
+  },
+  {
+   "id": "s25",
+   "file": "audio/scenes/s25.wav",
+   "duration": 11.583,
+   "env": "00596221127887612753332664046534336344558851133311000000004797411637754457874237561031426812273110364312200000000011125776643426777669444000566776420075240330000000767633320024335777525502421000000000875595450395334365334721007730000000009767971621563688535765579898554397663116720000000000010330220000000001100000000165228999965427757532004543420",
+   "sentences": [
+    {
+     "text": "Aur do percent toh shuruaat hai.",
+     "start": 0.0,
+     "end": 1.62,
+     "words": [
+      {
+       "w": "Aur",
+       "start": 0.0,
+       "end": 0.2
+      },
+      {
+       "w": "do",
+       "start": 0.2,
+       "end": 0.362
+      },
+      {
+       "w": "percent",
+       "start": 0.362,
+       "end": 0.74
+      },
+      {
+       "w": "toh",
+       "start": 0.74,
+       "end": 1.0
+      },
+      {
+       "w": "shuruaat",
+       "start": 1.0,
+       "end": 1.48
+      },
+      {
+       "w": "hai",
+       "start": 1.48,
+       "end": 1.62
+      }
+     ]
+    },
+    {
+     "text": "Ek recharge app khud likhta hai, fee do se paanch percent, plus GST.",
+     "start": 1.9,
+     "end": 6.38,
+     "words": [
+      {
+       "w": "Ek",
+       "start": 1.9,
+       "end": 2.16
+      },
+      {
+       "w": "recharge",
+       "start": 2.16,
+       "end": 2.48
+      },
+      {
+       "w": "app",
+       "start": 2.48,
+       "end": 2.705
+      },
+      {
+       "w": "khud",
+       "start": 2.705,
+       "end": 3.08
+      },
+      {
+       "w": "likhta",
+       "start": 3.08,
+       "end": 3.4
+      },
+      {
+       "w": "hai",
+       "start": 3.4,
+       "end": 3.62
+      },
+      {
+       "w": "fee",
+       "start": 3.62,
+       "end": 4.08
+      },
+      {
+       "w": "do",
+       "start": 4.08,
+       "end": 4.38
+      },
+      {
+       "w": "se",
+       "start": 4.38,
+       "end": 4.58
+      },
+      {
+       "w": "paanch",
+       "start": 4.58,
+       "end": 4.9
+      },
+      {
+       "w": "percent",
+       "start": 4.9,
+       "end": 5.38
+      },
+      {
+       "w": "plus",
+       "start": 5.44,
+       "end": 5.7
+      },
+      {
+       "w": "GST",
+       "start": 5.7,
+       "end": 6.38
+      }
+     ]
+    },
+    {
+     "text": "Paanch percent matlab, paanch hazaar nau sau rupaye.",
+     "start": 6.38,
+     "end": 9.36,
+     "words": [
+      {
+       "w": "Paanch",
+       "start": 6.38,
+       "end": 6.92
+      },
+      {
+       "w": "percent",
+       "start": 6.92,
+       "end": 7.32
+      },
+      {
+       "w": "matlab",
+       "start": 7.32,
+       "end": 7.6
+      },
+      {
+       "w": "paanch",
+       "start": 7.6,
+       "end": 8.2
+      },
+      {
+       "w": "hazaar",
+       "start": 8.2,
+       "end": 8.54
+      },
+      {
+       "w": "nau",
+       "start": 8.54,
+       "end": 8.75
+      },
+      {
+       "w": "sau",
+       "start": 8.75,
+       "end": 8.96
+      },
+      {
+       "w": "rupaye",
+       "start": 8.96,
+       "end": 9.36
+      }
+     ]
+    },
+    {
+     "text": "Do slice gaye!",
+     "start": 10.22,
+     "end": 11.583,
+     "words": [
+      {
+       "w": "Do",
+       "start": 10.22,
+       "end": 10.86
+      },
+      {
+       "w": "slice",
+       "start": 10.86,
+       "end": 11.26
+      },
+      {
+       "w": "gaye",
+       "start": 11.26,
+       "end": 11.583
+      }
+     ]
+    }
+   ],
+   "key": "0bdde73f4cb72cb9"
+  },
+  {
+   "id": "s26",
+   "file": "audio/scenes/s26.wav",
+   "duration": 12.083,
+   "env": "05773021107877652657755630002567855965204786430246555431000000005766887777654656510023520000006666200345402566200155411010020000000002443188860105778661000000024777654200387751000000066433534320000000046677665678887641154100487642257740218887545653443130000000036753000268777576763321576621076436655766346442003774100000000468976888666676557777766775456204644330",
+   "sentences": [
+    {
+     "text": "Ab phone chhodo, kaagaz kholte hain.",
+     "start": 0.0,
+     "end": 1.84,
+     "words": [
+      {
+       "w": "Ab",
+       "start": 0.0,
+       "end": 0.24
+      },
+      {
+       "w": "phone",
+       "start": 0.24,
+       "end": 0.5
+      },
+      {
+       "w": "chhodo",
+       "start": 0.5,
+       "end": 0.86
+      },
+      {
+       "w": "kaagaz",
+       "start": 0.86,
+       "end": 1.26
+      },
+      {
+       "w": "kholte",
+       "start": 1.26,
+       "end": 1.68
+      },
+      {
+       "w": "hain",
+       "start": 1.68,
+       "end": 1.84
+      }
+     ]
+    },
+    {
+     "text": "Naam hai, Key Fact Statement.",
+     "start": 1.84,
+     "end": 4.02,
+     "words": [
+      {
+       "w": "Naam",
+       "start": 1.84,
+       "end": 2.52
+      },
+      {
+       "w": "hai",
+       "start": 2.52,
+       "end": 2.7
+      },
+      {
+       "w": "Key",
+       "start": 2.7,
+       "end": 2.92
+      },
+      {
+       "w": "Fact",
+       "start": 2.92,
+       "end": 3.44
+      },
+      {
+       "w": "Statement",
+       "start": 3.44,
+       "end": 4.02
+      }
+     ]
+    },
+    {
+     "text": "Short mein, KFS.",
+     "start": 4.02,
+     "end": 5.52,
+     "words": [
+      {
+       "w": "Short",
+       "start": 4.02,
+       "end": 4.8
+      },
+      {
+       "w": "mein",
+       "start": 4.8,
+       "end": 5.28
+      },
+      {
+       "w": "KFS",
+       "start": 5.28,
+       "end": 5.52
+      }
+     ]
+    },
+    {
+     "text": "Yeh loan ki asli kundli hai.",
+     "start": 6.48,
+     "end": 8.46,
+     "words": [
+      {
+       "w": "Yeh",
+       "start": 6.48,
+       "end": 6.88
+      },
+      {
+       "w": "loan",
+       "start": 6.88,
+       "end": 7.2
+      },
+      {
+       "w": "ki",
+       "start": 7.2,
+       "end": 7.42
+      },
+      {
+       "w": "asli",
+       "start": 7.42,
+       "end": 7.84
+      },
+      {
+       "w": "kundli",
+       "start": 7.84,
+       "end": 8.26
+      },
+      {
+       "w": "hai",
+       "start": 8.26,
+       "end": 8.46
+      }
+     ]
+    },
+    {
+     "text": "Aur kundli dekhe bina rishta?",
+     "start": 8.46,
+     "end": 10.46,
+     "words": [
+      {
+       "w": "Aur",
+       "start": 8.46,
+       "end": 8.86
+      },
+      {
+       "w": "kundli",
+       "start": 8.86,
+       "end": 9.36
+      },
+      {
+       "w": "dekhe",
+       "start": 9.36,
+       "end": 9.78
+      },
+      {
+       "w": "bina",
+       "start": 9.78,
+       "end": 10.04
+      },
+      {
+       "w": "rishta",
+       "start": 10.04,
+       "end": 10.46
+      }
+     ]
+    },
+    {
+     "text": "Mummy maanegi kya?",
+     "start": 10.46,
+     "end": 12.02,
+     "words": [
+      {
+       "w": "Mummy",
+       "start": 10.46,
+       "end": 11.28
+      },
+      {
+       "w": "maanegi",
+       "start": 11.28,
+       "end": 11.78
+      },
+      {
+       "w": "kya",
+       "start": 11.78,
+       "end": 12.02
+      }
+     ]
+    }
+   ],
+   "key": "8f385d65a2157398"
+  },
+  {
+   "id": "s27",
+   "file": "audio/scenes/s27.wav",
+   "duration": 10.686,
+   "env": "04871127579987686677753200130067766970542576200077730000000037832533247765208664100041677740374000156444475765444332200000000257874310786677776888774064452665315321000000005521998452265346566100000013343877610355456544133222220000000002788522873321299620347433154455664344213666754100000000575155000025645003944641431110",
+   "sentences": [
+    {
+     "text": "Ek lender ne apni website pe ek sample KFS daala hai.",
+     "start": 0.0,
+     "end": 3.98,
+     "words": [
+      {
+       "w": "Ek",
+       "start": 0.0,
+       "end": 0.22
+      },
+      {
+       "w": "lender",
+       "start": 0.22,
+       "end": 0.58
+      },
+      {
+       "w": "ne",
+       "start": 0.58,
+       "end": 0.84
+      },
+      {
+       "w": "apni",
+       "start": 0.84,
+       "end": 1.14
+      },
+      {
+       "w": "website",
+       "start": 1.14,
+       "end": 1.5
+      },
+      {
+       "w": "pe",
+       "start": 1.5,
+       "end": 2.0
+      },
+      {
+       "w": "ek",
+       "start": 2.0,
+       "end": 2.2
+      },
+      {
+       "w": "sample",
+       "start": 2.2,
+       "end": 2.66
+      },
+      {
+       "w": "KFS",
+       "start": 2.66,
+       "end": 3.0
+      },
+      {
+       "w": "daala",
+       "start": 3.36,
+       "end": 3.8
+      },
+      {
+       "w": "hai",
+       "start": 3.8,
+       "end": 3.98
+      }
+     ]
+    },
+    {
+     "text": "App wale loan ka sample.",
+     "start": 3.98,
+     "end": 5.48,
+     "words": [
+      {
+       "w": "App",
+       "start": 3.98,
+       "end": 4.4
+      },
+      {
+       "w": "wale",
+       "start": 4.4,
+       "end": 4.68
+      },
+      {
+       "w": "loan",
+       "start": 4.68,
+       "end": 4.92
+      },
+      {
+       "w": "ka",
+       "start": 4.92,
+       "end": 5.08
+      },
+      {
+       "w": "sample",
+       "start": 5.08,
+       "end": 5.48
+      }
+     ]
+    },
+    {
+     "text": "Bees hazaar, saat mahine ke liye.",
+     "start": 5.68,
+     "end": 7.62,
+     "words": [
+      {
+       "w": "Bees",
+       "start": 5.68,
+       "end": 6.04
+      },
+      {
+       "w": "hazaar",
+       "start": 6.04,
+       "end": 6.44
+      },
+      {
+       "w": "saat",
+       "start": 6.44,
+       "end": 6.92
+      },
+      {
+       "w": "mahine",
+       "start": 6.92,
+       "end": 7.28
+      },
+      {
+       "w": "ke",
+       "start": 7.28,
+       "end": 7.44
+      },
+      {
+       "w": "liye",
+       "start": 7.44,
+       "end": 7.62
+      }
+     ]
+    },
+    {
+     "text": "Interest rate ke saamne likha hai, chhattees percent.",
+     "start": 7.62,
+     "end": 10.66,
+     "words": [
+      {
+       "w": "Interest",
+       "start": 7.62,
+       "end": 8.22
+      },
+      {
+       "w": "rate",
+       "start": 8.22,
+       "end": 8.44
+      },
+      {
+       "w": "ke",
+       "start": 8.44,
+       "end": 8.58
+      },
+      {
+       "w": "saamne",
+       "start": 8.58,
+       "end": 8.96
+      },
+      {
+       "w": "likha",
+       "start": 8.96,
+       "end": 9.22
+      },
+      {
+       "w": "hai",
+       "start": 9.22,
+       "end": 9.38
+      },
+      {
+       "w": "chhattees",
+       "start": 9.92,
+       "end": 10.22
+      },
+      {
+       "w": "percent",
+       "start": 10.22,
+       "end": 10.66
+      }
+     ]
+    }
+   ],
+   "key": "c39c70b1f3419a92"
+  },
+  {
+   "id": "s28",
+   "file": "audio/scenes/s28.wav",
+   "duration": 4.79,
+   "env": "06522564467778400763320000000002342567788500157785444685752124431000003888217798787410274006775300000000357655767322110000000017652266665521210",
+   "sentences": [
+    {
+     "text": "Ab guess karo.",
+     "start": 0.0,
+     "end": 0.78,
+     "words": [
+      {
+       "w": "Ab",
+       "start": 0.0,
+       "end": 0.18
+      },
+      {
+       "w": "guess",
+       "start": 0.18,
+       "end": 0.48
+      },
+      {
+       "w": "karo",
+       "start": 0.48,
+       "end": 0.78
+      }
+     ]
+    },
+    {
+     "text": "Saari fees jod ke, asli rate kitna?",
+     "start": 1.02,
+     "end": 3.3,
+     "words": [
+      {
+       "w": "Saari",
+       "start": 1.02,
+       "end": 1.42
+      },
+      {
+       "w": "fees",
+       "start": 1.42,
+       "end": 1.72
+      },
+      {
+       "w": "jod",
+       "start": 1.72,
+       "end": 2.22
+      },
+      {
+       "w": "ke",
+       "start": 2.22,
+       "end": 2.34
+      },
+      {
+       "w": "asli",
+       "start": 2.34,
+       "end": 2.62
+      },
+      {
+       "w": "rate",
+       "start": 2.62,
+       "end": 2.84
+      },
+      {
+       "w": "kitna",
+       "start": 2.84,
+       "end": 3.3
+      }
+     ]
+    },
+    {
+     "text": "Chaalees?",
+     "start": 3.38,
+     "end": 3.9,
+     "words": [
+      {
+       "w": "Chaalees",
+       "start": 3.38,
+       "end": 3.9
+      }
+     ]
+    },
+    {
+     "text": "Paintaalees?",
+     "start": 4.08,
+     "end": 4.72,
+     "words": [
+      {
+       "w": "Paintaalees",
+       "start": 4.08,
+       "end": 4.72
+      }
+     ]
+    }
+   ],
+   "key": "ff760e4b22421ffc"
+  },
+  {
+   "id": "s29",
+   "file": "audio/scenes/s29.wav",
+   "duration": 3.593,
+   "env": "05987774567336610001767665310000567740000312788305754566428766301000000000577751000975102466453166657710020",
+   "sentences": [
+    {
+     "text": "[shocked] Unsath point eight three percent!",
+     "start": 0.0,
+     "end": 2.18,
+     "words": [
+      {
+       "w": "Unsath",
+       "start": 0.0,
+       "end": 0.22
+      },
+      {
+       "w": "point",
+       "start": 0.22,
+       "end": 1.06
+      },
+      {
+       "w": "eight",
+       "start": 1.06,
+       "end": 1.34
+      },
+      {
+       "w": "three",
+       "start": 1.34,
+       "end": 1.34
+      },
+      {
+       "w": "percent",
+       "start": 1.34,
+       "end": 2.18
+      }
+     ]
+    },
+    {
+     "text": "Lagbhag saath!",
+     "start": 2.18,
+     "end": 3.5,
+     "words": [
+      {
+       "w": "Lagbhag",
+       "start": 2.18,
+       "end": 2.96
+      },
+      {
+       "w": "saath",
+       "start": 2.96,
+       "end": 3.5
+      }
+     ]
+    }
+   ],
+   "key": "a62e3cbeafd1e2eb"
+  },
+  {
+   "id": "s30",
+   "file": "audio/scenes/s30.wav",
+   "duration": 3.24,
+   "env": "0034445566667765567778662000000001444437887606365542777421000000005643249752005656746778665587500",
+   "sentences": [
+    {
+     "text": "Same loan.",
+     "start": 0.0,
+     "end": 0.84,
+     "words": [
+      {
+       "w": "Same",
+       "start": 0.0,
+       "end": 0.48
+      },
+      {
+       "w": "loan",
+       "start": 0.48,
+       "end": 0.84
+      }
+     ]
+    },
+    {
+     "text": "Same kaagaz.",
+     "start": 1.08,
+     "end": 1.9,
+     "words": [
+      {
+       "w": "Same",
+       "start": 1.08,
+       "end": 1.48
+      },
+      {
+       "w": "kaagaz",
+       "start": 1.48,
+       "end": 1.9
+      }
+     ]
+    },
+    {
+     "text": "Do alag number.",
+     "start": 2.14,
+     "end": 3.16,
+     "words": [
+      {
+       "w": "Do",
+       "start": 2.14,
+       "end": 2.54
+      },
+      {
+       "w": "alag",
+       "start": 2.54,
+       "end": 2.82
+      },
+      {
+       "w": "number",
+       "start": 2.82,
+       "end": 3.16
+      }
+     ]
+    }
+   ],
+   "key": "182e3796481c3822"
+  },
+  {
+   "id": "s31",
+   "file": "audio/scenes/s31.wav",
+   "duration": 11.42,
+   "env": "013446327955676226311132231000000001030346565104552016655310005303225644654443227775200001777520243376303364355343112110000000013788423875205887688788876400000000238888765313775477762001658775332874442610026421100000001477667645655636567601157877666751265104226421437664200000002677766786754788741000126677325525630266336778756446465003522120",
+   "sentences": [
+    {
+     "text": "Rupaye mein dekho.",
+     "start": 0.0,
+     "end": 0.82,
+     "words": [
+      {
+       "w": "Rupaye",
+       "start": 0.0,
+       "end": 0.36
+      },
+      {
+       "w": "mein",
+       "start": 0.36,
+       "end": 0.56
+      },
+      {
+       "w": "dekho",
+       "start": 0.56,
+       "end": 0.82
+      }
+     ]
+    },
+    {
+     "text": "Account mein aaye atharah hazaar paanch sau chaurasi.",
+     "start": 1.16,
+     "end": 3.92,
+     "words": [
+      {
+       "w": "Account",
+       "start": 1.16,
+       "end": 1.52
+      },
+      {
+       "w": "mein",
+       "start": 1.52,
+       "end": 1.74
+      },
+      {
+       "w": "aaye",
+       "start": 1.74,
+       "end": 1.98
+      },
+      {
+       "w": "atharah",
+       "start": 1.98,
+       "end": 2.4
+      },
+      {
+       "w": "hazaar",
+       "start": 2.4,
+       "end": 2.84
+      },
+      {
+       "w": "paanch",
+       "start": 2.84,
+       "end": 3.2
+      },
+      {
+       "w": "sau",
+       "start": 3.2,
+       "end": 3.4
+      },
+      {
+       "w": "chaurasi",
+       "start": 3.4,
+       "end": 3.92
+      }
+     ]
+    },
+    {
+     "text": "Wapas dene hain, baais hazaar chaar sau sattar.",
+     "start": 4.22,
+     "end": 6.98,
+     "words": [
+      {
+       "w": "Wapas",
+       "start": 4.22,
+       "end": 4.62
+      },
+      {
+       "w": "dene",
+       "start": 4.62,
+       "end": 4.96
+      },
+      {
+       "w": "hain",
+       "start": 4.96,
+       "end": 5.14
+      },
+      {
+       "w": "baais",
+       "start": 5.44,
+       "end": 5.74
+      },
+      {
+       "w": "hazaar",
+       "start": 5.74,
+       "end": 6.12
+      },
+      {
+       "w": "chaar",
+       "start": 6.12,
+       "end": 6.12
+      },
+      {
+       "w": "sau",
+       "start": 6.12,
+       "end": 6.56
+      },
+      {
+       "w": "sattar",
+       "start": 6.56,
+       "end": 6.98
+      }
+     ]
+    },
+    {
+     "text": "Yaani saat mahine ka kharcha, teen hazaar aath sau chhiyaasi rupaye.",
+     "start": 7.26,
+     "end": 11.28,
+     "words": [
+      {
+       "w": "Yaani",
+       "start": 7.26,
+       "end": 7.52
+      },
+      {
+       "w": "saat",
+       "start": 7.52,
+       "end": 7.98
+      },
+      {
+       "w": "mahine",
+       "start": 7.98,
+       "end": 8.38
+      },
+      {
+       "w": "ka",
+       "start": 8.38,
+       "end": 8.52
+      },
+      {
+       "w": "kharcha",
+       "start": 8.52,
+       "end": 8.98
+      },
+      {
+       "w": "teen",
+       "start": 9.22,
+       "end": 9.52
+      },
+      {
+       "w": "hazaar",
+       "start": 9.52,
+       "end": 9.96
+      },
+      {
+       "w": "aath",
+       "start": 9.96,
+       "end": 10.42
+      },
+      {
+       "w": "sau",
+       "start": 10.42,
+       "end": 10.46
+      },
+      {
+       "w": "chhiyaasi",
+       "start": 10.46,
+       "end": 10.98
+      },
+      {
+       "w": "rupaye",
+       "start": 10.98,
+       "end": 11.28
+      }
+     ]
+    }
+   ],
+   "key": "d7ebd9ee34f07df6"
+  },
+  {
+   "id": "s32",
+   "file": "audio/scenes/s32.wav",
+   "duration": 2.99,
+   "env": "02453556766741046204479763287688778942361400555554200000000246541772044554211346645443320",
+   "sentences": [
+    {
+     "text": "Banner pe kaunsa number dikhta hai?",
+     "start": 0.0,
+     "end": 1.74,
+     "words": [
+      {
+       "w": "Banner",
+       "start": 0.0,
+       "end": 0.46
+      },
+      {
+       "w": "pe",
+       "start": 0.46,
+       "end": 0.58
+      },
+      {
+       "w": "kaunsa",
+       "start": 0.58,
+       "end": 0.94
+      },
+      {
+       "w": "number",
+       "start": 0.94,
+       "end": 1.22
+      },
+      {
+       "w": "dikhta",
+       "start": 1.22,
+       "end": 1.58
+      },
+      {
+       "w": "hai",
+       "start": 1.58,
+       "end": 1.74
+      }
+     ]
+    },
+    {
+     "text": "Aap samajhdaar ho.",
+     "start": 1.98,
+     "end": 2.96,
+     "words": [
+      {
+       "w": "Aap",
+       "start": 1.98,
+       "end": 2.16
+      },
+      {
+       "w": "samajhdaar",
+       "start": 2.16,
+       "end": 2.76
+      },
+      {
+       "w": "ho",
+       "start": 2.76,
+       "end": 2.96
+      }
+     ]
+    }
+   ],
+   "key": "4644fce89fbfdd39"
+  },
+  {
+   "id": "s33",
+   "file": "audio/scenes/s33.wav",
+   "duration": 7.613,
+   "env": "047652456677830367556686545775420000179830067656664441000002788777888750286555555256543433553200300000000577740437876420167874444416667776200455442210000000002343566774328520046676887341684424445530000000016872246654425433342220",
+   "sentences": [
+    {
+     "text": "Is number ka naam hai APR.",
+     "start": 0.0,
+     "end": 1.78,
+     "words": [
+      {
+       "w": "Is",
+       "start": 0.0,
+       "end": 0.18
+      },
+      {
+       "w": "number",
+       "start": 0.18,
+       "end": 0.46
+      },
+      {
+       "w": "ka",
+       "start": 0.46,
+       "end": 0.62
+      },
+      {
+       "w": "naam",
+       "start": 0.62,
+       "end": 0.86
+      },
+      {
+       "w": "hai",
+       "start": 0.86,
+       "end": 0.98
+      },
+      {
+       "w": "APR",
+       "start": 0.98,
+       "end": 1.78
+      }
+     ]
+    },
+    {
+     "text": "Annual Percentage Rate.",
+     "start": 1.78,
+     "end": 3.22,
+     "words": [
+      {
+       "w": "Annual",
+       "start": 1.78,
+       "end": 2.36
+      },
+      {
+       "w": "Percentage",
+       "start": 2.36,
+       "end": 2.94
+      },
+      {
+       "w": "Rate",
+       "start": 2.94,
+       "end": 3.22
+      }
+     ]
+    },
+    {
+     "text": "Interest plus saari fees, saal ka poora kharcha, ek number mein.",
+     "start": 3.22,
+     "end": 7.58,
+     "words": [
+      {
+       "w": "Interest",
+       "start": 3.22,
+       "end": 3.94
+      },
+      {
+       "w": "plus",
+       "start": 3.94,
+       "end": 4.2
+      },
+      {
+       "w": "saari",
+       "start": 4.2,
+       "end": 4.62
+      },
+      {
+       "w": "fees",
+       "start": 4.62,
+       "end": 4.96
+      },
+      {
+       "w": "saal",
+       "start": 4.96,
+       "end": 5.58
+      },
+      {
+       "w": "ka",
+       "start": 5.58,
+       "end": 5.78
+      },
+      {
+       "w": "poora",
+       "start": 5.78,
+       "end": 6.1
+      },
+      {
+       "w": "kharcha",
+       "start": 6.1,
+       "end": 6.56
+      },
+      {
+       "w": "ek",
+       "start": 6.56,
+       "end": 6.86
+      },
+      {
+       "w": "number",
+       "start": 6.86,
+       "end": 7.36
+      },
+      {
+       "w": "mein",
+       "start": 7.36,
+       "end": 7.58
+      }
+     ]
+    }
+   ],
+   "key": "b893cd489a0ee465"
+  },
+  {
+   "id": "s34",
+   "file": "audio/scenes/s34.wav",
+   "duration": 9.154,
+   "env": "0267745567777414755567876317555525553321100000001222666566322562543210000000004666659977841331312111000015874035655333222000000000456788766676652241005851255568887674203221000000000004578568644443200000000130012684017656466400000000036000444346779983079888746765457600344320",
+   "sentences": [
+    {
+     "text": "Toh Rahul ke loan pe lagao.",
+     "start": 0.0,
+     "end": 1.3,
+     "words": [
+      {
+       "w": "Toh",
+       "start": 0.0,
+       "end": 0.16
+      },
+      {
+       "w": "Rahul",
+       "start": 0.16,
+       "end": 0.46
+      },
+      {
+       "w": "ke",
+       "start": 0.46,
+       "end": 0.62
+      },
+      {
+       "w": "loan",
+       "start": 0.62,
+       "end": 0.84
+      },
+      {
+       "w": "pe",
+       "start": 0.84,
+       "end": 0.98
+      },
+      {
+       "w": "lagao",
+       "start": 0.98,
+       "end": 1.3
+      }
+     ]
+    },
+    {
+     "text": "Banner bola, chaudah percent.",
+     "start": 1.56,
+     "end": 3.16,
+     "words": [
+      {
+       "w": "Banner",
+       "start": 1.56,
+       "end": 1.98
+      },
+      {
+       "w": "bola",
+       "start": 1.98,
+       "end": 2.26
+      },
+      {
+       "w": "chaudah",
+       "start": 2.26,
+       "end": 2.606
+      },
+      {
+       "w": "percent",
+       "start": 2.606,
+       "end": 3.16
+      }
+     ]
+    },
+    {
+     "text": "Ek saal, EMI lagbhag nau hazaar.",
+     "start": 3.16,
+     "end": 5.86,
+     "words": [
+      {
+       "w": "Ek",
+       "start": 3.16,
+       "end": 3.7
+      },
+      {
+       "w": "saal",
+       "start": 3.7,
+       "end": 4.06
+      },
+      {
+       "w": "EMI",
+       "start": 4.06,
+       "end": 4.7
+      },
+      {
+       "w": "lagbhag",
+       "start": 4.7,
+       "end": 5.04
+      },
+      {
+       "w": "nau",
+       "start": 5.04,
+       "end": 5.04
+      },
+      {
+       "w": "hazaar",
+       "start": 5.04,
+       "end": 5.86
+      }
+     ]
+    },
+    {
+     "text": "Fee jodo, toh APR?",
+     "start": 5.92,
+     "end": 7.679,
+     "words": [
+      {
+       "w": "Fee",
+       "start": 5.92,
+       "end": 6.22
+      },
+      {
+       "w": "jodo",
+       "start": 6.22,
+       "end": 6.56
+      },
+      {
+       "w": "toh",
+       "start": 6.82,
+       "end": 6.98
+      },
+      {
+       "w": "APR",
+       "start": 6.98,
+       "end": 7.679
+      }
+     ]
+    },
+    {
+     "text": "Atharah point six.",
+     "start": 7.679,
+     "end": 9.154,
+     "words": [
+      {
+       "w": "Atharah",
+       "start": 7.679,
+       "end": 8.144
+      },
+      {
+       "w": "point",
+       "start": 8.144,
+       "end": 8.61
+      },
+      {
+       "w": "six",
+       "start": 8.61,
+       "end": 9.154
+      }
+     ]
+    }
+   ],
+   "key": "bd441aa2dc05705d"
+  },
+  {
+   "id": "s35",
+   "file": "audio/scenes/s35.wav",
+   "duration": 10.618,
+   "env": "037636787686103477653247611326402146201325421467753000000000245436765010565466751133313676002316641004554212444211211222210000000048899983029565477775366677654431000000015204765332287577763202676401332353000006793456302432000000001558886368755772000387634366765555554542000000002358633088455587300696655653897133344200",
+   "sentences": [
+    {
+     "text": "Banner ke hisaab se kharcha tha, saat hazaar saat sau paintaalees.",
+     "start": 0.0,
+     "end": 4.04,
+     "words": [
+      {
+       "w": "Banner",
+       "start": 0.0,
+       "end": 0.42
+      },
+      {
+       "w": "ke",
+       "start": 0.42,
+       "end": 0.6
+      },
+      {
+       "w": "hisaab",
+       "start": 0.6,
+       "end": 0.88
+      },
+      {
+       "w": "se",
+       "start": 0.88,
+       "end": 1.02
+      },
+      {
+       "w": "kharcha",
+       "start": 1.02,
+       "end": 1.44
+      },
+      {
+       "w": "tha",
+       "start": 1.44,
+       "end": 1.72
+      },
+      {
+       "w": "saat",
+       "start": 1.72,
+       "end": 2.34
+      },
+      {
+       "w": "hazaar",
+       "start": 2.34,
+       "end": 2.72
+      },
+      {
+       "w": "saat",
+       "start": 2.72,
+       "end": 3.1
+      },
+      {
+       "w": "sau",
+       "start": 3.1,
+       "end": 3.26
+      },
+      {
+       "w": "paintaalees",
+       "start": 3.26,
+       "end": 4.04
+      }
+     ]
+    },
+    {
+     "text": "Meter bol raha hai, das hazaar ek sau paanch.",
+     "start": 4.04,
+     "end": 7.34,
+     "words": [
+      {
+       "w": "Meter",
+       "start": 4.04,
+       "end": 4.78
+      },
+      {
+       "w": "bol",
+       "start": 4.78,
+       "end": 4.98
+      },
+      {
+       "w": "raha",
+       "start": 4.98,
+       "end": 5.22
+      },
+      {
+       "w": "hai",
+       "start": 5.22,
+       "end": 5.54
+      },
+      {
+       "w": "das",
+       "start": 5.54,
+       "end": 5.96
+      },
+      {
+       "w": "hazaar",
+       "start": 6.18,
+       "end": 6.36
+      },
+      {
+       "w": "ek",
+       "start": 6.36,
+       "end": 6.6
+      },
+      {
+       "w": "sau",
+       "start": 6.6,
+       "end": 6.78
+      },
+      {
+       "w": "paanch",
+       "start": 6.78,
+       "end": 7.34
+      }
+     ]
+    },
+    {
+     "text": "Yeh hai woh teesra number, jo banner pe nahi tha.",
+     "start": 7.34,
+     "end": 10.52,
+     "words": [
+      {
+       "w": "Yeh",
+       "start": 7.34,
+       "end": 7.88
+      },
+      {
+       "w": "hai",
+       "start": 7.88,
+       "end": 8.02
+      },
+      {
+       "w": "woh",
+       "start": 8.02,
+       "end": 8.18
+      },
+      {
+       "w": "teesra",
+       "start": 8.18,
+       "end": 8.64
+      },
+      {
+       "w": "number",
+       "start": 8.64,
+       "end": 9.02
+      },
+      {
+       "w": "jo",
+       "start": 9.02,
+       "end": 9.42
+      },
+      {
+       "w": "banner",
+       "start": 9.42,
+       "end": 9.86
+      },
+      {
+       "w": "pe",
+       "start": 9.86,
+       "end": 9.98
+      },
+      {
+       "w": "nahi",
+       "start": 9.98,
+       "end": 10.36
+      },
+      {
+       "w": "tha",
+       "start": 10.36,
+       "end": 10.52
+      }
+     ]
+    }
+   ],
+   "key": "974d403b2beca73a"
+  },
+  {
+   "id": "s36",
+   "file": "audio/scenes/s36.wav",
+   "duration": 18.397,
+   "env": "05757777454572007755778788633367631463244333332221000000025512565377713866566650001376520467755455421576666666534400004837776887641447642054332211000000007789878762000187501166776410122787787346665544221020840000000450387786631477544557763000000007789777777776666645632566630000055542454176410023533355221100000000676514547754320001352775477311664530025555633110100000000399889997766417764458646655665100000001651007873007777775677611357666667531285200355764236331442100000000478725767661225766666666203547864037651000000004784007777774015532167532100",
+   "sentences": [
+    {
+     "text": "Aur yeh sirf hamara example nahi hai.",
+     "start": 0.0,
+     "end": 1.62,
+     "words": [
+      {
+       "w": "Aur",
+       "start": 0.0,
+       "end": 0.16
+      },
+      {
+       "w": "yeh",
+       "start": 0.16,
+       "end": 0.3
+      },
+      {
+       "w": "sirf",
+       "start": 0.3,
+       "end": 0.56
+      },
+      {
+       "w": "hamara",
+       "start": 0.56,
+       "end": 0.86
+      },
+      {
+       "w": "example",
+       "start": 0.86,
+       "end": 1.24
+      },
+      {
+       "w": "nahi",
+       "start": 1.24,
+       "end": 1.52
+      },
+      {
+       "w": "hai",
+       "start": 1.52,
+       "end": 1.62
+      }
+     ]
+    },
+    {
+     "text": "Ek shopping app ki apni listing mein ek purana example hai.",
+     "start": 1.62,
+     "end": 4.86,
+     "words": [
+      {
+       "w": "Ek",
+       "start": 1.62,
+       "end": 2.08
+      },
+      {
+       "w": "shopping",
+       "start": 2.08,
+       "end": 2.46
+      },
+      {
+       "w": "app",
+       "start": 2.46,
+       "end": 2.68
+      },
+      {
+       "w": "ki",
+       "start": 2.68,
+       "end": 2.84
+      },
+      {
+       "w": "apni",
+       "start": 2.84,
+       "end": 3.1
+      },
+      {
+       "w": "listing",
+       "start": 3.1,
+       "end": 3.52
+      },
+      {
+       "w": "mein",
+       "start": 3.52,
+       "end": 3.72
+      },
+      {
+       "w": "ek",
+       "start": 3.72,
+       "end": 3.88
+      },
+      {
+       "w": "purana",
+       "start": 3.88,
+       "end": 4.24
+      },
+      {
+       "w": "example",
+       "start": 4.24,
+       "end": 4.7
+      },
+      {
+       "w": "hai",
+       "start": 4.7,
+       "end": 4.86
+      }
+     ]
+    },
+    {
+     "text": "Loan, ek lakh do hazaar aath.",
+     "start": 4.86,
+     "end": 6.82,
+     "words": [
+      {
+       "w": "Loan",
+       "start": 4.86,
+       "end": 5.46
+      },
+      {
+       "w": "ek",
+       "start": 5.46,
+       "end": 5.78
+      },
+      {
+       "w": "lakh",
+       "start": 5.78,
+       "end": 6.04
+      },
+      {
+       "w": "do",
+       "start": 6.04,
+       "end": 6.22
+      },
+      {
+       "w": "hazaar",
+       "start": 6.22,
+       "end": 6.58
+      },
+      {
+       "w": "aath",
+       "start": 6.58,
+       "end": 6.82
+      }
+     ]
+    },
+    {
+     "text": "Account mein aaye, ninyanve hazaar paanch sau ikyaasi.",
+     "start": 6.82,
+     "end": 10.22,
+     "words": [
+      {
+       "w": "Account",
+       "start": 6.82,
+       "end": 7.54
+      },
+      {
+       "w": "mein",
+       "start": 7.54,
+       "end": 7.74
+      },
+      {
+       "w": "aaye",
+       "start": 7.74,
+       "end": 7.96
+      },
+      {
+       "w": "ninyanve",
+       "start": 7.96,
+       "end": 8.8
+      },
+      {
+       "w": "hazaar",
+       "start": 8.8,
+       "end": 9.16
+      },
+      {
+       "w": "paanch",
+       "start": 9.16,
+       "end": 9.16
+      },
+      {
+       "w": "sau",
+       "start": 9.16,
+       "end": 9.16
+      },
+      {
+       "w": "ikyaasi",
+       "start": 9.16,
+       "end": 10.22
+      }
+     ]
+    },
+    {
+     "text": "Interest saadhe bees percent.",
+     "start": 10.22,
+     "end": 12.12,
+     "words": [
+      {
+       "w": "Interest",
+       "start": 10.22,
+       "end": 10.96
+      },
+      {
+       "w": "saadhe",
+       "start": 10.96,
+       "end": 11.38
+      },
+      {
+       "w": "bees",
+       "start": 11.38,
+       "end": 11.64
+      },
+      {
+       "w": "percent",
+       "start": 11.64,
+       "end": 12.12
+      }
+     ]
+    },
+    {
+     "text": "Humne hisaab lagaya, toh APR nikla lagbhag chaubees.",
+     "start": 12.12,
+     "end": 15.62,
+     "words": [
+      {
+       "w": "Humne",
+       "start": 12.12,
+       "end": 12.52
+      },
+      {
+       "w": "hisaab",
+       "start": 12.68,
+       "end": 12.98
+      },
+      {
+       "w": "lagaya",
+       "start": 13.02,
+       "end": 13.58
+      },
+      {
+       "w": "toh",
+       "start": 13.58,
+       "end": 13.76
+      },
+      {
+       "w": "APR",
+       "start": 13.76,
+       "end": 14.26
+      },
+      {
+       "w": "nikla",
+       "start": 14.26,
+       "end": 14.6
+      },
+      {
+       "w": "lagbhag",
+       "start": 14.6,
+       "end": 15.025
+      },
+      {
+       "w": "chaubees",
+       "start": 15.025,
+       "end": 15.62
+      }
+     ]
+    },
+    {
+     "text": "Interest ka number chhota, APR ka bada.",
+     "start": 15.62,
+     "end": 18.36,
+     "words": [
+      {
+       "w": "Interest",
+       "start": 15.62,
+       "end": 16.3
+      },
+      {
+       "w": "ka",
+       "start": 16.3,
+       "end": 16.44
+      },
+      {
+       "w": "number",
+       "start": 16.44,
+       "end": 16.72
+      },
+      {
+       "w": "chhota",
+       "start": 16.72,
+       "end": 17.14
+      },
+      {
+       "w": "APR",
+       "start": 17.14,
+       "end": 17.86
+      },
+      {
+       "w": "ka",
+       "start": 17.86,
+       "end": 18.08
+      },
+      {
+       "w": "bada",
+       "start": 18.08,
+       "end": 18.36
+      }
+     ]
+    }
+   ],
+   "key": "69278c62e6a3b1bc"
+  },
+  {
+   "id": "s37",
+   "file": "audio/scenes/s37.wav",
+   "duration": 3.42,
+   "env": "046658650000000005324643426646845573006832578557764422000000006765444447623531831598518745775454554320",
+   "sentences": [
+    {
+     "text": "Arre, doosra number toh reh gaya!",
+     "start": 0.0,
+     "end": 1.98,
+     "words": [
+      {
+       "w": "Arre",
+       "start": 0.0,
+       "end": 0.3
+      },
+      {
+       "w": "doosra",
+       "start": 0.48,
+       "end": 0.96
+      },
+      {
+       "w": "number",
+       "start": 0.96,
+       "end": 1.22
+      },
+      {
+       "w": "toh",
+       "start": 1.22,
+       "end": 1.38
+      },
+      {
+       "w": "reh",
+       "start": 1.38,
+       "end": 1.56
+      },
+      {
+       "w": "gaya",
+       "start": 1.56,
+       "end": 1.98
+      }
+     ]
+    },
+    {
+     "text": "Woh sabse chhupa hua hai.",
+     "start": 2.04,
+     "end": 3.32,
+     "words": [
+      {
+       "w": "Woh",
+       "start": 2.04,
+       "end": 2.18
+      },
+      {
+       "w": "sabse",
+       "start": 2.48,
+       "end": 2.66
+      },
+      {
+       "w": "chhupa",
+       "start": 2.66,
+       "end": 2.98
+      },
+      {
+       "w": "hua",
+       "start": 2.98,
+       "end": 3.12
+      },
+      {
+       "w": "hai",
+       "start": 3.12,
+       "end": 3.32
+      }
+     ]
+    }
+   ],
+   "key": "010202040a0b49a8"
+  },
+  {
+   "id": "s38",
+   "file": "audio/scenes/s38.wav",
+   "duration": 12.06,
+   "env": "0265455676666776545443000000000155576765475247513592000865565554565343302233332000000000989898778835220000000000345556764220000000015394002676532946869435445443333110000000019444228654365545533323321100000000068431004854443455300000000011952053000000000076369966882003667665500253345524313222000000002575324887444233310000000036769755367788777426721464311422210",
+   "sentences": [
+    {
+     "text": "Loan le liya.",
+     "start": 0.0,
+     "end": 0.9,
+     "words": [
+      {
+       "w": "Loan",
+       "start": 0.0,
+       "end": 0.36
+      },
+      {
+       "w": "le",
+       "start": 0.36,
+       "end": 0.54
+      },
+      {
+       "w": "liya",
+       "start": 0.54,
+       "end": 0.9
+      }
+     ]
+    },
+    {
+     "text": "Agli subah group pe message aata hai, \"Bhai, chhutti approve nahi hui.\"",
+     "start": 1.02,
+     "end": 5.48,
+     "words": [
+      {
+       "w": "Agli",
+       "start": 1.02,
+       "end": 1.3
+      },
+      {
+       "w": "subah",
+       "start": 1.3,
+       "end": 1.56
+      },
+      {
+       "w": "group",
+       "start": 1.56,
+       "end": 1.8
+      },
+      {
+       "w": "pe",
+       "start": 1.8,
+       "end": 1.9
+      },
+      {
+       "w": "message",
+       "start": 1.9,
+       "end": 2.28
+      },
+      {
+       "w": "aata",
+       "start": 2.28,
+       "end": 2.52
+      },
+      {
+       "w": "hai",
+       "start": 2.52,
+       "end": 2.64
+      },
+      {
+       "w": "Bhai",
+       "start": 3.52,
+       "end": 4.02
+      },
+      {
+       "w": "chhutti",
+       "start": 4.36,
+       "end": 4.72
+      },
+      {
+       "w": "approve",
+       "start": 4.72,
+       "end": 5.04
+      },
+      {
+       "w": "nahi",
+       "start": 5.04,
+       "end": 5.28
+      },
+      {
+       "w": "hui",
+       "start": 5.28,
+       "end": 5.48
+      }
+     ]
+    },
+    {
+     "text": "Phir doosra message.",
+     "start": 5.68,
+     "end": 6.68,
+     "words": [
+      {
+       "w": "Phir",
+       "start": 5.68,
+       "end": 5.9
+      },
+      {
+       "w": "doosra",
+       "start": 5.9,
+       "end": 6.26
+      },
+      {
+       "w": "message",
+       "start": 6.26,
+       "end": 6.68
+      }
+     ]
+    },
+    {
+     "text": "Phir teesra.",
+     "start": 6.92,
+     "end": 7.76,
+     "words": [
+      {
+       "w": "Phir",
+       "start": 6.92,
+       "end": 7.1
+      },
+      {
+       "w": "teesra",
+       "start": 7.1,
+       "end": 7.76
+      }
+     ]
+    },
+    {
+     "text": "Goa plan cancel.",
+     "start": 8.36,
+     "end": 9.72,
+     "words": [
+      {
+       "w": "Goa",
+       "start": 8.36,
+       "end": 8.86
+      },
+      {
+       "w": "plan",
+       "start": 8.86,
+       "end": 9.14
+      },
+      {
+       "w": "cancel",
+       "start": 9.14,
+       "end": 9.72
+      }
+     ]
+    },
+    {
+     "text": "Obviously!",
+     "start": 10.02,
+     "end": 10.64,
+     "words": [
+      {
+       "w": "Obviously",
+       "start": 10.02,
+       "end": 10.64
+      }
+     ]
+    },
+    {
+     "text": "Ab is loan ka kya karein?",
+     "start": 10.86,
+     "end": 11.96,
+     "words": [
+      {
+       "w": "Ab",
+       "start": 10.86,
+       "end": 10.98
+      },
+      {
+       "w": "is",
+       "start": 10.98,
+       "end": 11.12
+      },
+      {
+       "w": "loan",
+       "start": 11.12,
+       "end": 11.42
+      },
+      {
+       "w": "ka",
+       "start": 11.42,
+       "end": 11.56
+      },
+      {
+       "w": "kya",
+       "start": 11.56,
+       "end": 11.78
+      },
+      {
+       "w": "karein",
+       "start": 11.78,
+       "end": 11.96
+      }
+     ]
+    }
+   ],
+   "key": "90426f857384f3e5"
+  },
+  {
+   "id": "s39",
+   "file": "audio/scenes/s39.wav",
+   "duration": 12.007,
+   "env": "046787652387578650257547865314654102544433310000000005784332685436137567568666555655530000000102787777554664000003673366522567757633355333443200000000257763455213765542000777630001443221000000006767602777878788867667777776446510265621354231000000000124295000000049764636006765300000567510047301278865386531265131541023233200000000359899600896677633776653344210",
+   "sentences": [
+    {
+     "text": "RBI ka rule kehta hai, har digital loan mein cooling-off period hona chahiye.",
+     "start": 0.0,
+     "end": 4.72,
+     "words": [
+      {
+       "w": "RBI",
+       "start": 0.0,
+       "end": 0.48
+      },
+      {
+       "w": "ka",
+       "start": 0.48,
+       "end": 0.74
+      },
+      {
+       "w": "rule",
+       "start": 0.74,
+       "end": 0.92
+      },
+      {
+       "w": "kehta",
+       "start": 0.92,
+       "end": 1.28
+      },
+      {
+       "w": "hai",
+       "start": 1.28,
+       "end": 1.46
+      },
+      {
+       "w": "har",
+       "start": 1.72,
+       "end": 1.92
+      },
+      {
+       "w": "digital",
+       "start": 1.92,
+       "end": 2.36
+      },
+      {
+       "w": "loan",
+       "start": 2.36,
+       "end": 2.64
+      },
+      {
+       "w": "mein",
+       "start": 2.64,
+       "end": 3.1
+      },
+      {
+       "w": "cooling-off",
+       "start": 3.14,
+       "end": 3.52
+      },
+      {
+       "w": "period",
+       "start": 3.68,
+       "end": 4.06
+      },
+      {
+       "w": "hona",
+       "start": 4.06,
+       "end": 4.38
+      },
+      {
+       "w": "chahiye",
+       "start": 4.38,
+       "end": 4.72
+      }
+     ]
+    },
+    {
+     "text": "Kam se kam ek din.",
+     "start": 4.96,
+     "end": 6.16,
+     "words": [
+      {
+       "w": "Kam",
+       "start": 4.96,
+       "end": 5.16
+      },
+      {
+       "w": "se",
+       "start": 5.16,
+       "end": 5.36
+      },
+      {
+       "w": "kam",
+       "start": 5.36,
+       "end": 5.54
+      },
+      {
+       "w": "ek",
+       "start": 5.54,
+       "end": 5.92
+      },
+      {
+       "w": "din",
+       "start": 5.92,
+       "end": 6.16
+      }
+     ]
+    },
+    {
+     "text": "Us time mein loan wapas karo, sirf principal aur utne din ka kharcha.",
+     "start": 6.44,
+     "end": 10.7,
+     "words": [
+      {
+       "w": "Us",
+       "start": 6.44,
+       "end": 6.64
+      },
+      {
+       "w": "time",
+       "start": 6.64,
+       "end": 6.92
+      },
+      {
+       "w": "mein",
+       "start": 6.92,
+       "end": 7.08
+      },
+      {
+       "w": "loan",
+       "start": 7.08,
+       "end": 7.36
+      },
+      {
+       "w": "wapas",
+       "start": 7.36,
+       "end": 7.74
+      },
+      {
+       "w": "karo",
+       "start": 7.74,
+       "end": 8.02
+      },
+      {
+       "w": "sirf",
+       "start": 8.32,
+       "end": 8.66
+      },
+      {
+       "w": "principal",
+       "start": 8.66,
+       "end": 9.2
+      },
+      {
+       "w": "aur",
+       "start": 9.2,
+       "end": 9.58
+      },
+      {
+       "w": "utne",
+       "start": 9.58,
+       "end": 9.96
+      },
+      {
+       "w": "din",
+       "start": 9.96,
+       "end": 10.14
+      },
+      {
+       "w": "ka",
+       "start": 10.14,
+       "end": 10.3
+      },
+      {
+       "w": "kharcha",
+       "start": 10.3,
+       "end": 10.7
+      }
+     ]
+    },
+    {
+     "text": "Koi penalty nahi.",
+     "start": 10.98,
+     "end": 11.98,
+     "words": [
+      {
+       "w": "Koi",
+       "start": 10.98,
+       "end": 11.2
+      },
+      {
+       "w": "penalty",
+       "start": 11.2,
+       "end": 11.66
+      },
+      {
+       "w": "nahi",
+       "start": 11.66,
+       "end": 11.98
+      }
+     ]
+    }
+   ],
+   "key": "3cdff7b2469e41eb"
+  },
+  {
+   "id": "s40",
+   "file": "audio/scenes/s40.wav",
+   "duration": 8.46,
+   "env": "0266675000366663441442100000000777643743575300567676677554865841335400014333422000000000375367510217667750047641077510577777754386662113753353100000000179787752231012202222211000004766405884038985463666432100000000097464677887732498763548776431054432330",
+   "sentences": [
+    {
+     "text": "Par ek catch hai.",
+     "start": 0.0,
+     "end": 0.76,
+     "words": [
+      {
+       "w": "Par",
+       "start": 0.0,
+       "end": 0.16
+      },
+      {
+       "w": "ek",
+       "start": 0.16,
+       "end": 0.24
+      },
+      {
+       "w": "catch",
+       "start": 0.24,
+       "end": 0.58
+      },
+      {
+       "w": "hai",
+       "start": 0.58,
+       "end": 0.76
+      }
+     ]
+    },
+    {
+     "text": "Processing fee lender rakh sakta hai, agar KFS mein pehle se likha ho.",
+     "start": 0.96,
+     "end": 4.76,
+     "words": [
+      {
+       "w": "Processing",
+       "start": 0.96,
+       "end": 1.48
+      },
+      {
+       "w": "fee",
+       "start": 1.48,
+       "end": 1.72
+      },
+      {
+       "w": "lender",
+       "start": 1.72,
+       "end": 2.02
+      },
+      {
+       "w": "rakh",
+       "start": 2.02,
+       "end": 2.16
+      },
+      {
+       "w": "sakta",
+       "start": 2.16,
+       "end": 2.5
+      },
+      {
+       "w": "hai",
+       "start": 2.5,
+       "end": 2.66
+      },
+      {
+       "w": "agar",
+       "start": 2.9,
+       "end": 3.18
+      },
+      {
+       "w": "KFS",
+       "start": 3.18,
+       "end": 3.58
+      },
+      {
+       "w": "mein",
+       "start": 3.58,
+       "end": 3.92
+      },
+      {
+       "w": "pehle",
+       "start": 3.92,
+       "end": 4.2
+      },
+      {
+       "w": "se",
+       "start": 4.2,
+       "end": 4.34
+      },
+      {
+       "w": "likha",
+       "start": 4.34,
+       "end": 4.58
+      },
+      {
+       "w": "ho",
+       "start": 4.58,
+       "end": 4.76
+      }
+     ]
+    },
+    {
+     "text": "Rishta toot gaya, par hall ka advance gaya!",
+     "start": 5.1,
+     "end": 8.38,
+     "words": [
+      {
+       "w": "Rishta",
+       "start": 5.1,
+       "end": 6.32
+      },
+      {
+       "w": "toot",
+       "start": 6.32,
+       "end": 6.58
+      },
+      {
+       "w": "gaya",
+       "start": 6.58,
+       "end": 6.92
+      },
+      {
+       "w": "par",
+       "start": 7.12,
+       "end": 7.28
+      },
+      {
+       "w": "hall",
+       "start": 7.28,
+       "end": 7.54
+      },
+      {
+       "w": "ka",
+       "start": 7.54,
+       "end": 7.72
+      },
+      {
+       "w": "advance",
+       "start": 7.72,
+       "end": 8.12
+      },
+      {
+       "w": "gaya",
+       "start": 8.12,
+       "end": 8.38
+      }
+     ]
+    }
+   ],
+   "key": "152b2105e6076623"
+  },
+  {
+   "id": "s41",
+   "file": "audio/scenes/s41.wav",
+   "duration": 1.23,
+   "env": "057820100000489631026513232133342100",
+   "sentences": [
+    {
+     "text": "[whispering] Ab aunty ki fee.",
+     "start": 0.0,
+     "end": 1.23,
+     "words": [
+      {
+       "w": "Ab",
+       "start": 0.0,
+       "end": 0.38
+      },
+      {
+       "w": "aunty",
+       "start": 0.38,
+       "end": 0.78
+      },
+      {
+       "w": "ki",
+       "start": 0.78,
+       "end": 0.9
+      },
+      {
+       "w": "fee",
+       "start": 0.9,
+       "end": 1.23
+      }
+     ]
+    }
+   ],
+   "key": "18d2c1d71910f85a"
+  },
+  {
+   "id": "s42",
+   "file": "audio/scenes/s42.wav",
+   "duration": 16.537,
+   "env": "0047621023776773005875666523577413387667654100000000553299876677577864313656755600553166442445557320000676139822720078730067665200000004710367650476656876234754206842931675544320000000005664789977766666531687532665400000000047788755545777653116653312311667645417544333045758610001477776300875443642136653045332332000000000688711255666500000875200000000320332257776554376454452446668600000036778775225337784165107753210000000079851298564347761000000014865843652776205768877410075578300076544314210",
+   "sentences": [
+    {
+     "text": "Ek badi payment company ne, do hazaar baais ki December quarter report mein, apne investors ko bataya.",
+     "start": 0.0,
+     "end": 5.9,
+     "words": [
+      {
+       "w": "Ek",
+       "start": 0.0,
+       "end": 0.28
+      },
+      {
+       "w": "badi",
+       "start": 0.28,
+       "end": 0.56
+      },
+      {
+       "w": "payment",
+       "start": 0.56,
+       "end": 0.88
+      },
+      {
+       "w": "company",
+       "start": 0.88,
+       "end": 1.24
+      },
+      {
+       "w": "ne",
+       "start": 1.24,
+       "end": 1.64
+      },
+      {
+       "w": "do",
+       "start": 1.74,
+       "end": 1.98
+      },
+      {
+       "w": "hazaar",
+       "start": 1.98,
+       "end": 2.34
+      },
+      {
+       "w": "baais",
+       "start": 2.34,
+       "end": 2.64
+      },
+      {
+       "w": "ki",
+       "start": 2.64,
+       "end": 2.84
+      },
+      {
+       "w": "December",
+       "start": 2.84,
+       "end": 3.28
+      },
+      {
+       "w": "quarter",
+       "start": 3.28,
+       "end": 3.68
+      },
+      {
+       "w": "report",
+       "start": 3.68,
+       "end": 4.02
+      },
+      {
+       "w": "mein",
+       "start": 4.02,
+       "end": 4.5
+      },
+      {
+       "w": "apne",
+       "start": 4.5,
+       "end": 4.8
+      },
+      {
+       "w": "investors",
+       "start": 4.8,
+       "end": 5.36
+      },
+      {
+       "w": "ko",
+       "start": 5.36,
+       "end": 5.46
+      },
+      {
+       "w": "bataya",
+       "start": 5.46,
+       "end": 5.9
+      }
+     ]
+    },
+    {
+     "text": "Loan milte hi, humein loan ka dhaai se saadhe teen percent milta hai.",
+     "start": 6.16,
+     "end": 10.44,
+     "words": [
+      {
+       "w": "Loan",
+       "start": 6.16,
+       "end": 6.54
+      },
+      {
+       "w": "milte",
+       "start": 6.54,
+       "end": 6.94
+      },
+      {
+       "w": "hi",
+       "start": 6.94,
+       "end": 7.22
+      },
+      {
+       "w": "humein",
+       "start": 7.44,
+       "end": 7.7
+      },
+      {
+       "w": "loan",
+       "start": 7.7,
+       "end": 8.02
+      },
+      {
+       "w": "ka",
+       "start": 8.02,
+       "end": 8.22
+      },
+      {
+       "w": "dhaai",
+       "start": 8.22,
+       "end": 8.6
+      },
+      {
+       "w": "se",
+       "start": 8.6,
+       "end": 8.84
+      },
+      {
+       "w": "saadhe",
+       "start": 8.84,
+       "end": 9.18
+      },
+      {
+       "w": "teen",
+       "start": 9.18,
+       "end": 9.54
+      },
+      {
+       "w": "percent",
+       "start": 9.54,
+       "end": 9.9
+      },
+      {
+       "w": "milta",
+       "start": 9.9,
+       "end": 10.28
+      },
+      {
+       "w": "hai",
+       "start": 10.28,
+       "end": 10.44
+      }
+     ]
+    },
+    {
+     "text": "Ek lakh pe?",
+     "start": 10.44,
+     "end": 11.56,
+     "words": [
+      {
+       "w": "Ek",
+       "start": 10.44,
+       "end": 10.96
+      },
+      {
+       "w": "lakh",
+       "start": 10.96,
+       "end": 11.26
+      },
+      {
+       "w": "pe",
+       "start": 11.26,
+       "end": 11.56
+      }
+     ]
+    },
+    {
+     "text": "Dhaai se saadhe teen hazaar rupaye.",
+     "start": 11.72,
+     "end": 13.84,
+     "words": [
+      {
+       "w": "Dhaai",
+       "start": 11.72,
+       "end": 12.12
+      },
+      {
+       "w": "se",
+       "start": 12.12,
+       "end": 12.34
+      },
+      {
+       "w": "saadhe",
+       "start": 12.34,
+       "end": 12.78
+      },
+      {
+       "w": "teen",
+       "start": 12.78,
+       "end": 13.2
+      },
+      {
+       "w": "hazaar",
+       "start": 13.2,
+       "end": 13.58
+      },
+      {
+       "w": "rupaye",
+       "start": 13.58,
+       "end": 13.84
+      }
+     ]
+    },
+    {
+     "text": "Upar se, collection ke liye alag paisa.",
+     "start": 14.14,
+     "end": 16.46,
+     "words": [
+      {
+       "w": "Upar",
+       "start": 14.14,
+       "end": 14.48
+      },
+      {
+       "w": "se",
+       "start": 14.48,
+       "end": 14.82
+      },
+      {
+       "w": "collection",
+       "start": 14.96,
+       "end": 15.42
+      },
+      {
+       "w": "ke",
+       "start": 15.42,
+       "end": 15.6
+      },
+      {
+       "w": "liye",
+       "start": 15.6,
+       "end": 15.82
+      },
+      {
+       "w": "alag",
+       "start": 15.82,
+       "end": 16.08
+      },
+      {
+       "w": "paisa",
+       "start": 16.08,
+       "end": 16.46
+      }
+     ]
+    }
+   ],
+   "key": "44b478acb575ef49"
+  },
+  {
+   "id": "s43",
+   "file": "audio/scenes/s43.wav",
+   "duration": 7.49,
+   "env": "02300001675494367777575434322000000000267712852254676665201117676787886225431154323220000000016548445443445555476321755540004533344420000000166466440025542045554114301644544466755655564410167887200000487889886576412641153220",
+   "sentences": [
+    {
+     "text": "[excited] Toh ab samajh aaya, apps loan kyun dena chahte hain?",
+     "start": 0.0,
+     "end": 2.78,
+     "words": [
+      {
+       "w": "Toh",
+       "start": 0.0,
+       "end": 0.16
+      },
+      {
+       "w": "ab",
+       "start": 0.16,
+       "end": 0.44
+      },
+      {
+       "w": "samajh",
+       "start": 0.44,
+       "end": 0.7
+      },
+      {
+       "w": "aaya",
+       "start": 0.7,
+       "end": 1.04
+      },
+      {
+       "w": "apps",
+       "start": 1.04,
+       "end": 1.62
+      },
+      {
+       "w": "loan",
+       "start": 1.62,
+       "end": 1.86
+      },
+      {
+       "w": "kyun",
+       "start": 1.86,
+       "end": 2.14
+      },
+      {
+       "w": "dena",
+       "start": 2.14,
+       "end": 2.36
+      },
+      {
+       "w": "chahte",
+       "start": 2.36,
+       "end": 2.68
+      },
+      {
+       "w": "hain",
+       "start": 2.68,
+       "end": 2.78
+      }
+     ]
+    },
+    {
+     "text": "Paisa lender ka lagta hai, aur is company ko toh loan milte hi fee mil jaati thi!",
+     "start": 2.78,
+     "end": 7.38,
+     "words": [
+      {
+       "w": "Paisa",
+       "start": 2.78,
+       "end": 3.38
+      },
+      {
+       "w": "lender",
+       "start": 3.38,
+       "end": 3.8
+      },
+      {
+       "w": "ka",
+       "start": 3.8,
+       "end": 3.94
+      },
+      {
+       "w": "lagta",
+       "start": 3.94,
+       "end": 4.24
+      },
+      {
+       "w": "hai",
+       "start": 4.24,
+       "end": 4.52
+      },
+      {
+       "w": "aur",
+       "start": 4.52,
+       "end": 4.82
+      },
+      {
+       "w": "is",
+       "start": 4.82,
+       "end": 4.94
+      },
+      {
+       "w": "company",
+       "start": 4.94,
+       "end": 5.38
+      },
+      {
+       "w": "ko",
+       "start": 5.38,
+       "end": 5.52
+      },
+      {
+       "w": "toh",
+       "start": 5.52,
+       "end": 5.66
+      },
+      {
+       "w": "loan",
+       "start": 5.66,
+       "end": 5.98
+      },
+      {
+       "w": "milte",
+       "start": 5.98,
+       "end": 6.36
+      },
+      {
+       "w": "hi",
+       "start": 6.36,
+       "end": 6.52
+      },
+      {
+       "w": "fee",
+       "start": 6.52,
+       "end": 6.82
+      },
+      {
+       "w": "mil",
+       "start": 6.82,
+       "end": 6.92
+      },
+      {
+       "w": "jaati",
+       "start": 6.92,
+       "end": 7.22
+      },
+      {
+       "w": "thi",
+       "start": 7.22,
+       "end": 7.38
+      }
+     ]
+    }
+   ],
+   "key": "04e6e7111d56238f"
+  },
+  {
+   "id": "s44",
+   "file": "audio/scenes/s44.wav",
+   "duration": 11.093,
+   "env": "03544444578765664310000000033337873001167653100566203325531004665662232087645554598768845665320300003431000000004578875467777751188558886632465420000000028774000375100555431587765666886887516653344420000000056633565466786786502476785337017767640263233210000000015666300026530056761224544221100006863000365630001375100001777533323310",
+   "sentences": [
+    {
+     "text": "Dhyan do, yeh fee aapse alag se nahi li ja sakti.",
+     "start": 0.0,
+     "end": 3.46,
+     "words": [
+      {
+       "w": "Dhyan",
+       "start": 0.0,
+       "end": 0.42
+      },
+      {
+       "w": "do",
+       "start": 0.42,
+       "end": 0.7
+      },
+      {
+       "w": "yeh",
+       "start": 0.98,
+       "end": 1.16
+      },
+      {
+       "w": "fee",
+       "start": 1.16,
+       "end": 1.42
+      },
+      {
+       "w": "aapse",
+       "start": 1.72,
+       "end": 1.96
+      },
+      {
+       "w": "alag",
+       "start": 1.96,
+       "end": 2.28
+      },
+      {
+       "w": "se",
+       "start": 2.28,
+       "end": 2.48
+      },
+      {
+       "w": "nahi",
+       "start": 2.48,
+       "end": 2.78
+      },
+      {
+       "w": "li",
+       "start": 2.78,
+       "end": 2.82
+      },
+      {
+       "w": "ja",
+       "start": 2.82,
+       "end": 3.04
+      },
+      {
+       "w": "sakti",
+       "start": 3.04,
+       "end": 3.46
+      }
+     ]
+    },
+    {
+     "text": "RBI ka rule hai, app ko paisa lender dega.",
+     "start": 3.46,
+     "end": 6.64,
+     "words": [
+      {
+       "w": "RBI",
+       "start": 3.46,
+       "end": 4.12
+      },
+      {
+       "w": "ka",
+       "start": 4.12,
+       "end": 4.38
+      },
+      {
+       "w": "rule",
+       "start": 4.38,
+       "end": 4.62
+      },
+      {
+       "w": "hai",
+       "start": 4.62,
+       "end": 4.78
+      },
+      {
+       "w": "app",
+       "start": 5.06,
+       "end": 5.32
+      },
+      {
+       "w": "ko",
+       "start": 5.32,
+       "end": 5.5
+      },
+      {
+       "w": "paisa",
+       "start": 5.5,
+       "end": 5.92
+      },
+      {
+       "w": "lender",
+       "start": 5.92,
+       "end": 6.28
+      },
+      {
+       "w": "dega",
+       "start": 6.28,
+       "end": 6.64
+      }
+     ]
+    },
+    {
+     "text": "Par lender kahan se kamata hai?",
+     "start": 6.9,
+     "end": 8.46,
+     "words": [
+      {
+       "w": "Par",
+       "start": 6.9,
+       "end": 7.04
+      },
+      {
+       "w": "lender",
+       "start": 7.04,
+       "end": 7.48
+      },
+      {
+       "w": "kahan",
+       "start": 7.48,
+       "end": 7.74
+      },
+      {
+       "w": "se",
+       "start": 7.74,
+       "end": 7.9
+      },
+      {
+       "w": "kamata",
+       "start": 7.9,
+       "end": 8.3
+      },
+      {
+       "w": "hai",
+       "start": 8.3,
+       "end": 8.46
+      }
+     ]
+    },
+    {
+     "text": "Aapke interest aur aapki fee se.",
+     "start": 8.72,
+     "end": 11.0,
+     "words": [
+      {
+       "w": "Aapke",
+       "start": 8.72,
+       "end": 9.12
+      },
+      {
+       "w": "interest",
+       "start": 9.28,
+       "end": 9.74
+      },
+      {
+       "w": "aur",
+       "start": 9.74,
+       "end": 10.02
+      },
+      {
+       "w": "aapki",
+       "start": 10.02,
+       "end": 10.46
+      },
+      {
+       "w": "fee",
+       "start": 10.46,
+       "end": 10.76
+      },
+      {
+       "w": "se",
+       "start": 10.76,
+       "end": 11.0
+      }
+     ]
+    }
+   ],
+   "key": "7f551c09cd1e52fd"
+  },
+  {
+   "id": "s45",
+   "file": "audio/scenes/s45.wav",
+   "duration": 9.68,
+   "env": "05644037887545764486500344314555654564400000000036996356379998877557420365101443344300000000225854303787777765353620057730000000025686524520563024666667736542035414455665453333331000000027365440157534325441037887987777666776765576420000000046983024672000167355676300465300445423555433333100",
+   "sentences": [
+    {
+     "text": "Isme illegal kuch nahi hai.",
+     "start": 0.16,
+     "end": 1.26,
+     "words": [
+      {
+       "w": "Isme",
+       "start": 0.16,
+       "end": 0.32
+      },
+      {
+       "w": "illegal",
+       "start": 0.32,
+       "end": 0.66
+      },
+      {
+       "w": "kuch",
+       "start": 0.66,
+       "end": 0.9
+      },
+      {
+       "w": "nahi",
+       "start": 0.9,
+       "end": 1.14
+      },
+      {
+       "w": "hai",
+       "start": 1.14,
+       "end": 1.26
+      }
+     ]
+    },
+    {
+     "text": "Aunty bhi mehnat karti hai.",
+     "start": 1.56,
+     "end": 2.76,
+     "words": [
+      {
+       "w": "Aunty",
+       "start": 1.56,
+       "end": 1.86
+      },
+      {
+       "w": "bhi",
+       "start": 1.86,
+       "end": 2.0
+      },
+      {
+       "w": "mehnat",
+       "start": 2.0,
+       "end": 2.34
+      },
+      {
+       "w": "karti",
+       "start": 2.34,
+       "end": 2.64
+      },
+      {
+       "w": "hai",
+       "start": 2.64,
+       "end": 2.76
+      }
+     ]
+    },
+    {
+     "text": "Bas yeh yaad rakho, aunty ka kaam rishta karana hai.",
+     "start": 3.06,
+     "end": 5.94,
+     "words": [
+      {
+       "w": "Bas",
+       "start": 3.06,
+       "end": 3.3
+      },
+      {
+       "w": "yeh",
+       "start": 3.3,
+       "end": 3.46
+      },
+      {
+       "w": "yaad",
+       "start": 3.46,
+       "end": 3.7
+      },
+      {
+       "w": "rakho",
+       "start": 3.7,
+       "end": 3.88
+      },
+      {
+       "w": "aunty",
+       "start": 4.28,
+       "end": 4.62
+      },
+      {
+       "w": "ka",
+       "start": 4.62,
+       "end": 4.62
+      },
+      {
+       "w": "kaam",
+       "start": 4.62,
+       "end": 5.02
+      },
+      {
+       "w": "rishta",
+       "start": 5.02,
+       "end": 5.4
+      },
+      {
+       "w": "karana",
+       "start": 5.4,
+       "end": 5.8
+      },
+      {
+       "w": "hai",
+       "start": 5.8,
+       "end": 5.94
+      }
+     ]
+    },
+    {
+     "text": "Rishta sasta hai ya mehenga, yeh check karna aapka kaam hai.",
+     "start": 6.18,
+     "end": 9.56,
+     "words": [
+      {
+       "w": "Rishta",
+       "start": 6.18,
+       "end": 6.58
+      },
+      {
+       "w": "sasta",
+       "start": 6.58,
+       "end": 7.02
+      },
+      {
+       "w": "hai",
+       "start": 7.02,
+       "end": 7.18
+      },
+      {
+       "w": "ya",
+       "start": 7.18,
+       "end": 7.3
+      },
+      {
+       "w": "mehenga",
+       "start": 7.3,
+       "end": 7.72
+      },
+      {
+       "w": "yeh",
+       "start": 8.02,
+       "end": 8.18
+      },
+      {
+       "w": "check",
+       "start": 8.18,
+       "end": 8.42
+      },
+      {
+       "w": "karna",
+       "start": 8.42,
+       "end": 8.84
+      },
+      {
+       "w": "aapka",
+       "start": 8.84,
+       "end": 9.18
+      },
+      {
+       "w": "kaam",
+       "start": 9.18,
+       "end": 9.44
+      },
+      {
+       "w": "hai",
+       "start": 9.44,
+       "end": 9.56
+      }
+     ]
+    }
+   ],
+   "key": "00cb8ba1161a8e0c"
+  },
+  {
+   "id": "s46",
+   "file": "audio/scenes/s46.wav",
+   "duration": 5.673,
+   "env": "01167873686666676541125435520113457666765654232000000000279743798764553000047787101666776662114310000000026652863128997218973874776776666501340246755700002362555422433100",
+   "sentences": [
+    {
+     "text": "Problem loan kabhi tha hi nahi.",
+     "start": 0.0,
+     "end": 1.78,
+     "words": [
+      {
+       "w": "Problem",
+       "start": 0.0,
+       "end": 0.44
+      },
+      {
+       "w": "loan",
+       "start": 0.44,
+       "end": 0.62
+      },
+      {
+       "w": "kabhi",
+       "start": 0.62,
+       "end": 0.92
+      },
+      {
+       "w": "tha",
+       "start": 0.92,
+       "end": 1.1
+      },
+      {
+       "w": "hi",
+       "start": 1.1,
+       "end": 1.28
+      },
+      {
+       "w": "nahi",
+       "start": 1.28,
+       "end": 1.78
+      }
+     ]
+    },
+    {
+     "text": "Problem woh APR hai, jise dekhe bina humne Accept daba diya.",
+     "start": 1.8,
+     "end": 5.64,
+     "words": [
+      {
+       "w": "Problem",
+       "start": 1.8,
+       "end": 2.22
+      },
+      {
+       "w": "woh",
+       "start": 2.22,
+       "end": 2.44
+      },
+      {
+       "w": "APR",
+       "start": 2.44,
+       "end": 3.08
+      },
+      {
+       "w": "hai",
+       "start": 3.08,
+       "end": 3.24
+      },
+      {
+       "w": "jise",
+       "start": 3.5,
+       "end": 3.74
+      },
+      {
+       "w": "dekhe",
+       "start": 3.74,
+       "end": 4.1
+      },
+      {
+       "w": "bina",
+       "start": 4.1,
+       "end": 4.36
+      },
+      {
+       "w": "humne",
+       "start": 4.36,
+       "end": 4.64
+      },
+      {
+       "w": "Accept",
+       "start": 4.64,
+       "end": 5.08
+      },
+      {
+       "w": "daba",
+       "start": 5.08,
+       "end": 5.4
+      },
+      {
+       "w": "diya",
+       "start": 5.4,
+       "end": 5.64
+      }
+     ]
+    }
+   ],
+   "key": "4d846e65bb255e5e"
+  },
+  {
+   "id": "s47",
+   "file": "audio/scenes/s47.wav",
+   "duration": 7.933,
+   "env": "0397423996202136763264387766677777645666467766887773256776654000000002569877789822166530000000366666786540000000006845865430267300250044660445136665345103655544230000000014678887776665643223523331000037660256544203444775626665124465323000",
+   "sentences": [
+    {
+     "text": "[warm] Toh kya app se loan lena hi nahi chahiye?",
+     "start": 0.0,
+     "end": 2.02,
+     "words": [
+      {
+       "w": "Toh",
+       "start": 0.0,
+       "end": 0.14
+      },
+      {
+       "w": "kya",
+       "start": 0.14,
+       "end": 0.36
+      },
+      {
+       "w": "app",
+       "start": 0.36,
+       "end": 0.66
+      },
+      {
+       "w": "se",
+       "start": 0.66,
+       "end": 0.84
+      },
+      {
+       "w": "loan",
+       "start": 0.84,
+       "end": 1.12
+      },
+      {
+       "w": "lena",
+       "start": 1.12,
+       "end": 1.44
+      },
+      {
+       "w": "hi",
+       "start": 1.44,
+       "end": 1.56
+      },
+      {
+       "w": "nahi",
+       "start": 1.56,
+       "end": 1.7
+      },
+      {
+       "w": "chahiye",
+       "start": 1.7,
+       "end": 2.02
+      }
+     ]
+    },
+    {
+     "text": "Zaroorat ho, toh lo.",
+     "start": 2.26,
+     "end": 3.46,
+     "words": [
+      {
+       "w": "Zaroorat",
+       "start": 2.26,
+       "end": 2.74
+      },
+      {
+       "w": "ho",
+       "start": 2.74,
+       "end": 2.86
+      },
+      {
+       "w": "toh",
+       "start": 3.04,
+       "end": 3.24
+      },
+      {
+       "w": "lo",
+       "start": 3.24,
+       "end": 3.46
+      }
+     ]
+    },
+    {
+     "text": "Par rishta pakka karne se pehle, teen number dekho.",
+     "start": 3.76,
+     "end": 6.54,
+     "words": [
+      {
+       "w": "Par",
+       "start": 3.76,
+       "end": 3.92
+      },
+      {
+       "w": "rishta",
+       "start": 3.92,
+       "end": 4.28
+      },
+      {
+       "w": "pakka",
+       "start": 4.28,
+       "end": 4.58
+      },
+      {
+       "w": "karne",
+       "start": 4.58,
+       "end": 4.92
+      },
+      {
+       "w": "se",
+       "start": 4.92,
+       "end": 5.08
+      },
+      {
+       "w": "pehle",
+       "start": 5.08,
+       "end": 5.4
+      },
+      {
+       "w": "teen",
+       "start": 5.64,
+       "end": 5.92
+      },
+      {
+       "w": "number",
+       "start": 5.92,
+       "end": 6.28
+      },
+      {
+       "w": "dekho",
+       "start": 6.28,
+       "end": 6.54
+      }
+     ]
+    },
+    {
+     "text": "Iska screenshot le lo.",
+     "start": 6.66,
+     "end": 7.9,
+     "words": [
+      {
+       "w": "Iska",
+       "start": 6.66,
+       "end": 6.96
+      },
+      {
+       "w": "screenshot",
+       "start": 6.96,
+       "end": 7.58
+      },
+      {
+       "w": "le",
+       "start": 7.58,
+       "end": 7.74
+      },
+      {
+       "w": "lo",
+       "start": 7.74,
+       "end": 7.9
+      }
+     ]
+    }
+   ],
+   "key": "85b171b94b0dd4c1"
+  },
+  {
+   "id": "s48",
+   "file": "audio/scenes/s48.wav",
+   "duration": 6.517,
+   "env": "035786745777762128755778655566520000000013632587777654792006655675500114666674366842337766777870084234433220000000014201551473682033168557776775844203655566643000000002587778214779612115765532210",
+   "sentences": [
+    {
+     "text": "RBI ka rule hai, agreement se pehle KFS dena hi padega.",
+     "start": 0.0,
+     "end": 3.58,
+     "words": [
+      {
+       "w": "RBI",
+       "start": 0.0,
+       "end": 0.38
+      },
+      {
+       "w": "ka",
+       "start": 0.38,
+       "end": 0.66
+      },
+      {
+       "w": "rule",
+       "start": 0.66,
+       "end": 0.88
+      },
+      {
+       "w": "hai",
+       "start": 0.88,
+       "end": 1.14
+      },
+      {
+       "w": "agreement",
+       "start": 1.32,
+       "end": 1.62
+      },
+      {
+       "w": "se",
+       "start": 1.72,
+       "end": 1.94
+      },
+      {
+       "w": "pehle",
+       "start": 1.94,
+       "end": 2.24
+      },
+      {
+       "w": "KFS",
+       "start": 2.24,
+       "end": 2.68
+      },
+      {
+       "w": "dena",
+       "start": 2.68,
+       "end": 3.08
+      },
+      {
+       "w": "hi",
+       "start": 3.08,
+       "end": 3.2
+      },
+      {
+       "w": "padega",
+       "start": 3.2,
+       "end": 3.58
+      }
+     ]
+    },
+    {
+     "text": "Toh \"Accept\" dabane se pehle, KFS kholo.",
+     "start": 3.8,
+     "end": 6.4,
+     "words": [
+      {
+       "w": "Toh",
+       "start": 3.8,
+       "end": 3.94
+      },
+      {
+       "w": "Accept",
+       "start": 3.94,
+       "end": 4.2
+      },
+      {
+       "w": "dabane",
+       "start": 4.2,
+       "end": 4.76
+      },
+      {
+       "w": "se",
+       "start": 4.76,
+       "end": 4.94
+      },
+      {
+       "w": "pehle",
+       "start": 4.94,
+       "end": 5.3
+      },
+      {
+       "w": "KFS",
+       "start": 5.3,
+       "end": 5.98
+      },
+      {
+       "w": "kholo",
+       "start": 5.98,
+       "end": 6.4
+      }
+     ]
+    }
+   ],
+   "key": "47a7a66bf8a2dc23"
+  },
+  {
+   "id": "s49",
+   "file": "audio/scenes/s49.wav",
+   "duration": 4.593,
+   "env": "02655577666768896654331000002666678712300247542245777642010456665321001000000000640057788620875000648337777774002471025687742455531131110",
+   "sentences": [
+    {
+     "text": "Number one.",
+     "start": 0.0,
+     "end": 0.8,
+     "words": [
+      {
+       "w": "Number",
+       "start": 0.0,
+       "end": 0.44
+      },
+      {
+       "w": "one",
+       "start": 0.44,
+       "end": 0.8
+      }
+     ]
+    },
+    {
+     "text": "Net disbursed amount.",
+     "start": 0.8,
+     "end": 2.44,
+     "words": [
+      {
+       "w": "Net",
+       "start": 0.8,
+       "end": 1.3
+      },
+      {
+       "w": "disbursed",
+       "start": 1.3,
+       "end": 1.94
+      },
+      {
+       "w": "amount",
+       "start": 1.94,
+       "end": 2.44
+      }
+     ]
+    },
+    {
+     "text": "Account mein asal mein kitna aayega.",
+     "start": 2.44,
+     "end": 4.5,
+     "words": [
+      {
+       "w": "Account",
+       "start": 2.44,
+       "end": 3.04
+      },
+      {
+       "w": "mein",
+       "start": 3.04,
+       "end": 3.26
+      },
+      {
+       "w": "asal",
+       "start": 3.26,
+       "end": 3.5
+      },
+      {
+       "w": "mein",
+       "start": 3.5,
+       "end": 3.72
+      },
+      {
+       "w": "kitna",
+       "start": 3.72,
+       "end": 4.12
+      },
+      {
+       "w": "aayega",
+       "start": 4.12,
+       "end": 4.5
+      }
+     ]
+    }
+   ],
+   "key": "d770af69dec79b21"
+  },
+  {
+   "id": "s50",
+   "file": "audio/scenes/s50.wav",
+   "duration": 5.05,
+   "env": "0244555779510178755300000000021696698757710002887566420000000002612357763476666677541000333784775204965776411512176520002225875019630374332500013202220",
+   "sentences": [
+    {
+     "text": "Number two.",
+     "start": 0.0,
+     "end": 0.66,
+     "words": [
+      {
+       "w": "Number",
+       "start": 0.0,
+       "end": 0.34
+      },
+      {
+       "w": "two",
+       "start": 0.34,
+       "end": 0.66
+      }
+     ]
+    },
+    {
+     "text": "Cooling-off period.",
+     "start": 0.66,
+     "end": 1.82,
+     "words": [
+      {
+       "w": "Cooling-off",
+       "start": 0.66,
+       "end": 1.3
+      },
+      {
+       "w": "period",
+       "start": 1.44,
+       "end": 1.82
+      }
+     ]
+    },
+    {
+     "text": "Kitne din mein, bina penalty ke, wapas kar sakte ho.",
+     "start": 2.06,
+     "end": 4.98,
+     "words": [
+      {
+       "w": "Kitne",
+       "start": 2.06,
+       "end": 2.34
+      },
+      {
+       "w": "din",
+       "start": 2.34,
+       "end": 2.6
+      },
+      {
+       "w": "mein",
+       "start": 2.6,
+       "end": 2.96
+      },
+      {
+       "w": "bina",
+       "start": 2.96,
+       "end": 3.28
+      },
+      {
+       "w": "penalty",
+       "start": 3.28,
+       "end": 3.86
+      },
+      {
+       "w": "ke",
+       "start": 3.86,
+       "end": 3.86
+      },
+      {
+       "w": "wapas",
+       "start": 3.86,
+       "end": 4.38
+      },
+      {
+       "w": "kar",
+       "start": 4.38,
+       "end": 4.52
+      },
+      {
+       "w": "sakte",
+       "start": 4.52,
+       "end": 4.86
+      },
+      {
+       "w": "ho",
+       "start": 4.86,
+       "end": 4.98
+      }
+     ]
+    }
+   ],
+   "key": "36f9aebe6438b174"
+  },
+  {
+   "id": "s51",
+   "file": "audio/scenes/s51.wav",
+   "duration": 7.879,
+   "env": "01455767877810035788664310000000088885039467543423000000000442399876677664853356100066750773453330000003443665222454431313310000000000003545468866766665654100000135553666541255423110000000034477540065400357756510000035458565342451022110",
+   "sentences": [
+    {
+     "text": "Number three.",
+     "start": 0.0,
+     "end": 0.82,
+     "words": [
+      {
+       "w": "Number",
+       "start": 0.0,
+       "end": 0.38
+      },
+      {
+       "w": "three",
+       "start": 0.38,
+       "end": 0.82
+      }
+     ]
+    },
+    {
+     "text": "APR.",
+     "start": 0.82,
+     "end": 1.9,
+     "words": [
+      {
+       "w": "APR",
+       "start": 0.82,
+       "end": 1.9
+      }
+     ]
+    },
+    {
+     "text": "Do lender ka APR, saath mein rakho.",
+     "start": 1.9,
+     "end": 4.14,
+     "words": [
+      {
+       "w": "Do",
+       "start": 1.9,
+       "end": 2.22
+      },
+      {
+       "w": "lender",
+       "start": 2.22,
+       "end": 2.56
+      },
+      {
+       "w": "ka",
+       "start": 2.56,
+       "end": 2.76
+      },
+      {
+       "w": "APR",
+       "start": 2.76,
+       "end": 3.34
+      },
+      {
+       "w": "saath",
+       "start": 3.34,
+       "end": 3.72
+      },
+      {
+       "w": "mein",
+       "start": 3.72,
+       "end": 3.9
+      },
+      {
+       "w": "rakho",
+       "start": 3.9,
+       "end": 4.14
+      }
+     ]
+    },
+    {
+     "text": "Same amount, same time.",
+     "start": 4.14,
+     "end": 6.04,
+     "words": [
+      {
+       "w": "Same",
+       "start": 4.14,
+       "end": 4.88
+      },
+      {
+       "w": "amount",
+       "start": 4.88,
+       "end": 5.22
+      },
+      {
+       "w": "same",
+       "start": 5.42,
+       "end": 5.74
+      },
+      {
+       "w": "time",
+       "start": 5.74,
+       "end": 6.04
+      }
+     ]
+    },
+    {
+     "text": "Jiska kam, woh sasta.",
+     "start": 6.26,
+     "end": 7.84,
+     "words": [
+      {
+       "w": "Jiska",
+       "start": 6.26,
+       "end": 6.68
+      },
+      {
+       "w": "kam",
+       "start": 6.68,
+       "end": 7.0
+      },
+      {
+       "w": "woh",
+       "start": 7.0,
+       "end": 7.42
+      },
+      {
+       "w": "sasta",
+       "start": 7.42,
+       "end": 7.84
+      }
+     ]
+    }
+   ],
+   "key": "9b59413e509a7854"
+  },
+  {
+   "id": "s52",
+   "file": "audio/scenes/s52.wav",
+   "duration": 3.491,
+   "env": "05896556776559301566666755468207885435554200000000164474323100002331100000024557877467766553874244565542",
+   "sentences": [
+    {
+     "text": "Aur lender ka naam bhi padh lo.",
+     "start": 0.0,
+     "end": 2.42,
+     "words": [
+      {
+       "w": "Aur",
+       "start": 0.0,
+       "end": 0.2
+      },
+      {
+       "w": "lender",
+       "start": 0.2,
+       "end": 0.52
+      },
+      {
+       "w": "ka",
+       "start": 0.52,
+       "end": 0.66
+      },
+      {
+       "w": "naam",
+       "start": 0.66,
+       "end": 0.9
+      },
+      {
+       "w": "bhi",
+       "start": 0.9,
+       "end": 1.02
+      },
+      {
+       "w": "padh",
+       "start": 1.02,
+       "end": 1.72
+      },
+      {
+       "w": "lo",
+       "start": 1.72,
+       "end": 2.42
+      }
+     ]
+    },
+    {
+     "text": "Shaadi usi se hai.",
+     "start": 2.42,
+     "end": 3.42,
+     "words": [
+      {
+       "w": "Shaadi",
+       "start": 2.42,
+       "end": 2.86
+      },
+      {
+       "w": "usi",
+       "start": 2.86,
+       "end": 3.12
+      },
+      {
+       "w": "se",
+       "start": 3.12,
+       "end": 3.3
+      },
+      {
+       "w": "hai",
+       "start": 3.3,
+       "end": 3.42
+      }
+     ]
+    }
+   ],
+   "key": "611836d9b9208d05"
+  },
+  {
+   "id": "s53",
+   "file": "audio/scenes/s53.wav",
+   "duration": 10.139,
+   "env": "0115555300544304468655513444333200000000887310066336720676500077445762666443464000000000488765676357864236000116553003875144255420044441213564103500278861167644455410000000005787760004863300687653331576655544200000000147650010688887766692002675234321200000001347842679971258864122236300002445434343432310",
+   "sentences": [
+    {
+     "text": "KFS nahi dikh raha?",
+     "start": 0.0,
+     "end": 1.12,
+     "words": [
+      {
+       "w": "KFS",
+       "start": 0.0,
+       "end": 0.44
+      },
+      {
+       "w": "nahi",
+       "start": 0.44,
+       "end": 0.68
+      },
+      {
+       "w": "dikh",
+       "start": 0.68,
+       "end": 0.98
+      },
+      {
+       "w": "raha",
+       "start": 0.98,
+       "end": 1.12
+      }
+     ]
+    },
+    {
+     "text": "App ke support ko yeh bhejo.",
+     "start": 1.12,
+     "end": 2.86,
+     "words": [
+      {
+       "w": "App",
+       "start": 1.12,
+       "end": 1.332
+      },
+      {
+       "w": "ke",
+       "start": 1.332,
+       "end": 1.545
+      },
+      {
+       "w": "support",
+       "start": 1.545,
+       "end": 2.04
+      },
+      {
+       "w": "ko",
+       "start": 2.04,
+       "end": 2.12
+      },
+      {
+       "w": "yeh",
+       "start": 2.12,
+       "end": 2.28
+      },
+      {
+       "w": "bhejo",
+       "start": 2.28,
+       "end": 2.86
+      }
+     ]
+    },
+    {
+     "text": "\"Please share the Key Fact Statement with the APR, net disbursed amount and cooling-off period, before I accept this loan.\"",
+     "start": 2.86,
+     "end": 10.139,
+     "words": [
+      {
+       "w": "Please",
+       "start": 2.86,
+       "end": 3.2
+      },
+      {
+       "w": "share",
+       "start": 3.2,
+       "end": 3.42
+      },
+      {
+       "w": "the",
+       "start": 3.42,
+       "end": 3.537
+      },
+      {
+       "w": "Key",
+       "start": 3.537,
+       "end": 3.712
+      },
+      {
+       "w": "Fact",
+       "start": 3.712,
+       "end": 4.12
+      },
+      {
+       "w": "Statement",
+       "start": 4.12,
+       "end": 4.56
+      },
+      {
+       "w": "with",
+       "start": 4.56,
+       "end": 4.78
+      },
+      {
+       "w": "the",
+       "start": 4.78,
+       "end": 5.14
+      },
+      {
+       "w": "APR",
+       "start": 5.14,
+       "end": 5.5
+      },
+      {
+       "w": "net",
+       "start": 5.74,
+       "end": 6.08
+      },
+      {
+       "w": "disbursed",
+       "start": 6.08,
+       "end": 6.727
+      },
+      {
+       "w": "amount",
+       "start": 6.727,
+       "end": 7.139
+      },
+      {
+       "w": "and",
+       "start": 7.139,
+       "end": 7.374
+      },
+      {
+       "w": "cooling-off",
+       "start": 7.374,
+       "end": 8.021
+      },
+      {
+       "w": "period",
+       "start": 8.021,
+       "end": 8.492
+      },
+      {
+       "w": "before",
+       "start": 8.492,
+       "end": 8.903
+      },
+      {
+       "w": "I",
+       "start": 8.903,
+       "end": 9.08
+      },
+      {
+       "w": "accept",
+       "start": 9.08,
+       "end": 9.609
+      },
+      {
+       "w": "this",
+       "start": 9.609,
+       "end": 9.845
+      },
+      {
+       "w": "loan",
+       "start": 9.845,
+       "end": 10.139
+      }
+     ]
+    }
+   ],
+   "key": "52b34bf7448facc3"
+  },
+  {
+   "id": "s54",
+   "file": "audio/scenes/s54.wav",
+   "duration": 8.893,
+   "env": "01477531177776215676301078765445678730116766641145654000000001137510011366666204765415773001214665498777645330000000022689987647777876126664047777776510000000116886210167500014877886200195567775547651075467467675000000003569731014876646665588556668756555442520002310",
+   "sentences": [
+    {
+     "text": "Aur baad mein koi nayi fee nikle, jo KFS mein thi hi nahi?",
+     "start": 0.0,
+     "end": 3.84,
+     "words": [
+      {
+       "w": "Aur",
+       "start": 0.0,
+       "end": 0.22
+      },
+      {
+       "w": "baad",
+       "start": 0.22,
+       "end": 0.5
+      },
+      {
+       "w": "mein",
+       "start": 0.5,
+       "end": 0.7
+      },
+      {
+       "w": "koi",
+       "start": 0.7,
+       "end": 0.9
+      },
+      {
+       "w": "nayi",
+       "start": 0.9,
+       "end": 1.183
+      },
+      {
+       "w": "fee",
+       "start": 1.183,
+       "end": 1.56
+      },
+      {
+       "w": "nikle",
+       "start": 1.56,
+       "end": 1.82
+      },
+      {
+       "w": "jo",
+       "start": 2.08,
+       "end": 2.24
+      },
+      {
+       "w": "KFS",
+       "start": 2.5,
+       "end": 2.76
+      },
+      {
+       "w": "mein",
+       "start": 2.76,
+       "end": 3.04
+      },
+      {
+       "w": "thi",
+       "start": 3.04,
+       "end": 3.24
+      },
+      {
+       "w": "hi",
+       "start": 3.24,
+       "end": 3.38
+      },
+      {
+       "w": "nahi",
+       "start": 3.38,
+       "end": 3.84
+      }
+     ]
+    },
+    {
+     "text": "RBI kehta hai, aapki clear permission ke bina woh fee lag hi nahi sakti.",
+     "start": 3.84,
+     "end": 8.82,
+     "words": [
+      {
+       "w": "RBI",
+       "start": 3.84,
+       "end": 4.44
+      },
+      {
+       "w": "kehta",
+       "start": 4.44,
+       "end": 4.82
+      },
+      {
+       "w": "hai",
+       "start": 4.82,
+       "end": 5.12
+      },
+      {
+       "w": "aapki",
+       "start": 5.32,
+       "end": 5.74
+      },
+      {
+       "w": "clear",
+       "start": 5.74,
+       "end": 6.12
+      },
+      {
+       "w": "permission",
+       "start": 6.12,
+       "end": 6.6
+      },
+      {
+       "w": "ke",
+       "start": 6.6,
+       "end": 6.78
+      },
+      {
+       "w": "bina",
+       "start": 6.78,
+       "end": 7.18
+      },
+      {
+       "w": "woh",
+       "start": 7.36,
+       "end": 7.5
+      },
+      {
+       "w": "fee",
+       "start": 7.5,
+       "end": 7.84
+      },
+      {
+       "w": "lag",
+       "start": 7.84,
+       "end": 8.14
+      },
+      {
+       "w": "hi",
+       "start": 8.14,
+       "end": 8.3
+      },
+      {
+       "w": "nahi",
+       "start": 8.3,
+       "end": 8.52
+      },
+      {
+       "w": "sakti",
+       "start": 8.52,
+       "end": 8.82
+      }
+     ]
+    }
+   ],
+   "key": "a433f34b2a8ab7e6"
+  },
+  {
+   "id": "s55",
+   "file": "audio/scenes/s55.wav",
+   "duration": 5.696,
+   "env": "04543356745777400003655566343147236861187554016533441000000001687300577677853488870477787457556554100000000661004788774377775002455643773341676554530000000000569887767542",
+   "sentences": [
+    {
+     "text": "Phir bhi li?",
+     "start": 0.0,
+     "end": 0.46,
+     "words": [
+      {
+       "w": "Phir",
+       "start": 0.0,
+       "end": 0.14
+      },
+      {
+       "w": "bhi",
+       "start": 0.14,
+       "end": 0.14
+      },
+      {
+       "w": "li",
+       "start": 0.14,
+       "end": 0.46
+      }
+     ]
+    },
+    {
+     "text": "Lender ko complaint karo.",
+     "start": 0.46,
+     "end": 1.72,
+     "words": [
+      {
+       "w": "Lender",
+       "start": 0.46,
+       "end": 0.96
+      },
+      {
+       "w": "ko",
+       "start": 0.96,
+       "end": 1.1
+      },
+      {
+       "w": "complaint",
+       "start": 1.1,
+       "end": 1.46
+      },
+      {
+       "w": "karo",
+       "start": 1.46,
+       "end": 1.72
+      }
+     ]
+    },
+    {
+     "text": "Tees din mein baat nahi bani, toh RBI Ombudsman.",
+     "start": 1.72,
+     "end": 4.94,
+     "words": [
+      {
+       "w": "Tees",
+       "start": 1.72,
+       "end": 2.24
+      },
+      {
+       "w": "din",
+       "start": 2.24,
+       "end": 2.38
+      },
+      {
+       "w": "mein",
+       "start": 2.38,
+       "end": 2.52
+      },
+      {
+       "w": "baat",
+       "start": 2.52,
+       "end": 2.78
+      },
+      {
+       "w": "nahi",
+       "start": 2.78,
+       "end": 2.98
+      },
+      {
+       "w": "bani",
+       "start": 2.98,
+       "end": 3.26
+      },
+      {
+       "w": "toh",
+       "start": 3.26,
+       "end": 3.66
+      },
+      {
+       "w": "RBI",
+       "start": 3.66,
+       "end": 4.06
+      },
+      {
+       "w": "Ombudsman",
+       "start": 4.06,
+       "end": 4.94
+      }
+     ]
+    },
+    {
+     "text": "Free hai.",
+     "start": 4.94,
+     "end": 5.6,
+     "words": [
+      {
+       "w": "Free",
+       "start": 4.94,
+       "end": 5.44
+      },
+      {
+       "w": "hai",
+       "start": 5.44,
+       "end": 5.6
+      }
+     ]
+    }
+   ],
+   "key": "b5b26fd1613f8fe1"
+  },
+  {
+   "id": "s56",
+   "file": "audio/scenes/s56.wav",
+   "duration": 4.4,
+   "env": "017500136745897035620306877765200000000018889500368764565543555655133676530000000033349766404666553255644100000025776663765432000100",
+   "sentences": [
+    {
+     "text": "Toh Trap Score.",
+     "start": 0.0,
+     "end": 1.06,
+     "words": [
+      {
+       "w": "Toh",
+       "start": 0.0,
+       "end": 0.14
+      },
+      {
+       "w": "Trap",
+       "start": 0.14,
+       "end": 0.52
+      },
+      {
+       "w": "Score",
+       "start": 0.52,
+       "end": 1.06
+      }
+     ]
+    },
+    {
+     "text": "App wale loan ko, das mein se saat.",
+     "start": 1.06,
+     "end": 4.3,
+     "words": [
+      {
+       "w": "App",
+       "start": 1.06,
+       "end": 1.6
+      },
+      {
+       "w": "wale",
+       "start": 1.6,
+       "end": 1.9
+      },
+      {
+       "w": "loan",
+       "start": 1.9,
+       "end": 2.18
+      },
+      {
+       "w": "ko",
+       "start": 2.18,
+       "end": 2.56
+      },
+      {
+       "w": "das",
+       "start": 2.56,
+       "end": 3.04
+      },
+      {
+       "w": "mein",
+       "start": 3.04,
+       "end": 3.26
+      },
+      {
+       "w": "se",
+       "start": 3.26,
+       "end": 3.66
+      },
+      {
+       "w": "saat",
+       "start": 3.66,
+       "end": 4.3
+      }
+     ]
+    }
+   ],
+   "key": "0533108f56bdb218"
+  },
+  {
+   "id": "s57",
+   "file": "audio/scenes/s57.wav",
+   "duration": 9.27,
+   "env": "00167664000000003334779976756302465334544000000003530004466557635214543332210000000047443421567866884100133574266301774466675336323320234324330000000025884200005537867610268767766742366760003677646886567654443320000000023479689865475004347777612663113766667413987555331003432310",
+   "sentences": [
+    {
+     "text": "Kyun?",
+     "start": 0.0,
+     "end": 0.26,
+     "words": [
+      {
+       "w": "Kyun",
+       "start": 0.0,
+       "end": 0.26
+      }
+     ]
+    },
+    {
+     "text": "Loan asli hai, speed asli hai.",
+     "start": 0.26,
+     "end": 2.54,
+     "words": [
+      {
+       "w": "Loan",
+       "start": 0.26,
+       "end": 0.86
+      },
+      {
+       "w": "asli",
+       "start": 0.86,
+       "end": 1.16
+      },
+      {
+       "w": "hai",
+       "start": 1.16,
+       "end": 1.4
+      },
+      {
+       "w": "speed",
+       "start": 1.66,
+       "end": 2.02
+      },
+      {
+       "w": "asli",
+       "start": 2.02,
+       "end": 2.36
+      },
+      {
+       "w": "hai",
+       "start": 2.36,
+       "end": 2.54
+      }
+     ]
+    },
+    {
+     "text": "Par banner aadhi kahani batata hai.",
+     "start": 2.78,
+     "end": 4.72,
+     "words": [
+      {
+       "w": "Par",
+       "start": 2.78,
+       "end": 2.92
+      },
+      {
+       "w": "banner",
+       "start": 2.92,
+       "end": 3.36
+      },
+      {
+       "w": "aadhi",
+       "start": 3.36,
+       "end": 3.78
+      },
+      {
+       "w": "kahani",
+       "start": 3.78,
+       "end": 4.16
+      },
+      {
+       "w": "batata",
+       "start": 4.16,
+       "end": 4.58
+      },
+      {
+       "w": "hai",
+       "start": 4.58,
+       "end": 4.72
+      }
+     ]
+    },
+    {
+     "text": "Aur poori kahani us kaagaz mein hai, jo hum scroll karke nikal jaate hain.",
+     "start": 4.72,
+     "end": 9.18,
+     "words": [
+      {
+       "w": "Aur",
+       "start": 4.72,
+       "end": 5.22
+      },
+      {
+       "w": "poori",
+       "start": 5.22,
+       "end": 5.6
+      },
+      {
+       "w": "kahani",
+       "start": 5.6,
+       "end": 6.02
+      },
+      {
+       "w": "us",
+       "start": 6.02,
+       "end": 6.24
+      },
+      {
+       "w": "kaagaz",
+       "start": 6.24,
+       "end": 6.68
+      },
+      {
+       "w": "mein",
+       "start": 6.68,
+       "end": 6.96
+      },
+      {
+       "w": "hai",
+       "start": 6.96,
+       "end": 7.26
+      },
+      {
+       "w": "jo",
+       "start": 7.28,
+       "end": 7.52
+      },
+      {
+       "w": "hum",
+       "start": 7.52,
+       "end": 7.66
+      },
+      {
+       "w": "scroll",
+       "start": 7.66,
+       "end": 8.1
+      },
+      {
+       "w": "karke",
+       "start": 8.1,
+       "end": 8.42
+      },
+      {
+       "w": "nikal",
+       "start": 8.42,
+       "end": 8.76
+      },
+      {
+       "w": "jaate",
+       "start": 8.76,
+       "end": 9.12
+      },
+      {
+       "w": "hain",
+       "start": 9.12,
+       "end": 9.18
+      }
+     ]
+    }
+   ],
+   "key": "e137b598eb232f9e"
+  },
+  {
+   "id": "s58",
+   "file": "audio/scenes/s58.wav",
+   "duration": 10.65,
+   "env": "0245445676144584687655420000000003457647611874011598785429966776100000004766446866653000000000372004899631567632522465203577767778776576576421654103533432100000000476778753148866566667857774221531100000001110960042000002354222000046537985000486777520000122761142575542387774777322575521662000264422674101666555554443210",
+   "sentences": [
+    {
+     "text": "Ab aapki baari.",
+     "start": 0.0,
+     "end": 0.82,
+     "words": [
+      {
+       "w": "Ab",
+       "start": 0.0,
+       "end": 0.22
+      },
+      {
+       "w": "aapki",
+       "start": 0.22,
+       "end": 0.5
+      },
+      {
+       "w": "baari",
+       "start": 0.5,
+       "end": 0.82
+      }
+     ]
+    },
+    {
+     "text": "Aaj apna phone kholo, aur gino.",
+     "start": 1.12,
+     "end": 2.84,
+     "words": [
+      {
+       "w": "Aaj",
+       "start": 1.12,
+       "end": 1.32
+      },
+      {
+       "w": "apna",
+       "start": 1.32,
+       "end": 1.52
+      },
+      {
+       "w": "phone",
+       "start": 1.52,
+       "end": 1.82
+      },
+      {
+       "w": "kholo",
+       "start": 1.82,
+       "end": 2.12
+      },
+      {
+       "w": "aur",
+       "start": 2.12,
+       "end": 2.54
+      },
+      {
+       "w": "gino",
+       "start": 2.54,
+       "end": 2.84
+      }
+     ]
+    },
+    {
+     "text": "Kitne apps aapko loan dena chahte hain?",
+     "start": 3.12,
+     "end": 5.14,
+     "words": [
+      {
+       "w": "Kitne",
+       "start": 3.12,
+       "end": 3.5
+      },
+      {
+       "w": "apps",
+       "start": 3.5,
+       "end": 3.8
+      },
+      {
+       "w": "aapko",
+       "start": 3.8,
+       "end": 4.1
+      },
+      {
+       "w": "loan",
+       "start": 4.1,
+       "end": 4.42
+      },
+      {
+       "w": "dena",
+       "start": 4.42,
+       "end": 4.66
+      },
+      {
+       "w": "chahte",
+       "start": 4.66,
+       "end": 5.0
+      },
+      {
+       "w": "hain",
+       "start": 5.0,
+       "end": 5.14
+      }
+     ]
+    },
+    {
+     "text": "Comment mein number likho.",
+     "start": 5.4,
+     "end": 6.4,
+     "words": [
+      {
+       "w": "Comment",
+       "start": 5.4,
+       "end": 5.74
+      },
+      {
+       "w": "mein",
+       "start": 5.74,
+       "end": 5.92
+      },
+      {
+       "w": "number",
+       "start": 5.92,
+       "end": 6.2
+      },
+      {
+       "w": "likho",
+       "start": 6.2,
+       "end": 6.4
+      }
+     ]
+    },
+    {
+     "text": "Dekhte hain, sabse zyada aunty kiske phone mein hain!",
+     "start": 7.48,
+     "end": 10.54,
+     "words": [
+      {
+       "w": "Dekhte",
+       "start": 7.48,
+       "end": 8.14
+      },
+      {
+       "w": "hain",
+       "start": 8.14,
+       "end": 8.26
+      },
+      {
+       "w": "sabse",
+       "start": 8.48,
+       "end": 8.82
+      },
+      {
+       "w": "zyada",
+       "start": 8.82,
+       "end": 9.28
+      },
+      {
+       "w": "aunty",
+       "start": 9.28,
+       "end": 9.6
+      },
+      {
+       "w": "kiske",
+       "start": 9.6,
+       "end": 10.02
+      },
+      {
+       "w": "phone",
+       "start": 10.02,
+       "end": 10.28
+      },
+      {
+       "w": "mein",
+       "start": 10.28,
+       "end": 10.46
+      },
+      {
+       "w": "hain",
+       "start": 10.46,
+       "end": 10.54
+      }
+     ]
+    }
+   ],
+   "key": "e8c5914738ace644"
+  },
+  {
+   "id": "s59",
+   "file": "audio/scenes/s59.wav",
+   "duration": 6.315,
+   "env": "004664324664433005878300677226873107521283544445541000000005679966577136666325767787767521554210000000036991255455556686344475337775676785126277500200000000215685237776210332267526775332320",
+   "sentences": [
+    {
+     "text": "Aur jis app ne offer bheja, woh asli hai ya nakli?",
+     "start": 0.0,
+     "end": 3.3,
+     "words": [
+      {
+       "w": "Aur",
+       "start": 0.0,
+       "end": 0.24
+      },
+      {
+       "w": "jis",
+       "start": 0.24,
+       "end": 0.46
+      },
+      {
+       "w": "app",
+       "start": 0.46,
+       "end": 0.76
+      },
+      {
+       "w": "ne",
+       "start": 0.76,
+       "end": 0.94
+      },
+      {
+       "w": "offer",
+       "start": 0.94,
+       "end": 1.24
+      },
+      {
+       "w": "bheja",
+       "start": 1.24,
+       "end": 1.64
+      },
+      {
+       "w": "woh",
+       "start": 1.64,
+       "end": 2.14
+      },
+      {
+       "w": "asli",
+       "start": 2.14,
+       "end": 2.5
+      },
+      {
+       "w": "hai",
+       "start": 2.5,
+       "end": 2.68
+      },
+      {
+       "w": "ya",
+       "start": 2.68,
+       "end": 2.78
+      },
+      {
+       "w": "nakli",
+       "start": 2.78,
+       "end": 3.3
+      }
+     ]
+    },
+    {
+     "text": "Uska saath second wala check, aage ek video mein.",
+     "start": 3.3,
+     "end": 6.28,
+     "words": [
+      {
+       "w": "Uska",
+       "start": 3.3,
+       "end": 3.7
+      },
+      {
+       "w": "saath",
+       "start": 3.7,
+       "end": 4.04
+      },
+      {
+       "w": "second",
+       "start": 4.04,
+       "end": 4.34
+      },
+      {
+       "w": "wala",
+       "start": 4.34,
+       "end": 4.6
+      },
+      {
+       "w": "check",
+       "start": 4.6,
+       "end": 5.14
+      },
+      {
+       "w": "aage",
+       "start": 5.14,
+       "end": 5.54
+      },
+      {
+       "w": "ek",
+       "start": 5.54,
+       "end": 5.7
+      },
+      {
+       "w": "video",
+       "start": 5.7,
+       "end": 6.1
+      },
+      {
+       "w": "mein",
+       "start": 6.1,
+       "end": 6.28
+      }
+     ]
+    }
+   ],
+   "key": "cbf678a6dedf375a"
+  },
+  {
+   "id": "s60",
+   "file": "audio/scenes/s60.wav",
+   "duration": 4.003,
+   "env": "027300038812033676467610254300000335577884224776542100003777655554331000000002338602575787510041776002107877898777544310",
+   "sentences": [
+    {
+     "text": "Tab tak yeh dekho.",
+     "start": 0.0,
+     "end": 0.92,
+     "words": [
+      {
+       "w": "Tab",
+       "start": 0.0,
+       "end": 0.22
+      },
+      {
+       "w": "tak",
+       "start": 0.22,
+       "end": 0.4
+      },
+      {
+       "w": "yeh",
+       "start": 0.4,
+       "end": 0.58
+      },
+      {
+       "w": "dekho",
+       "start": 0.58,
+       "end": 0.92
+      }
+     ]
+    },
+    {
+     "text": "No-cost EMI, jo kabhi free thi hi nahi.",
+     "start": 1.36,
+     "end": 3.98,
+     "words": [
+      {
+       "w": "No-cost",
+       "start": 1.36,
+       "end": 1.82
+      },
+      {
+       "w": "EMI",
+       "start": 1.82,
+       "end": 2.24
+      },
+      {
+       "w": "jo",
+       "start": 2.5,
+       "end": 2.72
+      },
+      {
+       "w": "kabhi",
+       "start": 2.72,
+       "end": 3.0
+      },
+      {
+       "w": "free",
+       "start": 3.0,
+       "end": 3.28
+      },
+      {
+       "w": "thi",
+       "start": 3.28,
+       "end": 3.56
+      },
+      {
+       "w": "hi",
+       "start": 3.56,
+       "end": 3.68
+      },
+      {
+       "w": "nahi",
+       "start": 3.68,
+       "end": 3.98
+      }
+     ]
+    }
+   ],
+   "key": "2324c09fb58588bd"
   }
  ]
 }

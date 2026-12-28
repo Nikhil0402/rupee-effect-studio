@@ -1,11 +1,13 @@
 {
  "s01": {
   "vo": "Rahul ne app se ek lakh ka loan liya. Account mein aaye, sattaanve hazaar chhe sau chaalees.",
-  "say": "[excited] राहुल ने ऐप से एक लाख का लोन लिया! अकाउंट में आए, सत्तानवे हज़ार छह सौ चालीस।"
+  "say": "[excited] राहुल ने ऐप से एक लाख का लोन लिया! अकाउंट में आए, सत्तानवे हज़ार छह सौ चालीस।",
+  "seed": 11
  },
  "s02": {
   "vo": "[shocked] Aur EMI? Poore ek lakh pe!",
-  "say": "[shocked] और ई-एम-आई? पूरे एक लाख पे!"
+  "say": "[shocked] और ई-एम-आई? पूरे एक लाख पे!",
+  "seed": 11
  },
  "s03": {
   "vo": "Subah recharge kiya, loan offer. Shopping ki, loan offer. Dost ko chai ke bees rupaye bheje, phir loan offer! Itna toh rishtedaar bhi nahi poochte, \"beta, paise chahiye?\"",
@@ -45,7 +47,8 @@
  },
  "s13": {
   "vo": "[laughs] Matlab app hai, rishte wali aunty!",
-  "say": "[laughs] मतलब ऐप है, रिश्ते वाली आंटी!"
+  "say": "[laughs] मतलब ऐप है, रिश्ते वाली आंटी!",
+  "seed": 12
  },
  "s14": {
   "vo": "Socho. Aunty photo dikhati hai. \"Beta, bahut achha rishta hai, haath se nikal jaayega!\" Dono taraf baat karati hai. Rishta pakka, aunty khush. Par shaadi kiske saath nibhani hai? Aunty ke saath toh nahi!",
@@ -89,7 +92,8 @@
  },
  "s24": {
   "vo": "Yeh toh waisa hua, pizza order kiya, delivery wala ek slice kha ke aaya, aur bill poore pizza ka!",
-  "say": "[laughs] ये तो वैसा हुआ, पिज़्ज़ा ऑर्डर किया, डिलीवरी वाला एक स्लाइस खा के आया, [shocked] और बिल पूरे पिज़्ज़ा का!"
+  "say": "[laughs] ये तो वैसा हुआ, पिज़्ज़ा ऑर्डर किया, डिलीवरी वाला एक स्लाइस खा के आया, [shocked] और बिल पूरे पिज़्ज़ा का!",
+  "seed": 12
  },
  "s25": {
   "vo": "Aur do percent toh shuruaat hai. Ek recharge app khud likhta hai, fee do se paanch percent, plus GST. Paanch percent matlab, paanch hazaar nau sau rupaye. Do slice gaye!",
@@ -97,7 +101,8 @@
  },
  "s26": {
   "vo": "Ab phone chhodo, kaagaz kholte hain. Naam hai, Key Fact Statement. Short mein, KFS. Yeh loan ki asli kundli hai. Aur kundli dekhe bina rishta? Mummy maanegi kya?",
-  "say": "[excited] अब फ़ोन छोड़ो, काग़ज़ खोलते हैं! नाम है, की फ़ैक्ट स्टेटमेंट। शॉर्ट में, के-एफ़-एस। ये लोन की असली कुंडली है! [sarcastic] और कुंडली देखे बिना रिश्ता? मम्मी मानेगी क्या?"
+  "say": "[excited] अब फ़ोन छोड़ो, काग़ज़ खोलते हैं! नाम है, की फ़ैक्ट स्टेटमेंट। शॉर्ट में, के-एफ़-एस। ये लोन की असली कुंडली है! [sarcastic] और कुंडली देखे बिना रिश्ता? मम्मी मानेगी क्या?",
+  "seed": 12
  },
  "s27": {
   "vo": "Ek lender ne apni website pe ek sample KFS daala hai. App wale loan ka sample. Bees hazaar, saat mahine ke liye. Interest rate ke saamne likha hai, chhattees percent.",
@@ -109,11 +114,13 @@
  },
  "s29": {
   "vo": "[shocked] Unsath point eight three percent! Lagbhag saath!",
-  "say": "[shocked] उनसठ पॉइंट एट थ्री परसेंट! लगभग साठ!"
+  "say": "[shocked] उनसठ पॉइंट एट थ्री परसेंट! लगभग साठ!",
+  "seed": 11
  },
  "s30": {
   "vo": "Same loan. Same kaagaz. Do alag number.",
-  "say": "[shocked] सेम लोन! सेम काग़ज़! दो अलग नंबर!"
+  "say": "[shocked] सेम लोन! सेम काग़ज़! दो अलग नंबर!",
+  "seed": 12
  },
  "s31": {
   "vo": "Rupaye mein dekho. Account mein aaye atharah hazaar paanch sau chaurasi. Wapas dene hain, baais hazaar chaar sau sattar. Yaani saat mahine ka kharcha, teen hazaar aath sau chhiyaasi rupaye.",
@@ -145,7 +152,8 @@
  },
  "s38": {
   "vo": "Loan le liya. Agli subah group pe message aata hai, \"Bhai, chhutti approve nahi hui.\" Phir doosra message. Phir teesra. Goa plan cancel. Obviously! Ab is loan ka kya karein?",
-  "say": "लोन ले लिया। अगली सुबह ग्रुप पे मैसेज आता है, [sighs] भाई, छुट्टी अप्रूव नहीं हुई। फिर दूसरा मैसेज। फिर तीसरा। [laughs] गोवा प्लान कैंसल! ऑब्वियसली! अब इस लोन का क्या करें?"
+  "say": "लोन ले लिया। अगली सुबह ग्रुप पे मैसेज आता है, [sighs] भाई, छुट्टी अप्रूव नहीं हुई। फिर दूसरा मैसेज। फिर तीसरा। [laughs] गोवा प्लान कैंसल! ऑब्वियसली! अब इस लोन का क्या करें?",
+  "seed": 11
  },
  "s39": {
   "vo": "RBI ka rule kehta hai, har digital loan mein cooling-off period hona chahiye. Kam se kam ek din. Us time mein loan wapas karo, sirf principal aur utne din ka kharcha. Koi penalty nahi.",
@@ -157,7 +165,8 @@
  },
  "s41": {
   "vo": "[whispering] Ab aunty ki fee.",
-  "say": "[whispering] अब, आंटी की फ़ी!"
+  "say": "[whispering] अब, आंटी की फ़ी!",
+  "seed": 11
  },
  "s42": {
   "vo": "Ek badi payment company ne, do hazaar baais ki December quarter report mein, apne investors ko bataya. Loan milte hi, humein loan ka dhaai se saadhe teen percent milta hai. Ek lakh pe? Dhaai se saadhe teen hazaar rupaye. Upar se, collection ke liye alag paisa.",
@@ -177,7 +186,8 @@
  },
  "s46": {
   "vo": "Problem loan kabhi tha hi nahi. Problem woh APR hai, jise dekhe bina humne Accept daba diya.",
-  "say": "प्रॉब्लम लोन कभी था ही नहीं। [excited] प्रॉब्लम वो ए-पी-आर है, जिसे देखे बिना हमने एक्सेप्ट दबा दिया!"
+  "say": "प्रॉब्लम लोन कभी था ही नहीं। [excited] प्रॉब्लम वो ए-पी-आर है, जिसे देखे बिना हमने एक्सेप्ट दबा दिया!",
+  "seed": 12
  },
  "s47": {
   "vo": "[warm] Toh kya app se loan lena hi nahi chahiye? Zaroorat ho, toh lo. Par rishta pakka karne se pehle, teen number dekho. Iska screenshot le lo.",
@@ -209,7 +219,8 @@
  },
  "s54": {
   "vo": "Aur baad mein koi nayi fee nikle, jo KFS mein thi hi nahi? RBI kehta hai, aapki clear permission ke bina woh fee lag hi nahi sakti.",
-  "say": "और बाद में कोई नई फ़ी निकले, जो के-एफ़-एस में थी ही नहीं? [excited] आर-बी-आई कहता है, आपकी क्लियर परमिशन के बिना वो फ़ी लग ही नहीं सकती!"
+  "say": "और बाद में कोई नई फ़ी निकले, जो के-एफ़-एस में थी ही नहीं? [excited] आर-बी-आई कहता है, आपकी क्लियर परमिशन के बिना वो फ़ी लग ही नहीं सकती!",
+  "seed": 12
  },
  "s55": {
   "vo": "Phir bhi li? Lender ko complaint karo. Tees din mein baat nahi bani, toh RBI Ombudsman. Free hai.",
