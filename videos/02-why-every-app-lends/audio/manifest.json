@@ -1,0 +1,507 @@
+{
+ "provider": "drama3",
+ "voice": "nikhil-energetic",
+ "sampleRate": 44100,
+ "generated": "2026-12-28T08:53:20",
+ "scenes": [
+  {
+   "id": "s01",
+   "file": "audio/scenes/s01.wav",
+   "duration": 5.83,
+   "env": "019999757677655310587401343753000677412545776200586445787765544534310000000056006877876225788433676667664100024366000047687677687755665456666400044166544344024232332433222210",
+   "sentences": [
+    {
+     "text": "Rahul ne app se ek lakh ka loan liya.",
+     "start": 0.0,
+     "end": 2.38,
+     "words": [
+      {
+       "w": "Rahul",
+       "start": 0.0,
+       "end": 0.4
+      },
+      {
+       "w": "ne",
+       "start": 0.4,
+       "end": 0.58
+      },
+      {
+       "w": "app",
+       "start": 0.58,
+       "end": 0.8
+      },
+      {
+       "w": "se",
+       "start": 0.8,
+       "end": 1.02
+      },
+      {
+       "w": "ek",
+       "start": 1.02,
+       "end": 1.3
+      },
+      {
+       "w": "lakh",
+       "start": 1.3,
+       "end": 1.56
+      },
+      {
+       "w": "ka",
+       "start": 1.56,
+       "end": 1.74
+      },
+      {
+       "w": "loan",
+       "start": 1.74,
+       "end": 1.98
+      },
+      {
+       "w": "liya",
+       "start": 1.98,
+       "end": 2.38
+      }
+     ]
+    },
+    {
+     "text": "Account mein aaye, sattaanve hazaar chhe sau chaalees.",
+     "start": 2.52,
+     "end": 5.74,
+     "words": [
+      {
+       "w": "Account",
+       "start": 2.52,
+       "end": 2.96
+      },
+      {
+       "w": "mein",
+       "start": 2.96,
+       "end": 3.18
+      },
+      {
+       "w": "aaye",
+       "start": 3.18,
+       "end": 3.44
+      },
+      {
+       "w": "sattaanve",
+       "start": 3.44,
+       "end": 4.34
+      },
+      {
+       "w": "hazaar",
+       "start": 4.34,
+       "end": 4.76
+      },
+      {
+       "w": "chhe",
+       "start": 4.76,
+       "end": 4.97
+      },
+      {
+       "w": "sau",
+       "start": 4.97,
+       "end": 5.18
+      },
+      {
+       "w": "chaalees",
+       "start": 5.18,
+       "end": 5.74
+      }
+     ]
+    }
+   ],
+   "key": "7192ce3a2a5fa3c6"
+  },
+  {
+   "id": "s02",
+   "file": "audio/scenes/s02.wav",
+   "duration": 2.32,
+   "env": "005651000157888765676410000000057463552000001377212656775037246432210",
+   "sentences": [
+    {
+     "text": "[shocked] Aur EMI?",
+     "start": 0.0,
+     "end": 0.84,
+     "words": [
+      {
+       "w": "Aur",
+       "start": 0.0,
+       "end": 0.26
+      },
+      {
+       "w": "EMI",
+       "start": 0.26,
+       "end": 0.84
+      }
+     ]
+    },
+    {
+     "text": "Poore ek lakh pe!",
+     "start": 0.84,
+     "end": 2.32,
+     "words": [
+      {
+       "w": "Poore",
+       "start": 0.84,
+       "end": 1.38
+      },
+      {
+       "w": "ek",
+       "start": 1.38,
+       "end": 1.7
+      },
+      {
+       "w": "lakh",
+       "start": 1.7,
+       "end": 1.98
+      },
+      {
+       "w": "pe",
+       "start": 1.98,
+       "end": 2.32
+      }
+     ]
+    }
+   ],
+   "key": "ffd85d3c61edafb5"
+  },
+  {
+   "id": "s03",
+   "file": "audio/scenes/s03.wav",
+   "duration": 10.783,
+   "env": "02442645688667312766431033545343000005767887567532003330000000000235367640058753204665200000000034457788676531002221000000004335999952002760041576650245310698754346204542277643343200000000000289637778765555200353100000000036710178721687576411553688876368656673005433410432210000000034575049740000000046555635242765667877420",
+   "sentences": [
+    {
+     "text": "Subah recharge kiya, loan offer.",
+     "start": 0.0,
+     "end": 1.88,
+     "words": [
+      {
+       "w": "Subah",
+       "start": 0.0,
+       "end": 0.36
+      },
+      {
+       "w": "recharge",
+       "start": 0.48,
+       "end": 0.76
+      },
+      {
+       "w": "kiya",
+       "start": 0.76,
+       "end": 1.08
+      },
+      {
+       "w": "loan",
+       "start": 1.08,
+       "end": 1.54
+      },
+      {
+       "w": "offer",
+       "start": 1.54,
+       "end": 1.88
+      }
+     ]
+    },
+    {
+     "text": "Shopping ki, loan offer.",
+     "start": 2.22,
+     "end": 3.9,
+     "words": [
+      {
+       "w": "Shopping",
+       "start": 2.22,
+       "end": 2.84
+      },
+      {
+       "w": "ki",
+       "start": 2.84,
+       "end": 2.84
+      },
+      {
+       "w": "loan",
+       "start": 2.84,
+       "end": 3.52
+      },
+      {
+       "w": "offer",
+       "start": 3.52,
+       "end": 3.9
+      }
+     ]
+    },
+    {
+     "text": "Dost ko chai ke bees rupaye bheje, phir loan offer!",
+     "start": 4.16,
+     "end": 7.12,
+     "words": [
+      {
+       "w": "Dost",
+       "start": 4.16,
+       "end": 4.46
+      },
+      {
+       "w": "ko",
+       "start": 4.46,
+       "end": 4.64
+      },
+      {
+       "w": "chai",
+       "start": 4.64,
+       "end": 4.92
+      },
+      {
+       "w": "ke",
+       "start": 4.92,
+       "end": 5.12
+      },
+      {
+       "w": "bees",
+       "start": 5.12,
+       "end": 5.36
+      },
+      {
+       "w": "rupaye",
+       "start": 5.36,
+       "end": 5.62
+      },
+      {
+       "w": "bheje",
+       "start": 5.62,
+       "end": 5.96
+      },
+      {
+       "w": "phir",
+       "start": 6.18,
+       "end": 6.54
+      },
+      {
+       "w": "loan",
+       "start": 6.54,
+       "end": 6.78
+      },
+      {
+       "w": "offer",
+       "start": 6.78,
+       "end": 7.12
+      }
+     ]
+    },
+    {
+     "text": "Itna toh rishtedaar bhi nahi poochte, \"beta, paise chahiye?\"",
+     "start": 7.4,
+     "end": 10.56,
+     "words": [
+      {
+       "w": "Itna",
+       "start": 7.4,
+       "end": 7.74
+      },
+      {
+       "w": "toh",
+       "start": 7.74,
+       "end": 7.84
+      },
+      {
+       "w": "rishtedaar",
+       "start": 7.84,
+       "end": 8.36
+      },
+      {
+       "w": "bhi",
+       "start": 8.36,
+       "end": 8.48
+      },
+      {
+       "w": "nahi",
+       "start": 8.48,
+       "end": 8.68
+      },
+      {
+       "w": "poochte",
+       "start": 8.68,
+       "end": 9.06
+      },
+      {
+       "w": "beta",
+       "start": 9.32,
+       "end": 9.74
+      },
+      {
+       "w": "paise",
+       "start": 9.74,
+       "end": 10.32
+      },
+      {
+       "w": "chahiye",
+       "start": 10.32,
+       "end": 10.56
+      }
+     ]
+    }
+   ],
+   "key": "9e81e9b298d88e31"
+  },
+  {
+   "id": "s04",
+   "file": "audio/scenes/s04.wav",
+   "duration": 8.71,
+   "env": "046685000456777723689889865432000000003431886478765313542200000000035554445530035566877776400000000387787767777764210000000477300025777777564454553300000000000265432167777777856337861257777764000000005710116676654356666677677620037733249678776756730432221111100",
+   "sentences": [
+    {
+     "text": "Yeh pyaar nahi hai, business hai.",
+     "start": 0.0,
+     "end": 1.92,
+     "words": [
+      {
+       "w": "Yeh",
+       "start": 0.0,
+       "end": 0.24
+      },
+      {
+       "w": "pyaar",
+       "start": 0.24,
+       "end": 0.58
+      },
+      {
+       "w": "nahi",
+       "start": 0.58,
+       "end": 0.86
+      },
+      {
+       "w": "hai",
+       "start": 0.86,
+       "end": 0.98
+      },
+      {
+       "w": "business",
+       "start": 1.24,
+       "end": 1.76
+      },
+      {
+       "w": "hai",
+       "start": 1.76,
+       "end": 1.92
+      }
+     ]
+    },
+    {
+     "text": "Aaj ek loan, teen log, aur teen number.",
+     "start": 2.18,
+     "end": 4.94,
+     "words": [
+      {
+       "w": "Aaj",
+       "start": 2.18,
+       "end": 2.46
+      },
+      {
+       "w": "ek",
+       "start": 2.46,
+       "end": 2.66
+      },
+      {
+       "w": "loan",
+       "start": 2.66,
+       "end": 3.02
+      },
+      {
+       "w": "teen",
+       "start": 3.26,
+       "end": 3.54
+      },
+      {
+       "w": "log",
+       "start": 3.54,
+       "end": 3.88
+      },
+      {
+       "w": "aur",
+       "start": 3.88,
+       "end": 4.26
+      },
+      {
+       "w": "teen",
+       "start": 4.26,
+       "end": 4.58
+      },
+      {
+       "w": "number",
+       "start": 4.58,
+       "end": 4.94
+      }
+     ]
+    },
+    {
+     "text": "Teesra number dekh liya, toh koi banner aapko ghuma nahi payega.",
+     "start": 5.26,
+     "end": 8.62,
+     "words": [
+      {
+       "w": "Teesra",
+       "start": 5.26,
+       "end": 5.62
+      },
+      {
+       "w": "number",
+       "start": 5.62,
+       "end": 5.88
+      },
+      {
+       "w": "dekh",
+       "start": 5.88,
+       "end": 6.14
+      },
+      {
+       "w": "liya",
+       "start": 6.14,
+       "end": 6.58
+      },
+      {
+       "w": "toh",
+       "start": 6.58,
+       "end": 6.78
+      },
+      {
+       "w": "koi",
+       "start": 6.78,
+       "end": 7.02
+      },
+      {
+       "w": "banner",
+       "start": 7.02,
+       "end": 7.42
+      },
+      {
+       "w": "aapko",
+       "start": 7.62,
+       "end": 7.74
+      },
+      {
+       "w": "ghuma",
+       "start": 7.74,
+       "end": 8.04
+      },
+      {
+       "w": "nahi",
+       "start": 8.04,
+       "end": 8.3
+      },
+      {
+       "w": "payega",
+       "start": 8.3,
+       "end": 8.62
+      }
+     ]
+    }
+   ],
+   "key": "21dc5b84d7b8b831"
+  },
+  {
+   "id": "s11",
+   "file": null,
+   "duration": 0,
+   "sentences": []
+  }
+ ]
+}

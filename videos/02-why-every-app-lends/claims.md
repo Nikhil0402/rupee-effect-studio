@@ -1,7 +1,7 @@
 # Claims check: 02-why-every-app-lends  (checked 28 Dec 2026)
 Verdict: PASS
 
-One fact-checker pass in fresh context: every figure and quote passed, and 2 FAIL and 1 VERIFY were about wording. Those three were changed the way the checker suggested; the checker was not run again after that. This is a condensed table; fact ids are in `facts.json`. Pages were read as stored copies, some 2 to 3 months old.
+One fact-checker pass in fresh context: every figure and quote passed, and 2 FAIL and 1 VERIFY were about wording. Those three were changed the way the checker suggested; the checker was not run again after that. This is a condensed table; fact ids are in `facts.json`. Pages were first read as stored copies; the company pages were opened live on 28 Dec 2026 and match.
 
 | # | Claim | Where | Source | Status | Note |
 |---|---|---|---|---|---|

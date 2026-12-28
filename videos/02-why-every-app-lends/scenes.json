@@ -1,0 +1,876 @@
+{
+ "slug": "02-why-every-app-lends",
+ "title": "Har App Aapko Loan Kyun Dena Chahta Hai?",
+ "format": "investigation",
+ "targetSeconds": 516,
+ "captions": true,
+ "scenes": [
+  {
+   "id": "s01",
+   "beat": "cold-open",
+   "vo": "Rahul ne app se ek lakh ka loan liya. Account mein aaye, sattaanve hazaar chhe sau chaalees.",
+   "notes": [
+    "[VISUAL: 0:00 Flat, night. Rahul on the sofa taps his phone, arms go up in joy, then he looks again and freezes]",
+    "[ON-SCREEN: 0:02 \"Loan: ₹1,00,000\", small text \"Example\"]",
+    "[ON-SCREEN: 0:05 \"Account mein: ₹97,640\" in red]",
+    "Retention: contradiction by 0:09, promise with a count by 0:26. **[LOOP 1 OPEN: baaki paisa kahan gaya?]** **[LOOP 2 OPEN: teesra number]**"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "0:00"
+  },
+  {
+   "id": "s02",
+   "beat": "cold-open",
+   "vo": "[shocked] Aur EMI? Poore ek lakh pe!",
+   "notes": [
+    "[ON-SCREEN: 0:08 \"EMI: poore ₹1,00,000 pe\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "0:06"
+  },
+  {
+   "id": "s03",
+   "beat": "cold-open",
+   "vo": "Subah recharge kiya, loan offer. Shopping ki, loan offer. Dost ko chai ke bees rupaye bheje, phir loan offer! Itna toh rishtedaar bhi nahi poochte, \"beta, paise chahiye?\"",
+   "notes": [
+    "[VISUAL: 0:10 Three soft notification cards float up beside him, one by one. Nikhil sits down next to him with chai. One slow camera move in]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "0:09"
+  },
+  {
+   "id": "s04",
+   "beat": "cold-open",
+   "vo": "Yeh pyaar nahi hai, business hai. Aaj ek loan, teen log, aur teen number. Teesra number dekh liya, toh koi banner aapko ghuma nahi payega.",
+   "notes": [
+    "[ON-SCREEN: 0:21 \"1 loan · 3 log · 3 number\" in yellow]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [
+     1,
+     2
+    ],
+    "paid": []
+   },
+   "scriptTime": "0:19"
+  },
+  {
+   "id": "s05",
+   "beat": "popular-story",
+   "vo": "Scene sabko pata hai. Goa ka plan chal raha hai. Aur is baar, chamatkaar! Plan WhatsApp group se bahar aa gaya.",
+   "notes": [
+    "[VISUAL: 0:29 Flat, evening. Rahul drags a suitcase out, sunglasses on indoors]",
+    "[ON-SCREEN: 0:32 a WhatsApp-style card \"Goa Plan (2019 se pending)\"]",
+    "Retention: jokes from situations Rahul knows; turn at 1:00. **[LOOP 3 OPEN: app ki terms wali line]**"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "0:28"
+  },
+  {
+   "id": "s06",
+   "beat": "popular-story",
+   "vo": "Bas budget thoda tight hai. Tabhi phone pe banner aata hai. \"Congratulations Rahul! Aapka ek lakh ka loan ready hai. Interest, chaudah percent se shuru.\"",
+   "notes": [
+    "[VISUAL: 0:39 The offer banner fills the phone on the free side]",
+    "[ON-SCREEN: 0:41 made-up banner \"Congratulations Rahul! ₹1,00,000 ready*\", with the asterisk in yellow]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "0:36"
+  },
+  {
+   "id": "s07",
+   "beat": "popular-story",
+   "vo": "Na bank ki line, na manager ke nakhre, na papa ka lecture. Do minute, paanch tap, paisa account mein.",
+   "notes": [
+    "[ON-SCREEN: 0:46 \"14% se shuru\" with source tag \"Moneyview website: 'Starting from 14% per annum'\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "0:45"
+  },
+  {
+   "id": "s08",
+   "beat": "popular-story",
+   "vo": "[sarcastic] Aur app kitna caring hai! Naam se bulata hai. Itni izzat toh office mein bhi nahi milti.",
+   "notes": [
+    "[VISUAL: 0:56 Rahul bows to his phone; Nikhil raises one eyebrow]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "0:52"
+  },
+  {
+   "id": "s09",
+   "beat": "popular-story",
+   "vo": "Aur yahi woh chahte hain ki aap sochein. Ki app aapko paisa de raha hai.",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "0:58"
+  },
+  {
+   "id": "s10",
+   "beat": "popular-story",
+   "vo": "Ab ek twist. Ek bahut badi payment app ki apni terms mein, loan ke baare mein ek line hai. Woh padhoge, toh samajh aayega ki jisko aap thank you bol rahe the, usne toh ek rupaya bhi nahi diya.",
+   "notes": [
+    "[VISUAL: 1:05 A terms page slides in, one line blurred]",
+    "[ON-SCREEN: 1:07 blurred line with a yellow \"?\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [
+     3
+    ],
+    "paid": []
+   },
+   "scriptTime": "1:04"
+  },
+  {
+   "id": "s11",
+   "beat": "sting",
+   "vo": "",
+   "notes": [
+    "[VISUAL: ₹ logo, one smooth yellow highlighter swipe. No voice.]"
+   ],
+   "layers": [
+    {
+     "c": "Sting",
+     "props": {},
+     "at": 0,
+     "slot": "full"
+    }
+   ],
+   "sounds": [],
+   "minDuration": 3,
+   "pauseAfter": 0.25,
+   "scriptTime": "1:18"
+  },
+  {
+   "id": "s12",
+   "beat": "machine",
+   "vo": "Toh woh line yeh rahi. App bolta hai, main bas \"a technology platform for display of Loan Facility offers\" hoon. Yaani, main sirf offer dikhata hoon. Aur loan agreement? Usme app party hi nahi hai!",
+   "notes": [
+    "[VISUAL: 1:23 Flat. The terms page un-blurs under a slow highlighter]",
+    "[ON-SCREEN: 1:25 \"a technology platform for display of Loan Facility offers\" yellow, source tag \"Google Pay Terms, Section 3\"]",
+    "[ON-SCREEN: 1:33 \"Google is not a party to such loan agreements\" in the same card]",
+    "Retention: **[LOOP 3 PAID, 1:25]** Rehook to ₹2,360 at 2:50. **[LOOP 4 OPEN: app ko kitna milta hai?]**"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [],
+    "paid": [
+     3
+    ]
+   },
+   "scriptTime": "1:23"
+  },
+  {
+   "id": "s13",
+   "beat": "machine",
+   "vo": "[laughs] Matlab app hai, rishte wali aunty!",
+   "notes": [
+    "[VISUAL: 1:36 A cheerful aunty (new character, saree, big handbag, phone in hand) takes a seat between Rahul and a lender in a suit (person1) and shows Rahul a photo: it is a stack of notes in a photo frame]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "1:36"
+  },
+  {
+   "id": "s14",
+   "beat": "machine",
+   "vo": "Socho. Aunty photo dikhati hai. \"Beta, bahut achha rishta hai, haath se nikal jaayega!\" Dono taraf baat karati hai. Rishta pakka, aunty khush. Par shaadi kiske saath nibhani hai? Aunty ke saath toh nahi!",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "1:38"
+  },
+  {
+   "id": "s15",
+   "beat": "machine",
+   "vo": "Yahan bhi teen log hain. Ek, aap. Do, app, yaani aunty. Teen, lender. Woh bank ya loan company, jiska paisa hai, jisko EMI jaati hai, aur jiska naam aapne shayad padha hi nahi.",
+   "notes": [
+    "[VISUAL: 1:55 Name cards settle under each person]",
+    "[ON-SCREEN: 1:57 \"Aap · App (aunty) · Lender\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "1:51"
+  },
+  {
+   "id": "s16",
+   "beat": "machine",
+   "vo": "Ek badi shopping app bhi yahi likhti hai. Hum sirf platform dete hain, paisa bank ya loan company deti hai. Haan, kuch loan apps ki apni loan company bhi hoti hai. Yaani kabhi-kabhi aunty apne hi bete ka rishta le aati hai! Isliye lender ka naam padhna zaroori hai.",
+   "notes": [
+    "[VISUAL: 2:20 A soft money line runs from the lender straight to Rahul's phone, past the aunty]",
+    "[ON-SCREEN: 2:12 \"only provides a platform to facilitate money lending by Regulated Entities\" with source tag \"Flipkart app listing, SuperMoney\"]",
+    "[ON-SCREEN: 2:20 \"Lender → seedha aapka account\" with source tag \"RBI, NBFC Credit Facilities Directions 2025, para 10(1)\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "2:03"
+  },
+  {
+   "id": "s17",
+   "beat": "machine",
+   "vo": "Aur RBI ka rule bhi dekho. Aam taur pe loan ka paisa lender se seedha aapke account mein aana chahiye, app ke account se ghoom ke nahi.",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "2:21"
+  },
+  {
+   "id": "s18",
+   "beat": "machine",
+   "vo": "Toh paisa lender ka. Agreement lender ka. EMI bhi lender ki. Phir app itni mehnat kyun kar raha hai? Roz notification, roz banner, muft mein?",
+   "notes": [
+    "[VISUAL: 2:35 The aunty smiles at the camera and quietly closes her handbag]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "2:31"
+  },
+  {
+   "id": "s19",
+   "beat": "machine",
+   "vo": "Aunty muft mein rishta karati hai kya?",
+   "notes": [
+    "[ON-SCREEN: 2:42 \"Aunty ki fee = ?\" in yellow]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "2:40"
+  },
+  {
+   "id": "s20",
+   "beat": "machine",
+   "vo": "Aunty ki fee kitni hai, woh number bhi mila hai. Ek company ne khud apne investors ko bataya tha. Us pe aate hain. Lekin pehle, aapke do hazaar teen sau saath rupaye dhoondhte hain.",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [
+     4
+    ],
+    "paid": []
+   },
+   "rehook": true,
+   "scriptTime": "2:43"
+  },
+  {
+   "id": "s21",
+   "beat": "fine-print",
+   "vo": "Fine Print Scan. Pehla number, haath mein kitna aaya.",
+   "notes": [
+    "[VISUAL: 2:56 Flat, night. Clause card settles on the free side; Rahul leans in]",
+    "Retention: **[LOOP 1 PAID, 3:12]** \"Shuruaat hai\" pushes to the next number."
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "2:55"
+  },
+  {
+   "id": "s22",
+   "beat": "fine-print",
+   "vo": "Ek loan app apni website pe likhta hai, processing fee do percent se shuru. Aur yeh fee, \"will be deducted from your loan amount.\" Yaani paisa aane se pehle hi, kat gaya.",
+   "notes": [
+    "[ON-SCREEN: 2:59 \"Starts at 2% of the approved loan amount\" and \"will be deducted from your loan amount\", yellow on \"deducted\", source tag \"Moneyview website\". Then \"Matlab: fee pehle hi kat jaayegi\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "2:58"
+  },
+  {
+   "id": "s23",
+   "beat": "fine-print",
+   "vo": "Ek lakh pe do hazaar. Upar se atharah percent GST. Total, do hazaar teen sau saath. Yeh raha woh gayab paisa!",
+   "notes": [
+    "[VISUAL: 3:15 A pizza box opens on the table, one slice missing; Rahul looks at the box, then at the door]",
+    "[ON-SCREEN: 3:12 ₹ meter ₹0 → ₹2,000 → ₹2,360 in red]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [],
+    "paid": [
+     1
+    ]
+   },
+   "scriptTime": "3:10"
+  },
+  {
+   "id": "s24",
+   "beat": "fine-print",
+   "vo": "Yeh toh waisa hua, pizza order kiya, delivery wala ek slice kha ke aaya, aur bill poore pizza ka!",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "3:18"
+  },
+  {
+   "id": "s25",
+   "beat": "fine-print",
+   "vo": "Aur do percent toh shuruaat hai. Ek recharge app khud likhta hai, fee do se paanch percent, plus GST. Paanch percent matlab, paanch hazaar nau sau rupaye. Do slice gaye!",
+   "notes": [
+    "[VISUAL: 3:29 A second slice slides away]",
+    "[ON-SCREEN: 3:31 \"around 2% to 5% of the loan amount and GST\", source tag \"Airtel website\"]",
+    "[ON-SCREEN: 3:33 \"5% + GST = ₹5,900\" in red]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "3:25"
+  },
+  {
+   "id": "s26",
+   "beat": "mode-change",
+   "vo": "Ab phone chhodo, kaagaz kholte hain. Naam hai, Key Fact Statement. Short mein, KFS. Yeh loan ki asli kundli hai. Aur kundli dekhe bina rishta? Mummy maanegi kya?",
+   "notes": [
+    "[VISUAL: 3:37 Screen walkthrough: a clean redrawn KFS page fills most of the frame; the camera glides down the rows. Rahul and Nikhil peek from the lower corner, Rahul holding a kundli scroll]",
+    "[ON-SCREEN: 3:39 \"KFS = Key Fact Statement\"]",
+    "Retention: mode change near halfway; guess-the-number."
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "modeChange": true,
+   "scriptTime": "3:36"
+  },
+  {
+   "id": "s27",
+   "beat": "mode-change",
+   "vo": "Ek lender ne apni website pe ek sample KFS daala hai. App wale loan ka sample. Bees hazaar, saat mahine ke liye. Interest rate ke saamne likha hai, chhattees percent.",
+   "notes": [
+    "[VISUAL: 3:53 Guess card with a 3-second ring]",
+    "[ON-SCREEN: 3:47 \"Sample KFS · ₹20,000 · 7 mahine\", source tag \"Komac Investments (KIFPL), specimen, illustrative values\"]",
+    "[ON-SCREEN: 3:49 \"Interest rate: 36%\"]",
+    "[ON-SCREEN: 3:54 \"Guess karo: asli rate?\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "3:46"
+  },
+  {
+   "id": "s28",
+   "beat": "mode-change",
+   "vo": "Ab guess karo. Saari fees jod ke, asli rate kitna? Chaalees? Paintaalees?",
+   "notes": [
+    "[VISUAL: 3:59 The APR row lights up]",
+    "[ON-SCREEN: 3:59 \"APR: 59.83%\" in yellow]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "3:58"
+  },
+  {
+   "id": "s29",
+   "beat": "mode-change",
+   "vo": "[shocked] Unsath point eight three percent! Lagbhag saath!",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "4:02"
+  },
+  {
+   "id": "s30",
+   "beat": "mode-change",
+   "vo": "Same loan. Same kaagaz. Do alag number.",
+   "notes": [
+    "[ON-SCREEN: 4:07 \"Mila ₹18,584 · Dena ₹22,470 · Kharcha ₹3,886\" in red]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "4:05"
+  },
+  {
+   "id": "s31",
+   "beat": "mode-change",
+   "vo": "Rupaye mein dekho. Account mein aaye atharah hazaar paanch sau chaurasi. Wapas dene hain, baais hazaar chaar sau sattar. Yaani saat mahine ka kharcha, teen hazaar aath sau chhiyaasi rupaye.",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "4:08"
+  },
+  {
+   "id": "s32",
+   "beat": "mode-change",
+   "vo": "Banner pe kaunsa number dikhta hai? Aap samajhdaar ho.",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "4:19"
+  },
+  {
+   "id": "s33",
+   "beat": "fine-print",
+   "vo": "Is number ka naam hai APR. Annual Percentage Rate. Interest plus saari fees, saal ka poora kharcha, ek number mein.",
+   "notes": [
+    "[VISUAL: 4:23 Flat. Nikhil lifts the APR row off the page and holds it like a torch over Rahul's phone banner]",
+    "[ON-SCREEN: 4:25 \"Annual Percentage Rate (APR) is the annual cost of credit to the borrower which includes interest rate and all other charges…\", source tag \"RBI, KFS circular, 15 Apr 2024, para 3(c)\"]",
+    "Retention: **[LOOP 2 PAID, 4:52]**"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "4:22"
+  },
+  {
+   "id": "s34",
+   "beat": "fine-print",
+   "vo": "Toh Rahul ke loan pe lagao. Banner bola, chaudah percent. Ek saal, EMI lagbhag nau hazaar. Fee jodo, toh APR? Atharah point six.",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "4:30"
+  },
+  {
+   "id": "s35",
+   "beat": "fine-print",
+   "vo": "Banner ke hisaab se kharcha tha, saat hazaar saat sau paintaalees. Meter bol raha hai, das hazaar ek sau paanch. Yeh hai woh teesra number, jo banner pe nahi tha.",
+   "notes": [
+    "[VISUAL: 4:43 Split view: banner on the left, meter on the right]",
+    "[ON-SCREEN: 4:40 \"Banner: 14%\" vs \"APR: 18.6%\" in yellow]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "4:38"
+  },
+  {
+   "id": "s36",
+   "beat": "fine-print",
+   "vo": "Aur yeh sirf hamara example nahi hai. Ek shopping app ki apni listing mein ek purana example hai. Loan, ek lakh do hazaar aath. Account mein aaye, ninyanve hazaar paanch sau ikyaasi. Interest saadhe bees percent. Humne hisaab lagaya, toh APR nikla lagbhag chaubees. Interest ka number chhota, APR ka bada.",
+   "notes": [
+    "[ON-SCREEN: 4:55 meter ₹7,745 → ₹10,105 in red, small text \"Example: ₹1,00,000, 12 mahine, 14%, fee 2% + GST\"]",
+    "[ON-SCREEN: 5:03 \"Loan ₹1,02,008 · Mila ₹99,581 · Interest 20.5% · APR lagbhag 23.8% (hamara hisaab)\", source tag \"Flipkart app listing, 2023 ka example\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [],
+    "paid": [
+     2
+    ]
+   },
+   "scriptTime": "4:50"
+  },
+  {
+   "id": "s37",
+   "beat": "fine-print",
+   "vo": "Arre, doosra number toh reh gaya! Woh sabse chhupa hua hai.",
+   "notes": [
+    "[VISUAL: 5:12 Flat, morning. \"Goa Plan\" group card shows one by one: people leaving the group; Rahul still in sunglasses]",
+    "Retention: the count of three is complete; the aunty's fee is still open."
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "5:09"
+  },
+  {
+   "id": "s38",
+   "beat": "fine-print",
+   "vo": "Loan le liya. Agli subah group pe message aata hai, \"Bhai, chhutti approve nahi hui.\" Phir doosra message. Phir teesra. Goa plan cancel. Obviously! Ab is loan ka kya karein?",
+   "notes": [
+    "[VISUAL: 5:22 A calm day-counter card appears]",
+    "[ON-SCREEN: 5:14 \"Rohit left the group\"]",
+    "[ON-SCREEN: 5:22 \"explicit option to exit a digital loan by paying the principal and the proportionate APR without any penalty\", source tag \"RBI, NBFC Credit Facilities Directions 2025, para 11(1)\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "5:13"
+  },
+  {
+   "id": "s39",
+   "beat": "fine-print",
+   "vo": "RBI ka rule kehta hai, har digital loan mein cooling-off period hona chahiye. Kam se kam ek din. Us time mein loan wapas karo, sirf principal aur utne din ka kharcha. Koi penalty nahi.",
+   "notes": [
+    "[ON-SCREEN: 5:28 \"Kam se kam 1 din\" in green]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "5:24"
+  },
+  {
+   "id": "s40",
+   "beat": "fine-print",
+   "vo": "Par ek catch hai. Processing fee lender rakh sakta hai, agar KFS mein pehle se likha ho. Rishta toot gaya, par hall ka advance gaya!",
+   "notes": [
+    "[VISUAL: 5:37 Nikhil shrugs and hands Rahul chai]",
+    "[ON-SCREEN: 5:37 \"Processing fee: wapas nahi bhi mil sakti\" in yellow, source tag \"para 11(2)\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "5:37"
+  },
+  {
+   "id": "s41",
+   "beat": "who-benefits",
+   "vo": "[whispering] Ab aunty ki fee.",
+   "notes": [
+    "[VISUAL: 5:47 Flat, night. The aunty is back on the sofa; her handbag opens slowly and a small receipt book peeks out]",
+    "Retention: **[LOOP 4 PAID, 5:55]** Climax and reframe at 6:37. **[LOOP 5 OPEN: loan lena hi ho, toh kya check karein?]**"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "5:46"
+  },
+  {
+   "id": "s42",
+   "beat": "who-benefits",
+   "vo": "Ek badi payment company ne, do hazaar baais ki December quarter report mein, apne investors ko bataya. Loan milte hi, humein loan ka dhaai se saadhe teen percent milta hai. Ek lakh pe? Dhaai se saadhe teen hazaar rupaye. Upar se, collection ke liye alag paisa.",
+   "notes": [
+    "[VISUAL: 6:04 A row of app-shaped stalls (no real logos), each with an aunty waving]",
+    "[ON-SCREEN: 5:52 \"On disbursement of loans, we make 2.5% to 3.5% of loan value upfront\", source tag \"Paytm, Q3 FY2023 earnings release (Dec 2022 quarter)\"]",
+    "[ON-SCREEN: 5:57 \"₹1,00,000 pe: ₹2,500 se ₹3,500\" in yellow]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [],
+    "paid": [
+     4
+    ]
+   },
+   "scriptTime": "5:48"
+  },
+  {
+   "id": "s43",
+   "beat": "who-benefits",
+   "vo": "[excited] Toh ab samajh aaya, apps loan kyun dena chahte hain? Paisa lender ka lagta hai, aur is company ko toh loan milte hi fee mil jaati thi!",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "6:05"
+  },
+  {
+   "id": "s44",
+   "beat": "who-benefits",
+   "vo": "Dhyan do, yeh fee aapse alag se nahi li ja sakti. RBI ka rule hai, app ko paisa lender dega. Par lender kahan se kamata hai? Aapke interest aur aapki fee se.",
+   "notes": [
+    "[VISUAL: 6:21 Money path as a slow line: Rahul → lender → aunty]",
+    "[ON-SCREEN: 6:15 \"paid directly by the NBFC and are not charged to or collected from the borrowers separately by LSP\", source tag \"RBI, para 10(4)\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "6:15"
+  },
+  {
+   "id": "s45",
+   "beat": "who-benefits",
+   "vo": "Isme illegal kuch nahi hai. Aunty bhi mehnat karti hai. Bas yeh yaad rakho, aunty ka kaam rishta karana hai. Rishta sasta hai ya mehenga, yeh check karna aapka kaam hai.",
+   "notes": [
+    "[VISUAL: 6:37 Slow move in on Nikhil, looking at us]",
+    "[ON-SCREEN: 6:37 \"Problem loan nahi. Problem woh APR jo dekha hi nahi.\" with yellow on \"APR\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "6:26"
+  },
+  {
+   "id": "s46",
+   "beat": "who-benefits",
+   "vo": "Problem loan kabhi tha hi nahi. Problem woh APR hai, jise dekhe bina humne Accept daba diya.",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [
+     5
+    ],
+    "paid": []
+   },
+   "scriptTime": "6:38"
+  },
+  {
+   "id": "s47",
+   "beat": "fix",
+   "vo": "[warm] Toh kya app se loan lena hi nahi chahiye? Zaroorat ho, toh lo. Par rishta pakka karne se pehle, teen number dekho. Iska screenshot le lo.",
+   "notes": [
+    "[VISUAL: 6:44 Flat, day. The checklist builds beside Nikhil, one line at a time, with green ticks]",
+    "[ON-SCREEN: 6:50 \"Iska screenshot le lo\"]",
+    "Retention: **[LOOP 5 PAID, 7:10]** Three numbers match the hook's count. **[LOOP 6 OPEN: Trap Score kitna?]** (the badge outline sits empty in its corner from 6:52)"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "6:44"
+  },
+  {
+   "id": "s48",
+   "beat": "fix",
+   "vo": "RBI ka rule hai, agreement se pehle KFS dena hi padega. Toh \"Accept\" dabane se pehle, KFS kholo.",
+   "notes": [
+    "[ON-SCREEN: 6:55 \"1. Net disbursed amount\", 7:01 \"2. Cooling-off period\", 7:06 \"3. APR: jiska kam, woh sasta\", 7:13 \"+ Lender ka naam\", all green]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "6:54"
+  },
+  {
+   "id": "s49",
+   "beat": "fix",
+   "vo": "Number one. Net disbursed amount. Account mein asal mein kitna aayega.",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "7:00"
+  },
+  {
+   "id": "s50",
+   "beat": "fix",
+   "vo": "Number two. Cooling-off period. Kitne din mein, bina penalty ke, wapas kar sakte ho.",
+   "notes": [
+    "[VISUAL: 7:07 Two KFS pages side by side; Rahul points at the smaller APR]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "7:04"
+  },
+  {
+   "id": "s51",
+   "beat": "fix",
+   "vo": "Number three. APR. Do lender ka APR, saath mein rakho. Same amount, same time. Jiska kam, woh sasta.",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [],
+    "paid": [
+     5
+    ]
+   },
+   "scriptTime": "7:09"
+  },
+  {
+   "id": "s52",
+   "beat": "fix",
+   "vo": "Aur lender ka naam bhi padh lo. Shaadi usi se hai.",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "7:16"
+  },
+  {
+   "id": "s53",
+   "beat": "fix",
+   "vo": "KFS nahi dikh raha? App ke support ko yeh bhejo. \"Please share the Key Fact Statement with the APR, net disbursed amount and cooling-off period, before I accept this loan.\"",
+   "notes": [
+    "[VISUAL: 7:20 Rahul types the message, relaxed]",
+    "[ON-SCREEN: 7:20 the English message in a green box]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "7:20"
+  },
+  {
+   "id": "s54",
+   "beat": "fix",
+   "vo": "Aur baad mein koi nayi fee nikle, jo KFS mein thi hi nahi? RBI kehta hai, aapki clear permission ke bina woh fee lag hi nahi sakti.",
+   "notes": [
+    "[VISUAL: 7:32 An unknown fee card tries to join the KFS page and softly bounces off]",
+    "[ON-SCREEN: 7:32 \"Any fees, charges, etc. which are not mentioned in the KFS cannot be charged by the NBFC to the borrower…\", yellow on \"cannot be charged\", then \"(bina aapki explicit consent ke)\", source tag \"RBI, NBFC Responsible Business Conduct Directions 2025, para 29(5)\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "7:31"
+  },
+  {
+   "id": "s55",
+   "beat": "fix",
+   "vo": "Phir bhi li? Lender ko complaint karo. Tees din mein baat nahi bani, toh RBI Ombudsman. Free hai.",
+   "notes": [
+    "[ON-SCREEN: 7:41 \"30 din → cms.rbi.org.in (free)\", small text \"kuch chhote lenders is scheme mein cover nahi hote\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [
+     6
+    ],
+    "paid": []
+   },
+   "scriptTime": "7:40"
+  },
+  {
+   "id": "s56",
+   "beat": "trap-score",
+   "vo": "Toh Trap Score. App wale loan ko, das mein se saat.",
+   "notes": [
+    "[VISUAL: 7:48 Flat, night. Rahul and Nikhil with chai]",
+    "[ON-SCREEN: 7:48 Trap Score badge \"7/10\"]",
+    "Retention: **[LOOP 6 PAID, 7:49]** One easy comment (a number), one tease, one next video."
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [],
+    "paid": [
+     6
+    ]
+   },
+   "scriptTime": "7:47"
+  },
+  {
+   "id": "s57",
+   "beat": "trap-score",
+   "vo": "Kyun? Loan asli hai, speed asli hai. Par banner aadhi kahani batata hai. Aur poori kahani us kaagaz mein hai, jo hum scroll karke nikal jaate hain.",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "7:52"
+  },
+  {
+   "id": "s58",
+   "beat": "trap-score",
+   "vo": "Ab aapki baari. Aaj apna phone kholo, aur gino. Kitne apps aapko loan dena chahte hain? Comment mein number likho. Dekhte hain, sabse zyada aunty kiske phone mein hain!",
+   "notes": [
+    "[VISUAL: 8:07 Rahul counts notifications on his fingers and runs out of fingers]",
+    "[VISUAL: 8:20 The aunty waves from the phone screen. Space opens on the right for the end screen, held about 12 seconds]",
+    "[ON-SCREEN: 8:07 \"Aapke phone mein kitne loan offers?\"]",
+    "[ON-SCREEN: 8:20 end screen card: No-Cost EMI video]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "8:06"
+  },
+  {
+   "id": "s59",
+   "beat": "trap-score",
+   "vo": "Aur jis app ne offer bheja, woh asli hai ya nakli? Uska saath second wala check, aage ek video mein.",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "8:20"
+  },
+  {
+   "id": "s60",
+   "beat": "trap-score",
+   "vo": "Tab tak yeh dekho. No-cost EMI, jo kabhi free thi hi nahi.",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "8:30"
+  }
+ ]
+}

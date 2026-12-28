@@ -4,7 +4,7 @@
 |---|---|
 | Format | Investigation |
 | Pillar | Loan & EMI Math |
-| Status | Fact-checked, waiting for Nikhil's approval (Gate 1) |
+| Status | Final. Approved by Nikhil, 28 Dec 2026 |
 | Target length | about 8:36 with the sting and end screen (clone speed measured on video 1: about 163 words a minute) |
 | Voiceover words | 1,349 |
 | Hook type | You've noticed + ₹ contradiction |
@@ -334,7 +334,7 @@ Built with Fish Audio
 
 ## [VERIFY] list
 
-None open in the script. Before recording, open the Moneyview, Airtel, Flipkart, Fibe and KIFPL pages live once more, because these checks read saved copies.
+None open in the script. Checked live on 28 Dec 2026 before recording: Moneyview, Airtel, Flipkart, Fibe and Google Pay pages match. The sample KFS file is live (last changed 21 Dec 2026) and its first page matches the copy we read.
 
 ---
 
