@@ -120,7 +120,7 @@
         "at": -1
        },
        {
-        "text": "EMI",
+        "text": "EMI: poore",
         "value": "₹1,00,000 pe",
         "tone": "cost",
         "at": 0.68
@@ -732,7 +732,7 @@
       },
       {
        "at": 2.86,
-       "pose": "explain-left",
+       "pose": "show",
        "expr": "smug"
       }
      ],
@@ -791,7 +791,7 @@
      "nikhil": [
       {
        "at": 0.1,
-       "pose": "explain-left",
+       "pose": "show",
        "expr": "happy"
       },
       {
@@ -803,7 +803,7 @@
       {
        "at": 5.42,
        "look": "camera",
-       "pose": "explain-left"
+       "pose": "show"
       },
       {
        "at": 9.38,
@@ -1171,14 +1171,14 @@
        "pose": "wave"
       },
       {
-       "at": 0.46,
+       "at": 4.86,
        "pose": "rest",
        "look": "lender"
       }
      ],
      "lender": [
       {
-       "at": 0.46,
+       "at": 4.86,
        "shade": false,
        "look": "camera",
        "expr": "neutral"
@@ -1382,7 +1382,7 @@
      "props": {
       "tone": "fix",
       "size": 58,
-      "title": "RBI ka rule",
+      "title": "RBI ka rule: aam taur pe",
       "rows": [
        {
         "text": "Lender se seedha aapke account mein",
@@ -1490,7 +1490,7 @@
      "until": 3.8,
      "props": {
       "tone": "catch",
-      "size": 50,
+      "size": 42,
       "across": true,
       "rows": [
        {
@@ -1525,7 +1525,7 @@
       "rows": [
        {
         "text": "Itni mehnat",
-        "at": 0.8
+        "at": 0.05
        },
        {
         "text": "muft mein?",
@@ -1890,7 +1890,7 @@
        },
        {
         "value": 2360,
-        "at": 2.0,
+        "at": 3.75,
         "label": "+ 18% GST"
        }
       ],
@@ -2247,7 +2247,7 @@
     {
      "c": "KfsPage",
      "slot": "right",
-     "at": 2.1,
+     "at": 3.88,
      "props": {
       "note": "Sample, illustrative values",
       "source": "Komac Investments (KIFPL), specimen",
@@ -2255,17 +2255,17 @@
        {
         "text": "Loan",
         "value": "₹20,000",
-        "at": 3.58
+        "at": 1.8
        },
        {
-        "text": "Samay",
+        "text": "Time",
         "value": "7 mahine",
-        "at": 4.34
+        "at": 2.56
        },
        {
         "text": "Interest rate",
         "value": "36%",
-        "at": 7.72
+        "at": 5.94
        }
       ],
       "carryOut": true
@@ -2338,7 +2338,7 @@
         "at": -1
        },
        {
-        "text": "Samay",
+        "text": "Time",
         "value": "7 mahine",
         "at": -1
        },
@@ -2404,7 +2404,7 @@
         "at": -1
        },
        {
-        "text": "Samay",
+        "text": "Time",
         "value": "7 mahine",
         "at": -1
        },
@@ -2477,7 +2477,7 @@
         "at": -1
        },
        {
-        "text": "Samay",
+        "text": "Time",
         "value": "7 mahine",
         "at": -1
        },
@@ -3401,7 +3401,7 @@
     "time": "evening",
     "camera": [
      {
-      "shot": "close:aunty"
+      "shot": "mid:aunty"
      }
     ],
     "cast": {
@@ -3443,7 +3443,8 @@
       "highlights": [
        "2.5% to 3.5%"
       ],
-      "sweepAt": 6.380000000000001,
+      "sweepAt": 6.680000000000001,
+      "blurUntil": 6.130000000000001,
       "fontSize": 48,
       "source": "Paytm, Q3 FY2023 earnings release (Dec 2022 quarter)"
      }
@@ -3634,7 +3635,7 @@
        "not charged to or collected from the borrowers"
       ],
       "sweepAt": 1.2,
-      "fontSize": 40,
+      "fontSize": 36,
       "source": "RBI, NBFC Credit Facilities Directions 2025, para 10(4)",
       "meaning": "LSP = loan app. Uski fee lender dega, aap nahi.",
       "meaningAt": 4.9399999999999995
@@ -3649,10 +3650,6 @@
     "camera": [
      {
       "shot": "stage"
-     },
-     {
-      "at": 10.9,
-      "shot": "stage-close"
      }
     ],
     "cast": {
@@ -3824,7 +3821,7 @@
      },
      {
       "who": "nikhil",
-      "text": "Aapka kaam: check karna",
+      "text": "Check karna: aapka kaam",
       "tone": "fix",
       "at": 7.92
      }
@@ -4004,7 +4001,8 @@
         "text": "Phir Accept",
         "at": 4.54
        }
-      ]
+      ],
+      "source": "RBI, NBFC Responsible Business Conduct Directions 2025, para 29(1)"
      }
     }
    ],
@@ -4080,6 +4078,18 @@
       "carryIn": false,
       "carryOut": true
      }
+    },
+    {
+     "c": "TrapPending",
+     "slot": "full",
+     "at": 0.4,
+     "props": {
+      "carryOut": true,
+      "carryIn": false
+     },
+     "tall": {
+      "hide": true
+     }
     }
    ],
    "pauseAfter": 0.25,
@@ -4110,6 +4120,12 @@
       }
      ]
     }
+   },
+   "loops": {
+    "paid": [],
+    "open": [
+     6
+    ]
    }
   },
   {
@@ -4143,6 +4159,17 @@
       "noteAt": 2.06,
       "carryIn": true,
       "carryOut": true
+     }
+    },
+    {
+     "c": "TrapPending",
+     "slot": "full",
+     "props": {
+      "carryOut": true,
+      "carryIn": true
+     },
+     "tall": {
+      "hide": true
      }
     }
    ],
@@ -4192,15 +4219,26 @@
         "tick": true
        },
        {
-        "text": "3. APR: jiska kam, woh sasta",
+        "text": "3. APR",
         "at": 0.62,
         "tick": true
        }
       ],
-      "note": "Same amount, same time",
+      "note": "Same amount, same time: jiska kam, woh sasta",
       "noteAt": 4.14,
       "carryIn": true,
       "carryOut": true
+     }
+    },
+    {
+     "c": "TrapPending",
+     "slot": "full",
+     "props": {
+      "carryOut": true,
+      "carryIn": true
+     },
+     "tall": {
+      "hide": true
      }
     }
    ],
@@ -4306,6 +4344,17 @@
       "noteAt": 2.42,
       "carryIn": true
      }
+    },
+    {
+     "c": "TrapPending",
+     "slot": "full",
+     "props": {
+      "carryOut": true,
+      "carryIn": true
+     },
+     "tall": {
+      "hide": true
+     }
     }
    ],
    "pauseAfter": 0.25,
@@ -4360,6 +4409,17 @@
       "screen": "message",
       "title": "App support ko bhejo",
       "body": "Please share the Key Fact Statement with the APR, net disbursed amount and cooling-off period, before I accept this loan."
+     }
+    },
+    {
+     "c": "TrapPending",
+     "slot": "full",
+     "props": {
+      "carryOut": false,
+      "carryIn": true
+     },
+     "tall": {
+      "hide": true
      }
     }
    ],
@@ -4526,19 +4586,17 @@
        {
         "text": "cms.rbi.org.in",
         "tone": "fix",
-        "at": 3.7
+        "at": 3.45
        }
       ],
       "note": "Kuch chhote lenders is scheme mein cover nahi hote",
-      "noteAt": 3.5999999999999996
+      "noteAt": 3.6500000000000004
      }
     }
    ],
    "pauseAfter": 0.25,
    "loops": {
-    "open": [
-     6
-    ],
+    "open": [],
     "paid": []
    },
    "scriptTime": "7:40",
@@ -4925,6 +4983,7 @@
      "slot": "right",
      "at": 0.3,
      "props": {
+      "title": "Ab yeh dekho",
       "next": "No-cost EMI, jo free thi hi nahi",
       "subscribeAt": 5.2
      }
