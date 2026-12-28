@@ -126,7 +126,7 @@ export function rug(S, x, z, col = "#9E4450", edge = "#E8C17A") {
 }
 export function floorLamp(S, x, z, on = true) {
   cyl(0.025, 0.025, 1.6, mat({ color: "#D9D2C2" }), x, 0.8, z, S); cyl(0.18, 0.2, 0.04, mat({ color: "#2A2440" }), x, 0.02, z, S);
-  const shadeMat = new THREE.MeshStandardMaterial({ color: "#FFC56B", emissive: "#FFB24A", emissiveIntensity: on ? 0.9 : 0, side: THREE.DoubleSide });
+  const shadeMat = new THREE.MeshStandardMaterial({ color: "#FFC56B", emissive: "#FFB24A", emissiveIntensity: on ? 0.55 : 0, side: THREE.DoubleSide });
   cyl(0.16, 0.28, 0.32, shadeMat, x, 1.72, z, S).castShadow = false;
 }
 export function table(S, x, z, { w = 0.55, d = 0.45, h = 0.55, col = "#C97B4A" } = {}) {

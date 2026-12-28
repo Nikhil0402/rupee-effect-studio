@@ -6,14 +6,17 @@ import type { Layer } from "../lib/types";
 import { colors } from "../brand/tokens";
 import { fonts } from "../brand/fonts";
 
-const Fade: React.FC<{ dur: number; children: React.ReactNode }> = ({ dur, children }) => {
+const Fade: React.FC<{ dur: number; off?: boolean; children: React.ReactNode }> = ({ dur, off, children }) => {
   const frame = useCurrentFrame();
   const o = interpolate(frame, [dur - 8, dur], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  return <AbsoluteFill style={{ opacity: o }}>{children}</AbsoluteFill>;
+  return <AbsoluteFill style={{ opacity: off ? 1 : o }}>{children}</AbsoluteFill>;
 };
 
+// These have no background of their own, so over a room they get a dark panel to stay readable.
+const BARE = new Set(["RupeeMeter", "ChipRow", "Countdown", "TrapScore"]);
+
 // Places one scenes.json layer: picks the slot box for this layout, scales the component's design box into it.
-export const LayerView: React.FC<{ layer: Layer; from: number; dur: number }> = ({ layer, from, dur }) => {
+export const LayerView: React.FC<{ layer: Layer; from: number; dur: number; plate?: boolean }> = ({ layer, from, dur, plate }) => {
   const kind = useLayout();
   const entry = registry[layer.c];
   const tall = kind === "tall" ? layer.tall : undefined;
@@ -39,9 +42,9 @@ export const LayerView: React.FC<{ layer: Layer; from: number; dur: number }> = 
   const scale = Math.min(box.w / entry.w, box.h / entry.h);
   return (
     <Sequence from={from} durationInFrames={dur} layout="none">
-      <Fade dur={dur}>
+      <Fade dur={dur} off={!!props.carryOut}>
         <div style={{ position: "absolute", left: box.x, top: box.y, width: box.w, height: box.h, display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <div style={{ width: entry.w, height: entry.h, flex: "0 0 auto", transform: `scale(${scale})`, display: "flex", alignItems: "center", justifyContent: "center" }}>
+          <div style={{ width: entry.w, height: entry.h, flex: "0 0 auto", transform: `scale(${scale})`, display: "flex", alignItems: "center", justifyContent: "center", ...(plate && BARE.has(layer.c) ? { background: "rgba(17,17,20,.93)", borderRadius: 36 } : {}) }}>
             <C {...props} />
           </div>
         </div>

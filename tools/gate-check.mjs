@@ -34,6 +34,7 @@ if (n === 1) {
   }
 } else if (n === 2) {
   if (!read("audio/manifest.json")) fails.push("No voice yet: npm run voice -- synth <slug> (or import)");
+  for (const s of JSON.parse(read("audio/manifest.json") ?? '{"scenes":[]}').scenes) if (s.faults) fails.push(`${s.id} sound: ${s.faults.join("; ")}`);
   const r = spawnSync(process.execPath, ["tools/qa-check.mjs", slug], { encoding: "utf8" });
   const audio = (r.stdout ?? "").split("\n").filter((l) => /audio|VO has no/.test(l) && l.startsWith("- "));
   fails.push(...audio.map((l) => l.slice(2)));

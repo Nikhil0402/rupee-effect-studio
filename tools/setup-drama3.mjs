@@ -32,6 +32,19 @@ if (!fs.existsSync(path.join(src, "build/linux-cpu-release/bin/audiocpp_cli"))) 
   run("bash", ["scripts/build_linux.sh", "--backend", "cpu", "--model-set", "custom", "--models", "fish_drama3", "--target", "audiocpp_cli"], src);
 }
 
+// DeepFilterNet (MIT / Apache 2.0) takes the room noise of the voice sample out of the finished voice.
+const DF_SHA256 = "70775e251eee44c0f2451a1e833326cf8bcbbe304d3e7cd12851e6fce72ef7da", df = path.resolve("models", "deep-filter");
+if (!fs.existsSync(df)) {
+  run("curl", ["-fL", "--retry", "5", "-o", `${df}.part`, "https://github.com/Rikorose/DeepFilterNet/releases/download/v0.5.6/deep-filter-0.5.6-x86_64-unknown-linux-musl"]);
+  if (crypto.createHash("sha256").update(fs.readFileSync(`${df}.part`)).digest("hex") !== DF_SHA256) {
+    fs.rmSync(`${df}.part`);
+    console.error("The noise cleaner (deep-filter) is not the version this was tested with.");
+    process.exit(1);
+  }
+  fs.chmodSync(`${df}.part`, 0o755);
+  fs.renameSync(`${df}.part`, df);
+}
+
 const dest = path.resolve("models", FILE), part = `${dest}.part`;
 if (!fs.existsSync(dest)) {
   run("curl", ["-fL", "-C", "-", "--retry", "20", "--retry-all-errors", "-o", part, `https://huggingface.co/Jmica/Drama-3-GGUF/resolve/main/${FILE}`]);

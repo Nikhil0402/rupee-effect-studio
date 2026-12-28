@@ -8,7 +8,7 @@ import { sizes } from "../brand/tokens";
 import { RoomLive } from "../rooms/RoomView";
 import { buildRuns } from "../rooms/plan.js";
 
-export const roomSchema = z.object({ slug: z.string(), scene: z.string(), kind: z.enum(["wide", "tall"]).default("wide"), res: z.number().default(0.6) });
+export const roomSchema = z.object({ slug: z.string(), scene: z.string(), kind: z.enum(["wide", "tall"]).default("wide"), res: z.number().default(1) });
 type Props = z.infer<typeof roomSchema> & { plan?: any };
 
 export const calculateRoomMetadata = async ({ props }: { props: Props }) => {

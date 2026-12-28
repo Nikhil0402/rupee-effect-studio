@@ -36,7 +36,7 @@ const props = (o) => `--props=${JSON.stringify(o)}`;
 if (mode === "long") {
   const f = path.join(outDir, "long.mp4");
   rooms();
-  run(["render", "src/index.ts", "LongVideo", f, props({ slug }), "--codec=h264", "--crf=18"]);
+  run(["render", "src/index.ts", "LongVideo", f, props({ slug }), "--codec=h264", "--crf=17", "--jpeg-quality=95"]);
   loudnorm(f);
 } else if (mode === "preview") {
   const f = path.join(outDir, "preview.mp4");
@@ -48,7 +48,7 @@ if (mode === "long") {
   rooms("--tall");
   for (const s of shorts) {
     const f = path.join(outDir, "shorts", `${s.id}.mp4`);
-    run(["render", "src/index.ts", "Short", f, props({ slug, short: s.id }), "--codec=h264", "--crf=20"]);
+    run(["render", "src/index.ts", "Short", f, props({ slug, short: s.id }), "--codec=h264", "--crf=18", "--jpeg-quality=95"]);
     loudnorm(f);
   }
 } else if (mode === "thumbs") {

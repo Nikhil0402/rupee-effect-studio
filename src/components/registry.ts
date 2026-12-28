@@ -1,6 +1,8 @@
 import React from "react";
 import { Headline } from "./Headline";
 import { ClauseCard } from "./ClauseCard";
+import { NoteCard } from "./NoteCard";
+import { EndPanel } from "./EndPanel";
 import { RupeeMeter } from "./RupeeMeter";
 import { Character } from "./Character";
 import { MoneyFlow } from "./MoneyFlow";
@@ -20,6 +22,11 @@ import { CostSlots, ChipRow, Countdown, Stamp, Sticker, Bubble, ButtonTap, Produ
 export const registry: Record<string, { C: React.FC<any>; w: number; h: number; full?: boolean }> = {
   Headline: { C: Headline, w: 1600, h: 500 },
   ClauseCard: { C: ClauseCard, w: 1400, h: 700 },
+  ClauseSide: { C: ClauseCard, w: 840, h: 810 },
+  NoteCard: { C: NoteCard, w: 840, h: 810 },
+  NoteWide: { C: NoteCard, w: 1600, h: 460 },
+  ClauseWide: { C: ClauseCard, w: 1600, h: 460 },
+  EndPanel: { C: EndPanel, w: 840, h: 810 },
   RupeeMeter: { C: RupeeMeter, w: 1000, h: 520 },
   Character: { C: Character, w: 400, h: 600 },
   MoneyFlow: { C: MoneyFlow, w: 1700, h: 820 },

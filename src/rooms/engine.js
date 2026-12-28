@@ -21,12 +21,12 @@ const GRADE = {
 
 // Depth of field in one pass. It reuses the depth of the main render; three's BokehPass draws the whole room a second time.
 const DOF = {
-  uniforms: { tDiffuse: { value: null }, tDepth: { value: null }, near: { value: 0.05 }, far: { value: 100 }, focus: { value: 3 }, aperture: { value: 0.0018 }, maxblur: { value: 0.01 } },
+  uniforms: { tDiffuse: { value: null }, tDepth: { value: null }, near: { value: 0.05 }, far: { value: 100 }, focus: { value: 3 }, aperture: { value: 0.0016 }, maxblur: { value: 0.007 } },
   vertexShader: GRADE.vertexShader,
   fragmentShader: `uniform sampler2D tDiffuse, tDepth; uniform float near, far, focus, aperture, maxblur; varying vec2 vUv;
     void main(){
       float dist = near * far / (far - texture2D(tDepth, vUv).x * (far - near));
-      float r = clamp(abs(dist - focus) * aperture, 0.0, maxblur);
+      float r = clamp((abs(dist - focus) - 0.5) * aperture, 0.0, maxblur); // half a metre either way stays sharp: that is where people stand
       vec4 sum = texture2D(tDiffuse, vUv); float n = 1.0;
       if (r > 0.0004) for (int i = 0; i < 18; i++) {
         float a = float(i) * 2.39996, k = sqrt((float(i) + 0.5) / 18.0) * r;
@@ -61,11 +61,11 @@ export function makeEngine(canvas, { w, h, samples = 4 }) {
     render(scene, camera, look = {}) {
       main.scene = scene;
       main.camera = camera;
-      dof.enabled = (look.aperture ?? 0.0018) > 0;
+      dof.enabled = (look.aperture ?? 0.0016) > 0;
       dof.uniforms.near.value = camera.near;
       dof.uniforms.far.value = camera.far;
       dof.uniforms.focus.value = look.focus ?? 3;
-      dof.uniforms.aperture.value = look.aperture ?? 0.0018;
+      dof.uniforms.aperture.value = look.aperture ?? 0.0016;
       bloom.strength = look.bloom ?? 0.28;
       renderer.toneMappingExposure = look.exposure ?? 1.05;
       grade.uniforms.uVig.value = look.vignette ?? 0.32;

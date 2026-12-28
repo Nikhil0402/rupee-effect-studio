@@ -13,8 +13,22 @@ const ell = (x, y, rx, ry, c, rot = 0) => { g.beginPath(); g.ellipse(x, y, rx, r
 const limb = (pts, w, c) => { g.strokeStyle = c; g.lineWidth = w; g.lineCap = 'round'; g.lineJoin = 'round'; g.beginPath(); pts.forEach(([x, y], i) => (i ? g.lineTo(x, y) : g.moveTo(x, y))); g.stroke(); };
 const path = (f, c) => { g.beginPath(); f(); fill(c); };
 
+// ── things people hold, always upright; (0,0) = the hand. `n` scales the money bag ──
+const label = (t, x, y, size, c) => { g.fillStyle = c; g.font = `900 ${size}px Inter`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(t, x, y); };
+const card = (x, y, w, h, r, c) => { g.beginPath(); g.roundRect(x, y, w, h, r); fill(c); };
+export const ITEMS = {
+  box: () => { card(-52, -78, 104, 140, 8, '#F4F1E8'); card(-52, 44, 104, 18, 6, '#D6D0C0'); card(-26, -58, 52, 88, 9, '#1B2340'); card(-21, -52, 42, 76, 5, '#5B8DEF'); },
+  slip: () => { card(-62, -58, 124, 76, 8, '#2BD47D'); label('DISCOUNT', 0, -30, 20, '#111114'); label('₹4,420', 0, -4, 25, '#111114'); },
+  book: () => { card(-46, -84, 92, 112, 6, '#A33A32'); card(-40, -78, 86, 100, 4, '#F4F1E8'); card(-46, -84, 14, 112, 4, '#7E2A24'); label('TAX', 6, -50, 28, '#A33A32'); for (let i = 0; i < 3; i++) card(-22, -28 + i * 14, 56, 5, 2, '#B9B2A0'); },
+  bag: (n = 1) => { g.scale(n, n); path(() => { g.moveTo(-16, 8); g.bezierCurveTo(-92, 50, -84, 150, 0, 150); g.bezierCurveTo(84, 150, 92, 50, 16, 8); }, '#C99A55'); path(() => { g.moveTo(10, 10); g.bezierCurveTo(92, 50, 84, 150, 0, 150); g.bezierCurveTo(50, 140, 60, 60, 10, 10); }, '#AD7F3F'); card(-22, -6, 44, 16, 8, '#7A5526'); label('₹', 0, 90, 60, '#4A3214'); },
+  notes: (n = 4) => { for (let i = 0; i < n; i++) { card(-62 + (i % 2) * 5, -2 - i * 15, 118, 14, 3, i % 2 ? '#8FD6A9' : '#79C596'); card(-14 + (i % 2) * 5, -2 - i * 15, 24, 14, 0, '#F4F1E8'); } },
+  calc: () => { card(-42, -84, 84, 120, 10, '#2B2E3A'); card(-32, -74, 64, 28, 4, '#BFE3C4'); for (let i = 0; i < 9; i++) card(-31 + (i % 3) * 23, -38 + Math.floor(i / 3) * 22, 16, 15, 3, i === 8 ? '#FF8A5B' : '#8C93A8'); },
+  cup: () => { path(() => { g.moveTo(-26, -40); g.lineTo(26, -40); g.lineTo(20, 24); g.lineTo(-20, 24); g.closePath(); }, '#F4F1E8'); ell(0, -40, 26, 8, '#9A5A2E'); g.strokeStyle = '#F4F1E8'; g.lineWidth = 8; g.beginPath(); g.arc(28, -10, 13, -1.4, 1.5); g.stroke(); },
+};
 // ── hands: at (x,y), pointing along angle a (radians, 0 = down) ──
 function hand(x, y, a, kind, L) {
+  const [item, size] = kind.split(':');
+  if (ITEMS[item]) { g.save(); g.translate(x, y); ITEMS[item](size ? Number(size) : undefined); g.restore(); kind = 'fist'; }
   g.save(); g.translate(x, y); g.rotate(a);
   ell(0, 8, 17, 20, L.skin);                                   // palm
   if (kind === 'point') { limb([[2, 18], [4, 58]], 11, L.skin); for (let i = 0; i < 3; i++) ell(-10 + i * 7, 26, 6, 9, L.skinSh); }
@@ -76,13 +90,13 @@ export function head(ctx, who, x, y, s = 1, ex = 'neutral', o = {}) {
   path(() => { g.moveTo(-4, 6); g.quadraticCurveTo(-16, 36, -12, 42); g.quadraticCurveTo(0, 48, 14, 40); g.quadraticCurveTo(4, 40, 2, 30); }, L.skinSh);
   // mouth
   g.lineCap = 'round'; const my = 68; if (N) ell(0, my + 4, 34, 18, L.skinSh);
-  if (o.talk > 0.08) {} else if (e.mouth === 'smile') { path(() => { g.moveTo(-32, my - 6); g.quadraticCurveTo(0, my + 34, 32, my - 6); g.quadraticCurveTo(0, my + 6, -32, my - 6); }, '#6B2A22'); path(() => { g.moveTo(-26, my - 3); g.quadraticCurveTo(0, my + 8, 26, my - 3); g.lineTo(22, my + 4); g.quadraticCurveTo(0, my + 12, -22, my + 4); }, '#FFFFFF'); }
+  if (o.talk > 0.08) {} else if (e.mouth === 'smile') { path(() => { g.moveTo(-32, my - 6); g.quadraticCurveTo(0, my + 34, 32, my - 6); g.quadraticCurveTo(0, my + 6, -32, my - 6); }, '#6B2A22'); path(() => { g.moveTo(-20, my - 2.5); g.quadraticCurveTo(0, my + 2.5, 20, my - 2.5); g.lineTo(16, my + 3); g.quadraticCurveTo(0, my + 10, -16, my + 3); }, '#FFFFFF'); }
   else if (e.mouth === 'o') { ell(0, my + 6, 14, 20, '#5A211B'); ell(0, my + 16, 9, 7, '#C9564A'); }
   else if (e.mouth === 'wobble') { g.strokeStyle = '#6B2A22'; g.lineWidth = 6; g.beginPath(); g.moveTo(-24, my + 6); g.bezierCurveTo(-12, my - 4, -4, my + 10, 6, my + 2); g.bezierCurveTo(14, my - 4, 20, my + 6, 26, my + 8); g.stroke(); }
   else if (e.mouth === 'smirk') { g.strokeStyle = '#6B2A22'; g.lineWidth = 6; g.beginPath(); g.moveTo(-20, my + 6); g.quadraticCurveTo(10, my + 10, 30, my - 6); g.stroke(); }
   if (o.talk > 0.08) { const h = 6 + 24 * Math.min(1, o.talk); ell(0, my + 8, 20, h, '#5A211B'); ell(0, my + 8 + h * 0.5, 12, h * 0.35, '#C9564A'); }
   else if (e.mouth === 'talk') { path(() => { g.moveTo(-26, my); g.quadraticCurveTo(0, my + 26, 26, my); g.quadraticCurveTo(0, my + 6, -26, my); }, '#5A211B'); }
-  else { g.strokeStyle = '#6B2A22'; g.lineWidth = 6; g.beginPath(); g.moveTo(-20, my + 2); g.quadraticCurveTo(0, my + 8, 20, my + 2); g.stroke(); }
+  else if (e.mouth === 'flat') { g.strokeStyle = '#6B2A22'; g.lineWidth = 6; g.beginPath(); g.moveTo(-20, my + 2); g.quadraticCurveTo(0, my + 8, 20, my + 2); g.stroke(); }
   // hair (front)
   if (N) {
     for (const sd of [-1, 1]) path(() => { g.moveTo(sd * 92, -10); g.bezierCurveTo(sd * 96, -70, sd * 70, -96, sd * 40, -100); g.lineTo(sd * 70, -60); g.bezierCurveTo(sd * 84, -50, sd * 88, -30, sd * 90, -10); }, '#3A2C22');
@@ -106,7 +120,7 @@ export function body(ctx, who, x, y, s = 1, o = {}) {
   // legs (hip → knee → ankle)
   for (const sd of [1, -1]) {
     let kx, ky, ax, ay;
-    if (o.sit) { kx = sd * 96; ky = hipY + 18; ax = sd * 118; ay = 0;
+    if (o.sit) { kx = sd * 88; ky = hipY + 26; ax = sd * 82 + (sd > 0 ? 16 : -4); ay = sd > 0 ? 0 : 6; // knees forward, feet flat, one a little ahead
       limb([[sd * 34, hipY - 10], [kx, ky]], 70, L.pants); limb([[kx, ky], [ax, ay - 40]], 56, L.pants); limb([[kx + 14, ky + 10], [ax + 14, ay - 44]], 10, L.pantsSh); ell(kx, ky + 4, 40, 30, L.pants); ell(kx - 6, ky - 4, 22, 12, 'rgba(255,255,255,0.12)'); limb([[sd * 20, hipY - 6], [kx - sd * 8, ky - 14]], 16, 'rgba(255,255,255,0.08)'); }
     else { const sw = sd * wk * 0.35; kx = sd * 38 + Math.sin(sw) * 200; ky = hipY + Math.cos(sw) * 200; ax = sd * 34 + Math.sin(sw) * 200 + Math.sin(sw * 0.4) * 196; ay = 0;
       path(() => { g.moveTo(sd * 36 - 31, hipY); g.lineTo(sd * 36 + 31, hipY); g.lineTo(kx + 27, ky); g.lineTo(ax + 25, ay - 40); g.lineTo(ax - 25, ay - 40); g.lineTo(kx - 27, ky); g.closePath(); }, L.pants);
@@ -114,6 +128,8 @@ export function body(ctx, who, x, y, s = 1, o = {}) {
     if (N) { g.beginPath(); g.roundRect(kx - 30 + sd * 2, ky - 70, 26, 50, 6); fill(L.pantsSh); }
     path(() => { g.moveTo(ax - 34, ay); g.lineTo(ax - 30, ay - 40); g.quadraticCurveTo(ax + 10, ay - 50, ax + 30, ay - 30); g.quadraticCurveTo(ax + 58, ay - 22, ax + 60, ay); g.closePath(); }, L.shoe);
     if (N) { limb([[ax - 32, ay - 4], [ax + 58, ay - 4]], 8, '#BDBDBD'); limb([[ax - 10, ay - 38], [ax + 14, ay - 30]], 5, '#C9343A'); } }
+  // the upper body leans from the hip
+  g.translate(0, hipY); g.rotate(rad(o.lean || 0)); g.translate(0, -hipY);
   // back arm
   const A = o.armB || [8, 14, 'open'], F = o.armF || [8, 14, 'open'];
   arm(-90, shY + 26, -1, A[0] - wk * 14, A[1], A[2], N ? L.sleeve : L.shirt, N ? L.sleeveSh : L.shirtSh, L, N ? '#1E1E24' : null);

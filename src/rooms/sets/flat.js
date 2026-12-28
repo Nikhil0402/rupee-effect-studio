@@ -15,7 +15,7 @@ export function flat(E, time = "night") {
     P.pointLight(S, "#FFC88A", 3, 12, 0, 3.0, -1);
     P.spotLight(S, "#FFC27A", 11, [-2.3, 1.75, Z + 1.2], [0.2, 0.5, Z + 1.2]);
     P.pointLight(S, "#9DB4FF", 2.2, 5, 0.2, 1.8, Z + 0.5);
-    P.pointLight(S, "#FFB86A", 2.5, 4, -2.4, 1.6, Z + 1.3);
+    P.pointLight(S, "#FFB86A", 2.5, 4, -2.9, 1.6, Z + 1.1);
   } else {
     P.ambient(S, "#FFF6E8", "#8A6A50", 1.5);
     P.sunLight(S, "#FFE9C4", 2.6, [-2.5, 5.5, -13], [0.4, 0, -3]);
@@ -23,7 +23,7 @@ export function flat(E, time = "night") {
   }
   P.sofa(S, -0.3, Z + 0.75);
   P.rug(S, -0.2, Z + 2.4);
-  P.floorLamp(S, -2.4, Z + 1.0, night);
+  P.floorLamp(S, -3.0, Z + 0.8, night); // in the corner: behind someone standing on the left, its glow washes out their face
   P.table(S, 1.55, Z + 0.8);
   P.shelf(S, 2.65, 1.75, Z + 0.22, 1.2, { itemW: 0.07, fillTo: 0.55 });
   P.airConditioner(S, -2.5, 2.8, Z + 0.21);

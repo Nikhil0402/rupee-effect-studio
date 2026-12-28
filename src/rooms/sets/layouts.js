@@ -4,12 +4,14 @@ export const layouts = {
   flat: {
     about: "Rahul's flat: sofa under a big window, floor lamp, side table with chai. Times: night, day.",
     marks: {
-      sofa: { x: -0.75, z: -4.72, sit: true },
-      "sofa-right": { x: 0.35, z: -4.72, sit: true },
+      // seats sit clear of the cushion edge: people turn towards the camera, and nearer than this the sofa cuts into them
+      sofa: { x: -0.75, z: -4.56, sit: true },
+      "sofa-right": { x: 0.35, z: -4.56, sit: true },
       beside: { x: 0.85, z: -4.15 },
       rug: { x: -0.2, z: -3.7 },
       "rug-left": { x: -1.7, z: -3.9 },
       window: { x: 1.9, z: -4.6 },
+      "by-table": { x: 1.4, z: -3.95 },
       "off-right": { x: 3.3, z: -4.15 },
       "off-left": { x: -3.3, z: -3.9 },
     },
@@ -18,6 +20,11 @@ export const layouts = {
       sofa: { pos: [0.7, 1.32, -2.0], look: [-0.35, 1.02, -4.8] },
       lamp: { pos: [0.3, 1.45, -1.6], look: [-1.5, 1.2, -5.2] },
       window: { pos: [-0.6, 1.5, -1.8], look: [0.7, 1.55, -6] },
+      // two people on one side, the other half free for a card: rug-left + sofa, sofa-right + by-table, both seats
+      "pair-left": { pos: [-0.2, 1.2, -0.85], look: [-0.42, 1.02, -4.3] },
+      "pair-right": { pos: [-0.15, 1.2, -0.85], look: [0.08, 1.02, -4.3] },
+      "seats-left": { pos: [0.5, 1.25, -1.3], look: [0.62, 0.98, -4.7] },
+      "seats-left-far": { pos: [0.62, 1.35, -0.75], look: [0.7, 1.05, -4.7] },
     },
   },
   "phone-shop": {
@@ -29,6 +36,10 @@ export const layouts = {
       front: { x: -1.75, z: -3.5 },
       right: { x: 1.9, z: -3.35 },
       door: { x: -2.9, z: -3.2 },
+      left: { x: -2.05, z: -3.4 },
+      asking: { x: 0.3, z: -3.75 },
+      "behind-counter-right": { x: 1.65, z: -5.05 },
+      "row-1": { x: -1.75, z: -3.4 }, "row-2": { x: -0.45, z: -3.4 }, "row-3": { x: 0.85, z: -3.4 }, "row-4": { x: 2.1, z: -3.4 },
       "off-left": { x: -4.4, z: -3.3 },
       "off-right": { x: 4.4, z: -3.2 },
     },
@@ -37,6 +48,12 @@ export const layouts = {
       counter: { pos: [0.1, 1.55, -1.3], look: [0.6, 1.2, -4.5] },
       shelves: { pos: [-0.4, 1.7, -2.6], look: [0.9, 1.75, -6] },
       posters: { pos: [-0.8, 1.7, -2.4], look: [-2.3, 1.85, -6] },
+      // everyone in the lower half, the top half free for a wide card
+      stage: { pos: [0.2, 1.55, 1.2], look: [0.05, 1.78, -3.4] },
+      "stage-close": { pos: [0.1, 1.55, 0.75], look: [0.0, 1.72, -3.4] },
+      "pair-right": { pos: [-0.2, 1.4, -0.3], look: [0.1, 1.2, -4.2] },
+      "row-start": { pos: [-0.75, 1.5, 0.9], look: [-0.45, 1.3, -3.4] },
+      "row-end": { pos: [0.4, 1.5, 1.2], look: [0.12, 1.3, -3.4] },
     },
   },
 };

@@ -9,7 +9,7 @@
       "cli": "models/audio.cpp/build/linux-cpu-release/bin/audiocpp_cli",
       "seed": 7,
       "tempo": 1.07,
-      "maxPause": 0.35,
+      "maxPause": 0.25,
       "secondsPerWord": 4.5
     },
     "kokoro": {

@@ -1,5 +1,6 @@
 import React from "react";
-import { AbsoluteFill, Sequence, useVideoConfig } from "remotion";
+import { AbsoluteFill, interpolate, Sequence, staticFile, useVideoConfig } from "remotion";
+import { Audio } from "@remotion/media";
 import { z } from "zod";
 import { Background } from "../components/Background";
 import { Captions } from "../components/Captions";
@@ -64,6 +65,8 @@ const Edit: React.FC<Props> = ({ slug, video, full, manifest, spec, clips }) => 
       ))}
       <Sequence from={opener + body}>
         <EndCard mode="short" />
+        {/* the channel's end theme, so a Short never ends in silence */}
+        <Audio src={staticFile("sounds/end-theme.mp3")} volume={(f) => interpolate(f, [0, 8, (END_SECONDS - 0.6) * fps, END_SECONDS * fps], [0, 0.5, 0.5, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />
       </Sequence>
     </AbsoluteFill>
   );
