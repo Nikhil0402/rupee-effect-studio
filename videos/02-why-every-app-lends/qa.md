@@ -1,5 +1,7 @@
 # QA: 02-why-every-app-lends  (2026-12-28, before Gate 3)
-Verdict of the first review: FAIL (2 blocking, 15 minor). Both blocking issues and the minor ones below are fixed; `npm run qa` now passes with 1 minor.
+Verdict: PASS (0 blocking, 3 minor left)
+
+The independent review first said FAIL (2 blocking, 15 minor). The fixes below were then checked by the maker on stills and on the rendered preview; the reviewer did not look a second time. `npm run qa` passes with 1 minor.
 
 ## Blocking (fixed)
 - s18: the three-part card cut off "Lender ka". Smaller text, all three parts show.
