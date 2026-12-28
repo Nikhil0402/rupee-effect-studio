@@ -213,3 +213,102 @@ export function cardMachine(S, x, y, z) {
   for (let i = 0; i < 9; i++) box(0.022, 0.012, 0.016, mat({ color: i === 8 ? "#2BD47D" : "#E8E8EC" }), -0.032 + (i % 3) * 0.032, 0.078, 0.02 + Math.floor(i / 3) * 0.025, g);
   box(0.07, 0.1, 0.004, mat({ color: "#FFFFFF" }), 0, 0.12, -0.11, g);
 }
+
+// ---------- an Indian drawing room ----------
+/** A carved wooden sofa with cushions: `seats` places. Seat height as sofa(), so people sit on it the same way. */
+export function settee(S, x, z, seats = 3, { col = "#A63A4A", wood = "#6B3A22" } = {}) {
+  const g = group(S, x, 0, z), w = seats * 0.95 + 0.2, a = mat({ map: fabric(col), roughness: 0.95 }), b = mat({ color: wood, roughness: 0.55 }), hi = mat({ color: shade(wood, 1.35), roughness: 0.5 });
+  box(w, 0.12, 0.85, b, 0, 0.32, 0, g); box(w, 0.9, 0.08, b, 0, 0.72, -0.4, g); box(w + 0.1, 0.09, 0.12, hi, 0, 1.19, -0.4, g);
+  for (let i = 0; i < seats; i++) { const cx = (i - (seats - 1) / 2) * 0.95; box(0.92, 0.14, 0.78, a, cx, 0.45, 0.03, g); box(0.82, 0.56, 0.1, a, cx, 0.8, -0.32, g); }
+  for (const s of [-1, 1]) { box(0.1, 0.09, 0.85, hi, s * (w / 2 + 0.03), 0.72, 0, g); cyl(0.045, 0.045, 0.72, b, s * (w / 2 + 0.03), 0.36, 0.38, g); cyl(0.07, 0.07, 0.1, hi, s * (w / 2 + 0.03), 0.73, 0.4, g); solid(new THREE.Mesh(new THREE.SphereGeometry(0.075, 14, 10), hi), s * (w / 2), 1.26, -0.4, g); }
+  return g;
+}
+/** Low centre table with a plate of laddoos and a tray of chai. Returns update(t). */
+export function teaTable(S, x, z, { w = 1.15, d = 0.5, col = "#7A4528" } = {}) {
+  table(S, x, z, { w, d, h: 0.42, col });
+  box(w * 0.8, 0.008, d * 0.8, mat({ color: "#F4EFE2" }), x, 0.445, z, S);
+  cyl(0.15, 0.11, 0.025, mat({ color: "#D9DEE2", metalness: 0.5, roughness: 0.35 }), x - 0.25, 0.465, z, S, 24);
+  for (const [a, b, c] of [[-0.06, 0, 0.02], [0.05, 0, 0.05], [0.03, 0, -0.06], [-0.005, 0.07, 0.01]]) solid(new THREE.Mesh(new THREE.SphereGeometry(0.05, 14, 10), mat({ color: "#F0A02E" })), x - 0.25 + a, 0.52 + b, z + c, S);
+  return chai(S, x + 0.25, 0.45, z + 0.04);
+}
+/** Wooden show-cabinet with glass shelves: brass pots, dolls, trophies. */
+export function showcase(S, x, z, { w = 1.1, h = 2.1, wood = "#6B3A22" } = {}) {
+  const g = group(S, x, 0, z), m = mat({ color: wood, roughness: 0.55 });
+  box(w, h, 0.06, mat({ color: "#E7D3AE" }), 0, h / 2, -0.17, g); box(w, 0.6, 0.38, m, 0, 0.3, 0, g); box(w + 0.08, 0.08, 0.44, m, 0, h, 0, g);
+  for (const s of [-1, 1]) { box(0.06, h, 0.38, m, s * (w / 2 - 0.03), h / 2, 0, g); cyl(0.02, 0.02, 0.04, mat({ color: "#F2C14E", metalness: 0.5, roughness: 0.4 }), s * 0.08, 0.36, 0.2, g).rotation.x = Math.PI / 2; }
+  box(0.015, 0.56, 0.01, mat({ color: shade(wood, 0.6) }), 0, 0.3, 0.195, g);
+  const cols = ["#F2C14E", "#D9DEE2", "#E9645A", "#2EC4B6", "#F2C14E", "#8B7CFF", "#F4F1E8", "#F2A32C"];
+  [0.62, 1.1, 1.58].forEach((y, r) => { box(w - 0.1, 0.025, 0.32, m, 0, y, 0, g);
+    for (let i = 0; i < 4; i++) { const px = -w / 2 + 0.2 + i * ((w - 0.4) / 3), c = mat({ color: cols[(i + r * 3) % 8], roughness: 0.4, metalness: (i + r) % 3 ? 0 : 0.4 }), k = (i + r) % 3;
+      if (k === 0) { cyl(0.05, 0.03, 0.1, c, px, y + 0.13, 0, g); cyl(0.045, 0.055, 0.04, mat({ color: "#3A2A20" }), px, y + 0.035, 0, g); cyl(0.012, 0.012, 0.06, c, px, y + 0.07, 0, g); }
+      else if (k === 1) { solid(new THREE.Mesh(new THREE.SphereGeometry(0.07, 14, 10), c), px, y + 0.085, 0, g); cyl(0.035, 0.05, 0.06, c, px, y + 0.17, 0, g); }
+      else { cyl(0.02, 0.07, 0.17, c, px, y + 0.1, 0, g); solid(new THREE.Mesh(new THREE.SphereGeometry(0.04, 12, 8), mat({ color: "#E0A57E" })), px, y + 0.22, 0, g); } } });
+  return g;
+}
+/** A framed picture painted by draw(g, w, h). */
+export function picture(S, x, y, z, w, h, draw, frame = "#B98A3C") {
+  box(w + 0.09, h + 0.09, 0.035, mat({ color: frame, roughness: 0.45, metalness: 0.2 }), x, y, z, S);
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), mat({ map: paint(Math.round(w * 400), Math.round(h * 400), draw) }));
+  m.position.set(x, y, z + 0.02); S.add(m); return m;
+}
+/** A made-up wedding couple, drawn flat, for the matchmaker's wall. */
+export const couple = (i) => (g, w, h) => {
+  g.fillStyle = ["#F6D9C0", "#CFE3E0", "#F3E2A9", "#E3CFE8", "#F2C9C9"][i % 5]; g.fillRect(0, 0, w, h);
+  [[0.33, "#7A1F2E", "#C98A5E"], [0.67, ["#D8344A", "#E0702E", "#C22F6B"][i % 3], "#D9A074"]].forEach(([x, c, skin], k) => {
+    g.fillStyle = c; g.beginPath(); g.ellipse(w * x, h * 1.02, w * 0.24, h * 0.44, 0, 0, 7); g.fill();
+    if (k) { g.beginPath(); g.ellipse(w * x, h * 0.42, w * 0.19, h * 0.22, 0, 0, 7); g.fill(); }
+    g.fillStyle = skin; g.beginPath(); g.ellipse(w * x, h * 0.42, w * 0.13, h * 0.15, 0, 0, 7); g.fill();
+    if (!k) { g.fillStyle = "#E8B23A"; g.beginPath(); g.ellipse(w * x, h * 0.31, w * 0.16, h * 0.09, 0, 0, 7); g.fill(); }
+    g.fillStyle = "#2A1D15"; for (const d of [-1, 1]) { g.beginPath(); g.arc(w * (x + d * 0.045), h * 0.41, w * 0.013, 0, 7); g.fill(); }
+    g.strokeStyle = "#8A2A2A"; g.lineWidth = w * 0.014; g.beginPath(); g.arc(w * x, h * 0.45, w * 0.05, 0.4, 2.7); g.stroke();
+    g.strokeStyle = i % 2 ? "#F4F1E8" : "#F2A32C"; g.lineWidth = w * 0.045; g.beginPath(); g.moveTo(w * (x - 0.13), h * 0.62); g.quadraticCurveTo(w * x, h * 1.05, w * (x + 0.13), h * 0.62); g.stroke();
+  });
+};
+/** A string of marigolds and mango leaves. Returns update(t). */
+export function toran(S, x, y, z, w) {
+  const g = group(S, x, y, z), n = Math.round(w / 0.09), a = mat({ color: "#F2902A" }), b = mat({ color: "#F7C02F" }), leaf = mat({ color: "#2E8B4E" }), geo = new THREE.SphereGeometry(0.045, 10, 8);
+  for (let i = 0; i <= n; i++) { const u = i / n, dip = 0.13 * Math.sin(u * Math.PI * 4) ** 2; solid(new THREE.Mesh(geo, i % 2 ? a : b), (u - 0.5) * w, -dip, 0, g).castShadow = false; if (i % 6 === 3) for (let k = 1; k < 4; k++) solid(new THREE.Mesh(geo, k % 2 ? b : a), (u - 0.5) * w, -dip - k * 0.08, 0, g).castShadow = false; if (i % 6 === 0) { const l = solid(new THREE.Mesh(geo, leaf), (u - 0.5) * w, -dip - 0.09, 0, g); l.scale.set(0.6, 1.9, 0.3); l.castShadow = false; } }
+  return (t) => { g.rotation.x = 0.03 * Math.sin(t * 1.1); };
+}
+
+// ---------- a market lane ----------
+/** Dusk or day sky with a row of buildings, for the end of a street. */
+export const streetView = (evening = true) => paint(2048, 1024, (g, w, h) => {
+  const sky = g.createLinearGradient(0, 0, 0, h);
+  (evening ? ["#2B2A66", "#8A4C8C", "#F0925E"] : ["#5FB2EA", "#A9D8F2", "#E8F3F4"]).forEach((c, i) => sky.addColorStop(i / 2.4, c));
+  g.fillStyle = sky; g.fillRect(0, 0, w, h);
+  for (let i = 0; i < 16; i++) {
+    const bw = 110 + rnd(i) * 70, bh = 330 + rnd(i + 40) * 330, bx = i * 132 - 20; g.fillStyle = (evening ? ["#4A3A6E", "#5C4478", "#3E3566"] : ["#D9B98E", "#B9C7CE", "#E0A98C"])[i % 3]; g.fillRect(bx, h - bh, bw, bh);
+    g.fillStyle = evening ? "#352C58" : "#9A8468"; g.fillRect(bx - 5, h - bh - 10, bw + 10, 12);
+    if (i % 3 === 0) { g.fillStyle = "#1E1B2E"; g.fillRect(bx + 20, h - bh - 60, 44, 46); } // rooftop water tank
+    for (let r = 0; r < bh / 62; r++) for (let c = 0; c < 3; c++) { g.fillStyle = evening ? ((i * 13 + r * 7 + c * 5) % 5 < 3 ? "#FFCB76" : "#2C254A") : "#6E8494"; g.fillRect(bx + 16 + c * (bw - 32) / 2.6, h - bh + 22 + r * 62, 22, 32); }
+  }
+});
+/** A loan stall: striped awning, app-icon sign on top, counter with an offer. Its counter is 0.92 m high. */
+export function stall(S, x, z, { w = 1.6, col = "#5B4BE0", light = "#FFFFFF", icon = "₹", name = "LOAN", offer = "", lit = true } = {}) {
+  const g = group(S, x, 0, z), post = mat({ color: "#D8D2C4" });
+  box(w, 2.3, 0.08, mat({ color: shade(col, 0.55) }), 0, 1.15, -1.0, g); // back
+  for (const s of [-1, 1]) { box(0.05, 2.35, 0.05, post, s * (w / 2 - 0.03), 1.175, 0.02, g); box(0.05, 2.3, 1.0, mat({ color: shade(col, 0.7) }), s * (w / 2 - 0.03), 1.15, -0.5, g); }
+  const front = paint(640, 330, (c, cw, ch) => { c.fillStyle = col; c.fillRect(0, 0, cw, ch); c.fillStyle = light; c.beginPath(); c.roundRect(26, 40, cw - 52, ch - 80, 24); c.fill(); fitText(c, offer, cw / 2, ch / 2, cw - 100, 92, "#1C1C22", 900); });
+  box(w, 0.88, 0.4, mat({ color: shade(col, 0.8) }), 0, 0.44, -0.2, g); box(w + 0.06, 0.05, 0.48, mat({ color: "#F1E9D8" }), 0, 0.9, -0.2, g);
+  const f = new THREE.Mesh(new THREE.PlaneGeometry(w - 0.12, 0.72), mat({ map: front })); f.position.set(0, 0.45, 0.006); g.add(f);
+  const stripes = paint(512, 64, (c, cw, ch) => { for (let i = 0; i < 8; i++) { c.fillStyle = i % 2 ? "#F7F2E6" : col; c.fillRect(i * 64, 0, 64, ch); } });
+  const aw = box(w + 0.16, 0.04, 0.75, mat({ map: stripes }), 0, 2.36, 0.05, g); aw.rotation.x = 0.32;
+  for (let i = 0; i < 8; i++) { const v = new THREE.Mesh(new THREE.CircleGeometry((w + 0.16) / 16, 18, Math.PI, Math.PI), mat({ color: i % 2 ? "#F7F2E6" : col, side: THREE.DoubleSide })); v.position.set(-(w + 0.16) / 2 + ((i + 0.5) * (w + 0.16)) / 8, 2.25, 0.415); g.add(v); } // scalloped edge
+  // the sign: a rounded app icon and a name
+  const s = paint(768, 256, (c, cw, ch) => { c.clearRect(0, 0, cw, ch); c.fillStyle = "#17171D"; c.beginPath(); c.roundRect(4, 28, cw - 8, ch - 56, 40); c.fill(); c.fillStyle = col; c.beginPath(); c.roundRect(24, 14, 228, 228, 56); c.fill(); fitText(c, icon, 138, 138, 190, 150, "#FFFFFF", 900); fitText(c, name, 502, 132, 440, 84, "#FFFFFF", 900); });
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(w * 0.98, w * 0.327), new THREE.MeshStandardMaterial({ map: s, transparent: true, emissive: "#FFFFFF", emissiveMap: s, emissiveIntensity: lit ? 0.45 : 0.1 })); m.position.set(0, 2.78, 0.0); g.add(m);
+  return g;
+}
+/** Bulbs on a sagging wire. */
+export function stringLights(S, x1, x2, y, z, n = 14, sag = 0.3, on = true) {
+  const m = on ? glowMat("#FFD27A", 1.1) : mat({ color: "#FFF1D6" }), geo = new THREE.SphereGeometry(0.04, 10, 8);
+  for (let i = 0; i <= n; i++) { const u = i / n, b = solid(new THREE.Mesh(geo, m), x1 + (x2 - x1) * u, y - sag * 4 * u * (1 - u), z, S); b.castShadow = b.receiveShadow = false; if (i) { const a = (i - 0.5) / n, wire = box(Math.abs(x2 - x1) / n * 1.02, 0.008, 0.008, mat({ color: "#1E1B2E" }), x1 + (x2 - x1) * a, y + 0.035 - sag * 4 * a * (1 - a), z, S); wire.rotation.z = Math.atan(-sag * 4 * (1 - 2 * a) / (x2 - x1)); wire.castShadow = false; } }
+}
+/** A parked auto-rickshaw, seen from the side. */
+export function auto(S, x, z, turn = 0) {
+  const g = group(S, x, 0, z); g.rotation.y = turn; const y = mat({ color: "#F4C21F", roughness: 0.5 }), gr = mat({ color: "#1F7A4A", roughness: 0.5 }), k = mat({ color: "#1C1C22" });
+  box(1.5, 0.42, 0.95, gr, 0, 0.5, 0, g); box(1.45, 0.1, 1.0, y, 0.02, 1.52, 0, g); box(0.5, 0.75, 0.95, y, 0.52, 1.1, 0, g); box(0.4, 0.45, 0.8, gr, -0.85, 0.55, 0, g); box(0.05, 0.62, 0.85, mat({ color: "#BFE0EA", roughness: 0.2 }), -0.72, 1.12, 0, g).rotation.z = -0.25; box(0.55, 0.12, 0.8, k, 0.2, 0.76, 0, g);
+  for (const s of [-1, 1]) { cyl(0.2, 0.2, 0.1, k, 0.5, 0.2, s * 0.45, g, 20).rotation.x = Math.PI / 2; } cyl(0.2, 0.2, 0.1, k, -0.85, 0.2, 0, g, 20).rotation.x = Math.PI / 2; solid(new THREE.Mesh(new THREE.SphereGeometry(0.08, 12, 8), glowMat("#FFF1C9", 0.6)), -1.07, 0.65, 0, g);
+  return g;
+}

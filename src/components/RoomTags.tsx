@@ -43,7 +43,7 @@ export const RoomTags: React.FC<{ entry: any; plan: RoomPlan }> = ({ entry, plan
         const s = shown(g), p = at(g.who);
         if (!p || s.o <= 0) return null;
         const half = g.text.length * 13 + 34; // about half the tag's width, to keep all of it in the frame
-        return <div key={i} style={{ position: "absolute", left: Math.min(width - half, Math.max(half, p.x)), top: p.y - p.r * 1.12, transform: "translate(-50%,-100%)", padding: "8px 24px", borderRadius: 14, background: g.tone === "neutral" ? colors.paper : toneColor(g.tone), color: colors.ink, fontFamily: fonts.headline, fontSize: 40, whiteSpace: "nowrap", opacity: s.o, boxShadow: "0 8px 24px rgba(0,0,0,.35)" }}>{g.text}</div>;
+        return <div key={i} style={{ position: "absolute", left: Math.min(width - half, Math.max(half, p.x)), top: p.y - p.r * (g.who.startsWith("aunty") ? 1.5 : 1.12), /* above the bun */ transform: "translate(-50%,-100%)", padding: "8px 24px", borderRadius: 14, background: g.tone === "neutral" ? colors.paper : toneColor(g.tone), color: colors.ink, fontFamily: fonts.headline, fontSize: 40, whiteSpace: "nowrap", opacity: s.o, boxShadow: "0 8px 24px rgba(0,0,0,.35)" }}>{g.text}</div>;
       })}
     </AbsoluteFill>
   );

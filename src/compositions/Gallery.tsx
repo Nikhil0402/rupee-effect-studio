@@ -33,6 +33,15 @@ const demos: { name: string; layers: Partial<Layer>[] }[] = [
     { c: "Countdown", slot: "left", props: { from: 3, label: "Search 'GST'" } },
     { c: "Bubble", slot: "right", props: { text: "Sir, same price, just in instalments." } },
   ] },
+  { name: "OfferBanner + GroupChat", layers: [
+    { c: "OfferBanner", slot: "left", props: { greeting: "Congratulations Rahul!", amount: "₹1,00,000 ready*", line: "Interest 14% se shuru" } },
+    { c: "GroupChat", slot: "right", props: { title: "Goa Plan", sub: "2019 se pending", messages: [{ from: "Neha", text: "Tickets dekh li!", at: 0.4 }, { text: "Rohit left the group", left: true, at: 1.4 }] } },
+  ] },
+  { name: "OfferRow", layers: [{ c: "OfferRow", slot: "top", props: { items: [{ did: "Recharge", icon: "✓", at: 0.2 }, { did: "Shopping", icon: "✓", at: 1 }, { did: "₹20 bheje", icon: "✓", at: 1.8 }] } }] },
+  { name: "KfsPage + FeeBounce", layers: [
+    { c: "KfsPage", slot: "left", props: { note: "Sample", rows: [{ text: "Interest rate", value: "36%", at: 0.2 }, { text: "APR", value: "59.83%", at: 0.5, revealAt: 2, markAt: 2 }], ring: 2, ask: "Guess karo" } },
+    { c: "FeeBounce", slot: "right", props: {} },
+  ] },
   { name: "Sting", layers: [{ c: "Sting", slot: "full" }] },
 ];
 

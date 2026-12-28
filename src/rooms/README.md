@@ -20,8 +20,10 @@ The locked look (Bible §9): Nikhil and Rahul in 3D rooms, one slow camera, no c
 
 | `set` | What | `time` | Marks (`sit` = a seat) | Named shots |
 |---|---|---|---|---|
-| `flat` | Rahul's flat: sofa, big window, lamp, chai | `night`, `day` | `sofa` (sit), `sofa-right` (sit), `beside`, `rug`, `rug-left`, `by-table`, `window`, `off-left`, `off-right` | `wide`, `sofa`, `lamp`, `window`, `pair-left`, `pair-right`, `seats-left`, `seats-left-far` |
+| `flat` | Rahul's flat: sofa, big window, lamp, chai | `night`, `day`, `evening` | `sofa` (sit), `sofa-right` (sit), `beside`, `rug`, `rug-left`, `by-table`, `window`, `off-left`, `off-right` | `wide`, `sofa`, `lamp`, `window`, `pair-left`, `pair-right`, `seats-left`, `seats-left-far` |
 | `phone-shop` | Mobile shop: glass counter, lit shelves, offer posters | `day`, `evening` | `behind-counter`, `behind-counter-left`, `behind-counter-right`, `customer`, `asking`, `front`, `left`, `right`, `door`, `row-1` to `row-4`, `off-left`, `off-right` | `wide`, `counter`, `shelves`, `posters`, `stage` and `stage-close` (top half free for a wide card), `pair-right`, `row-start`, `row-end` |
+| `drawing-room` | The rishte wali aunty's drawing room: carved sofa for three, laddoos, show-cabinet, photos of couples | `day`, `evening` | `seat-left`, `seat-mid`, `seat-right` (sit), `left`, `front`, `right`, `off-left`, `off-right` | `wide`, `trio`, `stage` and `stage-close` (top half free for a wide card), `pair-left` (`left` + `seat-left`), `pair-right` (`seat-right` + `right`), `seats-left` (`seat-left` + `seat-mid`), `photos` |
+| `app-lane` | A market lane of four loan-app stalls with string lights | `evening`, `day` | `stall-1` to `stall-4` (behind the counters), `lane-left`, `lane`, `lane-right`, `off-left`, `off-right` | `wide`, `row-left`, `row-right`, `stage` (top half free), `signs` |
 
 ## Camera
 - `wide` or another named shot of the set.
@@ -33,12 +35,13 @@ The locked look (Bible §9): Nikhil and Rahul in 3D rooms, one slow camera, no c
 - 9:16 (Shorts) is framed on its own from the same keys: faces sit just below the middle, the card goes above them, captions below. Add `"tall": "two"` or `"tall": "mid:rahul"` to a camera key when the 9:16 version needs another shot; a `pos`/`look` key becomes `two`. Look at stills of every Shorts scene before rendering with `--tall`.
 
 ## Cast
-- `rahul`, `nikhil`, `shopkeeper`, `person1`, `person2`.
+- `rahul`, `nikhil`, `shopkeeper`, `person1`, `person2`, `aunty` (the rishte wali aunty; `aunty2` to `aunty4` are the same drawing in other sarees), `lender` (suit), `delivery` (pizza cap).
 - `mark`: a new mark makes them walk there. Start at an `off-` mark to walk in. Sitting down and standing up aren't animated: start a new scene without `continue`.
-- `pose`: `rest`, `relax`, `phone`, `point-left`, `point-right`, `explain`, `explain-left`, `shrug`, `counter`, `hold`, `show`, `show-left`, `balance`. Someone seated and at `rest` puts their hands on their lap. Left and right are as seen on screen.
+- `pose`: `rest`, `relax`, `phone`, `point-left`, `point-right`, `explain`, `explain-left`, `shrug`, `counter`, `hold`, `show`, `show-left`, `balance`, `wave`, `namaste`. Someone seated and at `rest` puts their hands on their lap. Left and right are as seen on screen.
 - `expr`: `neutral`, `happy`, `shock`, `worry`, `smug`, `point` (talking to you).
 - `look`: `camera`, `phone`, `left`, `right`, `up`, `down`, or a character's name.
-- `hold` / `holdLeft`: something in the hand on screen right / left: `box`, `slip`, `book`, `bag`, `notes`, `calc`, `cup`. `bag:1.4` is bigger, `""` puts it away. Goes with the poses `hold`, `show`, `show-left`, `balance`.
+- `hold` / `holdLeft`: something in the hand on screen right / left: `box`, `slip`, `book`, `bag`, `notes`, `calc`, `cup`, `pizza` (`pizza:2` = two slices missing), `scroll` (KFS as a kundli), `frame` (a photo of notes), `handbag`, `handbag-open`, `suitcase`, `apr`. `bag:1.4` is bigger, `""` puts it away. Goes with the poses `hold`, `show`, `show-left`, `balance`.
+- `wear: "sunglasses"` puts them on, `""` takes them off.
 - `shade: true` shows only an outline, for someone we don't know yet.
 - `hide: true` takes them out.
 - `speaker` on the room says whose mouth follows the voice: `nikhil` (default), another character, or `none`. A list switches it: `[{"who": "none"}, {"at": "w:sir", "who": "shopkeeper"}]`.
