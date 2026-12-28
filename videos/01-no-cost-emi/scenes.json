@@ -14,88 +14,10 @@
     "[ON-SCREEN: 0:03 \"Interest: ₹0\" in green]",
     "Retention: contradiction by 0:10, promise with a count by 0:25. **[LOOP 1 OPEN: ₹796 kahan se aaya?]** **[LOOP 2 OPEN: shop pe poochne wala ek sawaal]**"
    ],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "right",
-     "at": 5.34,
-     "props": {
-      "title": "EMI screen",
-      "tone": "fix",
-      "rows": [
-       {
-        "text": "Interest",
-        "value": "₹0",
-        "tone": "fix",
-        "at": 0.3
-       }
-      ],
-      "size": 80
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "0:00",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "camera": [
-     {
-      "pos": [
-       0.45,
-       1.5,
-       1.0
-      ],
-      "look": [
-       0.35,
-       1.2,
-       -3.6
-      ],
-      "tall": "mid:rahul"
-     },
-     {
-      "at": 4.74,
-      "shot": "mid:rahul@left"
-     }
-    ],
-    "cast": {
-     "rahul": [
-      {
-       "mark": "customer",
-       "pose": "hold",
-       "hold": "box",
-       "expr": "happy",
-       "look": "camera"
-      },
-      {
-       "at": 4.06,
-       "look": "nikhil"
-      },
-      {
-       "at": 5.14,
-       "look": "camera"
-      }
-     ],
-     "nikhil": [
-      {
-       "mark": "right",
-       "pose": "rest",
-       "expr": "point",
-       "look": "camera"
-      },
-      {
-       "at": 2.76,
-       "pose": "explain-left",
-       "look": "rahul"
-      },
-      {
-       "at": 5.14,
-       "look": "camera"
-      }
-     ]
-    }
-   }
+   "scriptTime": "0:00"
   },
   {
    "id": "s02",
@@ -105,77 +27,10 @@
     "[VISUAL: 0:08 Rahul looks at his phone and his smile drops]",
     "[ON-SCREEN: 0:08 \"+₹796\" in red below it]"
    ],
-   "layers": [
-    {
-     "c": "PhoneMock",
-     "slot": "right",
-     "at": 0.1,
-     "props": {
-      "screen": "statement",
-      "title": "Card statement",
-      "lines": [
-       {
-        "text": "Phone EMI",
-        "amount": "✓",
-        "at": 0.1
-       },
-       {
-        "text": "Interest wapas",
-        "amount": "✓",
-        "at": 0.3
-       },
-       {
-        "text": "Yeh kya hai?",
-        "amount": "+₹796",
-        "tone": "cost",
-        "glow": true,
-        "at": 1.46
-       }
-      ]
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "0:07",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "continue": true,
-    "cast": {
-     "rahul": [
-      {
-       "at": 0.05,
-       "pose": "phone",
-       "hold": "",
-       "look": "phone",
-       "expr": "neutral"
-      },
-      {
-       "at": 1.56,
-       "expr": "shock"
-      },
-      {
-       "at": 2.96,
-       "expr": "worry",
-       "look": "camera"
-      }
-     ],
-     "nikhil": [
-      {
-       "at": 0.05,
-       "look": "rahul"
-      }
-     ]
-    },
-    "speaker": "none",
-    "mood": [
-     {
-      "at": 1.26,
-      "cold": 0.55
-     }
-    ]
-   }
+   "scriptTime": "0:07"
   },
   {
    "id": "s03",
@@ -184,43 +39,7 @@
    "notes": [
     "[ON-SCREEN: 0:18 \"3 charges\" with three empty slots, then \"1 sawaal\"]"
    ],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "left",
-     "at": 2.56,
-     "props": {
-      "title": "Is video mein",
-      "tone": "catch",
-      "size": 62,
-      "rows": [
-       {
-        "text": "Charge #1",
-        "value": "?",
-        "tone": "catch",
-        "at": 0.1
-       },
-       {
-        "text": "Charge #2",
-        "value": "?",
-        "tone": "catch",
-        "at": 0.5
-       },
-       {
-        "text": "Charge #3",
-        "value": "?",
-        "tone": "catch",
-        "at": 0.9
-       },
-       {
-        "text": "+ 1 sawaal, shop ke liye",
-        "tone": "fix",
-        "at": 3.92
-       }
-      ]
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
    "loops": {
@@ -230,36 +49,7 @@
     ],
     "paid": []
    },
-   "scriptTime": "0:13",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "camera": [
-     {
-      "shot": "mid:nikhil@right"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "mark": "right",
-       "pose": "explain",
-       "expr": "point",
-       "look": "camera"
-      },
-      {
-       "at": 5.12,
-       "pose": "rest",
-       "expr": "smug"
-      },
-      {
-       "at": 6.4,
-       "pose": "show-left",
-       "expr": "happy"
-      }
-     ]
-    }
-   }
+   "scriptTime": "0:13"
   },
   {
    "id": "s04",
@@ -272,77 +62,7 @@
    "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "0:25",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "camera": [
-     {
-      "shot": "two"
-     }
-    ],
-    "cast": {
-     "rahul": [
-      {
-       "mark": "left",
-       "pose": "rest",
-       "expr": "happy",
-       "look": "right"
-      },
-      {
-       "at": 0.4,
-       "mark": "customer"
-      },
-      {
-       "at": 4.0,
-       "expr": "neutral",
-       "look": "up"
-      },
-      {
-       "at": 6.7,
-       "look": "shopkeeper"
-      },
-      {
-       "at": 8.84,
-       "expr": "happy"
-      }
-     ],
-     "shopkeeper": [
-      {
-       "mark": "behind-counter",
-       "pose": "counter",
-       "expr": "happy",
-       "look": "rahul"
-      },
-      {
-       "at": 2.42,
-       "pose": "show-left",
-       "holdLeft": "box"
-      },
-      {
-       "at": 6.7,
-       "pose": "explain"
-      }
-     ]
-    },
-    "speaker": [
-     {
-      "who": "none"
-     },
-     {
-      "at": 6.7,
-      "who": "shopkeeper"
-     }
-    ],
-    "tags": [
-     {
-      "who": "shopkeeper",
-      "text": "Salesperson",
-      "at": 5.46,
-      "until": 9.84
-     }
-    ]
-   }
+   "scriptTime": "0:25"
   },
   {
    "id": "s05",
@@ -351,65 +71,10 @@
    "notes": [
     "[ON-SCREEN: 0:42 \"Total = ₹1,00,000 ✓\" in green, small text \"interest wapas aane ke baad\"]"
    ],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "right",
-     "at": 2.3,
-     "props": {
-      "title": "EMI screen",
-      "tone": "fix",
-      "size": 62,
-      "rows": [
-       {
-        "text": "Interest",
-        "value": "₹0",
-        "tone": "fix",
-        "at": 1.34
-       },
-       {
-        "text": "Total",
-        "value": "₹1,00,000",
-        "tone": "fix",
-        "at": 2.1
-       }
-      ],
-      "note": "interest wapas aane ke baad",
-      "noteAt": 2.8000000000000007
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "0:38",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "camera": [
-     {
-      "shot": "mid:rahul@left"
-     }
-    ],
-    "cast": {
-     "rahul": [
-      {
-       "mark": "customer",
-       "pose": "phone",
-       "expr": "happy",
-       "look": "phone"
-      },
-      {
-       "at": 4.4,
-       "look": "camera"
-      },
-      {
-       "at": 6.2,
-       "expr": "smug"
-      }
-     ]
-    },
-    "speaker": "none"
-   }
+   "scriptTime": "0:38"
   },
   {
    "id": "s06",
@@ -421,39 +86,7 @@
    "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "0:48",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "camera": [
-     {
-      "shot": "mid:nikhil@right"
-     },
-     {
-      "at": 5,
-      "shot": "mid:nikhil"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "mark": "left",
-       "pose": "rest",
-       "expr": "smug",
-       "look": "camera"
-      },
-      {
-       "at": 0.7,
-       "pose": "explain"
-      },
-      {
-       "at": 4.76,
-       "pose": "shrug",
-       "expr": "happy"
-      }
-     ]
-    }
-   }
+   "scriptTime": "0:48"
   },
   {
    "id": "s07",
@@ -463,28 +96,7 @@
    "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "0:56",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "continue": true,
-    "camera": [
-     {
-      "at": 2.2,
-      "shot": "close:nikhil"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "at": 0.05,
-       "pose": "rest",
-       "expr": "smug",
-       "look": "camera"
-      }
-     ]
-    }
-   }
+   "scriptTime": "0:56"
   },
   {
    "id": "s08",
@@ -494,56 +106,10 @@
     "[VISUAL: 1:00 An old typed letter slides in on the free side of the frame, one line blurred (no RBI emblem)]",
     "[ON-SCREEN: 1:00 \"RBI ka letter, 2013\" with a yellow \"?\" on the blurred line]"
    ],
-   "layers": [
-    {
-     "c": "ClauseSide",
-     "slot": "right",
-     "at": 2.88,
-     "props": {
-      "variant": "letter",
-      "label": "RBI ka letter, 2013",
-      "text": "\"the very concept of zero percent interest is non-existent\"",
-      "highlights": [],
-      "blurUntil": 60,
-      "question": true,
-      "fontSize": 52
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "0:59",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "continue": true,
-    "camera": [
-     {
-      "at": 3.4,
-      "shot": "mid:nikhil@left"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "at": 0.3,
-       "pose": "explain",
-       "expr": "point"
-      },
-      {
-       "at": 6.44,
-       "pose": "point-right",
-       "look": "right"
-      },
-      {
-       "at": 10.48,
-       "pose": "rest",
-       "expr": "smug",
-       "look": "camera"
-      }
-     ]
-    }
-   }
+   "scriptTime": "0:59"
   },
   {
    "id": "s09",
@@ -552,29 +118,7 @@
    "notes": [
     "[ON-SCREEN: 1:17 \"Zero interest\" crossed out, \"Interest jo dikhta nahi\" in yellow]"
    ],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "left",
-     "at": 1.14,
-     "props": {
-      "tone": "catch",
-      "size": 66,
-      "rows": [
-       {
-        "text": "Zero interest",
-        "at": 0,
-        "strike": true
-       },
-       {
-        "text": "Interest jo dikhta nahi",
-        "tone": "catch",
-        "at": 2.0
-       }
-      ]
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
    "loops": {
@@ -583,31 +127,7 @@
     ],
     "paid": []
    },
-   "scriptTime": "1:16",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "camera": [
-     {
-      "shot": "mid:nikhil@right"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "mark": "right",
-       "pose": "explain-left",
-       "expr": "point",
-       "look": "camera"
-      },
-      {
-       "at": 3.14,
-       "pose": "shrug",
-       "expr": "smug"
-      }
-     ]
-    }
-   }
+   "scriptTime": "1:16"
   },
   {
    "id": "s10",
@@ -619,19 +139,14 @@
    "layers": [
     {
      "c": "Sting",
-     "slot": "full",
-     "props": {}
+     "props": {},
+     "at": 0,
+     "slot": "full"
     }
    ],
    "minDuration": 3,
    "pauseAfter": 0.25,
-   "scriptTime": "1:23",
-   "sounds": [
-    {
-     "src": "sounds/sting.mp3",
-     "volume": 0.5
-    }
-   ]
+   "scriptTime": "1:23"
   },
   {
    "id": "s11",
@@ -644,81 +159,7 @@
    "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "1:28",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "camera": [
-     {
-      "shot": "wide"
-     },
-     {
-      "at": 5.5,
-      "shot": "stage"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "mark": "left",
-       "pose": "explain",
-       "expr": "point",
-       "look": "camera"
-      }
-     ],
-     "rahul": [
-      {
-       "mark": "customer",
-       "pose": "hold",
-       "hold": "box",
-       "expr": "happy",
-       "look": "camera"
-      }
-     ],
-     "shopkeeper": [
-      {
-       "mark": "behind-counter-left",
-       "pose": "counter",
-       "expr": "happy",
-       "look": "camera"
-      }
-     ],
-     "person1": [
-      {
-       "mark": "off-right",
-       "pose": "rest",
-       "expr": "happy",
-       "look": "left"
-      },
-      {
-       "at": 0.6,
-       "mark": "right"
-      },
-      {
-       "at": 6.36,
-       "look": "camera"
-      }
-     ]
-    },
-    "tags": [
-     {
-      "who": "rahul",
-      "text": "Aap",
-      "tone": "catch",
-      "at": 3.38
-     },
-     {
-      "who": "shopkeeper",
-      "text": "Shop",
-      "at": 3.94
-     },
-     {
-      "who": "person1",
-      "text": "Bank",
-      "at": 6.36
-     }
-    ]
-   }
+   "scriptTime": "1:28"
   },
   {
    "id": "s12",
@@ -728,157 +169,20 @@
     "[VISUAL: 1:38 A soft money line runs from the bank person to the shop]",
     "[ON-SCREEN: 1:47 \"Interest ₹4,420\" in red, small text \"Example: ₹1,00,000, 6 mahine, 15% saal ka\"]"
    ],
-   "layers": [
-    {
-     "c": "NoteWide",
-     "slot": "top",
-     "at": 4.74,
-     "props": {
-      "tone": "cost",
-      "size": 60,
-      "title": "Bank ka interest",
-      "rows": [
-       {
-        "text": "6 mahine ka interest",
-        "value": "₹4,420",
-        "tone": "cost",
-        "at": 6.16
-       }
-      ],
-      "note": "Example: ₹1,00,000, 6 mahine, 15% saal ka",
-      "source": "DBS Bank. Purana offer: 2 Oct se 26 Dec 2026"
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "1:37",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "continue": true,
-    "camera": [
-     {
-      "at": 0.5,
-      "shot": "stage"
-     },
-     {
-      "at": 12.5,
-      "shot": "stage-close"
-     }
-    ],
-    "cast": {
-     "rahul": [
-      {
-       "at": 2.53,
-       "look": "shopkeeper"
-      }
-     ],
-     "person1": [
-      {
-       "at": 2.96,
-       "pose": "explain-left",
-       "look": "left"
-      },
-      {
-       "at": 10.6,
-       "expr": "smug",
-       "look": "camera"
-      }
-     ],
-     "nikhil": [
-      {
-       "at": 2.96,
-       "look": "right"
-      },
-      {
-       "at": 4.44,
-       "look": "camera"
-      }
-     ]
-    },
-    "flows": [
-     {
-      "from": "person1",
-      "to": "shopkeeper",
-      "text": "₹1,00,000",
-      "at": 1.26,
-      "until": 4.44
-     }
-    ],
-    "tags": [
-     {
-      "who": "rahul",
-      "text": "Aap",
-      "tone": "catch",
-      "until": 4.44
-     },
-     {
-      "who": "shopkeeper",
-      "text": "Shop",
-      "until": 4.44
-     },
-     {
-      "who": "person1",
-      "text": "Bank",
-      "until": 4.44
-     }
-    ]
-   }
+   "scriptTime": "1:37"
   },
   {
    "id": "s13",
    "beat": "machine",
    "vo": "[laughs] Haan, chaar sau bees. Number maine nahi chuna, maths ne chuna.",
    "notes": [],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "right",
-     "at": 0.1,
-     "props": {
-      "tone": "cost",
-      "size": 74,
-      "rows": [
-       {
-        "text": "Interest",
-        "value": "₹4,420",
-        "tone": "cost",
-        "at": 0.1
-       }
-      ],
-      "note": "Example: ₹1,00,000, 6 mahine, 15% saal ka",
-      "noteAt": 0.5
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "1:53",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "camera": [
-     {
-      "shot": "mid:nikhil@left"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "mark": "right",
-       "pose": "relax",
-       "expr": "happy",
-       "look": "camera"
-      },
-      {
-       "at": 2.52,
-       "pose": "shrug",
-       "expr": "smug"
-      }
-     ]
-    }
-   }
+   "scriptTime": "1:53"
   },
   {
    "id": "s14",
@@ -888,120 +192,10 @@
     "[VISUAL: 1:58 The shopkeeper hands a discount slip to Rahul, who passes it straight to the bank person]",
     "[ON-SCREEN: 2:03 \"You, as a merchant, would bear the cost of No Cost EMI.\" with source tag]"
    ],
-   "layers": [
-    {
-     "c": "ClauseWide",
-     "slot": "top",
-     "at": 5.26,
-     "props": {
-      "label": "PAYMENT COMPANY, SHOPS KE LIYE",
-      "text": "\"You, as a merchant, would bear the cost of No Cost EMI.\"",
-      "highlights": [
-       "would bear the cost"
-      ],
-      "sweepAt": 1.6,
-      "source": "Razorpay, No Cost EMI FAQs",
-      "fontSize": 50
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "1:58",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "camera": [
-     {
-      "shot": "stage-close"
-     },
-     {
-      "at": 10.5,
-      "shot": "stage"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "mark": "left",
-       "pose": "explain",
-       "expr": "point",
-       "look": "camera"
-      }
-     ],
-     "shopkeeper": [
-      {
-       "mark": "behind-counter-left",
-       "pose": "show-left",
-       "holdLeft": "slip",
-       "expr": "happy",
-       "look": "rahul"
-      },
-      {
-       "at": 2.16,
-       "pose": "counter",
-       "holdLeft": ""
-      }
-     ],
-     "rahul": [
-      {
-       "mark": "customer",
-       "pose": "rest",
-       "expr": "happy",
-       "look": "shopkeeper"
-      },
-      {
-       "at": 2.16,
-       "pose": "show",
-       "hold": "slip",
-       "look": "shopkeeper"
-      },
-      {
-       "at": 3.96,
-       "pose": "rest",
-       "hold": "",
-       "look": "right"
-      }
-     ],
-     "person1": [
-      {
-       "mark": "right",
-       "pose": "rest",
-       "expr": "neutral",
-       "look": "left"
-      },
-      {
-       "at": 3.96,
-       "pose": "show-left",
-       "holdLeft": "slip",
-       "expr": "happy"
-      },
-      {
-       "at": 6.02,
-       "pose": "rest",
-       "look": "camera"
-      }
-     ]
-    },
-    "tags": [
-     {
-      "who": "shopkeeper",
-      "text": "Shop",
-      "until": 4.96
-     },
-     {
-      "who": "rahul",
-      "text": "Aap",
-      "tone": "catch",
-      "until": 4.96
-     },
-     {
-      "who": "person1",
-      "text": "Bank",
-      "until": 4.96
-     }
-    ]
-   }
+   "scriptTime": "1:58"
   },
   {
    "id": "s15",
@@ -1011,80 +205,10 @@
     "[VISUAL: 2:27 Everyone smiles except Nikhil, who raises one eyebrow]",
     "[ON-SCREEN: 2:20 \"Wapas: 90 se 120 din\" with source tag]"
    ],
-   "layers": [
-    {
-     "c": "NoteWide",
-     "slot": "top",
-     "at": 2.8,
-     "props": {
-      "tone": "catch",
-      "size": 58,
-      "title": "Interest ka paisa kab wapas?",
-      "rows": [
-       {
-        "text": "Ya price mein",
-        "value": "pehle hi kam",
-        "tone": "catch",
-        "at": 3.24
-       },
-       {
-        "text": "Ya card pe wapas",
-        "value": "90 se 120 din",
-        "tone": "catch",
-        "at": 5.22
-       }
-      ],
-      "source": "Kotak Mahindra Bank, no-cost EMI guide"
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "2:11",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "continue": true,
-    "camera": [
-     {
-      "at": 10.5,
-      "shot": "stage-close"
-     }
-    ],
-    "cast": {
-     "person1": [
-      {
-       "at": 0.1,
-       "holdLeft": ""
-      }
-     ],
-     "nikhil": [
-      {
-       "at": 0.1,
-       "look": "camera",
-       "expr": "neutral"
-      },
-      {
-       "at": 8.12,
-       "expr": "smug",
-       "pose": "shrug"
-      }
-     ],
-     "rahul": [
-      {
-       "at": 8.12,
-       "expr": "worry",
-       "look": "camera"
-      }
-     ],
-     "shopkeeper": [
-      {
-       "at": 0.1,
-       "look": "camera"
-      }
-     ]
-    }
-   }
+   "scriptTime": "2:11"
   },
   {
    "id": "s16",
@@ -1096,134 +220,17 @@
    "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "2:27",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "continue": true,
-    "camera": [
-     {
-      "at": 6.5,
-      "shot": "stage"
-     }
-    ],
-    "cast": {
-     "rahul": [
-      {
-       "at": 4.8,
-       "expr": "happy",
-       "look": "camera",
-       "pose": "hold",
-       "hold": "box"
-      }
-     ],
-     "person1": [
-      {
-       "at": 1.2,
-       "expr": "happy",
-       "hold": "bag:0.8"
-      }
-     ],
-     "shopkeeper": [
-      {
-       "at": 3.06,
-       "expr": "happy"
-      }
-     ],
-     "nikhil": [
-      {
-       "at": 0.1,
-       "pose": "explain",
-       "expr": "point"
-      }
-     ]
-    },
-    "tags": [
-     {
-      "who": "person1",
-      "text": "Bank ✓",
-      "tone": "fix",
-      "at": 1.2
-     },
-     {
-      "who": "shopkeeper",
-      "text": "Shop ✓",
-      "tone": "fix",
-      "at": 3.06
-     },
-     {
-      "who": "rahul",
-      "text": "Aap: ₹0?",
-      "tone": "catch",
-      "at": 6.08
-     }
-    ]
-   }
+   "scriptTime": "2:27"
   },
   {
    "id": "s17",
    "beat": "machine",
    "vo": "Phir woh saat sau chhiyanve kiska hai?",
    "notes": [],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "right",
-     "at": 0.1,
-     "props": {
-      "tone": "cost",
-      "size": 74,
-      "rows": [
-       {
-        "text": "Yeh kiska?",
-        "value": "₹796",
-        "tone": "cost",
-        "at": 0.1
-       }
-      ]
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "2:36",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "camera": [
-     {
-      "shot": "mid:rahul@left"
-     }
-    ],
-    "cast": {
-     "rahul": [
-      {
-       "mark": "customer",
-       "pose": "phone",
-       "look": "phone",
-       "expr": "worry"
-      },
-      {
-       "at": 1.2,
-       "look": "camera"
-      }
-     ],
-     "person2": [
-      {
-       "mark": "door",
-       "shade": true,
-       "look": "right"
-      }
-     ]
-    },
-    "speaker": "none",
-    "mood": [
-     {
-      "at": 0.1,
-      "cold": 0.35
-     }
-    ]
-   }
+   "scriptTime": "2:36"
   },
   {
    "id": "s18",
@@ -1232,98 +239,10 @@
    "notes": [
     "[VISUAL: 2:46 A silhouette stands at the shop door]"
    ],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "right",
-     "at": 0.86,
-     "until": 7.36,
-     "props": {
-      "size": 58,
-      "tone": "catch",
-      "rows": [
-       {
-        "text": "Interest",
-        "value": "cover hua",
-        "tone": "fix",
-        "at": 0.1
-       },
-       {
-        "text": "Uske upar ka hissa",
-        "value": "?",
-        "tone": "catch",
-        "at": 1.64
-       }
-      ]
-     }
-    },
-    {
-     "c": "NoteCard",
-     "slot": "left",
-     "at": 11.16,
-     "props": {
-      "tone": "catch",
-      "size": 74,
-      "rows": [
-       {
-        "text": "Chautha kaun?",
-        "tone": "catch",
-        "at": 0.1
-       }
-      ]
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "2:39",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "continue": true,
-    "camera": [
-     {
-      "at": 6.66,
-      "shot": "mid:rahul@left"
-     },
-     {
-      "at": 12.06,
-      "pos": [
-       -3.0,
-       1.31,
-       -0.75
-      ],
-      "look": [
-       -3.4,
-       1.19,
-       -3.2
-      ]
-     }
-    ],
-    "cast": {
-     "rahul": [
-      {
-       "at": 0.86,
-       "expr": "neutral"
-      },
-      {
-       "at": 7.26,
-       "look": "person2"
-      },
-      {
-       "at": 10.16,
-       "expr": "shock"
-      }
-     ]
-    },
-    "speaker": "none",
-    "mood": [
-     {
-      "at": 9.66,
-      "cold": 0.6
-     }
-    ]
-   }
+   "scriptTime": "2:39"
   },
   {
    "id": "s19",
@@ -1333,42 +252,7 @@
     "[VISUAL: 2:56 The 2013 letter comes back and its line un-blurs under a slow highlighter]",
     "[ON-SCREEN: 3:06 the RBI quote, yellow on \"non-existent\", tag \"RBI, 17 Sep 2013\"]"
    ],
-   "layers": [
-    {
-     "c": "ClauseSide",
-     "slot": "left",
-     "at": 0.24,
-     "until": 9.96,
-     "props": {
-      "variant": "letter",
-      "label": "RBI KA LETTER, 2013",
-      "text": "\"the interest element is often camouflaged and passed on to customer in the form of processing fee\"",
-      "highlights": [
-       "processing fee"
-      ],
-      "sweepAt": 6.18,
-      "source": "RBI, 17 Sep 2013",
-      "fontSize": 46
-     }
-    },
-    {
-     "c": "ClauseSide",
-     "slot": "left",
-     "at": 10.06,
-     "props": {
-      "variant": "letter",
-      "label": "RBI KA LETTER, 2013",
-      "text": "\"the very concept of zero percent interest is non-existent\"",
-      "highlights": [
-       "non-existent"
-      ],
-      "blurUntil": 0.74,
-      "sweepAt": 4.15,
-      "source": "RBI, 17 Sep 2013",
-      "fontSize": 54
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
    "loops": {
@@ -1377,39 +261,7 @@
      3
     ]
    },
-   "scriptTime": "2:56",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "camera": [
-     {
-      "shot": "mid:nikhil@right"
-     },
-     {
-      "at": 15.6,
-      "shot": "mid:nikhil@right"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "mark": "right",
-       "pose": "explain-left",
-       "expr": "point",
-       "look": "camera"
-      },
-      {
-       "at": 5.98,
-       "look": "left"
-      },
-      {
-       "at": 9.86,
-       "look": "camera",
-       "pose": "explain"
-      }
-     ]
-    }
-   }
+   "scriptTime": "2:56"
   },
   {
    "id": "s20",
@@ -1421,37 +273,7 @@
    "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "3:13",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "continue": true,
-    "camera": [
-     {
-      "at": 3,
-      "shot": "close:nikhil"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "at": 0.05,
-       "expr": "shock",
-       "pose": "shrug"
-      },
-      {
-       "at": 1.38,
-       "expr": "happy",
-       "pose": "explain"
-      },
-      {
-       "at": 5.8,
-       "pose": "relax",
-       "expr": "smug"
-      }
-     ]
-    }
-   }
+   "scriptTime": "3:13"
   },
   {
    "id": "s21",
@@ -1460,35 +282,7 @@
    "notes": [
     "[ON-SCREEN: 3:23 \"Charge #3 sabse bada\"]"
    ],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "left",
-     "at": 1.6,
-     "props": {
-      "tone": "cost",
-      "size": 62,
-      "title": "Teen charges",
-      "rows": [
-       {
-        "text": "#1  chhota",
-        "at": 0.1
-       },
-       {
-        "text": "#2  chhupa hua",
-        "at": 0.5
-       },
-       {
-        "text": "#3  sabse bada",
-        "tone": "cost",
-        "at": 1.46
-       }
-      ],
-      "note": "checkout pe shayad dikhe hi nahi",
-      "noteAt": 2.44
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
    "loops": {
@@ -1498,32 +292,7 @@
     "paid": []
    },
    "rehook": true,
-   "scriptTime": "3:22",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "continue": true,
-    "camera": [
-     {
-      "at": 2.2,
-      "shot": "mid:nikhil@right"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "at": 0.1,
-       "pose": "explain-left",
-       "expr": "point"
-      },
-      {
-       "at": 3.7,
-       "pose": "rest",
-       "expr": "smug"
-      }
-     ]
-    }
-   }
+   "scriptTime": "3:22"
   },
   {
    "id": "s22",
@@ -1533,71 +302,10 @@
     "[VISUAL: 3:35 Flat, night. Rahul on the sofa with his phone, Nikhil beside him. The camera moves slowly towards the phone]",
     "Retention: small one first, bigger one promised."
    ],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "right",
-     "at": 1.62,
-     "props": {
-      "title": "FINE PRINT SCAN",
-      "tone": "catch",
-      "size": 62,
-      "rows": [
-       {
-        "text": "Charge #1",
-        "at": 0.1
-       },
-       {
-        "text": "Processing fee",
-        "tone": "catch",
-        "at": 1.86
-       }
-      ]
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "3:35",
-   "room": {
-    "set": "flat",
-    "time": "night",
-    "camera": [
-     {
-      "pos": [
-       -0.2,
-       1.22,
-       -0.95
-      ],
-      "look": [
-       -0.47,
-       1.03,
-       -4.3
-      ]
-     },
-     {
-      "at": 4.4,
-      "shot": "pair-left"
-     }
-    ],
-    "cast": {
-     "rahul": [
-      {
-       "mark": "sofa",
-       "pose": "phone",
-       "look": "phone"
-      }
-     ],
-     "nikhil": [
-      {
-       "mark": "rug-left",
-       "pose": "explain",
-       "expr": "point",
-       "look": "camera"
-      }
-     ]
-    }
-   }
+   "scriptTime": "3:35"
   },
   {
    "id": "s23",
@@ -1607,54 +315,10 @@
     "[VISUAL: 3:41 The clause card settles on the free side]",
     "[ON-SCREEN: 3:42 clause 1 in English with the bank's name left out, yellow on \"will be borne by\", source tag \"DBS Bank, offer 2 Oct se 26 Dec 2026\", then \"Matlab: fee aur GST aap doge\"]"
    ],
-   "layers": [
-    {
-     "c": "ClauseSide",
-     "slot": "right",
-     "at": 0.2,
-     "props": {
-      "label": "CLAUSE 1 · PROCESSING FEE",
-      "text": "\"The processing fee, GST/taxes as applicable on Merchant/Brand EMI will be borne by the … Credit Card Holder.\"",
-      "highlights": [
-       "will be borne by"
-      ],
-      "sweepAt": 3.34,
-      "fontSize": 42,
-      "source": "DBS Bank. Purana offer: 2 Oct se 26 Dec 2026",
-      "meaning": "Matlab: fee aur GST aap doge",
-      "meaningAt": 4.5600000000000005
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "3:40",
-   "room": {
-    "set": "flat",
-    "time": "night",
-    "continue": true,
-    "cast": {
-     "rahul": [
-      {
-       "at": 4.66,
-       "look": "nikhil",
-       "pose": "rest"
-      },
-      {
-       "at": 6.82,
-       "expr": "shock",
-       "look": "camera"
-      }
-     ],
-     "nikhil": [
-      {
-       "at": 4.66,
-       "look": "rahul",
-       "pose": "point-right"
-      }
-     ]
-    }
-   }
+   "scriptTime": "3:40"
   },
   {
    "id": "s24",
@@ -1663,68 +327,10 @@
    "notes": [
     "[ON-SCREEN: 3:52 ₹ meter ₹0 → ₹299 → ₹353 in red]"
    ],
-   "layers": [
-    {
-     "c": "RupeeMeter",
-     "slot": "right",
-     "at": 0.2,
-     "props": {
-      "label": "Charge #1",
-      "steps": [
-       {
-        "value": 299,
-        "at": 2.02,
-        "label": "Processing fee"
-       },
-       {
-        "value": 353,
-        "at": 6.51,
-        "label": "+ 18% GST"
-       }
-      ],
-      "formula": "Rahul ko laga: ₹0"
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "3:49",
-   "room": {
-    "set": "flat",
-    "time": "night",
-    "continue": true,
-    "camera": [
-     {
-      "at": 9,
-      "shot": "pair-left"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "at": 0.1,
-       "pose": "explain",
-       "look": "camera"
-      }
-     ],
-     "rahul": [
-      {
-       "at": 0.1,
-       "expr": "happy",
-       "pose": "rest"
-      },
-      {
-       "at": 1.5,
-       "expr": "neutral",
-       "look": "right"
-      },
-      {
-       "at": 6.29,
-       "expr": "worry"
-      }
-     ]
-    }
-   }
+   "scriptTime": "3:49"
   },
   {
    "id": "s25",
@@ -1734,27 +340,7 @@
    "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "4:01",
-   "room": {
-    "set": "flat",
-    "time": "night",
-    "continue": true,
-    "cast": {
-     "nikhil": [
-      {
-       "at": 0.05,
-       "pose": "shrug",
-       "expr": "smug"
-      }
-     ],
-     "rahul": [
-      {
-       "at": 0.3,
-       "look": "nikhil"
-      }
-     ]
-    }
-   }
+   "scriptTime": "4:01"
   },
   {
    "id": "s26",
@@ -1765,74 +351,11 @@
     "[ON-SCREEN: 4:05 \"PAUSE karo. Statement kholo. GST dhoondho.\" with a 5-second ring]",
     "Retention: mode change near the halfway mark. Rehook to the statement line in the hook."
    ],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "left",
-     "at": 3.42,
-     "props": {
-      "title": "Quick check",
-      "tone": "catch",
-      "size": 70,
-      "ring": 5,
-      "rows": [
-       {
-        "text": "PAUSE karo",
-        "tone": "catch",
-        "at": 0.1
-       },
-       {
-        "text": "Statement kholo",
-        "at": 1.58
-       },
-       {
-        "text": "GST dhoondho",
-        "at": 3.46
-       }
-      ]
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
    "modeChange": true,
-   "scriptTime": "4:04",
-   "room": {
-    "set": "flat",
-    "time": "night",
-    "camera": [
-     {
-      "shot": "pair-right"
-     }
-    ],
-    "cast": {
-     "rahul": [
-      {
-       "mark": "sofa-right",
-       "pose": "rest",
-       "look": "nikhil"
-      },
-      {
-       "at": 5.0,
-       "pose": "phone",
-       "look": "phone"
-      }
-     ],
-     "nikhil": [
-      {
-       "mark": "by-table",
-       "pose": "explain-left",
-       "expr": "point",
-       "look": "camera"
-      },
-      {
-       "at": 4.16,
-       "pose": "show-left",
-       "expr": "happy"
-      }
-     ]
-    }
-   }
+   "scriptTime": "4:04"
   },
   {
    "id": "s27",
@@ -1841,80 +364,11 @@
    "notes": [
     "[ON-SCREEN: 4:14 one statement line gets a yellow highlight]"
    ],
-   "layers": [
-    {
-     "c": "PhoneMock",
-     "slot": "left",
-     "at": 0.05,
-     "props": {
-      "screen": "statement",
-      "title": "Card statement",
-      "lines": [
-       {
-        "text": "Phone EMI",
-        "at": 0.1
-       },
-       {
-        "text": "Khana order",
-        "at": 0.18
-       },
-       {
-        "text": "Cab",
-        "at": 0.26
-       },
-       {
-        "text": "GST",
-        "at": 0.34
-       },
-       {
-        "text": "Mobile recharge",
-        "at": 0.42
-       }
-      ],
-      "glowAt": 0.8800000000000001,
-      "glowLine": 3
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
    "rehook": true,
-   "scriptTime": "4:13",
-   "room": {
-    "set": "flat",
-    "time": "night",
-    "continue": true,
-    "camera": [
-     {
-      "at": 5,
-      "shot": "pair-right"
-     }
-    ],
-    "cast": {
-     "rahul": [
-      {
-       "at": 2.16,
-       "expr": "worry"
-      },
-      {
-       "at": 3.3,
-       "look": "camera"
-      }
-     ],
-     "nikhil": [
-      {
-       "at": 0.1,
-       "look": "rahul",
-       "pose": "rest"
-      },
-      {
-       "at": 3.3,
-       "look": "camera",
-       "expr": "smug"
-      }
-     ]
-    }
-   }
+   "scriptTime": "4:13"
   },
   {
    "id": "s28",
@@ -1925,119 +379,20 @@
     "[ON-SCREEN: 4:22 clause 2 in English, yellow on \"interest amount\", then \"Matlab: interest pe bhi GST aap doge\"]",
     "Retention: **[LOOP 1 PAID, 4:49]**"
    ],
-   "layers": [
-    {
-     "c": "ClauseSide",
-     "slot": "right",
-     "at": 0.2,
-     "props": {
-      "label": "CLAUSE 2 · GST",
-      "text": "\"GST will be applicable on interest amount, processing fee & foreclosure charges.\"",
-      "highlights": [
-       "interest amount"
-      ],
-      "sweepAt": 3.52,
-      "fontSize": 46,
-      "source": "Axis Bank, credit card EMI charges",
-      "meaning": "Matlab: interest pe bhi GST aap doge",
-      "meaningAt": 4.32
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "4:20",
-   "room": {
-    "set": "flat",
-    "time": "night",
-    "camera": [
-     {
-      "shot": "pair-left"
-     }
-    ],
-    "cast": {
-     "rahul": [
-      {
-       "mark": "sofa",
-       "pose": "phone",
-       "look": "phone"
-      },
-      {
-       "at": 3.2,
-       "look": "left",
-       "expr": "worry"
-      }
-     ],
-     "person2": [
-      {
-       "mark": "off-left",
-       "shade": true,
-       "look": "right",
-       "hold": "book",
-       "pose": "hold"
-      },
-      {
-       "at": 0.6,
-       "mark": "rug-left"
-      }
-     ]
-    },
-    "speaker": "none"
-   }
+   "scriptTime": "4:20"
   },
   {
    "id": "s29",
    "beat": "fine-print",
    "vo": "Interest amount pe! Interest toh discount ne cover kar liya. Uska GST? Woh kisi ne cover nahi kiya.",
    "notes": [],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "right",
-     "at": 1.34,
-     "props": {
-      "size": 60,
-      "tone": "cost",
-      "rows": [
-       {
-        "text": "Interest",
-        "value": "cover hua",
-        "tone": "fix",
-        "at": 0.1
-       },
-       {
-        "text": "Interest ka GST",
-        "value": "kisi ne nahi",
-        "tone": "cost",
-        "at": 1.94
-       }
-      ]
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "4:26",
-   "room": {
-    "set": "flat",
-    "time": "night",
-    "continue": true,
-    "cast": {
-     "rahul": [
-      {
-       "at": 0.1,
-       "pose": "rest",
-       "look": "camera",
-       "expr": "shock"
-      },
-      {
-       "at": 3.28,
-       "expr": "worry"
-      }
-     ]
-    },
-    "speaker": "none"
-   }
+   "scriptTime": "4:26"
   },
   {
    "id": "s30",
@@ -2047,57 +402,7 @@
    "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "4:34",
-   "room": {
-    "set": "flat",
-    "time": "night",
-    "continue": true,
-    "camera": [
-     {
-      "shot": "pair-left"
-     },
-     {
-      "at": 2.6,
-      "pos": [
-       -1.9,
-       1.31,
-       -1.3
-      ],
-      "look": [
-       -0.95,
-       1.19,
-       -3.9
-      ]
-     }
-    ],
-    "cast": {
-     "person2": [
-      {
-       "at": 1.84,
-       "shade": false,
-       "expr": "happy",
-       "look": "camera",
-       "pose": "hold",
-       "hold": "book"
-      }
-     ],
-     "rahul": [
-      {
-       "at": 0.2,
-       "look": "person2"
-      }
-     ]
-    },
-    "speaker": "none",
-    "tags": [
-     {
-      "who": "person2",
-      "text": "Government",
-      "tone": "catch",
-      "at": 1.94
-     }
-    ]
-   }
+   "scriptTime": "4:34"
   },
   {
    "id": "s31",
@@ -2107,128 +412,17 @@
     "[VISUAL: 4:38 Rahul's face: shock, then he gets it]",
     "[ON-SCREEN: 4:44 \"₹4,420 × 18% = ₹796\" in red]"
    ],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "right",
-     "at": 0.3,
-     "until": 5.06,
-     "props": {
-      "size": 62,
-      "title": "Rahul ka hisaab",
-      "rows": [
-       {
-        "text": "Interest",
-        "value": "₹0",
-        "at": 0.4
-       },
-       {
-        "text": "Toh GST bhi",
-        "value": "₹0",
-        "at": 1.9
-       }
-      ]
-     }
-    },
-    {
-     "c": "NoteCard",
-     "slot": "right",
-     "at": 5.16,
-     "props": {
-      "title": "Chhupa hua GST",
-      "tone": "cost",
-      "size": 62,
-      "rows": [
-       {
-        "text": "Interest",
-        "value": "₹4,420",
-        "at": 0.1
-       },
-       {
-        "text": "× 18% GST",
-        "value": "₹796",
-        "tone": "cost",
-        "at": 3.1
-       }
-      ],
-      "note": "Interest poore ₹1,00,000 pe. Discount pehle kate, toh GST lagbhag ₹762.",
-      "noteAt": 3.999999999999999,
-      "carryOut": true
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "4:37",
-   "room": {
-    "set": "flat",
-    "time": "night",
-    "camera": [
-     {
-      "shot": "mid:rahul@left"
-     }
-    ],
-    "cast": {
-     "rahul": [
-      {
-       "mark": "sofa",
-       "pose": "rest",
-       "expr": "happy",
-       "look": "camera"
-      },
-      {
-       "at": 3.2,
-       "expr": "neutral",
-       "look": "up"
-      },
-      {
-       "at": 8.36,
-       "expr": "shock",
-       "look": "camera"
-      }
-     ]
-    },
-    "speaker": "none",
-    "mood": [
-     {
-      "at": 8.06,
-      "cold": 0.4
-     }
-    ]
-   }
+   "scriptTime": "4:37"
   },
   {
    "id": "s32",
    "beat": "fine-print",
    "vo": "[excited] Yeh raha aapka saat sau chhiyanve!",
    "notes": [],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "right",
-     "props": {
-      "title": "Chhupa hua GST",
-      "tone": "cost",
-      "size": 62,
-      "rows": [
-       {
-        "text": "Interest",
-        "value": "₹4,420",
-        "at": 0
-       },
-       {
-        "text": "× 18% GST",
-        "value": "₹796",
-        "tone": "cost",
-        "at": 0
-       }
-      ],
-      "note": "Interest poore ₹1,00,000 pe. Discount pehle kate, toh GST lagbhag ₹762.",
-      "noteAt": -1,
-      "carryIn": true
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
    "loops": {
@@ -2237,29 +431,7 @@
      1
     ]
    },
-   "scriptTime": "4:49",
-   "room": {
-    "set": "flat",
-    "time": "night",
-    "continue": true,
-    "cast": {
-     "rahul": [
-      {
-       "at": 0.1,
-       "expr": "happy",
-       "look": "right",
-       "pose": "point-right"
-      }
-     ]
-    },
-    "speaker": "none",
-    "mood": [
-     {
-      "at": 0.1,
-      "cold": 0
-     }
-    ]
-   }
+   "scriptTime": "4:49"
   },
   {
    "id": "s33",
@@ -2270,105 +442,10 @@
     "[ON-SCREEN: 4:53 \"₹225 · ₹189 · ₹152 · ₹115 · ₹77 · ₹39 ≈ ₹796 (round karke)\"]",
     "[ON-SCREEN: 5:02 meter ₹353 → ₹1,149. Small text: \"Interest poore ₹1,00,000 pe. Discount pehle kate toh GST lagbhag ₹762\"]"
    ],
-   "layers": [
-    {
-     "c": "PhoneMock",
-     "slot": "left",
-     "at": 0.8,
-     "until": 9.32,
-     "props": {
-      "screen": "statement",
-      "title": "Har mahine ka GST",
-      "lines": [
-       {
-        "text": "Mahina 1",
-        "amount": "₹225",
-        "tone": "cost",
-        "at": 1.96
-       },
-       {
-        "text": "Mahina 2",
-        "amount": "₹189",
-        "tone": "cost",
-        "at": 3.74
-       },
-       {
-        "text": "Mahina 3",
-        "amount": "₹152",
-        "tone": "cost",
-        "at": 5.18
-       },
-       {
-        "text": "Mahina 4",
-        "amount": "₹115",
-        "tone": "cost",
-        "at": 5.43
-       },
-       {
-        "text": "Mahina 5",
-        "amount": "₹77",
-        "tone": "cost",
-        "at": 5.68
-       },
-       {
-        "text": "Mahina 6",
-        "amount": "₹39",
-        "tone": "cost",
-        "at": 5.94
-       },
-       {
-        "text": "Total ≈",
-        "amount": "₹796",
-        "tone": "cost",
-        "at": 6.69
-       }
-      ]
-     }
-    },
-    {
-     "c": "RupeeMeter",
-     "slot": "left",
-     "at": 9.42,
-     "props": {
-      "label": "Charge #1 + #2",
-      "start": 353,
-      "steps": [
-       {
-        "value": 1149,
-        "at": 0.4,
-        "label": "₹353 fee + ₹796 GST"
-       }
-      ]
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "4:52",
-   "room": {
-    "set": "flat",
-    "time": "night",
-    "camera": [
-     {
-      "shot": "mid:rahul@right"
-     }
-    ],
-    "cast": {
-     "rahul": [
-      {
-       "mark": "sofa-right",
-       "pose": "phone",
-       "look": "phone"
-      },
-      {
-       "at": 9.22,
-       "expr": "worry",
-       "look": "camera"
-      }
-     ]
-    },
-    "speaker": "none"
-   }
+   "scriptTime": "4:52"
   },
   {
    "id": "s34",
@@ -2379,70 +456,10 @@
     "[ON-SCREEN: 5:10 the RBI clause in English, green on \"prior to the conversion\"]",
     "Retention: the viewer now has a tool; charge 3 is still open."
    ],
-   "layers": [
-    {
-     "c": "ClauseSide",
-     "slot": "left",
-     "at": 2.18,
-     "props": {
-      "label": "COUNTER · RBI KA RULE",
-      "tone": "fix",
-      "border": "fix",
-      "text": "\"EMI conversion with interest component shall not be camouflaged as zero-interest / no-cost EMI.\"",
-      "highlights": [
-       "shall not be camouflaged"
-      ],
-      "sweepAt": 3.74,
-      "fontSize": 44,
-      "source": "RBI Card Directions 2025, para 12(3)"
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "5:06",
-   "room": {
-    "set": "flat",
-    "time": "night",
-    "camera": [
-     {
-      "shot": "wide",
-      "tall": "two"
-     },
-     {
-      "at": 4,
-      "shot": "pair-right"
-     }
-    ],
-    "cast": {
-     "rahul": [
-      {
-       "mark": "sofa-right",
-       "pose": "rest",
-       "look": "nikhil"
-      },
-      {
-       "at": 6.42,
-       "expr": "happy"
-      }
-     ],
-     "nikhil": [
-      {
-       "mark": "window",
-       "look": "camera",
-       "expr": "point"
-      },
-      {
-       "at": 0.1,
-       "mark": "by-table"
-      },
-      {
-       "at": 1.4,
-       "pose": "show-left"
-      }
-     ]
-    }
-   }
+   "scriptTime": "5:06"
   },
   {
    "id": "s35",
@@ -2451,118 +468,20 @@
    "notes": [
     "[ON-SCREEN: 5:18 \"Principal · Interest · Discount\" ticked in green. Source tag \"RBI Card Directions 2025, para 12(3)\"]"
    ],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "left",
-     "at": 2.88,
-     "props": {
-      "title": "Convert karne se pehle dikhana hai",
-      "tone": "fix",
-      "size": 68,
-      "rows": [
-       {
-        "text": "Principal",
-        "at": 1.64,
-        "tick": true
-       },
-       {
-        "text": "Interest",
-        "at": 2.82,
-        "tick": true
-       },
-       {
-        "text": "Discount",
-        "at": 3.84,
-        "tick": true
-       }
-      ],
-      "note": "Aur card bill mein bhi, alag se",
-      "noteAt": 3.62,
-      "source": "RBI Card Directions 2025, para 12(3)"
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "5:15",
-   "room": {
-    "set": "flat",
-    "time": "night",
-    "continue": true,
-    "camera": [
-     {
-      "at": 8,
-      "shot": "pair-right"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "at": 4.52,
-       "pose": "explain"
-      },
-      {
-       "at": 6.5,
-       "pose": "rest"
-      }
-     ],
-     "rahul": [
-      {
-       "at": 2.88,
-       "look": "left"
-      }
-     ]
-    }
-   }
+   "scriptTime": "5:15"
   },
   {
    "id": "s36",
    "beat": "counter",
    "vo": "Yaani yeh number maangna aapka right hai.",
    "notes": [],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "left",
-     "at": 0.1,
-     "props": {
-      "tone": "fix",
-      "size": 70,
-      "rows": [
-       {
-        "text": "Yeh number maangna aapka right hai",
-        "tone": "fix",
-        "at": 0.05
-       }
-      ]
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "5:26",
-   "room": {
-    "set": "flat",
-    "time": "night",
-    "continue": true,
-    "cast": {
-     "nikhil": [
-      {
-       "at": 0.1,
-       "expr": "happy",
-       "pose": "point-left"
-      }
-     ],
-     "rahul": [
-      {
-       "at": 0.1,
-       "look": "camera",
-       "expr": "happy"
-      }
-     ]
-    }
-   }
+   "scriptTime": "5:26"
   },
   {
    "id": "s37",
@@ -2572,98 +491,20 @@
     "[VISUAL: 5:33 Flat, day. Rahul gets a happy message, taps \"Close EMI\", and his thumb stops in mid-air]",
     "Retention: **[LOOP 4 PAID, 5:56]**"
    ],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "right",
-     "at": 2.3,
-     "props": {
-      "tone": "cost",
-      "size": 70,
-      "rows": [
-       {
-        "text": "Charge #3",
-        "at": 0.05
-       },
-       {
-        "text": "Sabse bada",
-        "tone": "cost",
-        "at": 0.35
-       }
-      ]
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "5:29",
-   "room": {
-    "set": "flat",
-    "time": "day",
-    "camera": [
-     {
-      "shot": "wide",
-      "tall": "mid:rahul"
-     },
-     {
-      "at": 4.2,
-      "shot": "mid:rahul@left"
-     }
-    ],
-    "cast": {
-     "rahul": [
-      {
-       "mark": "sofa",
-       "pose": "relax",
-       "expr": "happy",
-       "look": "camera"
-      }
-     ]
-    },
-    "speaker": "none"
-   }
+   "scriptTime": "5:29"
   },
   {
    "id": "s38",
    "beat": "fine-print",
    "vo": "Do mahine baad bonus aaya. Aapne socha, EMI band karo, khatam karo. Achhi aadat hai na?",
    "notes": [],
-   "layers": [
-    {
-     "c": "ButtonTap",
-     "slot": "right",
-     "at": 1.78,
-     "props": {
-      "text": "EMI band karo",
-      "tone": "fix",
-      "pressedAt": 1.96
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "5:33",
-   "room": {
-    "set": "flat",
-    "time": "day",
-    "continue": true,
-    "cast": {
-     "rahul": [
-      {
-       "at": 0.1,
-       "pose": "phone",
-       "look": "phone",
-       "expr": "happy"
-      },
-      {
-       "at": 4.68,
-       "look": "camera",
-       "expr": "smug"
-      }
-     ]
-    },
-    "speaker": "none"
-   }
+   "scriptTime": "5:33"
   },
   {
    "id": "s39",
@@ -2673,59 +514,10 @@
     "[VISUAL: 5:41 The clause card]",
     "[ON-SCREEN: 5:43 clause 3 in English, yellow on \"3%\", then \"Matlab: jaldi band karoge toh bhi charge\"]"
    ],
-   "layers": [
-    {
-     "c": "ClauseSide",
-     "slot": "right",
-     "at": 1.72,
-     "props": {
-      "label": "CLAUSE 3 · EMI JALDI BAND KARNA",
-      "text": "Merchant EMI: \"3% on Principal Outstanding\"",
-      "highlights": [
-       "3%"
-      ],
-      "sweepAt": 4.08,
-      "fontSize": 60,
-      "source": "Axis Bank, credit card EMI charges",
-      "meaning": "Matlab: jaldi band karoge, toh bhi charge. Plus GST.",
-      "meaningAt": 4.74
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "5:40",
-   "room": {
-    "set": "flat",
-    "time": "day",
-    "camera": [
-     {
-      "shot": "pair-left"
-     }
-    ],
-    "cast": {
-     "rahul": [
-      {
-       "mark": "sofa",
-       "pose": "phone",
-       "look": "nikhil",
-       "expr": "neutral"
-      },
-      {
-       "at": 3.92,
-       "expr": "shock"
-      }
-     ],
-     "nikhil": [
-      {
-       "mark": "rug-left",
-       "pose": "explain",
-       "expr": "point",
-       "look": "camera"
-      }
-     ]
-    }
-   }
+   "scriptTime": "5:40"
   },
   {
    "id": "s40",
@@ -2735,49 +527,7 @@
     "[ON-SCREEN: 5:53 \"₹67,491 × 3% = ₹2,025 + GST = ₹2,389\" in red, small text \"Example: alag banks ke terms milakar\"]",
     "[ON-SCREEN: 5:58 \"#1 + #2 = ₹1,149 | #3 = ₹2,389\"]"
    ],
-   "layers": [
-    {
-     "c": "RupeeMeter",
-     "slot": "right",
-     "at": 0.2,
-     "until": 6.32,
-     "props": {
-      "label": "Charge #3",
-      "formula": "₹67,491 × 3% = ₹2,025 + GST",
-      "steps": [
-       {
-        "value": 2389,
-        "at": 3.82,
-        "label": "3% + 18% GST"
-       }
-      ]
-     }
-    },
-    {
-     "c": "NoteCard",
-     "slot": "right",
-     "at": 6.42,
-     "props": {
-      "tone": "cost",
-      "size": 64,
-      "rows": [
-       {
-        "text": "#1 + #2",
-        "value": "₹1,149",
-        "at": 0.1
-       },
-       {
-        "text": "#3",
-        "value": "₹2,389",
-        "tone": "cost",
-        "at": 2.18
-       }
-      ],
-      "note": "Example: alag banks ke terms milakar",
-      "noteAt": 1.2
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
    "loops": {
@@ -2786,50 +536,7 @@
      4
     ]
    },
-   "scriptTime": "5:49",
-   "room": {
-    "set": "flat",
-    "time": "day",
-    "continue": true,
-    "camera": [
-     {
-      "at": 9,
-      "shot": "pair-left"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "at": 4.02,
-       "pose": "shrug",
-       "expr": "shock"
-      },
-      {
-       "at": 6.12,
-       "pose": "explain",
-       "expr": "point"
-      }
-     ],
-     "rahul": [
-      {
-       "at": 0.1,
-       "pose": "rest",
-       "look": "camera",
-       "expr": "worry"
-      },
-      {
-       "at": 4.02,
-       "expr": "shock"
-      }
-     ]
-    },
-    "mood": [
-     {
-      "at": 4.02,
-      "cold": 0.45
-     }
-    ]
-   }
+   "scriptTime": "5:49"
   },
   {
    "id": "s41",
@@ -2839,117 +546,10 @@
     "[VISUAL: 6:03 Nikhil balances two stacks of notes on the table, almost level; Rahul looks from one to the other]",
     "[ON-SCREEN: 6:09 \"Bacha: ₹2,504 (agar aage ka interest + GST ruk jaaye, aur discount wapas na liya jaaye) | Charge: ₹2,389\"]"
    ],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "left",
-     "at": 5.04,
-     "props": {
-      "title": "Jaldi band kiya toh",
-      "size": 62,
-      "rows": [
-       {
-        "text": "Bachega",
-        "value": "₹2,504",
-        "tone": "fix",
-        "at": 0.1
-       },
-       {
-        "text": "Charge",
-        "value": "₹2,389",
-        "tone": "cost",
-        "at": 4.12
-       }
-      ],
-      "note": "Bachat tab, jab aage ka interest + GST ruk jaaye aur discount wapas na liya jaaye.",
-      "noteAt": 0.7
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "6:03",
-   "room": {
-    "set": "flat",
-    "time": "day",
-    "camera": [
-     {
-      "pos": [
-       -0.15,
-       1.25,
-       -0.3
-      ],
-      "look": [
-       0.05,
-       1.05,
-       -4.0
-      ]
-     },
-     {
-      "at": 11,
-      "pos": [
-       -0.15,
-       1.25,
-       -0.4
-      ],
-      "look": [
-       0.07,
-       1.05,
-       -4.0
-      ]
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "mark": "by-table",
-       "pose": "explain-left",
-       "expr": "neutral",
-       "look": "camera"
-      },
-      {
-       "at": 5.24,
-       "pose": "balance",
-       "holdLeft": "notes:5"
-      },
-      {
-       "at": 9.36,
-       "hold": "notes:5"
-      },
-      {
-       "at": 9.92,
-       "expr": "smug"
-      },
-      {
-       "at": 10.4,
-       "hold": "",
-       "holdLeft": "cup",
-       "pose": "show-left"
-      }
-     ],
-     "rahul": [
-      {
-       "mark": "sofa-right",
-       "pose": "rest",
-       "look": "nikhil",
-       "expr": "neutral"
-      },
-      {
-       "at": 5.88,
-       "expr": "happy"
-      },
-      {
-       "at": 9.36,
-       "expr": "worry"
-      },
-      {
-       "at": 10.4,
-       "look": "camera",
-       "expr": "smug"
-      }
-     ]
-    }
-   }
+   "scriptTime": "6:03"
   },
   {
    "id": "s42",
@@ -2962,54 +562,7 @@
    "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "6:18",
-   "room": {
-    "set": "phone-shop",
-    "time": "evening",
-    "camera": [
-     {
-      "shot": "row-start"
-     }
-    ],
-    "cast": {
-     "person1": [
-      {
-       "mark": "row-1",
-       "pose": "rest",
-       "hold": "bag:1.15",
-       "expr": "happy",
-       "look": "camera"
-      }
-     ],
-     "person2": [
-      {
-       "mark": "row-2",
-       "pose": "rest",
-       "hold": "bag:0.85",
-       "expr": "happy",
-       "look": "camera"
-      }
-     ],
-     "shopkeeper": [
-      {
-       "mark": "row-3",
-       "pose": "rest",
-       "hold": "bag:0.65",
-       "expr": "happy",
-       "look": "camera"
-      }
-     ],
-     "rahul": [
-      {
-       "mark": "row-4",
-       "pose": "rest",
-       "expr": "neutral",
-       "look": "left"
-      }
-     ]
-    },
-    "speaker": "none"
-   }
+   "scriptTime": "6:18"
   },
   {
    "id": "s43",
@@ -3022,98 +575,14 @@
    "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "6:21",
-   "room": {
-    "set": "phone-shop",
-    "time": "evening",
-    "continue": true,
-    "camera": [
-     {
-      "at": 1.5,
-      "shot": "row-start"
-     },
-     {
-      "at": 9.4,
-      "shot": "row-end"
-     }
-    ],
-    "cast": {
-     "rahul": [
-      {
-       "at": 9.4,
-       "look": "camera",
-       "pose": "shrug"
-      },
-      {
-       "at": 9.76,
-       "expr": "happy",
-       "pose": "hold",
-       "hold": "box"
-      },
-      {
-       "at": 13.02,
-       "expr": "smug"
-      }
-     ]
-    },
-    "speaker": "none",
-    "tags": [
-     {
-      "who": "person1",
-      "text": "Bank: interest, fee"
-     },
-     {
-      "who": "person2",
-      "text": "Govt: GST",
-      "at": 3.68
-     },
-     {
-      "who": "shopkeeper",
-      "text": "Shop: sale",
-      "at": 5.2
-     },
-     {
-      "who": "rahul",
-      "text": "Aap: 6 mahine",
-      "tone": "catch",
-      "at": 9.76
-     }
-    ]
-   }
+   "scriptTime": "6:21"
   },
   {
    "id": "s44",
    "beat": "who-benefits",
    "vo": "Lekin ek cheez abhi bhi chhupi hai. Woh kisi statement mein nahi aayegi, kyunki woh charge hai hi nahi. Woh ek discount hai, jo aapko mila hi nahi.",
    "notes": [],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "right",
-     "at": 2.3,
-     "props": {
-      "tone": "catch",
-      "size": 62,
-      "rows": [
-       {
-        "text": "Statement mein?",
-        "value": "Nahi",
-        "at": 0.1
-       },
-       {
-        "text": "Charge?",
-        "value": "Nahi",
-        "at": 2.24
-       },
-       {
-        "text": "Discount jo mila hi nahi",
-        "tone": "catch",
-        "at": 4.04
-       }
-      ]
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
    "loops": {
@@ -3122,44 +591,7 @@
     ],
     "paid": []
    },
-   "scriptTime": "6:38",
-   "room": {
-    "set": "phone-shop",
-    "time": "evening",
-    "camera": [
-     {
-      "shot": "mid:nikhil"
-     },
-     {
-      "at": 2.6,
-      "shot": "mid:nikhil@left"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "mark": "right",
-       "pose": "rest",
-       "expr": "point",
-       "look": "camera"
-      },
-      {
-       "at": 2.3,
-       "pose": "explain"
-      },
-      {
-       "at": 4.38,
-       "pose": "show",
-       "look": "right"
-      },
-      {
-       "at": 7.94,
-       "look": "camera",
-       "expr": "smug"
-      }
-     ]
-    }
-   }
+   "scriptTime": "6:38"
   },
   {
    "id": "s45",
@@ -3169,47 +601,7 @@
     "[VISUAL: 7:01 A \"₹10,000 tak\" tag on a shelf dims as the green no-cost sticker lights up]",
     "[ON-SCREEN: 7:01 \"Instant discount is NOT applicable on Brand subvented transactions (No Cost EMI transactions).\" with source tag \"Purana offer: 7 Oct se 30 Nov 2026, select appliances\"]"
    ],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "right",
-     "at": 2.54,
-     "until": 9.44,
-     "props": {
-      "title": "Electronics chain ka offer",
-      "tone": "fix",
-      "size": 62,
-      "rows": [
-       {
-        "text": "Bank card pe instant discount",
-        "at": 3.46
-       },
-       {
-        "text": "₹10,000 tak",
-        "tone": "fix",
-        "at": 4.4
-       }
-      ],
-      "note": "Purana offer: 7 Oct se 30 Nov 2026, select appliances",
-      "noteAt": 0.8
-     }
-    },
-    {
-     "c": "ClauseSide",
-     "slot": "right",
-     "at": 9.54,
-     "props": {
-      "label": "USI OFFER KE TERMS",
-      "text": "\"Instant discount is NOT applicable on Brand subvented transactions (No Cost EMI transactions).\"",
-      "highlights": [
-       "NOT applicable"
-      ],
-      "sweepAt": 4.16,
-      "fontSize": 46,
-      "source": "Reliance Digital. Purana offer: 7 Oct se 30 Nov 2026"
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
    "loops": {
@@ -3218,82 +610,17 @@
      5
     ]
    },
-   "scriptTime": "6:50",
-   "room": {
-    "set": "phone-shop",
-    "time": "evening",
-    "continue": true,
-    "camera": [
-     {
-      "at": 14.5,
-      "shot": "mid:nikhil@left"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "at": 0.1,
-       "pose": "explain",
-       "expr": "point"
-      },
-      {
-       "at": 9.44,
-       "pose": "rest"
-      },
-      {
-       "at": 14.2,
-       "pose": "shrug",
-       "expr": "smug"
-      }
-     ]
-    }
-   }
+   "scriptTime": "6:50"
   },
   {
    "id": "s46",
    "beat": "who-benefits",
    "vo": "[sarcastic] Aapne no-cost chuna, aur discount chup-chaap ghar chala gaya.",
    "notes": [],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "right",
-     "at": 0.1,
-     "props": {
-      "tone": "cost",
-      "size": 54,
-      "rows": [
-       {
-        "text": "No-cost EMI",
-        "at": 0,
-        "tick": true
-       },
-       {
-        "text": "₹10,000 tak discount",
-        "at": 1.14,
-        "strike": true
-       }
-      ]
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "7:08",
-   "room": {
-    "set": "phone-shop",
-    "time": "evening",
-    "continue": true,
-    "cast": {
-     "nikhil": [
-      {
-       "at": 0.1,
-       "pose": "relax",
-       "expr": "smug"
-      }
-     ]
-    }
-   }
+   "scriptTime": "7:08"
   },
   {
    "id": "s47",
@@ -3305,38 +632,7 @@
    "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "7:12",
-   "room": {
-    "set": "phone-shop",
-    "time": "evening",
-    "camera": [
-     {
-      "shot": "mid:nikhil"
-     },
-     {
-      "at": 6.8,
-      "shot": "mid:nikhil@right"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "mark": "left",
-       "pose": "explain-left",
-       "expr": "point",
-       "look": "camera"
-      },
-      {
-       "at": 3.5,
-       "pose": "balance"
-      },
-      {
-       "at": 5.72,
-       "pose": "shrug"
-      }
-     ]
-    }
-   }
+   "scriptTime": "7:12"
   },
   {
    "id": "s48",
@@ -3345,50 +641,10 @@
    "notes": [
     "[ON-SCREEN: 7:22 \"Problem EMI nahi. Problem woh price jo dikhaya nahi gaya.\" with yellow on \"dikhaya nahi gaya\"]"
    ],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "left",
-     "at": 0.2,
-     "props": {
-      "tone": "catch",
-      "size": 70,
-      "rows": [
-       {
-        "text": "Problem EMI nahi.",
-        "at": 0.05
-       },
-       {
-        "text": "Problem woh price jo dikhaya nahi gaya.",
-        "tone": "catch",
-        "at": 2.4
-       }
-      ]
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "7:21",
-   "room": {
-    "set": "phone-shop",
-    "time": "evening",
-    "continue": true,
-    "cast": {
-     "nikhil": [
-      {
-       "at": 0.1,
-       "pose": "rest",
-       "expr": "neutral"
-      },
-      {
-       "at": 2.6,
-       "pose": "explain-left",
-       "expr": "point"
-      }
-     ]
-    }
-   }
+   "scriptTime": "7:21"
   },
   {
    "id": "s49",
@@ -3399,30 +655,7 @@
     "[ON-SCREEN: 7:28 \"Iska screenshot le lo\"]",
     "Retention: **[LOOP 2 PAID, 7:46]** **[LOOP 6 OPEN: Trap Score kitna, 7:29]** One question and three checks match the hook's count."
    ],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "left",
-     "at": 3.26,
-     "props": {
-      "title": "Aapka fix",
-      "tone": "fix",
-      "size": 74,
-      "rows": [
-       {
-        "text": "1 sawaal",
-        "tone": "fix",
-        "at": 0.1
-       },
-       {
-        "text": "3 check",
-        "tone": "fix",
-        "at": 0.4
-       }
-      ]
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
    "loops": {
@@ -3431,48 +664,7 @@
     ],
     "paid": []
    },
-   "scriptTime": "7:28",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "camera": [
-     {
-      "shot": "wide",
-      "tall": "two"
-     },
-     {
-      "at": 5.8,
-      "shot": "pair-right"
-     }
-    ],
-    "cast": {
-     "rahul": [
-      {
-       "mark": "customer",
-       "pose": "rest",
-       "expr": "happy",
-       "look": "camera"
-      },
-      {
-       "at": 0.3,
-       "mark": "asking"
-      },
-      {
-       "at": 3.0,
-       "look": "shopkeeper"
-      }
-     ],
-     "shopkeeper": [
-      {
-       "mark": "behind-counter-right",
-       "pose": "counter",
-       "expr": "happy",
-       "look": "rahul"
-      }
-     ]
-    },
-    "speaker": "none"
-   }
+   "scriptTime": "7:28"
   },
   {
    "id": "s50",
@@ -3483,34 +675,7 @@
     "[ON-SCREEN: 7:36 the question, in a green box]",
     "[ON-SCREEN: 7:49 \"1. Fee + 18% GST\", 7:55 \"2. Interest × 18%\", 8:01 \"3. Exit: charge kitna, bachega kitna\", all with green ticks]"
    ],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "left",
-     "at": 3.58,
-     "props": {
-      "title": "Shop pe yeh poocho",
-      "tone": "fix",
-      "size": 52,
-      "rows": [
-       {
-        "text": "\"Aaj poora payment karun toh final price kya hai?\"",
-        "at": 0.1
-       },
-       {
-        "text": "\"No-cost EMI lene se kaunsa discount chala jaayega?\"",
-        "at": 2.82
-       },
-       {
-        "text": "Jo price kam, woh aapka",
-        "tone": "fix",
-        "at": 7.9,
-        "tick": true
-       }
-      ]
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
    "loops": {
@@ -3519,228 +684,37 @@
      2
     ]
    },
-   "scriptTime": "7:35",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "continue": true,
-    "camera": [
-     {
-      "at": 12.5,
-      "shot": "pair-right"
-     }
-    ],
-    "cast": {
-     "rahul": [
-      {
-       "at": 3.88,
-       "pose": "explain",
-       "expr": "point",
-       "look": "shopkeeper"
-      },
-      {
-       "at": 10.1,
-       "pose": "rest",
-       "look": "camera",
-       "expr": "happy"
-      }
-     ],
-     "shopkeeper": [
-      {
-       "at": 6.7,
-       "expr": "worry"
-      },
-      {
-       "at": 9.5,
-       "pose": "hold",
-       "hold": "calc",
-       "look": "down",
-       "expr": "neutral"
-      },
-      {
-       "at": 11.78,
-       "look": "rahul",
-       "expr": "happy"
-      }
-     ]
-    },
-    "speaker": [
-     {
-      "who": "none"
-     },
-     {
-      "at": 3.88,
-      "who": "rahul"
-     },
-     {
-      "at": 10.1,
-      "who": "none"
-     }
-    ]
-   }
+   "scriptTime": "7:35"
   },
   {
    "id": "s51",
    "beat": "fix",
    "vo": "Check one, fee. Processing fee dekho, aur atharah percent GST jodo.",
    "notes": [],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "left",
-     "at": 0.1,
-     "props": {
-      "title": "Iska screenshot le lo",
-      "tone": "fix",
-      "size": 62,
-      "rows": [
-       {
-        "text": "1. Fee + 18% GST",
-        "at": 0.66,
-        "tick": true
-       }
-      ],
-      "carryIn": false,
-      "carryOut": true
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "7:51",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "camera": [
-     {
-      "shot": "mid:nikhil@right"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "mark": "right",
-       "pose": "show-left",
-       "expr": "point",
-       "look": "camera"
-      }
-     ]
-    }
-   }
+   "scriptTime": "7:51"
   },
   {
    "id": "s52",
    "beat": "fix",
    "vo": "Check two, interest. Convert karne se pehle screen pe interest dekho. Uska atharah percent, aapka asli kharcha hai.",
    "notes": [],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "left",
-     "props": {
-      "title": "Iska screenshot le lo",
-      "tone": "fix",
-      "size": 62,
-      "rows": [
-       {
-        "text": "1. Fee + 18% GST",
-        "at": -1,
-        "tick": true
-       },
-       {
-        "text": "2. Interest × 18%",
-        "at": 0.5,
-        "tick": true
-       }
-      ],
-      "carryIn": true,
-      "carryOut": true
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "7:55",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "continue": true,
-    "cast": {
-     "nikhil": [
-      {
-       "at": 0.1,
-       "pose": "explain"
-      },
-      {
-       "at": 3.92,
-       "pose": "explain-left",
-       "expr": "smug"
-      }
-     ]
-    }
-   }
+   "scriptTime": "7:55"
   },
   {
    "id": "s53",
    "beat": "fix",
    "vo": "Check three, exit. EMI jaldi band karni ho, toh bank se do number maango. Charge kitna, aur bachega kitna.",
    "notes": [],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "left",
-     "props": {
-      "title": "Iska screenshot le lo",
-      "tone": "fix",
-      "size": 62,
-      "rows": [
-       {
-        "text": "1. Fee + 18% GST",
-        "at": -1,
-        "tick": true
-       },
-       {
-        "text": "2. Interest × 18%",
-        "at": -1,
-        "tick": true
-       },
-       {
-        "text": "3. Exit: charge kitna, bachega kitna",
-        "at": 0.52,
-        "tick": true
-       }
-      ],
-      "carryIn": true
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "8:03",
-   "room": {
-    "set": "phone-shop",
-    "time": "day",
-    "continue": true,
-    "camera": [
-     {
-      "at": 6,
-      "shot": "mid:nikhil@right"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "at": 0.1,
-       "pose": "show-left",
-       "expr": "point"
-      },
-      {
-       "at": 4.66,
-       "pose": "balance"
-      }
-     ]
-    }
-   }
+   "scriptTime": "8:03"
   },
   {
    "id": "s54",
@@ -3751,130 +725,20 @@
     "[ON-SCREEN: 8:13 the English message in a green box]",
     "[ON-SCREEN: 8:23 \"30 din → cms.rbi.org.in (free)\"]"
    ],
-   "layers": [
-    {
-     "c": "PhoneMock",
-     "slot": "left",
-     "at": 2.22,
-     "props": {
-      "screen": "message",
-      "title": "Bank ko message",
-      "body": "Please share the principal, interest and discount on my EMI, as per RBI card rules. And the GST charged."
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "8:11",
-   "room": {
-    "set": "flat",
-    "time": "night",
-    "camera": [
-     {
-      "shot": "pair-right"
-     }
-    ],
-    "cast": {
-     "rahul": [
-      {
-       "mark": "sofa-right",
-       "pose": "phone",
-       "look": "phone",
-       "expr": "neutral"
-      },
-      {
-       "at": 3.64,
-       "expr": "happy"
-      }
-     ],
-     "nikhil": [
-      {
-       "mark": "by-table",
-       "pose": "explain-left",
-       "expr": "point",
-       "look": "rahul"
-      },
-      {
-       "at": 2.22,
-       "look": "camera"
-      }
-     ]
-    }
-   }
+   "scriptTime": "8:11"
   },
   {
    "id": "s55",
    "beat": "fix",
    "vo": "Tees din mein jawab nahi aaya, ya jawab sahi nahi laga? RBI Ombudsman ko complaint karo, online. Bilkul free. Yeh wala free, sach mein free hai.",
    "notes": [],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "left",
-     "at": 0.2,
-     "props": {
-      "title": "30 din mein jawab nahi?",
-      "tone": "fix",
-      "size": 60,
-      "rows": [
-       {
-        "text": "RBI Ombudsman",
-        "at": 3.26
-       },
-       {
-        "text": "cms.rbi.org.in",
-        "tone": "fix",
-        "at": 4.72
-       },
-       {
-        "text": "Fees",
-        "value": "₹0",
-        "tone": "fix",
-        "at": 6.58
-       }
-      ]
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "8:25",
-   "room": {
-    "set": "flat",
-    "time": "night",
-    "continue": true,
-    "camera": [
-     {
-      "at": 9.5,
-      "shot": "pair-right"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "at": 0.1,
-       "pose": "explain"
-      },
-      {
-       "at": 6.78,
-       "pose": "relax",
-       "expr": "happy"
-      }
-     ],
-     "rahul": [
-      {
-       "at": 0.2,
-       "pose": "rest",
-       "look": "nikhil"
-      },
-      {
-       "at": 8.42,
-       "look": "camera",
-       "expr": "happy"
-      }
-     ]
-    }
-   }
+   "scriptTime": "8:25"
   },
   {
    "id": "s56",
@@ -3884,26 +748,7 @@
    "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "8:36",
-   "room": {
-    "set": "flat",
-    "time": "night",
-    "camera": [
-     {
-      "shot": "mid:nikhil@left"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "mark": "rug",
-       "pose": "rest",
-       "expr": "smug",
-       "look": "camera"
-      }
-     ]
-    }
-   }
+   "scriptTime": "8:36"
   },
   {
    "id": "s57",
@@ -3913,18 +758,7 @@
     "[ON-SCREEN: 8:37 Trap Score badge \"5/10\"]",
     "Retention: **[LOOP 6 PAID, 8:37]** One comment prompt; the last line teases the repo rate video."
    ],
-   "layers": [
-    {
-     "c": "TrapScore",
-     "slot": "right",
-     "at": 2.78,
-     "props": {
-      "score": 5,
-      "verdict": "No-cost EMI",
-      "carryOut": true
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
    "loops": {
@@ -3933,25 +767,7 @@
      6
     ]
    },
-   "scriptTime": "8:37",
-   "room": {
-    "set": "flat",
-    "time": "night",
-    "continue": true,
-    "cast": {
-     "nikhil": [
-      {
-       "at": 0.1,
-       "pose": "show",
-       "expr": "point"
-      },
-      {
-       "at": 3.58,
-       "expr": "smug"
-      }
-     ]
-    }
-   }
+   "scriptTime": "8:37"
   },
   {
    "id": "s58",
@@ -3960,108 +776,10 @@
    "notes": [
     "[ON-SCREEN: 8:51 \"Free nahi. Bas sasti, agar check karo.\" 8:59 \"Aapka GST kitna nikla?\" 9:05 end screen card for the repo rate video (channel page until it is live)]"
    ],
-   "layers": [
-    {
-     "c": "TrapScore",
-     "slot": "right",
-     "until": 2.93,
-     "props": {
-      "score": 5,
-      "verdict": "No-cost EMI",
-      "carryIn": true
-     }
-    },
-    {
-     "c": "NoteCard",
-     "slot": "right",
-     "at": 3.08,
-     "until": 10.44,
-     "props": {
-      "title": "₹1,00,000 ka phone",
-      "tone": "cost",
-      "size": 62,
-      "rows": [
-       {
-        "text": "Interest cover hua",
-        "at": 0.1,
-        "tick": true
-       },
-       {
-        "text": "Time mila",
-        "at": 0.4,
-        "tick": true
-       },
-       {
-        "text": "Extra gaya",
-        "value": "₹1,149",
-        "tone": "cost",
-        "at": 4.66
-       }
-      ]
-     }
-    },
-    {
-     "c": "NoteCard",
-     "slot": "right",
-     "at": 10.54,
-     "props": {
-      "tone": "catch",
-      "size": 74,
-      "rows": [
-       {
-        "text": "Free nahi.",
-        "at": 0.05
-       },
-       {
-        "text": "Bas sasti.",
-        "tone": "catch",
-        "at": 0.8
-       },
-       {
-        "text": "Agar check karo.",
-        "at": 2.58
-       }
-      ]
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "8:41",
-   "room": {
-    "set": "flat",
-    "time": "night",
-    "continue": true,
-    "camera": [
-     {
-      "at": 12,
-      "shot": "mid:nikhil@left"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "at": 0.1,
-       "pose": "rest",
-       "expr": "point"
-      },
-      {
-       "at": 4.28,
-       "pose": "explain"
-      },
-      {
-       "at": 10.54,
-       "pose": "shrug",
-       "expr": "smug"
-      },
-      {
-       "at": 12.44,
-       "pose": "explain",
-       "expr": "happy"
-      }
-     ]
-    }
-   }
+   "scriptTime": "8:41"
   },
   {
    "id": "s59",
@@ -4070,151 +788,22 @@
    "notes": [
     "[VISUAL: 9:05 Space opens on the right for the end screen]"
    ],
-   "layers": [
-    {
-     "c": "NoteCard",
-     "slot": "right",
-     "at": 0.1,
-     "props": {
-      "title": "Comment mein likho",
-      "tone": "catch",
-      "size": 66,
-      "rows": [
-       {
-        "text": "Aapka score?",
-        "value": "__/10",
-        "tone": "catch",
-        "at": 0.1
-       },
-       {
-        "text": "Aapka GST?",
-        "value": "₹ __",
-        "tone": "catch",
-        "at": 2.48
-       }
-      ]
-     }
-    }
-   ],
+   "layers": [],
    "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "9:00",
-   "room": {
-    "set": "flat",
-    "time": "night",
-    "continue": true,
-    "cast": {
-     "nikhil": [
-      {
-       "at": 0.1,
-       "pose": "show",
-       "expr": "happy"
-      },
-      {
-       "at": 3.76,
-       "pose": "explain"
-      }
-     ]
-    }
-   }
+   "scriptTime": "9:00"
   },
   {
    "id": "s60",
    "beat": "trap-score",
    "vo": "Aur haan, December mein RBI ne interest rate badha diya. Toh aapka home loan chup-chaap lamba toh nahi ho raha? Uska video bhi aa raha hai.",
    "notes": [
-    "[LENGTH: the voice ends at about 7:49, so hold this end-screen shot with music for about 15 s after the last word. The video must not be under 8:00.] [VISUAL: 8:36 Flat, night. Rahul and Nikhil on the sofa with chai, calm. The camera drifts slowly back]"
+    "[VISUAL: 8:36 Flat, night. Rahul and Nikhil on the sofa with chai, calm. The camera drifts slowly back]"
    ],
-   "layers": [
-    {
-     "c": "EndPanel",
-     "slot": "right",
-     "at": 3.3,
-     "props": {
-      "next": "Home loan chup-chaap lamba?",
-      "subscribeAt": 5.3
-     }
-    }
-   ],
-   "minDuration": 23.6,
+   "layers": [],
+   "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "9:06",
-   "room": {
-    "set": "flat",
-    "time": "night",
-    "camera": [
-     {
-      "shot": "seats-left"
-     },
-     {
-      "at": 23,
-      "shot": "seats-left-far"
-     }
-    ],
-    "cast": {
-     "nikhil": [
-      {
-       "mark": "sofa",
-       "pose": "hold",
-       "hold": "cup",
-       "expr": "point",
-       "look": "camera"
-      },
-      {
-       "at": 3.3,
-       "look": "rahul"
-      },
-      {
-       "at": 6.28,
-       "look": "camera",
-       "expr": "happy"
-      },
-      {
-       "at": 11,
-       "look": "rahul"
-      },
-      {
-       "at": 17,
-       "look": "camera"
-      }
-     ],
-     "rahul": [
-      {
-       "mark": "sofa-right",
-       "pose": "hold",
-       "hold": "cup",
-       "expr": "happy",
-       "look": "nikhil"
-      },
-      {
-       "at": 5.08,
-       "expr": "worry",
-       "look": "camera"
-      },
-      {
-       "at": 10,
-       "expr": "happy",
-       "look": "nikhil"
-      },
-      {
-       "at": 18,
-       "look": "camera"
-      }
-     ]
-    }
-   },
-   "sounds": [
-    {
-     "src": "sounds/end-theme.mp3",
-     "volume": 0.07,
-     "fadeIn": 1.5,
-     "rise": {
-      "at": 6.8,
-      "volume": 0.4
-     },
-     "fadeOut": 2.5
-    }
-   ]
+   "scriptTime": "9:06"
   }
  ]
 }

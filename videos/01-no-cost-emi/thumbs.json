@@ -19,8 +19,7 @@
     "Dekhi?"
    ],
    "highlight": "LINE",
-   "visual": "nikhil-point",
-   "clause": true
+   "visual": "rahul-shock"
   },
   {
    "id": "t3",
@@ -30,21 +29,8 @@
     "Bill"
    ],
    "highlight": "ZERO",
-   "visual": "bill",
-   "rows": [
-    [
-     "Interest",
-     "₹4,420"
-    ],
-    [
-     "Discount",
-     "−₹4,420"
-    ],
-    [
-     "GST",
-     "₹796"
-    ]
-   ]
+   "figure": "−₹796",
+   "visual": "phone-sticker"
   }
  ]
 }
