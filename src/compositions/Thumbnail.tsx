@@ -28,7 +28,7 @@ const ARMS: Record<string, { armB: any[]; armF: any[]; tilt?: number; look?: num
   smug: { armB: [38, 78, "point"], armF: [12, 24, "open"], tilt: -3, look: [-0.9, 0.1] },
 };
 const PERSON = { w: 900, h: 720 };
-const Person: React.FC<{ who: "rahul" | "nikhil"; pose: string }> = ({ who, pose }) => {
+const Person: React.FC<{ who: "rahul" | "nikhil" | "aunty"; pose: string }> = ({ who, pose }) => {
   const ref = useRef<HTMLCanvasElement>(null);
   useLayoutEffect(() => {
     const ctx = ref.current?.getContext("2d");
@@ -36,7 +36,8 @@ const Person: React.FC<{ who: "rahul" | "nikhil"; pose: string }> = ({ who, pose
     ctx.setTransform(2, 0, 0, 2, 0, 0);
     ctx.clearRect(0, 0, PERSON.w, PERSON.h);
     // feet far below the frame: the head and chest fill it
-    body(ctx, who, 590, 1645, 1.55, { ...(ARMS[pose] ?? ARMS.shock), expr: pose, noShadow: true });
+    const a = who === "aunty"; // her bun needs headroom
+    body(ctx, who, a ? 560 : 590, a ? 1540 : 1645, a ? 1.38 : 1.55, { ...(ARMS[pose] ?? ARMS.shock), expr: pose, noShadow: true });
   }, [who, pose]);
   return <canvas ref={ref} width={PERSON.w * 2} height={PERSON.h * 2} style={{ display: "block", width: PERSON.w, height: PERSON.h }} />;
 };
@@ -77,7 +78,7 @@ export const THUMB_FRAMES = 60;
 export const Thumbnail: React.FC<Props> = ({ spec }) => {
   if (!spec) return null;
   const [kind, pose] = spec.visual.split("-");
-  const person = kind === "rahul" || kind === "nikhil";
+  const person = kind === "rahul" || kind === "nikhil" || kind === "aunty";
   const n = spec.words.length;
   const size = n <= 2 ? 150 : n === 3 ? 124 : 108;
   return (
@@ -94,7 +95,7 @@ export const Thumbnail: React.FC<Props> = ({ spec }) => {
       {person ? (
         <>
           <div style={{ position: "absolute", right: -160, top: -60, width: 860, height: 860, background: "radial-gradient(closest-side, #5A5C6B 0%, #2C2D36 58%, transparent 100%)" }} />
-          <div style={{ position: "absolute", right: 0, bottom: 0 }}><Person who={kind as "rahul" | "nikhil"} pose={pose || "shock"} /></div>
+          <div style={{ position: "absolute", right: 0, bottom: 0 }}><Person who={kind as "rahul" | "nikhil" | "aunty"} pose={pose || "shock"} /></div>
         </>
       ) : (
         <div style={{ position: "absolute", right: 60, top: 40, width: 560, height: 640, display: "flex", alignItems: "center", justifyContent: "center" }}>
