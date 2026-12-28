@@ -42,10 +42,7 @@
      "to": "s33"
     }
    ],
-   "opener": {
-    "text": "Loan pe likha 36%. Asli rate?",
-    "highlight": "Asli rate?"
-   }
+   "opener": null
   },
   {
    "id": "sh4",
