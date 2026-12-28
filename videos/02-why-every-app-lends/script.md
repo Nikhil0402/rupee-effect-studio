@@ -286,7 +286,7 @@ Pick: **1**, with **2** as the A/B test.
 
 1. "Poora **LAKH** Mila?" with a red −₹2,360, Rahul shocked at his phone
 2. "App Nahi, **AUNTY**" with the aunty stepping out of a phone
-3. "Yeh **NUMBER** Dekha?" with one highlighted KFS row
+3. "Yeh **RATE** Dekha?" with one highlighted KFS row
 
 ---
 

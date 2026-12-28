@@ -12,7 +12,10 @@
     "notes": "\"The voice over is good\" (voiceover v1), with the go for the animation up to the preview"
   },
   "g3": {
-    "approved": false
+    "approved": true,
+    "by": "Nikhil",
+    "at": "2026-12-28T19:37:00Z",
+    "notes": "\"That's good I approve this\" (reply to the preview post, which asked for approval for the final render)"
   },
   "g4": {
     "approved": false

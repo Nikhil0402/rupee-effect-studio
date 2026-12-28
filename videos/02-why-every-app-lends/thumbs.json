@@ -1,0 +1,45 @@
+{
+ "thumbs": [
+  {
+   "id": "t1",
+   "words": [
+    "Poora",
+    "LAKH",
+    "Mila?"
+   ],
+   "highlight": "LAKH",
+   "figure": "−₹2,360",
+   "visual": "rahul-shock"
+  },
+  {
+   "id": "t2",
+   "words": [
+    "App",
+    "Nahi,",
+    "AUNTY"
+   ],
+   "highlight": "AUNTY",
+   "visual": "aunty-smug"
+  },
+  {
+   "id": "t3",
+   "words": [
+    "Yeh",
+    "RATE",
+    "Dekha?"
+   ],
+   "highlight": "RATE",
+   "visual": "bill",
+   "rows": [
+    [
+     "Interest",
+     "36%"
+    ],
+    [
+     "APR",
+     "59.83%"
+    ]
+   ]
+  }
+ ]
+}
