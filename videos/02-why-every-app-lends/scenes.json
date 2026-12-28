@@ -15,11 +15,79 @@
     "[ON-SCREEN: 0:05 \"Account mein: ₹97,640\" in red]",
     "Retention: contradiction by 0:09, promise with a count by 0:26. **[LOOP 1 OPEN: baaki paisa kahan gaya?]** **[LOOP 2 OPEN: teesra number]**"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 1.18,
+     "props": {
+      "title": "Loan app",
+      "tone": "cost",
+      "size": 58,
+      "note": "Example",
+      "noteAt": 0.3,
+      "rows": [
+       {
+        "text": "Loan",
+        "value": "₹1,00,000",
+        "at": 0.1
+       },
+       {
+        "text": "Account mein",
+        "value": "₹97,640",
+        "tone": "cost",
+        "at": 2.56
+       }
+      ],
+      "carryOut": true
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "0:00"
+   "scriptTime": "0:00",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "camera": [
+     {
+      "shot": "sofa"
+     },
+     {
+      "at": 2.6,
+      "shot": "mid:rahul@left"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "sofa",
+       "pose": "phone",
+       "look": "phone",
+       "expr": "happy"
+      },
+      {
+       "at": 1.68,
+       "pose": "relax",
+       "look": "camera",
+       "expr": "happy"
+      },
+      {
+       "at": 3.06,
+       "pose": "phone",
+       "look": "phone"
+      },
+      {
+       "at": 4.24,
+       "expr": "shock"
+      },
+      {
+       "at": 5.16,
+       "look": "camera"
+      }
+     ]
+    },
+    "speaker": "none"
+   }
   },
   {
    "id": "s02",
@@ -28,11 +96,62 @@
    "notes": [
     "[ON-SCREEN: 0:08 \"EMI: poore ₹1,00,000 pe\"]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "props": {
+      "title": "Loan app",
+      "tone": "cost",
+      "size": 58,
+      "note": "Example",
+      "noteAt": -1,
+      "carryIn": true,
+      "rows": [
+       {
+        "text": "Loan",
+        "value": "₹1,00,000",
+        "at": -1
+       },
+       {
+        "text": "Account mein",
+        "value": "₹97,640",
+        "tone": "cost",
+        "at": -1
+       },
+       {
+        "text": "EMI",
+        "value": "₹1,00,000 pe",
+        "tone": "cost",
+        "at": 0.68
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "0:06"
+   "scriptTime": "0:06",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "continue": true,
+    "cast": {
+     "rahul": [
+      {
+       "at": 0.78,
+       "pose": "shrug",
+       "expr": "shock"
+      }
+     ]
+    },
+    "speaker": "none",
+    "mood": [
+     {
+      "at": 0.1,
+      "cold": 0.35
+     }
+    ]
+   }
   },
   {
    "id": "s03",
@@ -41,11 +160,140 @@
    "notes": [
     "[VISUAL: 0:10 Three soft notification cards float up beside him, one by one. Nikhil sits down next to him with chai. One slow camera move in]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "OfferRow",
+     "slot": "top",
+     "at": 0.1,
+     "until": 7.6,
+     "props": {
+      "items": [
+       {
+        "did": "Recharge kiya",
+        "icon": "✓",
+        "at": 0.2,
+        "offerAt": 1.08
+       },
+       {
+        "did": "Shopping ki",
+        "icon": "✓",
+        "at": 2.22,
+        "offerAt": 2.84
+       },
+       {
+        "did": "Dost ko paise",
+        "icon": "✓",
+        "at": 4.16,
+        "offerAt": 6.54
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "0:09"
+   "scriptTime": "0:09",
+   "room": {
+    "set": "app-lane",
+    "time": "evening",
+    "camera": [
+     {
+      "shot": "stage"
+     },
+     {
+      "at": 7.4,
+      "shot": "stage"
+     },
+     {
+      "at": 11.32,
+      "shot": "mid:rahul"
+     }
+    ],
+    "cast": {
+     "aunty": [
+      {
+       "mark": "stall-1",
+       "pose": "wave",
+       "expr": "happy",
+       "look": "camera"
+      }
+     ],
+     "aunty2": [
+      {
+       "mark": "stall-2",
+       "pose": "namaste",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 9.02,
+       "pose": "explain",
+       "look": "rahul"
+      }
+     ],
+     "aunty3": [
+      {
+       "mark": "stall-3",
+       "pose": "namaste",
+       "expr": "happy",
+       "look": "camera"
+      }
+     ],
+     "aunty4": [
+      {
+       "mark": "stall-4",
+       "pose": "wave",
+       "expr": "happy",
+       "look": "camera"
+      }
+     ],
+     "rahul": [
+      {
+       "mark": "off-left",
+       "pose": "phone",
+       "look": "phone",
+       "expr": "happy"
+      },
+      {
+       "at": 0.1,
+       "mark": "lane-left"
+      },
+      {
+       "at": 2.22,
+       "look": "right",
+       "expr": "neutral",
+       "pose": "rest"
+      },
+      {
+       "at": 3.86,
+       "mark": "lane"
+      },
+      {
+       "at": 6.54,
+       "expr": "worry",
+       "look": "camera"
+      },
+      {
+       "at": 9.32,
+       "look": "aunty2"
+      },
+      {
+       "at": 10.52,
+       "look": "camera",
+       "pose": "shrug",
+       "expr": "worry"
+      }
+     ]
+    },
+    "speaker": [
+     {
+      "who": "none"
+     },
+     {
+      "at": 9.22,
+      "who": "aunty2"
+     }
+    ]
+   }
   },
   {
    "id": "s04",
@@ -54,9 +302,35 @@
    "notes": [
     "[ON-SCREEN: 0:21 \"1 loan · 3 log · 3 number\" in yellow]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 2.08,
+     "props": {
+      "title": "Aaj ka hisaab",
+      "tone": "catch",
+      "size": 78,
+      "rows": [
+       {
+        "text": "1 loan",
+        "at": 0.28
+       },
+       {
+        "text": "3 log",
+        "at": 1.08
+       },
+       {
+        "text": "3 number",
+        "tone": "catch",
+        "at": 2.08
+       }
+      ],
+      "note": "Teesra number sabse zaroori",
+      "noteAt": 3.0799999999999996
+     }
+    }
+   ],
    "pauseAfter": 0.25,
    "loops": {
     "open": [
@@ -65,7 +339,57 @@
     ],
     "paid": []
    },
-   "scriptTime": "0:19"
+   "scriptTime": "0:19",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "camera": [
+     {
+      "shot": "seats-left-far"
+     },
+     {
+      "at": 8.9,
+      "shot": "seats-left"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "sofa",
+       "pose": "hold",
+       "hold": "cup",
+       "expr": "smug",
+       "look": "camera"
+      },
+      {
+       "at": 1.24,
+       "expr": "point"
+      },
+      {
+       "at": 2.18,
+       "look": "rahul"
+      },
+      {
+       "at": 5.26,
+       "look": "camera",
+       "expr": "happy"
+      }
+     ],
+     "rahul": [
+      {
+       "mark": "sofa-right",
+       "pose": "rest",
+       "expr": "worry",
+       "look": "nikhil"
+      },
+      {
+       "at": 6.78,
+       "look": "camera",
+       "expr": "happy"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s05",
@@ -76,11 +400,90 @@
     "[ON-SCREEN: 0:32 a WhatsApp-style card \"Goa Plan (2019 se pending)\"]",
     "Retention: jokes from situations Rahul knows; turn at 1:00. **[LOOP 3 OPEN: app ki terms wali line]**"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "GroupChat",
+     "slot": "right",
+     "at": 1.38,
+     "props": {
+      "title": "Goa Plan",
+      "sub": "2019 se pending",
+      "messages": [
+       {
+        "from": "Rohit",
+        "text": "Is baar pakka?",
+        "at": 0.4
+       },
+       {
+        "from": "Neha",
+        "text": "Tickets dekh li!",
+        "at": 1.9
+       },
+       {
+        "text": "Bag pack ho gaya",
+        "me": true,
+        "at": 3.0000000000000004
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "0:28"
+   "scriptTime": "0:28",
+   "room": {
+    "set": "flat",
+    "time": "evening",
+    "camera": [
+     {
+      "pos": [
+       -0.4,
+       1.4,
+       -0.7
+      ],
+      "look": [
+       -0.35,
+       1.15,
+       -4.3
+      ]
+     },
+     {
+      "at": 6.5,
+      "pos": [
+       -0.15,
+       1.38,
+       -1.1
+      ],
+      "look": [
+       -0.4,
+       1.16,
+       -4.3
+      ],
+      "tall": "mid:rahul"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "off-left",
+       "pose": "rest",
+       "hold": "suitcase",
+       "wear": "sunglasses",
+       "expr": "happy",
+       "look": "right"
+      },
+      {
+       "at": 0.1,
+       "mark": "rug-left"
+      },
+      {
+       "at": 4.14,
+       "pose": "relax",
+       "look": "camera"
+      }
+     ]
+    },
+    "speaker": "none"
+   }
   },
   {
    "id": "s06",
@@ -90,11 +493,54 @@
     "[VISUAL: 0:39 The offer banner fills the phone on the free side]",
     "[ON-SCREEN: 0:41 made-up banner \"Congratulations Rahul! ₹1,00,000 ready*\", with the asterisk in yellow]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "OfferBanner",
+     "slot": "right",
+     "at": 2.22,
+     "props": {
+      "greeting": "Congratulations Rahul!",
+      "amount": "₹1,00,000 ready*",
+      "amountAt": 1.6900000000000004,
+      "line": "Interest 14% se shuru",
+      "lineAt": 4.33,
+      "source": "Moneyview website: \"Starting from 14% per annum\""
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "0:36"
+   "scriptTime": "0:36",
+   "room": {
+    "set": "flat",
+    "time": "evening",
+    "continue": true,
+    "cast": {
+     "rahul": [
+      {
+       "at": 0.1,
+       "expr": "neutral",
+       "pose": "shrug"
+      },
+      {
+       "at": 1.74,
+       "pose": "phone",
+       "look": "phone",
+       "hold": "",
+       "holdLeft": "suitcase",
+       "wear": ""
+      },
+      {
+       "at": 2.91,
+       "expr": "happy"
+      },
+      {
+       "at": 5.22,
+       "look": "camera"
+      }
+     ]
+    },
+    "speaker": "none"
+   }
   },
   {
    "id": "s07",
@@ -103,11 +549,77 @@
    "notes": [
     "[ON-SCREEN: 0:46 \"14% se shuru\" with source tag \"Moneyview website: 'Starting from 14% per annum'\"]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 0.05,
+     "props": {
+      "tone": "fix",
+      "size": 56,
+      "rows": [
+       {
+        "text": "Bank ki line",
+        "at": 0.1,
+        "strike": true
+       },
+       {
+        "text": "Manager ke nakhre",
+        "at": 1.36,
+        "strike": true
+       },
+       {
+        "text": "Papa ka lecture",
+        "at": 2.8,
+        "strike": true
+       },
+       {
+        "text": "2 minute, 5 tap",
+        "tone": "fix",
+        "at": 3.92
+       },
+       {
+        "text": "Paisa account mein",
+        "tone": "fix",
+        "at": 5.72
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "0:45"
+   "scriptTime": "0:45",
+   "room": {
+    "set": "flat",
+    "time": "evening",
+    "continue": true,
+    "camera": [
+     {
+      "at": 6.5,
+      "shot": "mid:rahul@left"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "at": 0.2,
+       "look": "camera",
+       "expr": "smug"
+      },
+      {
+       "at": 3.92,
+       "pose": "phone",
+       "look": "phone",
+       "expr": "happy"
+      },
+      {
+       "at": 5.72,
+       "look": "camera"
+      }
+     ]
+    },
+    "speaker": "none"
+   }
   },
   {
    "id": "s08",
@@ -116,22 +628,123 @@
    "notes": [
     "[VISUAL: 0:56 Rahul bows to his phone; Nikhil raises one eyebrow]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "PhoneMock",
+     "slot": "left",
+     "at": 0.28,
+     "props": {
+      "screen": "message",
+      "title": "Loan app",
+      "body": "Rahul ji, namaste! Aap hamare liye bahut special hain. Aapka loan intezaar kar raha hai."
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "0:52"
+   "scriptTime": "0:52",
+   "room": {
+    "set": "flat",
+    "time": "evening",
+    "camera": [
+     {
+      "shot": "pair-right"
+     },
+     {
+      "at": 6.6,
+      "shot": "pair-right"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "sofa-right",
+       "pose": "phone",
+       "look": "phone",
+       "expr": "happy"
+      },
+      {
+       "at": 4.6,
+       "pose": "namaste",
+       "look": "down"
+      }
+     ],
+     "nikhil": [
+      {
+       "mark": "by-table",
+       "pose": "rest",
+       "look": "rahul",
+       "expr": "neutral"
+      },
+      {
+       "at": 4.0,
+       "look": "camera",
+       "expr": "smug",
+       "pose": "explain"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s09",
    "beat": "popular-story",
    "vo": "Aur yahi woh chahte hain ki aap sochein. Ki app aapko paisa de raha hai.",
    "notes": [],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 3.43,
+     "props": {
+      "tone": "catch",
+      "size": 74,
+      "rows": [
+       {
+        "text": "\"App mujhe paisa de raha hai\"",
+        "tone": "catch",
+        "at": 0.05
+       }
+      ],
+      "note": "Yahi sochte hain na aap?",
+      "noteAt": 0.8
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "0:58"
+   "scriptTime": "0:58",
+   "room": {
+    "set": "flat",
+    "time": "evening",
+    "continue": true,
+    "camera": [
+     {
+      "at": 4.8,
+      "shot": "mid:nikhil@left"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "at": 0.1,
+       "look": "camera",
+       "pose": "rest",
+       "expr": "point"
+      },
+      {
+       "at": 2.86,
+       "pose": "explain-left",
+       "expr": "smug"
+      }
+     ],
+     "rahul": [
+      {
+       "at": 0.2,
+       "pose": "rest",
+       "look": "nikhil"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s10",
@@ -141,9 +754,21 @@
     "[VISUAL: 1:05 A terms page slides in, one line blurred]",
     "[ON-SCREEN: 1:07 blurred line with a yellow \"?\"]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "ClauseSide",
+     "slot": "right",
+     "at": 1.56,
+     "props": {
+      "label": "EK PAYMENT APP KI TERMS",
+      "text": "\"a technology platform for display of Loan Facility offers\"",
+      "highlights": [],
+      "blurUntil": 60,
+      "question": true,
+      "fontSize": 54
+     }
+    }
+   ],
    "pauseAfter": 0.25,
    "loops": {
     "open": [
@@ -151,7 +776,42 @@
     ],
     "paid": []
    },
-   "scriptTime": "1:04"
+   "scriptTime": "1:04",
+   "room": {
+    "set": "flat",
+    "time": "evening",
+    "continue": true,
+    "camera": [
+     {
+      "at": 11.5,
+      "shot": "mid:nikhil@left"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "at": 0.1,
+       "pose": "explain-left",
+       "expr": "happy"
+      },
+      {
+       "at": 1.76,
+       "pose": "rest",
+       "look": "right",
+       "expr": "point"
+      },
+      {
+       "at": 5.42,
+       "look": "camera",
+       "pose": "explain-left"
+      },
+      {
+       "at": 9.38,
+       "expr": "smug"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s11",
@@ -163,15 +823,19 @@
    "layers": [
     {
      "c": "Sting",
-     "props": {},
-     "at": 0,
-     "slot": "full"
+     "slot": "full",
+     "props": {}
     }
    ],
-   "sounds": [],
-   "minDuration": 3,
    "pauseAfter": 0.25,
-   "scriptTime": "1:18"
+   "scriptTime": "1:18",
+   "sounds": [
+    {
+     "src": "sounds/sting.mp3",
+     "volume": 0.5
+    }
+   ],
+   "minDuration": 3
   },
   {
    "id": "s12",
@@ -183,9 +847,41 @@
     "[ON-SCREEN: 1:33 \"Google is not a party to such loan agreements\" in the same card]",
     "Retention: **[LOOP 3 PAID, 1:25]** Rehook to ₹2,360 at 2:50. **[LOOP 4 OPEN: app ko kitna milta hai?]**"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "ClauseSide",
+     "slot": "right",
+     "at": 1.16,
+     "until": 9.06,
+     "props": {
+      "label": "EK PAYMENT APP KI TERMS",
+      "text": "\"a technology platform for display of Loan Facility offers\"",
+      "highlights": [
+       "display of Loan Facility offers"
+      ],
+      "sweepAt": 3.16,
+      "fontSize": 48,
+      "source": "Google Pay Terms, Section 3",
+      "meaning": "Matlab: main sirf offer dikhata hoon",
+      "meaningAt": 5.8
+     }
+    },
+    {
+     "c": "ClauseSide",
+     "slot": "right",
+     "at": 9.16,
+     "props": {
+      "label": "EK PAYMENT APP KI TERMS",
+      "text": "\"Google is not a party to such loan agreements\"",
+      "highlights": [
+       "not a party"
+      ],
+      "sweepAt": 1.9399999999999995,
+      "fontSize": 54,
+      "source": "Google Pay Terms, Section 3"
+     }
+    }
+   ],
    "pauseAfter": 0.25,
    "loops": {
     "open": [],
@@ -193,7 +889,48 @@
      3
     ]
    },
-   "scriptTime": "1:23"
+   "scriptTime": "1:23",
+   "room": {
+    "set": "app-lane",
+    "time": "evening",
+    "camera": [
+     {
+      "shot": "full:nikhil@left"
+     },
+     {
+      "at": 3.6,
+      "shot": "mid:nikhil@left"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "lane-left",
+       "pose": "explain-left",
+       "expr": "point",
+       "look": "camera"
+      },
+      {
+       "at": 2.8,
+       "look": "right"
+      },
+      {
+       "at": 6.74,
+       "look": "camera",
+       "pose": "hold"
+      },
+      {
+       "at": 8.96,
+       "pose": "explain-left"
+      },
+      {
+       "at": 10.32,
+       "pose": "relax",
+       "expr": "shock"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s13",
@@ -203,10 +940,63 @@
     "[VISUAL: 1:36 A cheerful aunty (new character, saree, big handbag, phone in hand) takes a seat between Rahul and a lender in a suit (person1) and shows Rahul a photo: it is a stack of notes in a photo frame]"
    ],
    "layers": [],
-   "sounds": [],
-   "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "1:36"
+   "scriptTime": "1:36",
+   "room": {
+    "set": "drawing-room",
+    "time": "day",
+    "camera": [
+     {
+      "pos": [
+       0.35,
+       1.5,
+       -0.55
+      ],
+      "look": [
+       0,
+       1.28,
+       -4.2
+      ]
+     },
+     {
+      "at": 3.4,
+      "pos": [
+       0.2,
+       1.5,
+       -0.95
+      ],
+      "look": [
+       0,
+       1.36,
+       -4.2
+      ],
+      "tall": "mid:aunty"
+     }
+    ],
+    "cast": {
+     "aunty": [
+      {
+       "mark": "front",
+       "pose": "namaste",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 2.54,
+       "pose": "wave"
+      }
+     ]
+    },
+    "speaker": "none",
+    "tags": [
+     {
+      "who": "aunty",
+      "text": "App = Rishte wali aunty",
+      "tone": "catch",
+      "at": 1.88
+     }
+    ]
+   }
   },
   {
    "id": "s14",
@@ -214,10 +1004,99 @@
    "vo": "Socho. Aunty photo dikhati hai. \"Beta, bahut achha rishta hai, haath se nikal jaayega!\" Dono taraf baat karati hai. Rishta pakka, aunty khush. Par shaadi kiske saath nibhani hai? Aunty ke saath toh nahi!",
    "notes": [],
    "layers": [],
-   "sounds": [],
-   "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "1:38"
+   "scriptTime": "1:38",
+   "room": {
+    "set": "drawing-room",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "wide"
+     },
+     {
+      "at": 6.5,
+      "shot": "trio"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "seat-left",
+       "pose": "rest",
+       "expr": "happy",
+       "look": "aunty"
+      },
+      {
+       "at": 4.46,
+       "expr": "shock"
+      },
+      {
+       "at": 5.4,
+       "expr": "happy"
+      },
+      {
+       "at": 9.14,
+       "look": "camera",
+       "expr": "worry"
+      },
+      {
+       "at": 10.82,
+       "look": "aunty",
+       "expr": "shock"
+      }
+     ],
+     "aunty": [
+      {
+       "mark": "seat-mid",
+       "pose": "show-left",
+       "holdLeft": "frame",
+       "expr": "happy",
+       "look": "rahul"
+      },
+      {
+       "at": 5.4,
+       "pose": "explain",
+       "holdLeft": "",
+       "look": "lender"
+      },
+      {
+       "at": 6.18,
+       "look": "rahul"
+      },
+      {
+       "at": 7.38,
+       "pose": "namaste",
+       "look": "camera",
+       "expr": "happy"
+      },
+      {
+       "at": 8.96,
+       "expr": "smug",
+       "pose": "rest"
+      }
+     ],
+     "lender": [
+      {
+       "mark": "seat-right",
+       "shade": true,
+       "look": "left"
+      }
+     ]
+    },
+    "speaker": [
+     {
+      "who": "none"
+     },
+     {
+      "at": 1.95,
+      "who": "aunty"
+     },
+     {
+      "at": 5.300000000000001,
+      "who": "none"
+     }
+    ]
+   }
   },
   {
    "id": "s15",
@@ -227,11 +1106,110 @@
     "[VISUAL: 1:55 Name cards settle under each person]",
     "[ON-SCREEN: 1:57 \"Aap · App (aunty) · Lender\"]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteWide",
+     "slot": "top",
+     "at": 6.3,
+     "props": {
+      "title": "Lender kaun?",
+      "size": 52,
+      "tone": "catch",
+      "across": true,
+      "rows": [
+       {
+        "text": "Paisa uska",
+        "at": 1.78
+       },
+       {
+        "text": "EMI usko",
+        "at": 3.0
+       },
+       {
+        "text": "Naam? Padha hi nahi",
+        "tone": "catch",
+        "at": 4.74
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "1:51"
+   "scriptTime": "1:51",
+   "room": {
+    "set": "drawing-room",
+    "time": "day",
+    "continue": true,
+    "camera": [
+     {
+      "at": 3.2,
+      "shot": "stage-close"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "at": 0.1,
+       "look": "camera",
+       "expr": "neutral",
+       "pose": "rest"
+      },
+      {
+       "at": 9.3,
+       "look": "lender",
+       "expr": "worry"
+      }
+     ],
+     "aunty": [
+      {
+       "at": 0.1,
+       "look": "camera",
+       "expr": "happy"
+      },
+      {
+       "at": 2.86,
+       "pose": "wave"
+      },
+      {
+       "at": 0.46,
+       "pose": "rest",
+       "look": "lender"
+      }
+     ],
+     "lender": [
+      {
+       "at": 0.46,
+       "shade": false,
+       "look": "camera",
+       "expr": "neutral"
+      },
+      {
+       "at": 8.08,
+       "expr": "smug",
+       "pose": "show"
+      }
+     ]
+    },
+    "speaker": "none",
+    "tags": [
+     {
+      "who": "rahul",
+      "text": "1. Aap",
+      "at": 1.64
+     },
+     {
+      "who": "aunty",
+      "text": "2. App (aunty)",
+      "at": 2.96
+     },
+     {
+      "who": "lender",
+      "text": "3. Lender",
+      "tone": "catch",
+      "at": 5.22
+     }
+    ]
+   }
   },
   {
    "id": "s16",
@@ -242,22 +1220,260 @@
     "[ON-SCREEN: 2:12 \"only provides a platform to facilitate money lending by Regulated Entities\" with source tag \"Flipkart app listing, SuperMoney\"]",
     "[ON-SCREEN: 2:20 \"Lender → seedha aapka account\" with source tag \"RBI, NBFC Credit Facilities Directions 2025, para 10(1)\"]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "ClauseWide",
+     "slot": "top",
+     "at": 2.24,
+     "until": 6.8,
+     "props": {
+      "label": "SHOPPING APP KI LISTING",
+      "text": "\"only provides a platform to facilitate money lending by Regulated Entities\"",
+      "highlights": [
+       "only provides a platform"
+      ],
+      "sweepAt": 0.9,
+      "source": "Flipkart app listing, SuperMoney",
+      "fontSize": 46
+     }
+    },
+    {
+     "c": "NoteWide",
+     "slot": "top",
+     "at": 14.2,
+     "props": {
+      "tone": "fix",
+      "size": 66,
+      "rows": [
+       {
+        "text": "Lender ka naam zaroor padho",
+        "tone": "fix",
+        "at": 0.1,
+        "tick": true
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "2:03"
+   "scriptTime": "2:03",
+   "room": {
+    "set": "drawing-room",
+    "time": "day",
+    "camera": [
+     {
+      "pos": [
+       -0.3,
+       1.5,
+       0.4
+      ],
+      "look": [
+       -0.25,
+       1.62,
+       -4.6
+      ],
+      "tall": "stage"
+     },
+     {
+      "at": 16.9,
+      "pos": [
+       -0.3,
+       1.5,
+       0.15
+      ],
+      "look": [
+       -0.3,
+       1.6,
+       -4.6
+      ],
+      "tall": "stage"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "left",
+       "pose": "explain",
+       "expr": "point",
+       "look": "camera"
+      },
+      {
+       "at": 6.5,
+       "pose": "rest",
+       "look": "right"
+      },
+      {
+       "at": 14.0,
+       "look": "camera",
+       "pose": "explain"
+      }
+     ],
+     "aunty": [
+      {
+       "mark": "seat-mid",
+       "pose": "rest",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 6.5,
+       "expr": "smug",
+       "look": "lender"
+      },
+      {
+       "at": 12.42,
+       "pose": "show",
+       "look": "camera",
+       "expr": "happy"
+      }
+     ],
+     "lender": [
+      {
+       "mark": "seat-right",
+       "pose": "rest",
+       "expr": "neutral",
+       "look": "camera"
+      },
+      {
+       "at": 12.62,
+       "expr": "shock",
+       "look": "aunty"
+      },
+      {
+       "at": 14.0,
+       "look": "camera",
+       "expr": "smug"
+      }
+     ]
+    },
+    "tags": [
+     {
+      "who": "aunty",
+      "text": "App",
+      "at": 0.2,
+      "until": 14.0
+     },
+     {
+      "who": "lender",
+      "text": "Lender",
+      "at": 0.4,
+      "until": 6.5
+     },
+     {
+      "who": "lender",
+      "text": "Aunty ka beta!",
+      "tone": "catch",
+      "at": 12.42,
+      "until": 14.0
+     }
+    ]
+   }
   },
   {
    "id": "s17",
    "beat": "machine",
    "vo": "Aur RBI ka rule bhi dekho. Aam taur pe loan ka paisa lender se seedha aapke account mein aana chahiye, app ke account se ghoom ke nahi.",
    "notes": [],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteWide",
+     "slot": "top",
+     "at": 1.58,
+     "props": {
+      "tone": "fix",
+      "size": 58,
+      "title": "RBI ka rule",
+      "rows": [
+       {
+        "text": "Lender se seedha aapke account mein",
+        "tone": "fix",
+        "at": 1.9
+       }
+      ],
+      "source": "RBI, NBFC Credit Facilities Directions 2025, para 10(1)"
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "2:21"
+   "scriptTime": "2:21",
+   "room": {
+    "set": "drawing-room",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "stage-close"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "seat-left",
+       "pose": "phone",
+       "look": "phone",
+       "expr": "neutral"
+      },
+      {
+       "at": 4.38,
+       "expr": "happy",
+       "look": "camera"
+      }
+     ],
+     "aunty": [
+      {
+       "mark": "seat-mid",
+       "pose": "rest",
+       "expr": "happy",
+       "look": "lender"
+      },
+      {
+       "at": 3.98,
+       "look": "rahul",
+       "expr": "worry"
+      },
+      {
+       "at": 6.0,
+       "look": "camera",
+       "expr": "smug"
+      }
+     ],
+     "lender": [
+      {
+       "mark": "seat-right",
+       "pose": "show-left",
+       "holdLeft": "notes",
+       "expr": "happy",
+       "look": "rahul"
+      },
+      {
+       "at": 4.38,
+       "holdLeft": "",
+       "pose": "rest"
+      }
+     ]
+    },
+    "speaker": "none",
+    "tags": [
+     {
+      "who": "rahul",
+      "text": "Aap",
+      "at": 0.1
+     },
+     {
+      "who": "lender",
+      "text": "Lender",
+      "at": 0.1
+     }
+    ],
+    "flows": [
+     {
+      "from": "lender",
+      "to": "rahul",
+      "text": "Loan ka paisa",
+      "at": 3.34,
+      "tone": "fix"
+     }
+    ]
+   }
   },
   {
    "id": "s18",
@@ -266,11 +1482,137 @@
    "notes": [
     "[VISUAL: 2:35 The aunty smiles at the camera and quietly closes her handbag]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteWide",
+     "slot": "top",
+     "at": 0.1,
+     "until": 3.8,
+     "props": {
+      "tone": "catch",
+      "size": 50,
+      "across": true,
+      "rows": [
+       {
+        "text": "Paisa",
+        "value": "Lender ka",
+        "tone": "catch",
+        "at": 0.1
+       },
+       {
+        "text": "Agreement",
+        "value": "Lender ka",
+        "tone": "catch",
+        "at": 1.32
+       },
+       {
+        "text": "EMI",
+        "value": "Lender ki",
+        "tone": "catch",
+        "at": 2.4
+       }
+      ]
+     }
+    },
+    {
+     "c": "NoteWide",
+     "slot": "top",
+     "at": 3.9,
+     "props": {
+      "tone": "catch",
+      "size": 68,
+      "across": true,
+      "rows": [
+       {
+        "text": "Itni mehnat",
+        "at": 0.8
+       },
+       {
+        "text": "muft mein?",
+        "tone": "catch",
+        "at": 4.72
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "2:31"
+   "scriptTime": "2:31",
+   "room": {
+    "set": "app-lane",
+    "time": "evening",
+    "camera": [
+     {
+      "pos": [
+       -1.7,
+       1.5,
+       1.5
+      ],
+      "look": [
+       -1.75,
+       1.9,
+       -4.6
+      ]
+     },
+     {
+      "at": 9.2,
+      "pos": [
+       1.7,
+       1.5,
+       1.5
+      ],
+      "look": [
+       1.75,
+       1.9,
+       -4.6
+      ],
+      "tall": "wide"
+     }
+    ],
+    "cast": {
+     "aunty": [
+      {
+       "mark": "stall-1",
+       "pose": "wave",
+       "expr": "happy",
+       "look": "camera"
+      }
+     ],
+     "aunty2": [
+      {
+       "mark": "stall-2",
+       "pose": "namaste",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 3.7,
+       "pose": "wave"
+      }
+     ],
+     "aunty3": [
+      {
+       "mark": "stall-3",
+       "pose": "explain",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 5.96,
+       "pose": "wave"
+      }
+     ],
+     "aunty4": [
+      {
+       "mark": "stall-4",
+       "pose": "wave",
+       "expr": "happy",
+       "look": "camera"
+      }
+     ]
+    },
+    "speaker": "none"
+   }
   },
   {
    "id": "s19",
@@ -279,20 +1621,101 @@
    "notes": [
     "[ON-SCREEN: 2:42 \"Aunty ki fee = ?\" in yellow]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 0.15,
+     "props": {
+      "tone": "catch",
+      "size": 84,
+      "rows": [
+       {
+        "text": "Aunty ki fee",
+        "value": "?",
+        "tone": "catch",
+        "at": 0.05
+       }
+      ],
+      "carryOut": true
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "2:40"
+   "scriptTime": "2:40",
+   "room": {
+    "set": "drawing-room",
+    "time": "evening",
+    "camera": [
+     {
+      "shot": "mid:aunty@left"
+     }
+    ],
+    "cast": {
+     "aunty": [
+      {
+       "mark": "seat-mid",
+       "pose": "hold",
+       "hold": "handbag-open",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 1.22,
+       "hold": "handbag",
+       "expr": "smug",
+       "look": "right"
+      }
+     ]
+    },
+    "speaker": "none"
+   }
   },
   {
    "id": "s20",
    "beat": "machine",
    "vo": "Aunty ki fee kitni hai, woh number bhi mila hai. Ek company ne khud apne investors ko bataya tha. Us pe aate hain. Lekin pehle, aapke do hazaar teen sau saath rupaye dhoondhte hain.",
    "notes": [],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "until": 6.53,
+     "props": {
+      "tone": "catch",
+      "size": 84,
+      "carryIn": true,
+      "rows": [
+       {
+        "text": "Aunty ki fee",
+        "value": "?",
+        "tone": "catch",
+        "at": -1
+       }
+      ],
+      "note": "Company ne khud investors ko bataya tha",
+      "noteAt": 3.54
+     }
+    },
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 6.58,
+     "props": {
+      "title": "Pehle yeh dhoondhte hain",
+      "tone": "cost",
+      "size": 92,
+      "rows": [
+       {
+        "text": "Gayab",
+        "value": "₹2,360",
+        "tone": "cost",
+        "at": 1.33
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
    "loops": {
     "open": [
@@ -301,7 +1724,36 @@
     "paid": []
    },
    "rehook": true,
-   "scriptTime": "2:43"
+   "scriptTime": "2:43",
+   "room": {
+    "set": "drawing-room",
+    "time": "evening",
+    "continue": true,
+    "camera": [
+     {
+      "at": 9.8,
+      "shot": "mid:aunty@left"
+     }
+    ],
+    "cast": {
+     "aunty": [
+      {
+       "at": 0.2,
+       "look": "camera",
+       "expr": "smug"
+      },
+      {
+       "at": 4.06,
+       "expr": "worry"
+      },
+      {
+       "at": 6.48,
+       "expr": "happy"
+      }
+     ]
+    },
+    "speaker": "none"
+   }
   },
   {
    "id": "s21",
@@ -311,11 +1763,54 @@
     "[VISUAL: 2:56 Flat, night. Clause card settles on the free side; Rahul leans in]",
     "Retention: **[LOOP 1 PAID, 3:12]** \"Shuruaat hai\" pushes to the next number."
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "left",
+     "at": 0.1,
+     "props": {
+      "title": "FINE PRINT SCAN",
+      "tone": "catch",
+      "size": 64,
+      "rows": [
+       {
+        "text": "Number 1",
+        "at": 0.71
+       },
+       {
+        "text": "Haath mein kitna aaya?",
+        "tone": "catch",
+        "at": 1.78
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "2:55"
+   "scriptTime": "2:55",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "camera": [
+     {
+      "shot": "window"
+     },
+     {
+      "at": 3.0,
+      "shot": "mid:nikhil@right"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "window",
+       "pose": "show-left",
+       "expr": "point",
+       "look": "camera"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s22",
@@ -324,11 +1819,53 @@
    "notes": [
     "[ON-SCREEN: 2:59 \"Starts at 2% of the approved loan amount\" and \"will be deducted from your loan amount\", yellow on \"deducted\", source tag \"Moneyview website\". Then \"Matlab: fee pehle hi kat jaayegi\"]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "ClauseSide",
+     "slot": "left",
+     "at": 0.14,
+     "props": {
+      "label": "CLAUSE 1 · PROCESSING FEE",
+      "text": "\"Starts at 2% of the approved loan amount\" … \"will be deducted from your loan amount\"",
+      "highlights": [
+       "deducted"
+      ],
+      "sweepAt": 5.1,
+      "fontSize": 44,
+      "source": "Moneyview website",
+      "meaning": "Matlab: fee pehle hi kat jaayegi",
+      "meaningAt": 7.0
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "2:58"
+   "scriptTime": "2:58",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "continue": true,
+    "camera": [
+     {
+      "at": 9.2,
+      "shot": "mid:nikhil@right"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "at": 0.1,
+       "pose": "explain-left",
+       "look": "left"
+      },
+      {
+       "at": 7.1,
+       "look": "camera",
+       "pose": "shrug",
+       "expr": "smug"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s23",
@@ -338,9 +1875,29 @@
     "[VISUAL: 3:15 A pizza box opens on the table, one slice missing; Rahul looks at the box, then at the door]",
     "[ON-SCREEN: 3:12 ₹ meter ₹0 → ₹2,000 → ₹2,360 in red]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "RupeeMeter",
+     "slot": "left",
+     "at": 0.1,
+     "props": {
+      "label": "Number 1: fee",
+      "steps": [
+       {
+        "value": 2000,
+        "at": 0.62,
+        "label": "2% processing fee"
+       },
+       {
+        "value": 2360,
+        "at": 2.0,
+        "label": "+ 18% GST"
+       }
+      ],
+      "formula": "Loan: ₹1,00,000"
+     }
+    }
+   ],
    "pauseAfter": 0.25,
    "loops": {
     "open": [],
@@ -348,18 +1905,145 @@
      1
     ]
    },
-   "scriptTime": "3:10"
+   "scriptTime": "3:10",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "camera": [
+     {
+      "shot": "mid:rahul@right"
+     },
+     {
+      "at": 7.6,
+      "shot": "mid:rahul@right"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "sofa",
+       "pose": "phone",
+       "look": "phone",
+       "expr": "neutral"
+      },
+      {
+       "at": 2.73,
+       "expr": "worry"
+      },
+      {
+       "at": 3.3,
+       "look": "camera",
+       "expr": "shock"
+      }
+     ]
+    },
+    "speaker": "none"
+   }
   },
   {
    "id": "s24",
    "beat": "fine-print",
    "vo": "Yeh toh waisa hua, pizza order kiya, delivery wala ek slice kha ke aaya, aur bill poore pizza ka!",
    "notes": [],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteWide",
+     "slot": "top",
+     "at": 3.72,
+     "props": {
+      "tone": "cost",
+      "size": 62,
+      "rows": [
+       {
+        "text": "1 slice raaste mein gayab",
+        "at": 0.05
+       },
+       {
+        "text": "Bill: poore pizza ka",
+        "tone": "cost",
+        "at": 1.5
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "3:18"
+   "scriptTime": "3:18",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "camera": [
+     {
+      "pos": [
+       0.3,
+       1.5,
+       0.35
+      ],
+      "look": [
+       0.5,
+       1.72,
+       -4.1
+      ]
+     },
+     {
+      "at": 6.9,
+      "pos": [
+       0.45,
+       1.5,
+       0.1
+      ],
+      "look": [
+       0.55,
+       1.7,
+       -4.1
+      ],
+      "tall": "two"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "rug",
+       "pose": "rest",
+       "expr": "happy",
+       "look": "right"
+      },
+      {
+       "at": 3.16,
+       "look": "delivery"
+      },
+      {
+       "at": 4.08,
+       "expr": "shock"
+      },
+      {
+       "at": 5.52,
+       "look": "camera",
+       "expr": "worry",
+       "pose": "shrug"
+      }
+     ],
+     "delivery": [
+      {
+       "mark": "off-right",
+       "pose": "hold",
+       "hold": "pizza:1",
+       "expr": "happy",
+       "look": "left"
+      },
+      {
+       "at": 0.3,
+       "mark": "by-table"
+      },
+      {
+       "at": 4.44,
+       "expr": "smug",
+       "look": "camera"
+      }
+     ]
+    },
+    "speaker": "none"
+   }
   },
   {
    "id": "s25",
@@ -370,11 +2054,84 @@
     "[ON-SCREEN: 3:31 \"around 2% to 5% of the loan amount and GST\", source tag \"Airtel website\"]",
     "[ON-SCREEN: 3:33 \"5% + GST = ₹5,900\" in red]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "ClauseSide",
+     "slot": "right",
+     "at": 1.8,
+     "until": 7.37,
+     "props": {
+      "label": "RECHARGE APP KI WEBSITE",
+      "text": "\"around 2% to 5% of the loan amount and GST\"",
+      "highlights": [
+       "2% to 5%"
+      ],
+      "sweepAt": 2.08,
+      "fontSize": 52,
+      "source": "Airtel website"
+     }
+    },
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 7.42,
+     "props": {
+      "tone": "cost",
+      "size": 86,
+      "rows": [
+       {
+        "text": "5% + GST",
+        "value": "₹5,900",
+        "tone": "cost",
+        "at": 0.2
+       }
+      ],
+      "note": "₹1,00,000 ke loan pe",
+      "noteAt": 0.6
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "3:25"
+   "scriptTime": "3:25",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "camera": [
+     {
+      "shot": "mid:rahul@left"
+     },
+     {
+      "at": 11.5,
+      "shot": "mid:rahul@left"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "beside",
+       "pose": "hold",
+       "hold": "pizza:1",
+       "expr": "worry",
+       "look": "down"
+      },
+      {
+       "at": 2.71,
+       "look": "right"
+      },
+      {
+       "at": 7.32,
+       "look": "camera",
+       "expr": "shock"
+      },
+      {
+       "at": 10.46,
+       "hold": "pizza:2",
+       "look": "down"
+      }
+     ]
+    },
+    "speaker": "none"
+   }
   },
   {
    "id": "s26",
@@ -385,12 +2142,96 @@
     "[ON-SCREEN: 3:39 \"KFS = Key Fact Statement\"]",
     "Retention: mode change near halfway; guess-the-number."
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 2.55,
+     "props": {
+      "tone": "catch",
+      "size": 60,
+      "rows": [
+       {
+        "text": "Key Fact Statement",
+        "at": 0.05
+       },
+       {
+        "text": "Short mein: KFS",
+        "at": 2.58
+       },
+       {
+        "text": "Loan ki kundli",
+        "tone": "catch",
+        "at": 4.72
+       }
+      ],
+      "note": "Kundli dekhe bina rishta?",
+      "noteAt": 6.159999999999999
+     }
+    }
+   ],
    "pauseAfter": 0.25,
    "modeChange": true,
-   "scriptTime": "3:36"
+   "scriptTime": "3:36",
+   "room": {
+    "set": "drawing-room",
+    "time": "day",
+    "camera": [
+     {
+      "pos": [
+       -0.75,
+       1.42,
+       0.05
+      ],
+      "look": [
+       -0.5,
+       1.14,
+       -4.4
+      ],
+      "tall": "pair-left"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "left",
+       "pose": "rest",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 0.66,
+       "pose": "hold",
+       "hold": "scroll",
+       "expr": "point"
+      },
+      {
+       "at": 10.46,
+       "look": "rahul",
+       "expr": "smug"
+      }
+     ],
+     "rahul": [
+      {
+       "mark": "seat-left",
+       "pose": "phone",
+       "look": "phone",
+       "expr": "neutral"
+      },
+      {
+       "at": 0.86,
+       "pose": "rest",
+       "look": "nikhil"
+      },
+      {
+       "at": 10.46,
+       "look": "camera",
+       "expr": "shock"
+      }
+     ]
+    },
+    "speaker": "nikhil"
+   }
   },
   {
    "id": "s27",
@@ -402,11 +2243,73 @@
     "[ON-SCREEN: 3:49 \"Interest rate: 36%\"]",
     "[ON-SCREEN: 3:54 \"Guess karo: asli rate?\"]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "KfsPage",
+     "slot": "right",
+     "at": 2.1,
+     "props": {
+      "note": "Sample, illustrative values",
+      "source": "Komac Investments (KIFPL), specimen",
+      "rows": [
+       {
+        "text": "Loan",
+        "value": "₹20,000",
+        "at": 3.58
+       },
+       {
+        "text": "Samay",
+        "value": "7 mahine",
+        "at": 4.34
+       },
+       {
+        "text": "Interest rate",
+        "value": "36%",
+        "at": 7.72
+       }
+      ],
+      "carryOut": true
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "3:46"
+   "scriptTime": "3:46",
+   "room": {
+    "set": "drawing-room",
+    "time": "day",
+    "continue": true,
+    "cast": {
+     "nikhil": [
+      {
+       "at": 0.1,
+       "look": "camera",
+       "pose": "show",
+       "hold": "",
+       "expr": "point"
+      },
+      {
+       "at": 5.68,
+       "look": "right"
+      },
+      {
+       "at": 9.92,
+       "look": "camera"
+      }
+     ],
+     "rahul": [
+      {
+       "at": 0.1,
+       "look": "right",
+       "expr": "neutral"
+      },
+      {
+       "at": 9.92,
+       "expr": "happy"
+      }
+     ]
+    },
+    "speaker": "nikhil"
+   }
   },
   {
    "id": "s28",
@@ -416,22 +2319,141 @@
     "[VISUAL: 3:59 The APR row lights up]",
     "[ON-SCREEN: 3:59 \"APR: 59.83%\" in yellow]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "KfsPage",
+     "slot": "right",
+     "props": {
+      "note": "Sample, illustrative values",
+      "source": "Komac Investments (KIFPL), specimen",
+      "carryIn": true,
+      "carryOut": true,
+      "ring": 3,
+      "ringAt": 0.18,
+      "ask": "Guess karo!",
+      "rows": [
+       {
+        "text": "Loan",
+        "value": "₹20,000",
+        "at": -1
+       },
+       {
+        "text": "Samay",
+        "value": "7 mahine",
+        "at": -1
+       },
+       {
+        "text": "Interest rate",
+        "value": "36%",
+        "at": -1
+       },
+       {
+        "text": "APR (asli rate)",
+        "value": "59.83%",
+        "at": 1.42,
+        "revealAt": 60
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "3:58"
+   "scriptTime": "3:58",
+   "room": {
+    "set": "drawing-room",
+    "time": "day",
+    "continue": true,
+    "cast": {
+     "nikhil": [
+      {
+       "at": 0.1,
+       "pose": "explain",
+       "expr": "happy",
+       "look": "camera"
+      }
+     ],
+     "rahul": [
+      {
+       "at": 2.34,
+       "look": "up",
+       "expr": "worry"
+      }
+     ]
+    },
+    "speaker": "nikhil"
+   }
   },
   {
    "id": "s29",
    "beat": "mode-change",
    "vo": "[shocked] Unsath point eight three percent! Lagbhag saath!",
    "notes": [],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "KfsPage",
+     "slot": "right",
+     "props": {
+      "note": "Sample, illustrative values",
+      "source": "Komac Investments (KIFPL), specimen",
+      "carryIn": true,
+      "carryOut": true,
+      "rows": [
+       {
+        "text": "Loan",
+        "value": "₹20,000",
+        "at": -1
+       },
+       {
+        "text": "Samay",
+        "value": "7 mahine",
+        "at": -1
+       },
+       {
+        "text": "Interest rate",
+        "value": "36%",
+        "at": -1
+       },
+       {
+        "text": "APR (asli rate)",
+        "value": "59.83%",
+        "at": -1,
+        "revealAt": 0.05,
+        "markAt": 0.2
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "4:02"
+   "scriptTime": "4:02",
+   "room": {
+    "set": "drawing-room",
+    "time": "day",
+    "continue": true,
+    "cast": {
+     "nikhil": [
+      {
+       "at": 0.02,
+       "pose": "shrug",
+       "expr": "shock"
+      }
+     ],
+     "rahul": [
+      {
+       "at": 0.02,
+       "expr": "shock",
+       "look": "camera"
+      }
+     ]
+    },
+    "speaker": "nikhil",
+    "mood": [
+     {
+      "at": 0.05,
+      "cold": 0.3
+     }
+    ]
+   }
   },
   {
    "id": "s30",
@@ -440,33 +2462,218 @@
    "notes": [
     "[ON-SCREEN: 4:07 \"Mila ₹18,584 · Dena ₹22,470 · Kharcha ₹3,886\" in red]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "KfsPage",
+     "slot": "right",
+     "props": {
+      "note": "Sample, illustrative values",
+      "source": "Komac Investments (KIFPL), specimen",
+      "carryIn": true,
+      "rows": [
+       {
+        "text": "Loan",
+        "value": "₹20,000",
+        "at": -1
+       },
+       {
+        "text": "Samay",
+        "value": "7 mahine",
+        "at": -1
+       },
+       {
+        "text": "Interest rate",
+        "value": "36%",
+        "at": -1,
+        "markAt": 2.14
+       },
+       {
+        "text": "APR (asli rate)",
+        "value": "59.83%",
+        "at": -1,
+        "markAt": -1
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "4:05"
+   "scriptTime": "4:05",
+   "room": {
+    "set": "drawing-room",
+    "time": "day",
+    "continue": true,
+    "camera": [
+     {
+      "at": 3.4,
+      "shot": "pair-left"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "at": 0.1,
+       "pose": "balance",
+       "expr": "smug"
+      }
+     ],
+     "rahul": [
+      {
+       "at": 2.14,
+       "look": "nikhil",
+       "expr": "worry"
+      }
+     ]
+    },
+    "speaker": "nikhil"
+   }
   },
   {
    "id": "s31",
    "beat": "mode-change",
    "vo": "Rupaye mein dekho. Account mein aaye atharah hazaar paanch sau chaurasi. Wapas dene hain, baais hazaar chaar sau sattar. Yaani saat mahine ka kharcha, teen hazaar aath sau chhiyaasi rupaye.",
    "notes": [],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 1.06,
+     "props": {
+      "title": "₹20,000 ka loan, 7 mahine",
+      "tone": "cost",
+      "size": 66,
+      "rows": [
+       {
+        "text": "Mila",
+        "value": "₹18,584",
+        "at": 0.82
+       },
+       {
+        "text": "Dena",
+        "value": "₹22,470",
+        "at": 4.28
+       },
+       {
+        "text": "Kharcha",
+        "value": "₹3,886",
+        "tone": "cost",
+        "at": 8.06
+       }
+      ],
+      "note": "Fees bhi isi mein hain",
+      "noteAt": 8.860000000000001,
+      "source": "wahi sample KFS"
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "4:08"
+   "scriptTime": "4:08",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "camera": [
+     {
+      "shot": "seats-left"
+     },
+     {
+      "at": 11,
+      "shot": "seats-left-far"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "sofa",
+       "pose": "explain",
+       "expr": "point",
+       "look": "camera"
+      },
+      {
+       "at": 7.26,
+       "look": "rahul"
+      }
+     ],
+     "rahul": [
+      {
+       "mark": "sofa-right",
+       "pose": "hold",
+       "hold": "scroll",
+       "look": "down",
+       "expr": "neutral"
+      },
+      {
+       "at": 8.52,
+       "look": "camera",
+       "expr": "worry"
+      },
+      {
+       "at": 9.22,
+       "expr": "shock"
+      }
+     ]
+    },
+    "speaker": "nikhil"
+   }
   },
   {
    "id": "s32",
    "beat": "mode-change",
    "vo": "Banner pe kaunsa number dikhta hai? Aap samajhdaar ho.",
    "notes": [],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 0.05,
+     "props": {
+      "title": "Banner pe kaunsa?",
+      "tone": "catch",
+      "size": 88,
+      "rows": [
+       {
+        "text": "36%",
+        "at": 0.1
+       },
+       {
+        "text": "ya 59.83%?",
+        "tone": "catch",
+        "at": 0.5
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "4:19"
+   "scriptTime": "4:19",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "continue": true,
+    "camera": [
+     {
+      "at": 2.9,
+      "shot": "seats-left"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "at": 0.05,
+       "expr": "smug",
+       "look": "camera",
+       "pose": "shrug"
+      }
+     ],
+     "rahul": [
+      {
+       "at": 0.3,
+       "expr": "neutral",
+       "look": "nikhil"
+      }
+     ]
+    },
+    "speaker": "nikhil"
+   }
   },
   {
    "id": "s33",
@@ -477,22 +2684,141 @@
     "[ON-SCREEN: 4:25 \"Annual Percentage Rate (APR) is the annual cost of credit to the borrower which includes interest rate and all other charges…\", source tag \"RBI, KFS circular, 15 Apr 2024, para 3(c)\"]",
     "Retention: **[LOOP 2 PAID, 4:52]**"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "ClauseSide",
+     "slot": "right",
+     "at": 1.38,
+     "props": {
+      "label": "APR = SAAL KA POORA KHARCHA",
+      "text": "\"Annual Percentage Rate (APR) is the annual cost of credit to the borrower which includes interest rate and all other charges…\"",
+      "highlights": [
+       "interest rate and all other charges"
+      ],
+      "sweepAt": 1.8400000000000003,
+      "fontSize": 41,
+      "source": "RBI, KFS circular, 15 Apr 2024, para 3(c)"
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "4:22"
+   "scriptTime": "4:22",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "camera": [
+     {
+      "shot": "pair-left"
+     },
+     {
+      "at": 7.6,
+      "shot": "pair-left"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "rug-left",
+       "pose": "hold",
+       "hold": "apr",
+       "expr": "point",
+       "look": "camera"
+      },
+      {
+       "at": 3.22,
+       "look": "rahul"
+      }
+     ],
+     "rahul": [
+      {
+       "mark": "sofa",
+       "pose": "rest",
+       "expr": "neutral",
+       "look": "nikhil"
+      },
+      {
+       "at": 6.56,
+       "expr": "happy"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s34",
    "beat": "fine-print",
    "vo": "Toh Rahul ke loan pe lagao. Banner bola, chaudah percent. Ek saal, EMI lagbhag nau hazaar. Fee jodo, toh APR? Atharah point six.",
    "notes": [],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 1.36,
+     "props": {
+      "title": "Rahul ka loan",
+      "tone": "catch",
+      "size": 78,
+      "rows": [
+       {
+        "text": "Banner",
+        "value": "14%",
+        "at": 0.7
+       },
+       {
+        "text": "+ Fee aur GST",
+        "at": 4.36
+       },
+       {
+        "text": "APR",
+        "value": "18.6%",
+        "tone": "catch",
+        "at": 6.12
+       }
+      ],
+      "note": "Hamara hisaab: 12 mahine, fee 2% + GST",
+      "noteAt": 1.6
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "4:30"
+   "scriptTime": "4:30",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "continue": true,
+    "camera": [
+     {
+      "at": 9,
+      "shot": "pair-left"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "at": 0.1,
+       "pose": "explain",
+       "hold": "",
+       "look": "camera"
+      }
+     ],
+     "rahul": [
+      {
+       "at": 0.1,
+       "pose": "phone",
+       "look": "phone",
+       "expr": "neutral"
+      },
+      {
+       "at": 6.82,
+       "look": "camera"
+      },
+      {
+       "at": 7.68,
+       "expr": "shock"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s35",
@@ -502,11 +2828,90 @@
     "[VISUAL: 4:43 Split view: banner on the left, meter on the right]",
     "[ON-SCREEN: 4:40 \"Banner: 14%\" vs \"APR: 18.6%\" in yellow]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "RupeeMeter",
+     "slot": "left",
+     "at": 0.1,
+     "until": 7.39,
+     "props": {
+      "label": "Ek saal ka kharcha",
+      "steps": [
+       {
+        "value": 7745,
+        "at": 1.62,
+        "label": "Banner ke hisaab se"
+       },
+       {
+        "value": 10105,
+        "at": 5.44,
+        "label": "Asli: fee + GST ke saath"
+       }
+      ],
+      "formula": "₹1,00,000 · 14% · fee 2% + GST"
+     }
+    },
+    {
+     "c": "NoteCard",
+     "slot": "left",
+     "at": 7.44,
+     "props": {
+      "title": "Teesra number",
+      "tone": "catch",
+      "size": 96,
+      "rows": [
+       {
+        "text": "APR",
+        "tone": "catch",
+        "at": 0.1
+       },
+       {
+        "text": "Banner pe nahi",
+        "at": 2.08
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "4:38"
+   "scriptTime": "4:38",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "camera": [
+     {
+      "shot": "mid:rahul@right"
+     },
+     {
+      "at": 10.4,
+      "shot": "mid:rahul@right"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "sofa-right",
+       "pose": "phone",
+       "look": "phone",
+       "expr": "neutral"
+      },
+      {
+       "at": 4.04,
+       "look": "left"
+      },
+      {
+       "at": 5.54,
+       "expr": "shock"
+      },
+      {
+       "at": 7.34,
+       "look": "camera",
+       "expr": "worry"
+      }
+     ]
+    },
+    "speaker": "none"
+   }
   },
   {
    "id": "s36",
@@ -516,9 +2921,44 @@
     "[ON-SCREEN: 4:55 meter ₹7,745 → ₹10,105 in red, small text \"Example: ₹1,00,000, 12 mahine, 14%, fee 2% + GST\"]",
     "[ON-SCREEN: 5:03 \"Loan ₹1,02,008 · Mila ₹99,581 · Interest 20.5% · APR lagbhag 23.8% (hamara hisaab)\", source tag \"Flipkart app listing, 2023 ka example\"]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "left",
+     "at": 1.52,
+     "props": {
+      "title": "Shopping app ka purana example",
+      "tone": "catch",
+      "size": 60,
+      "rows": [
+       {
+        "text": "Loan",
+        "value": "₹1,02,008",
+        "at": 4.16
+       },
+       {
+        "text": "Account mein",
+        "value": "₹99,581",
+        "at": 6.34
+       },
+       {
+        "text": "Interest",
+        "value": "20.5%",
+        "at": 9.34
+       },
+       {
+        "text": "APR lagbhag",
+        "value": "23.8%",
+        "tone": "catch",
+        "at": 13.11
+       }
+      ],
+      "note": "APR: hamara hisaab",
+      "noteAt": 10.5,
+      "source": "Flipkart app listing, 2023"
+     }
+    }
+   ],
    "pauseAfter": 0.25,
    "loops": {
     "open": [],
@@ -526,7 +2966,48 @@
      2
     ]
    },
-   "scriptTime": "4:50"
+   "scriptTime": "4:50",
+   "room": {
+    "set": "app-lane",
+    "time": "evening",
+    "camera": [
+     {
+      "shot": "mid:nikhil@right"
+     },
+     {
+      "at": 18,
+      "shot": "mid:nikhil@right"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "lane",
+       "pose": "explain-left",
+       "expr": "point",
+       "look": "camera"
+      },
+      {
+       "at": 6.82,
+       "look": "left"
+      },
+      {
+       "at": 12.12,
+       "look": "camera",
+       "pose": "rest"
+      },
+      {
+       "at": 15.03,
+       "expr": "shock"
+      },
+      {
+       "at": 15.62,
+       "pose": "explain-left",
+       "expr": "smug"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s37",
@@ -536,11 +3017,54 @@
     "[VISUAL: 5:12 Flat, morning. \"Goa Plan\" group card shows one by one: people leaving the group; Rahul still in sunglasses]",
     "Retention: the count of three is complete; the aunty's fee is still open."
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 0.48,
+     "props": {
+      "tone": "catch",
+      "size": 74,
+      "rows": [
+       {
+        "text": "Number 2: ?",
+        "tone": "catch",
+        "at": 0.05
+       },
+       {
+        "text": "Sabse chhupa hua",
+        "at": 2.0
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "5:09"
+   "scriptTime": "5:09",
+   "room": {
+    "set": "flat",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "mid:nikhil@left"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "rug",
+       "pose": "relax",
+       "expr": "shock",
+       "look": "camera"
+      },
+      {
+       "at": 2.04,
+       "pose": "explain-left",
+       "expr": "smug"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s38",
@@ -551,11 +3075,97 @@
     "[ON-SCREEN: 5:14 \"Rohit left the group\"]",
     "[ON-SCREEN: 5:22 \"explicit option to exit a digital loan by paying the principal and the proportionate APR without any penalty\", source tag \"RBI, NBFC Credit Facilities Directions 2025, para 11(1)\"]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "GroupChat",
+     "slot": "right",
+     "at": 1.2,
+     "props": {
+      "title": "Goa Plan",
+      "sub": "2019 se pending",
+      "strikeAt": 7.840000000000001,
+      "messages": [
+       {
+        "text": "Kal 6 baje nikalna hai!",
+        "me": true,
+        "at": 0.1
+       },
+       {
+        "from": "Rohit",
+        "text": "Bhai, chhutti approve nahi hui",
+        "at": 2.2199999999999998
+       },
+       {
+        "text": "Rohit left the group",
+        "left": true,
+        "at": 4.38
+       },
+       {
+        "text": "Neha left the group",
+        "left": true,
+        "at": 5.8
+       },
+       {
+        "text": "Aman left the group",
+        "left": true,
+        "at": 6.6
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "5:13"
+   "scriptTime": "5:13",
+   "room": {
+    "set": "flat",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "mid:rahul@left"
+     },
+     {
+      "at": 12,
+      "shot": "mid:rahul@left"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "sofa",
+       "pose": "hold",
+       "hold": "cup",
+       "wear": "sunglasses",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 1.9,
+       "pose": "phone",
+       "hold": "",
+       "look": "phone"
+      },
+      {
+       "at": 5.04,
+       "expr": "neutral"
+      },
+      {
+       "at": 7.1,
+       "expr": "shock"
+      },
+      {
+       "at": 10.02,
+       "wear": "",
+       "expr": "worry",
+       "look": "camera"
+      },
+      {
+       "at": 10.86,
+       "pose": "shrug"
+      }
+     ]
+    },
+    "speaker": "none"
+   }
   },
   {
    "id": "s39",
@@ -564,11 +3174,104 @@
    "notes": [
     "[ON-SCREEN: 5:28 \"Kam se kam 1 din\" in green]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "ClauseSide",
+     "slot": "right",
+     "at": 0.2,
+     "until": 5.01,
+     "props": {
+      "label": "NUMBER 2 · COOLING-OFF",
+      "border": "fix",
+      "tone": "fix",
+      "text": "\"explicit option to exit a digital loan by paying the principal and the proportionate APR without any penalty\"",
+      "highlights": [
+       "without any penalty"
+      ],
+      "sweepAt": 2.6,
+      "fontSize": 43,
+      "source": "RBI, NBFC Credit Facilities Directions 2025, para 11(1)"
+     }
+    },
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 5.06,
+     "props": {
+      "title": "Cooling-off period",
+      "tone": "fix",
+      "size": 58,
+      "rows": [
+       {
+        "text": "Kam se kam 1 din",
+        "tone": "fix",
+        "at": 0.1
+       },
+       {
+        "text": "Do: principal + utne din ka kharcha",
+        "at": 3.5
+       },
+       {
+        "text": "Penalty: nahi",
+        "tone": "fix",
+        "at": 5.82,
+        "tick": true
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "5:24"
+   "scriptTime": "5:24",
+   "room": {
+    "set": "flat",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "pair-left"
+     },
+     {
+      "at": 11.8,
+      "shot": "pair-left"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "sofa",
+       "pose": "rest",
+       "look": "nikhil",
+       "expr": "worry"
+      },
+      {
+       "at": 7.36,
+       "expr": "happy"
+      },
+      {
+       "at": 10.98,
+       "look": "camera"
+      }
+     ],
+     "nikhil": [
+      {
+       "mark": "rug-left",
+       "pose": "explain",
+       "expr": "point",
+       "look": "camera"
+      },
+      {
+       "at": 4.96,
+       "look": "rahul"
+      },
+      {
+       "at": 10.98,
+       "look": "camera",
+       "expr": "happy",
+       "pose": "relax"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s40",
@@ -578,11 +3281,109 @@
     "[VISUAL: 5:37 Nikhil shrugs and hands Rahul chai]",
     "[ON-SCREEN: 5:37 \"Processing fee: wapas nahi bhi mil sakti\" in yellow, source tag \"para 11(2)\"]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 0.14,
+     "until": 5.5,
+     "props": {
+      "title": "Ek catch",
+      "tone": "catch",
+      "size": 60,
+      "rows": [
+       {
+        "text": "Processing fee",
+        "at": 0.72
+       },
+       {
+        "text": "Wapas nahi bhi mil sakti",
+        "tone": "catch",
+        "at": 1.78
+       }
+      ],
+      "note": "agar KFS mein pehle se likha ho",
+      "noteAt": 2.66,
+      "source": "RBI, NBFC Credit Facilities Directions 2025, para 11(2)"
+     }
+    },
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 5.6,
+     "props": {
+      "tone": "catch",
+      "size": 70,
+      "rows": [
+       {
+        "text": "Rishta toot gaya",
+        "at": 0.1,
+        "strike": true
+       },
+       {
+        "text": "Hall ka advance gaya",
+        "tone": "catch",
+        "at": 1.58
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "5:37"
+   "scriptTime": "5:37",
+   "room": {
+    "set": "drawing-room",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "seats-left"
+     },
+     {
+      "at": 8.4,
+      "shot": "seats-left"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "seat-left",
+       "pose": "rest",
+       "expr": "neutral",
+       "look": "camera"
+      },
+      {
+       "at": 0.96,
+       "expr": "worry"
+      },
+      {
+       "at": 5.1,
+       "look": "aunty"
+      }
+     ],
+     "aunty": [
+      {
+       "mark": "seat-mid",
+       "pose": "hold",
+       "hold": "handbag",
+       "expr": "smug",
+       "look": "camera"
+      },
+      {
+       "at": 5.1,
+       "expr": "worry",
+       "look": "rahul"
+      },
+      {
+       "at": 7.28,
+       "pose": "shrug",
+       "hold": "",
+       "expr": "shock",
+       "look": "camera"
+      }
+     ]
+    },
+    "speaker": "none"
+   }
   },
   {
    "id": "s41",
@@ -593,10 +3394,33 @@
     "Retention: **[LOOP 4 PAID, 5:55]** Climax and reframe at 6:37. **[LOOP 5 OPEN: loan lena hi ho, toh kya check karein?]**"
    ],
    "layers": [],
-   "sounds": [],
-   "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "5:46"
+   "scriptTime": "5:46",
+   "room": {
+    "set": "drawing-room",
+    "time": "evening",
+    "camera": [
+     {
+      "shot": "close:aunty"
+     }
+    ],
+    "cast": {
+     "aunty": [
+      {
+       "mark": "seat-mid",
+       "pose": "hold",
+       "hold": "handbag",
+       "expr": "smug",
+       "look": "camera"
+      },
+      {
+       "at": 0.5,
+       "hold": "handbag-open"
+      }
+     ]
+    },
+    "speaker": "none"
+   }
   },
   {
    "id": "s42",
@@ -607,9 +3431,48 @@
     "[ON-SCREEN: 5:52 \"On disbursement of loans, we make 2.5% to 3.5% of loan value upfront\", source tag \"Paytm, Q3 FY2023 earnings release (Dec 2022 quarter)\"]",
     "[ON-SCREEN: 5:57 \"₹1,00,000 pe: ₹2,500 se ₹3,500\" in yellow]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "ClauseSide",
+     "slot": "right",
+     "at": 1.74,
+     "until": 10.49,
+     "props": {
+      "label": "INVESTORS KO KYA BATAYA",
+      "text": "\"On disbursement of loans, we make 2.5% to 3.5% of loan value upfront\"",
+      "highlights": [
+       "2.5% to 3.5%"
+      ],
+      "sweepAt": 6.380000000000001,
+      "fontSize": 48,
+      "source": "Paytm, Q3 FY2023 earnings release (Dec 2022 quarter)"
+     }
+    },
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 10.54,
+     "props": {
+      "title": "Aunty ki fee · ₹1,00,000 pe",
+      "tone": "catch",
+      "size": 84,
+      "rows": [
+       {
+        "text": "₹2,500 se",
+        "tone": "catch",
+        "at": 1.18
+       },
+       {
+        "text": "₹3,500",
+        "tone": "catch",
+        "at": 1.8
+       }
+      ],
+      "note": "+ collection ka paisa alag (2022 ki report)",
+      "noteAt": 4.520000000000001
+     }
+    }
+   ],
    "pauseAfter": 0.25,
    "loops": {
     "open": [],
@@ -617,18 +3480,139 @@
      4
     ]
    },
-   "scriptTime": "5:48"
+   "scriptTime": "5:48",
+   "room": {
+    "set": "drawing-room",
+    "time": "evening",
+    "continue": true,
+    "camera": [
+     {
+      "at": 3.6,
+      "shot": "mid:aunty@left"
+     },
+     {
+      "at": 16.4,
+      "shot": "mid:aunty@left"
+     }
+    ],
+    "cast": {
+     "aunty": [
+      {
+       "at": 0.3,
+       "expr": "happy"
+      },
+      {
+       "at": 6.16,
+       "look": "right"
+      },
+      {
+       "at": 10.44,
+       "look": "camera",
+       "expr": "smug"
+      },
+      {
+       "at": 14.14,
+       "expr": "happy"
+      }
+     ]
+    },
+    "speaker": "none"
+   }
   },
   {
    "id": "s43",
    "beat": "who-benefits",
    "vo": "[excited] Toh ab samajh aaya, apps loan kyun dena chahte hain? Paisa lender ka lagta hai, aur is company ko toh loan milte hi fee mil jaati thi!",
    "notes": [],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteWide",
+     "slot": "top",
+     "at": 2.68,
+     "props": {
+      "tone": "catch",
+      "size": 54,
+      "across": true,
+      "rows": [
+       {
+        "text": "Paisa",
+        "value": "Lender ka",
+        "at": 0.05
+       },
+       {
+        "text": "Loan milte hi fee",
+        "value": "App ki",
+        "tone": "catch",
+        "at": 2.9
+       }
+      ],
+      "note": "Us company ki 2022 ki report ke hisaab se",
+      "noteAt": 3.2000000000000006
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "6:05"
+   "scriptTime": "6:05",
+   "room": {
+    "set": "app-lane",
+    "time": "evening",
+    "camera": [
+     {
+      "shot": "stage"
+     },
+     {
+      "at": 7.4,
+      "shot": "wide"
+     }
+    ],
+    "cast": {
+     "aunty": [
+      {
+       "mark": "stall-1",
+       "pose": "wave",
+       "expr": "happy",
+       "look": "camera"
+      }
+     ],
+     "aunty2": [
+      {
+       "mark": "stall-2",
+       "pose": "wave",
+       "expr": "happy",
+       "look": "camera"
+      }
+     ],
+     "aunty3": [
+      {
+       "mark": "stall-3",
+       "pose": "wave",
+       "expr": "happy",
+       "look": "camera"
+      }
+     ],
+     "aunty4": [
+      {
+       "mark": "stall-4",
+       "pose": "wave",
+       "expr": "happy",
+       "look": "camera"
+      }
+     ],
+     "nikhil": [
+      {
+       "mark": "lane",
+       "pose": "explain",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 4.82,
+       "pose": "relax",
+       "expr": "point"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s44",
@@ -638,11 +3622,124 @@
     "[VISUAL: 6:21 Money path as a slow line: Rahul → lender → aunty]",
     "[ON-SCREEN: 6:15 \"paid directly by the NBFC and are not charged to or collected from the borrowers separately by LSP\", source tag \"RBI, para 10(4)\"]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "ClauseWide",
+     "slot": "top",
+     "at": 0.98,
+     "props": {
+      "label": "RBI KA RULE: APP KI FEE",
+      "text": "\"paid directly by the NBFC and are not charged to or collected from the borrowers separately by LSP\"",
+      "highlights": [
+       "not charged to or collected from the borrowers"
+      ],
+      "sweepAt": 1.2,
+      "fontSize": 40,
+      "source": "RBI, NBFC Credit Facilities Directions 2025, para 10(4)",
+      "meaning": "LSP = loan app. Uski fee lender dega, aap nahi.",
+      "meaningAt": 4.9399999999999995
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "6:15"
+   "scriptTime": "6:15",
+   "room": {
+    "set": "drawing-room",
+    "time": "evening",
+    "camera": [
+     {
+      "shot": "stage"
+     },
+     {
+      "at": 10.9,
+      "shot": "stage-close"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "seat-left",
+       "pose": "rest",
+       "expr": "worry",
+       "look": "camera"
+      },
+      {
+       "at": 2.48,
+       "expr": "happy"
+      },
+      {
+       "at": 6.9,
+       "look": "lender",
+       "expr": "neutral"
+      },
+      {
+       "at": 8.72,
+       "expr": "shock",
+       "look": "camera"
+      }
+     ],
+     "aunty": [
+      {
+       "mark": "seat-mid",
+       "pose": "show",
+       "expr": "happy",
+       "look": "lender"
+      },
+      {
+       "at": 6.9,
+       "pose": "rest",
+       "look": "camera"
+      }
+     ],
+     "lender": [
+      {
+       "mark": "seat-right",
+       "pose": "rest",
+       "expr": "neutral",
+       "look": "aunty"
+      },
+      {
+       "at": 6.9,
+       "look": "camera",
+       "expr": "smug"
+      }
+     ]
+    },
+    "speaker": "none",
+    "tags": [
+     {
+      "who": "rahul",
+      "text": "Aap",
+      "at": 0.1
+     },
+     {
+      "who": "aunty",
+      "text": "App",
+      "at": 0.1
+     },
+     {
+      "who": "lender",
+      "text": "Lender",
+      "at": 0.1
+     }
+    ],
+    "flows": [
+     {
+      "from": "lender",
+      "to": "aunty",
+      "text": "Fee",
+      "at": 5.62,
+      "until": 8.72
+     },
+     {
+      "from": "rahul",
+      "to": "lender",
+      "text": "Interest + fee",
+      "at": 8.82,
+      "tone": "cost"
+     }
+    ]
+   }
   },
   {
    "id": "s45",
@@ -653,19 +3750,114 @@
     "[ON-SCREEN: 6:37 \"Problem loan nahi. Problem woh APR jo dekha hi nahi.\" with yellow on \"APR\"]"
    ],
    "layers": [],
-   "sounds": [],
-   "minDuration": 0,
    "pauseAfter": 0.25,
-   "scriptTime": "6:26"
+   "scriptTime": "6:26",
+   "room": {
+    "set": "drawing-room",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "trio"
+     },
+     {
+      "at": 9.8,
+      "pos": [
+       -0.1,
+       1.35,
+       -1.15
+      ],
+      "look": [
+       0,
+       1.04,
+       -4.6
+      ],
+      "tall": "two"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "seat-left",
+       "pose": "explain",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 1.56,
+       "look": "right"
+      },
+      {
+       "at": 3.46,
+       "look": "camera",
+       "expr": "point"
+      },
+      {
+       "at": 8.84,
+       "pose": "show"
+      }
+     ],
+     "aunty": [
+      {
+       "mark": "seat-right",
+       "pose": "hold",
+       "hold": "cup",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 2.0,
+       "look": "nikhil"
+      },
+      {
+       "at": 4.62,
+       "look": "camera",
+       "expr": "smug"
+      }
+     ]
+    },
+    "tags": [
+     {
+      "who": "aunty",
+      "text": "Kaam: rishta karana",
+      "tone": "catch",
+      "at": 4.92
+     },
+     {
+      "who": "nikhil",
+      "text": "Aapka kaam: check karna",
+      "tone": "fix",
+      "at": 7.92
+     }
+    ]
+   }
   },
   {
    "id": "s46",
    "beat": "who-benefits",
    "vo": "Problem loan kabhi tha hi nahi. Problem woh APR hai, jise dekhe bina humne Accept daba diya.",
    "notes": [],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "left",
+     "at": 0.1,
+     "props": {
+      "tone": "catch",
+      "size": 72,
+      "rows": [
+       {
+        "text": "Problem loan nahi.",
+        "at": 0.05
+       },
+       {
+        "text": "Problem woh APR jo dekha hi nahi.",
+        "tone": "catch",
+        "at": 1.6
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
    "loops": {
     "open": [
@@ -673,7 +3865,35 @@
     ],
     "paid": []
    },
-   "scriptTime": "6:38"
+   "scriptTime": "6:38",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "camera": [
+     {
+      "shot": "mid:nikhil@right"
+     },
+     {
+      "at": 6.0,
+      "shot": "close:nikhil@right"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "rug",
+       "pose": "rest",
+       "expr": "neutral",
+       "look": "camera"
+      },
+      {
+       "at": 1.8,
+       "pose": "explain-left",
+       "expr": "point"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s47",
@@ -684,11 +3904,74 @@
     "[ON-SCREEN: 6:50 \"Iska screenshot le lo\"]",
     "Retention: **[LOOP 5 PAID, 7:10]** Three numbers match the hook's count. **[LOOP 6 OPEN: Trap Score kitna?]** (the badge outline sits empty in its corner from 6:52)"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "left",
+     "at": 5.34,
+     "props": {
+      "title": "Accept se pehle",
+      "tone": "fix",
+      "size": 80,
+      "rows": [
+       {
+        "text": "3 number dekho",
+        "tone": "fix",
+        "at": 0.1
+       }
+      ],
+      "note": "Iska screenshot le lo",
+      "noteAt": 1.2200000000000004
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "6:44"
+   "scriptTime": "6:44",
+   "room": {
+    "set": "flat",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "wide"
+     },
+     {
+      "at": 4.6,
+      "shot": "pair-right"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "sofa-right",
+       "pose": "rest",
+       "expr": "worry",
+       "look": "nikhil"
+      },
+      {
+       "at": 3.24,
+       "expr": "happy"
+      }
+     ],
+     "nikhil": [
+      {
+       "mark": "off-right",
+       "pose": "rest",
+       "expr": "happy",
+       "look": "rahul"
+      },
+      {
+       "at": 0.1,
+       "mark": "by-table"
+      },
+      {
+       "at": 3.76,
+       "pose": "explain-left",
+       "look": "camera",
+       "expr": "point"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s48",
@@ -697,22 +3980,137 @@
    "notes": [
     "[ON-SCREEN: 6:55 \"1. Net disbursed amount\", 7:01 \"2. Cooling-off period\", 7:06 \"3. APR: jiska kam, woh sasta\", 7:13 \"+ Lender ka naam\", all green]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "left",
+     "at": 0.2,
+     "props": {
+      "tone": "fix",
+      "size": 64,
+      "title": "RBI ka rule",
+      "rows": [
+       {
+        "text": "Agreement se pehle KFS dena zaroori",
+        "at": 0.1
+       },
+       {
+        "text": "Pehle KFS kholo",
+        "tone": "fix",
+        "at": 3.8,
+        "tick": true
+       },
+       {
+        "text": "Phir Accept",
+        "at": 4.54
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "6:54"
+   "scriptTime": "6:54",
+   "room": {
+    "set": "flat",
+    "time": "day",
+    "continue": true,
+    "camera": [
+     {
+      "at": 6.5,
+      "shot": "pair-right"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "at": 0.1,
+       "look": "camera",
+       "pose": "explain"
+      },
+      {
+       "at": 3.8,
+       "look": "rahul",
+       "expr": "happy"
+      }
+     ],
+     "rahul": [
+      {
+       "at": 0.1,
+       "look": "nikhil"
+      },
+      {
+       "at": 3.94,
+       "pose": "phone",
+       "look": "phone"
+      },
+      {
+       "at": 5.3,
+       "pose": "hold",
+       "hold": "scroll",
+       "look": "down",
+       "expr": "happy"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s49",
    "beat": "fix",
    "vo": "Number one. Net disbursed amount. Account mein asal mein kitna aayega.",
    "notes": [],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "left",
+     "at": 0.1,
+     "props": {
+      "title": "Iska screenshot le lo",
+      "tone": "fix",
+      "size": 54,
+      "rows": [
+       {
+        "text": "1. Net disbursed amount",
+        "at": 0.6,
+        "tick": true
+       }
+      ],
+      "note": "Account mein asal mein kitna aayega",
+      "noteAt": 2.44,
+      "carryIn": false,
+      "carryOut": true
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "7:00"
+   "scriptTime": "7:00",
+   "room": {
+    "set": "flat",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "mid:nikhil@right"
+     },
+     {
+      "at": 10,
+      "shot": "mid:nikhil@right"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "rug",
+       "pose": "show-left",
+       "expr": "point",
+       "look": "camera"
+      },
+      {
+       "at": 2.44,
+       "pose": "explain"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s50",
@@ -721,20 +4119,91 @@
    "notes": [
     "[VISUAL: 7:07 Two KFS pages side by side; Rahul points at the smaller APR]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "left",
+     "props": {
+      "title": "Iska screenshot le lo",
+      "tone": "fix",
+      "size": 54,
+      "rows": [
+       {
+        "text": "1. Net disbursed amount",
+        "at": -1,
+        "tick": true
+       },
+       {
+        "text": "2. Cooling-off period",
+        "at": 0.46,
+        "tick": true
+       }
+      ],
+      "note": "Kitne din mein, bina penalty wapas",
+      "noteAt": 2.06,
+      "carryIn": true,
+      "carryOut": true
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "7:04"
+   "scriptTime": "7:04",
+   "room": {
+    "set": "flat",
+    "time": "day",
+    "continue": true,
+    "cast": {
+     "nikhil": [
+      {
+       "at": 0.1,
+       "pose": "show-left"
+      },
+      {
+       "at": 2.06,
+       "pose": "explain-left",
+       "expr": "happy"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s51",
    "beat": "fix",
    "vo": "Number three. APR. Do lender ka APR, saath mein rakho. Same amount, same time. Jiska kam, woh sasta.",
    "notes": [],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "left",
+     "props": {
+      "title": "Iska screenshot le lo",
+      "tone": "fix",
+      "size": 54,
+      "rows": [
+       {
+        "text": "1. Net disbursed amount",
+        "at": -1,
+        "tick": true
+       },
+       {
+        "text": "2. Cooling-off period",
+        "at": -1,
+        "tick": true
+       },
+       {
+        "text": "3. APR: jiska kam, woh sasta",
+        "at": 0.62,
+        "tick": true
+       }
+      ],
+      "note": "Same amount, same time",
+      "noteAt": 4.14,
+      "carryIn": true,
+      "carryOut": true
+     }
+    }
+   ],
    "pauseAfter": 0.25,
    "loops": {
     "open": [],
@@ -742,18 +4211,137 @@
      5
     ]
    },
-   "scriptTime": "7:09"
+   "scriptTime": "7:09",
+   "room": {
+    "set": "flat",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "full:rahul@right"
+     },
+     {
+      "at": 7.8,
+      "pos": [
+       1.05,
+       1.3,
+       -0.55
+      ],
+      "look": [
+       0.12,
+       1.08,
+       -4.15
+      ],
+      "tall": "mid:rahul"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "beside",
+       "pose": "rest",
+       "expr": "neutral",
+       "look": "left"
+      },
+      {
+       "at": 1.9,
+       "pose": "balance",
+       "hold": "scroll",
+       "holdLeft": "scroll",
+       "look": "left"
+      },
+      {
+       "at": 2.82,
+       "look": "right"
+      },
+      {
+       "at": 6.26,
+       "look": "left",
+       "expr": "happy"
+      },
+      {
+       "at": 7.0,
+       "look": "camera"
+      }
+     ]
+    },
+    "speaker": "none"
+   }
   },
   {
    "id": "s52",
    "beat": "fix",
    "vo": "Aur lender ka naam bhi padh lo. Shaadi usi se hai.",
    "notes": [],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "left",
+     "props": {
+      "title": "Iska screenshot le lo",
+      "tone": "fix",
+      "size": 54,
+      "rows": [
+       {
+        "text": "1. Net disbursed amount",
+        "at": -1,
+        "tick": true
+       },
+       {
+        "text": "2. Cooling-off period",
+        "at": -1,
+        "tick": true
+       },
+       {
+        "text": "3. APR: jiska kam, woh sasta",
+        "at": -1,
+        "tick": true
+       },
+       {
+        "text": "+ Lender ka naam",
+        "at": 0.36,
+        "tick": true
+       }
+      ],
+      "note": "Shaadi usi se hai",
+      "noteAt": 2.42,
+      "carryIn": true
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "7:16"
+   "scriptTime": "7:16",
+   "room": {
+    "set": "drawing-room",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "mid:lender@right"
+     }
+    ],
+    "cast": {
+     "lender": [
+      {
+       "mark": "seat-right",
+       "pose": "rest",
+       "expr": "neutral",
+       "look": "camera"
+      },
+      {
+       "at": 2.42,
+       "pose": "namaste",
+       "expr": "happy"
+      }
+     ]
+    },
+    "speaker": "none",
+    "tags": [
+     {
+      "who": "lender",
+      "text": "Lender",
+      "at": 0.1
+     }
+    ]
+   }
   },
   {
    "id": "s53",
@@ -763,11 +4351,60 @@
     "[VISUAL: 7:20 Rahul types the message, relaxed]",
     "[ON-SCREEN: 7:20 the English message in a green box]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "PhoneMock",
+     "slot": "right",
+     "at": 1.02,
+     "props": {
+      "screen": "message",
+      "title": "App support ko bhejo",
+      "body": "Please share the Key Fact Statement with the APR, net disbursed amount and cooling-off period, before I accept this loan."
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "7:20"
+   "scriptTime": "7:20",
+   "room": {
+    "set": "flat",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "mid:rahul@left"
+     },
+     {
+      "at": 10,
+      "shot": "mid:rahul@left"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "sofa",
+       "pose": "phone",
+       "look": "phone",
+       "expr": "neutral"
+      },
+      {
+       "at": 2.86,
+       "expr": "happy"
+      },
+      {
+       "at": 8.49,
+       "look": "camera"
+      }
+     ]
+    },
+    "speaker": [
+     {
+      "who": "none"
+     },
+     {
+      "at": 2.86,
+      "who": "rahul"
+     }
+    ]
+   }
   },
   {
    "id": "s54",
@@ -777,11 +4414,84 @@
     "[VISUAL: 7:32 An unknown fee card tries to join the KFS page and softly bounces off]",
     "[ON-SCREEN: 7:32 \"Any fees, charges, etc. which are not mentioned in the KFS cannot be charged by the NBFC to the borrower…\", yellow on \"cannot be charged\", then \"(bina aapki explicit consent ke)\", source tag \"RBI, NBFC Responsible Business Conduct Directions 2025, para 29(5)\"]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "FeeBounce",
+     "slot": "right",
+     "at": 0.1,
+     "until": 3.89,
+     "props": {
+      "hitAt": 2.5
+     }
+    },
+    {
+     "c": "ClauseSide",
+     "slot": "right",
+     "at": 3.94,
+     "props": {
+      "label": "RBI KA RULE",
+      "text": "\"Any fees, charges, etc. which are not mentioned in the KFS cannot be charged by the NBFC to the borrower…\"",
+      "highlights": [
+       "cannot be charged"
+      ],
+      "sweepAt": 1.2,
+      "fontSize": 39,
+      "source": "RBI, NBFC Responsible Business Conduct Directions 2025, para 29(5)",
+      "meaning": "bina aapki clear permission ke",
+      "meaningAt": 1.7000000000000004
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "7:31"
+   "scriptTime": "7:31",
+   "room": {
+    "set": "flat",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "pair-left"
+     },
+     {
+      "at": 8.8,
+      "shot": "pair-left"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "sofa",
+       "pose": "phone",
+       "look": "phone",
+       "expr": "neutral"
+      },
+      {
+       "at": 1.18,
+       "expr": "shock",
+       "look": "right"
+      },
+      {
+       "at": 7.64,
+       "expr": "happy",
+       "look": "camera",
+       "pose": "rest"
+      }
+     ],
+     "nikhil": [
+      {
+       "mark": "rug-left",
+       "pose": "rest",
+       "expr": "neutral",
+       "look": "rahul"
+      },
+      {
+       "at": 3.84,
+       "pose": "explain",
+       "expr": "point",
+       "look": "camera"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s55",
@@ -790,9 +4500,40 @@
    "notes": [
     "[ON-SCREEN: 7:41 \"30 din → cms.rbi.org.in (free)\", small text \"kuch chhote lenders is scheme mein cover nahi hote\"]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 0.36,
+     "props": {
+      "title": "Phir bhi fee li?",
+      "tone": "fix",
+      "size": 58,
+      "rows": [
+       {
+        "text": "1. Lender ko complaint",
+        "at": 0.1
+       },
+       {
+        "text": "2. 30 din mein baat nahi bani?",
+        "at": 1.26
+       },
+       {
+        "text": "3. RBI Ombudsman, free",
+        "tone": "fix",
+        "at": 3.2
+       },
+       {
+        "text": "cms.rbi.org.in",
+        "tone": "fix",
+        "at": 3.7
+       }
+      ],
+      "note": "Kuch chhote lenders is scheme mein cover nahi hote",
+      "noteAt": 3.5999999999999996
+     }
+    }
+   ],
    "pauseAfter": 0.25,
    "loops": {
     "open": [
@@ -800,7 +4541,43 @@
     ],
     "paid": []
    },
-   "scriptTime": "7:40"
+   "scriptTime": "7:40",
+   "room": {
+    "set": "flat",
+    "time": "day",
+    "continue": true,
+    "camera": [
+     {
+      "at": 5.6,
+      "shot": "pair-left"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "at": 0.1,
+       "pose": "shrug",
+       "look": "camera",
+       "expr": "smug"
+      },
+      {
+       "at": 1.72,
+       "pose": "explain",
+       "expr": "point"
+      },
+      {
+       "at": 4.94,
+       "expr": "happy"
+      }
+     ],
+     "rahul": [
+      {
+       "at": 0.1,
+       "look": "nikhil"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s56",
@@ -811,9 +4588,18 @@
     "[ON-SCREEN: 7:48 Trap Score badge \"7/10\"]",
     "Retention: **[LOOP 6 PAID, 7:49]** One easy comment (a number), one tease, one next video."
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "TrapScore",
+     "slot": "right",
+     "at": 2.46,
+     "props": {
+      "score": 7,
+      "verdict": "App wala loan",
+      "carryOut": true
+     }
+    }
+   ],
    "pauseAfter": 0.25,
    "loops": {
     "open": [],
@@ -821,18 +4607,129 @@
      6
     ]
    },
-   "scriptTime": "7:47"
+   "scriptTime": "7:47",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "camera": [
+     {
+      "shot": "seats-left-far"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "sofa",
+       "pose": "hold",
+       "hold": "cup",
+       "expr": "point",
+       "look": "camera"
+      },
+      {
+       "at": 3.66,
+       "expr": "smug"
+      }
+     ],
+     "rahul": [
+      {
+       "mark": "sofa-right",
+       "pose": "hold",
+       "hold": "cup",
+       "expr": "neutral",
+       "look": "nikhil"
+      },
+      {
+       "at": 3.66,
+       "expr": "shock",
+       "look": "camera"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s57",
    "beat": "trap-score",
    "vo": "Kyun? Loan asli hai, speed asli hai. Par banner aadhi kahani batata hai. Aur poori kahani us kaagaz mein hai, jo hum scroll karke nikal jaate hain.",
    "notes": [],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "TrapScore",
+     "slot": "right",
+     "until": 2.73,
+     "props": {
+      "score": 7,
+      "verdict": "App wala loan",
+      "carryIn": true
+     }
+    },
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 2.78,
+     "props": {
+      "tone": "catch",
+      "size": 62,
+      "rows": [
+       {
+        "text": "Banner",
+        "value": "aadhi kahani",
+        "at": 0.1
+       },
+       {
+        "text": "KFS",
+        "value": "poori kahani",
+        "tone": "catch",
+        "at": 2.44
+       }
+      ],
+      "note": "Jo hum scroll karke nikal jaate hain",
+      "noteAt": 4.880000000000001
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "7:52"
+   "scriptTime": "7:52",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "continue": true,
+    "camera": [
+     {
+      "at": 9,
+      "shot": "seats-left"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "at": 0.1,
+       "expr": "neutral"
+      },
+      {
+       "at": 2.78,
+       "expr": "point",
+       "look": "rahul"
+      },
+      {
+       "at": 5.22,
+       "look": "camera"
+      }
+     ],
+     "rahul": [
+      {
+       "at": 0.3,
+       "expr": "worry",
+       "look": "nikhil"
+      },
+      {
+       "at": 7.66,
+       "expr": "worry",
+       "look": "camera"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s58",
@@ -844,33 +4741,270 @@
     "[ON-SCREEN: 8:07 \"Aapke phone mein kitne loan offers?\"]",
     "[ON-SCREEN: 8:20 end screen card: No-Cost EMI video]"
    ],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteWide",
+     "slot": "top",
+     "at": 1.42,
+     "props": {
+      "tone": "catch",
+      "size": 62,
+      "rows": [
+       {
+        "text": "Aapke phone mein kitne loan offers?",
+        "at": 0.1
+       },
+       {
+        "text": "Comment mein number likho",
+        "tone": "catch",
+        "at": 3.88
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "8:06"
+   "scriptTime": "8:06",
+   "room": {
+    "set": "app-lane",
+    "time": "evening",
+    "camera": [
+     {
+      "shot": "stage"
+     },
+     {
+      "at": 5.2,
+      "shot": "stage"
+     },
+     {
+      "at": 10.6,
+      "shot": "wide"
+     }
+    ],
+    "cast": {
+     "aunty": [
+      {
+       "mark": "stall-1",
+       "pose": "wave",
+       "expr": "happy",
+       "look": "camera"
+      }
+     ],
+     "aunty2": [
+      {
+       "mark": "stall-2",
+       "pose": "rest",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 8.48,
+       "pose": "wave"
+      }
+     ],
+     "aunty3": [
+      {
+       "mark": "stall-3",
+       "pose": "namaste",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 8.48,
+       "pose": "wave"
+      }
+     ],
+     "aunty4": [
+      {
+       "mark": "stall-4",
+       "pose": "wave",
+       "expr": "happy",
+       "look": "camera"
+      }
+     ],
+     "rahul": [
+      {
+       "mark": "lane-left",
+       "pose": "phone",
+       "look": "phone",
+       "expr": "neutral"
+      },
+      {
+       "at": 2.54,
+       "mark": "lane"
+      },
+      {
+       "at": 3.12,
+       "expr": "shock"
+      },
+      {
+       "at": 5.4,
+       "look": "camera",
+       "expr": "happy"
+      },
+      {
+       "at": 8.48,
+       "pose": "shrug"
+      }
+     ]
+    },
+    "speaker": "none"
+   }
   },
   {
    "id": "s59",
    "beat": "trap-score",
    "vo": "Aur jis app ne offer bheja, woh asli hai ya nakli? Uska saath second wala check, aage ek video mein.",
    "notes": [],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 1.54,
+     "props": {
+      "title": "Aage ek video mein",
+      "tone": "catch",
+      "size": 72,
+      "rows": [
+       {
+        "text": "App asli ya nakli?",
+        "at": 0.1
+       },
+       {
+        "text": "60 second ka check",
+        "tone": "catch",
+        "at": 1.96
+       }
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "8:20"
+   "scriptTime": "8:20",
+   "room": {
+    "set": "flat",
+    "time": "evening",
+    "camera": [
+     {
+      "shot": "mid:nikhil@left"
+     },
+     {
+      "at": 6.4,
+      "shot": "mid:nikhil@left"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "rug",
+       "pose": "explain-left",
+       "expr": "point",
+       "look": "camera"
+      },
+      {
+       "at": 2.68,
+       "pose": "rest"
+      },
+      {
+       "at": 3.7,
+       "pose": "explain-left",
+       "expr": "happy"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s60",
    "beat": "trap-score",
    "vo": "Tab tak yeh dekho. No-cost EMI, jo kabhi free thi hi nahi.",
    "notes": [],
-   "layers": [],
-   "sounds": [],
-   "minDuration": 0,
+   "layers": [
+    {
+     "c": "EndPanel",
+     "slot": "right",
+     "at": 0.3,
+     "props": {
+      "next": "No-cost EMI, jo free thi hi nahi",
+      "subscribeAt": 5.2
+     }
+    }
+   ],
    "pauseAfter": 0.25,
-   "scriptTime": "8:30"
+   "scriptTime": "8:30",
+   "room": {
+    "set": "drawing-room",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "pair-left"
+     },
+     {
+      "at": 16.4,
+      "shot": "pair-left"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "left",
+       "pose": "hold",
+       "hold": "cup",
+       "expr": "point",
+       "look": "camera"
+      },
+      {
+       "at": 2.72,
+       "expr": "smug"
+      },
+      {
+       "at": 7,
+       "expr": "happy",
+       "look": "rahul"
+      },
+      {
+       "at": 11.5,
+       "look": "camera"
+      }
+     ],
+     "rahul": [
+      {
+       "mark": "seat-left",
+       "pose": "hold",
+       "hold": "cup",
+       "expr": "happy",
+       "look": "nikhil"
+      },
+      {
+       "at": 2.72,
+       "expr": "shock",
+       "look": "camera"
+      },
+      {
+       "at": 6.4,
+       "expr": "happy",
+       "look": "nikhil"
+      },
+      {
+       "at": 12,
+       "look": "camera"
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/end-theme.mp3",
+     "volume": 0.07,
+     "fadeIn": 1.2,
+     "rise": {
+      "at": 4.4,
+      "volume": 0.4
+     },
+     "fadeOut": 2.5
+    }
+   ],
+   "minDuration": 16.6
   }
  ]
 }
