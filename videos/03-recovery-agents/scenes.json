@@ -1,0 +1,776 @@
+{
+ "slug": "03-recovery-agents",
+ "title": "Raat 9 Baje Recovery Call? Ab Rule Aapke Saath Hai",
+ "format": "investigation",
+ "targetSeconds": 515,
+ "captions": true,
+ "scenes": [
+  {
+   "id": "s01",
+   "beat": "cold-open",
+   "vo": "Raat ke nau baje. Rahul ka phone bajta hai. \"Paisa kab de rahe ho? Ya main ghar aaun?\"",
+   "notes": [
+    "[VISUAL: 0:00 Flat, night, one lamp on. Rahul is about to eat; his phone lights up on the table and he freezes with the spoon in the air]",
+    "[ON-SCREEN: 0:01 \"9:00 PM\" beside the clock]",
+    "Retention: contradiction by 0:09, promise with a count by 0:25. **[LOOP 1 OPEN: proof kiske paas hai?]** **[LOOP 2 OPEN: woh ek word]**"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "0:00"
+  },
+  {
+   "id": "s02",
+   "beat": "cold-open",
+   "vo": "[shocked] EMI Rahul ne miss ki hai. Par is call mein, rule agent tod raha hai!",
+   "notes": [
+    "[VISUAL: 0:09 Nikhil, on the sofa, slowly turns and points at the wall clock: 9:00]",
+    "[ON-SCREEN: 0:08 \"Rule kaun tod raha hai?\" in yellow]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "0:07"
+  },
+  {
+   "id": "s03",
+   "beat": "cold-open",
+   "vo": "Aur iska proof bhi hona chahiye. Bas, Rahul ko pata nahi ki kiske paas.",
+   "notes": [
+    "[VISUAL: 0:17 Slow move in on the phone, still ringing. One continuous camera move]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "0:13"
+  },
+  {
+   "id": "s04",
+   "beat": "cold-open",
+   "vo": "Aaj ek missed EMI ko follow karenge, pehle SMS se ghar ke darwaze tak. Chaar lines, jo agent cross nahi kar sakta. Aur ek word, jo aaj chaalees hazaar bachata hai, par saat saal tak peecha kar sakta hai.",
+   "notes": [
+    "[ON-SCREEN: 0:22 \"1 missed EMI · 4 lines · 1 word\" in yellow]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [
+     1,
+     2
+    ],
+    "paid": []
+   },
+   "scriptTime": "0:18"
+  },
+  {
+   "id": "s05",
+   "beat": "popular-story",
+   "vo": "Thoda rewind. Paanch tareekh. Salary aayi, dosto ki shaadi bhi aayi. EMI wale din account mein bacha, sirf chai ka paisa. EMI bounce!",
+   "notes": [
+    "[VISUAL: 0:32 Flat, day. A wedding card and an empty wallet on the table; Rahul in a half-tied safa]",
+    "[ON-SCREEN: 0:40 \"EMI bounce\" in red]",
+    "Retention: situations Rahul knows; turn near the end of the beat. **[LOOP 3 OPEN: awaaz nayi kyun?]** **[LOOP 4 OPEN: free hit kaise?]**"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "0:32"
+  },
+  {
+   "id": "s06",
+   "beat": "popular-story",
+   "vo": "Rahul ne socha, chalta hai, agle mahine de dunga. Phir SMS aaya. Phir call. Phir naye number se call. Phir ek aur naye number se! Itne call toh birthday pe bhi nahi aaye the.",
+   "notes": [
+    "[VISUAL: 0:45 The phone on the table keeps lighting up with one new number after another]",
+    "[ON-SCREEN: 0:45 \"Unknown number\", \"Unknown number 2\", \"Unknown number 3\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "0:41"
+  },
+  {
+   "id": "s07",
+   "beat": "popular-story",
+   "vo": "Ab dimaag mein poori film chal rahi hai. Lambe chaude log, darwaze pe thak thak, aur society wale balcony mein, popcorn leke.",
+   "notes": [
+    "[VISUAL: 0:56 Rahul's imagination: a soft thought cloud with two huge silhouettes at a door and neighbours eating popcorn on balconies]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "0:53"
+  },
+  {
+   "id": "s08",
+   "beat": "popular-story",
+   "vo": "Aur hum maan lete hain, galti meri hai, toh ab woh kuch bhi bol sakta hai.",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "1:01"
+  },
+  {
+   "id": "s09",
+   "beat": "popular-story",
+   "vo": "[sarcastic] Aur darane wala agent yahi chahta hai, ki aap sochein.",
+   "notes": [
+    "[ON-SCREEN: 1:08 \"Galti meri = woh kuch bhi bole?\" in yellow]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "1:07"
+  },
+  {
+   "id": "s10",
+   "beat": "popular-story",
+   "vo": "Paisa dena aapki zimmedari hai, bilkul. Par rules dono pe lagte hain. Aur yeh game aap bachpan se jaante ho. Cricket! Agent bowler, aap batsman. Line cross ki, toh? [excited] No-ball! Aur no-ball pe free hit bhi milta hai. Woh kaise lena hai, end mein.",
+   "notes": [
+    "[VISUAL: 1:16 The living-room rug gently becomes a gully cricket pitch: an agent (new character, formal shirt, tie loosened, phone and tennis ball in hand) at one end, Rahul with a bat and a cushion as pad at the other. Nikhil walks in wearing an umpire's hat over his headphones]",
+    "[VISUAL: 1:22 Umpire Nikhil stretches one arm out: no-ball]",
+    "[ON-SCREEN: 1:22 \"NO-BALL\" in yellow]",
+    "[ON-SCREEN: 1:25 \"Free hit = ?\" in yellow]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "1:11"
+  },
+  {
+   "id": "s11",
+   "beat": "popular-story",
+   "vo": "Pehle yeh batao. Call bank ka hai, toh awaaz har baar nayi kyun hai?",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [
+     3,
+     4
+    ],
+    "paid": []
+   },
+   "scriptTime": "1:28"
+  },
+  {
+   "id": "s12",
+   "beat": "sting",
+   "vo": "",
+   "notes": [
+    "[VISUAL: ₹ logo, one smooth yellow highlighter swipe. No voice.]"
+   ],
+   "layers": [
+    {
+     "c": "Sting",
+     "props": {},
+     "at": 0,
+     "slot": "full"
+    }
+   ],
+   "sounds": [],
+   "minDuration": 3,
+   "pauseAfter": 0.25,
+   "scriptTime": "1:33"
+  },
+  {
+   "id": "s13",
+   "beat": "machine",
+   "vo": "Pehle scoreboard dekho. Ek lakh ka loan, baarah mahine, EMI lagbhag nau hazaar. Ek bade bank ki rate list kehti hai, EMI bounce hui toh paanch sau rupaye. Aur jo EMI reh gayi, uspe saal ka paanch percent. Ek mahina late, toh yeh do charge milake, paanch sau saintees rupaye. GST alag. Aur CIBIL score pe bhi asar pad sakta hai.",
+   "notes": [
+    "[VISUAL: 1:38 Flat, turned gully ground. A hand-painted wooden scoreboard; small tiles with ₹ turn slowly]",
+    "[VISUAL: 2:00 The bowler at the crease takes off his \"BANK\" cap and hands it to the agent, who jogs in from outside the gate with his own bag]",
+    "[ON-SCREEN: 1:41 \"₹1,00,000 · 12 mahine · EMI ₹8,979\", small text \"Example\"]",
+    "[ON-SCREEN: 1:47 \"Bounce ₹500 + late charge ₹37 = ₹537\" in red, small text \"+ GST\", source tag \"ICICI Bank, Personal Loan service charges\"]",
+    "Retention: **[LOOP 3 PAID, 2:04]** Rehook \"Pehle, chaar lines\" at the end. **[LOOP 5 OPEN: settlement pe bhi commission, kyun zaroori?]**"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "1:38"
+  },
+  {
+   "id": "s14",
+   "beat": "machine",
+   "vo": "Bura laga? Haan. Zindagi khatam? Nahi.",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "2:01"
+  },
+  {
+   "id": "s15",
+   "beat": "machine",
+   "vo": "Lekin mahine nikalte gaye, paisa nahi gaya. Ab phone pe awaaz badal gayi. Naam bank ka, banda kisi aur company ka! Ek bank apni website pe khud likhta hai, collection ke liye hum \"outsourced vendors\" rakhte hain. Yaani bank ne bowler, bahar se mangwaya hai.",
+   "notes": [
+    "[VISUAL: 2:18 The agent opens a small tiffin box: 20 coins, one of them his]",
+    "[ON-SCREEN: 2:09 \"outsourced vendors for carrying out collection activity on behalf of the Bank\" yellow, source tag \"ICICI Bank, Debt Service page\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [],
+    "paid": [
+     3
+    ]
+   },
+   "scriptTime": "2:03"
+  },
+  {
+   "id": "s16",
+   "beat": "machine",
+   "vo": "Aur bahar ka bowler, muft mein bowling karega? Ek sarkari bank ki policy mein rate likha hai. Jitna paisa wapas aaya, uska paanch percent commission. Rahul poora ek lakh de, toh agency ko paanch hazaar. Rahul kuch na de? [laughs] Zero! Ab samajh aaya, woh aapki EMI ke liye itna emotional kyun hai?",
+   "notes": [
+    "[VISUAL: 2:36 The agent holds out his hand for extra; Nikhil slowly pushes a paper between them]",
+    "[ON-SCREEN: 2:20 \"commission of 5% (including cases of OTS) on the total amount recovered\", yellow on \"5%\", small text \"OTS = settlement\", source tag \"Punjab National Bank, recovery agency policy, 8.1\", then \"₹1,00,000 wapas = ₹5,000 commission\"]",
+    "[ON-SCREEN: 2:36 \"not to be recovered from customers\" in green, source tag \"PNB policy, 8.5\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "2:20"
+  },
+  {
+   "id": "s17",
+   "beat": "machine",
+   "vo": "Usi policy mein ek aur line hai. Yeh commission, customer se nahi lena hai. Toh koi bole, \"sir, mere aane ka do hazaar alag se,\" toh pehle bank se poocho, yeh charge likha kahan hai.",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "2:39"
+  },
+  {
+   "id": "s18",
+   "beat": "machine",
+   "vo": "Toh bank ko paisa chahiye. Agency ko commission chahiye. Aur pressure kisko milta hai? Aapko. Free mein!",
+   "notes": [
+    "[VISUAL: 2:54 Nikhil draws four chalk lines on the pitch, one at a time, unhurried]",
+    "[ON-SCREEN: 2:58 \"RBI rules: commercial banks + NBFC\", small text \"1 January 2027 se lagu\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "2:52"
+  },
+  {
+   "id": "s19",
+   "beat": "machine",
+   "vo": "Isiliye RBI ne pitch pe lines kheenchi hain. Kuch purani hain, kuch pehli January se nayi. Bank aur loan company, dono ke liye.",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "2:59"
+  },
+  {
+   "id": "s20",
+   "beat": "machine",
+   "vo": "Aur ek baat yaad rakhna. Us policy mein, commission settlement pe bhi milta hai. Yeh kyun zaroori hai, thodi der mein. Pehle, chaar lines.",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [
+     5
+    ],
+    "paid": []
+   },
+   "rehook": true,
+   "scriptTime": "3:07"
+  },
+  {
+   "id": "s21",
+   "beat": "other",
+   "vo": "Fine Print Scan. Line number one, time. RBI ka rule kehta hai, agent call ya visit karega, \"only between 08:00 hours and 19:00 hours.\" Subah aath se shaam saat. Raat ke nau baje? No-ball! Haan, aap khud raat ka time do, toh alag baat hai.",
+   "notes": [
+    "[VISUAL: 3:16 The pitch. The chalk line nearest us lights up softly; the wall clock's face shows a green arc from 8 to 7, the rest is dark]",
+    "[VISUAL: 3:28 The agent's shoe slides over the line at 9:00; umpire Nikhil's arm goes out]",
+    "[ON-SCREEN: 3:20 \"shall contact / visit the borrower / guarantor only between 08:00 hours and 19:00 hours\", yellow on the times, source tag \"RBI, Responsible Business Conduct Directions 2026: banks para 454Y(4), NBFC para 100Y(4)\". Then \"Matlab: subah 8 se shaam 7\"]",
+    "Retention: **[LOOP 1 PAID, 3:44]** One line done, three to go."
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "3:16"
+  },
+  {
+   "id": "s22",
+   "beat": "other",
+   "vo": "Aur proof? Cricket mein kiske paas hota hai? Third umpire! Naye rule mein, recovery calls ki recording rakhni hai. Kam se kam chhe mahine. Aur kisko rakhni hai? [excited] Bank ko! Agent ne raat ke nau baje jo bola, uska proof, uske apne bank ke paas hona chahiye.",
+   "notes": [
+    "[VISUAL: 3:38 A small \"third umpire\" cabin (a cupboard with a TV in it) opens; a cassette with \"9:00 PM\" on it turns slowly]",
+    "[ON-SCREEN: 3:41 \"Call recording: 6 mahine\" in green, source tag \"para 454P / 100P\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [],
+    "paid": [
+     1
+    ]
+   },
+   "scriptTime": "3:33"
+  },
+  {
+   "id": "s23",
+   "beat": "other",
+   "vo": "Line number two, log. Loan ki baat sirf aapse hogi, ya aapke guarantor se. Mummy se nahi. Boss se nahi. Aur us dost se bhi nahi, jiska number aapne reference mein daala tha, aur use aaj tak bataya nahi!",
+   "notes": [
+    "[VISUAL: 3:51 The agent bowls towards the boundary, where Mummy, a boss with a laptop and a confused friend sit as spectators; a soft net rises and the ball rolls back to the agent]",
+    "[ON-SCREEN: 3:53 \"only with the borrower / guarantor\", yellow, source tag \"RBI, para 454Y(1) / 100Y(1)\". Then \"Matlab: loan ki baat sirf aapse, ya guarantor se\"]",
+    "Retention: jokes from real life; the count keeps moving."
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "3:51"
+  },
+  {
+   "id": "s24",
+   "beat": "other",
+   "vo": "Aur phone ke contacts, photos? Naye rules mein, recovery ke liye bank inhe chhoo bhi nahi sakta. Waise bhi, aapki gallery mein screenshots ke alawa hai kya?",
+   "notes": [
+    "[VISUAL: 4:07 Rahul hugs his phone; the gallery on screen is nothing but screenshots]",
+    "[ON-SCREEN: 4:08 \"shall not access or make use of the personal data\", yellow on \"shall not\", source tag \"para 454U / 100U (phone-lock technology)\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "4:06"
+  },
+  {
+   "id": "s25",
+   "beat": "mode-change",
+   "vo": "Ab hat aap pehno. Aap umpire ho. Teen ball aayengi. Har ball pe bolo, legal, ya no-ball.",
+   "notes": [
+    "[VISUAL: 4:16 Camera glides behind the stumps to the umpire's view; Nikhil places the hat towards us. Each ball rolls in slowly with a message card on it and stops at the line while a 2-second ring runs. The umpire's arm answers]",
+    "[ON-SCREEN: 4:19 \"Legal ya no-ball?\" in yellow]",
+    "Retention: mode change near halfway; the viewer plays."
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "modeChange": true,
+   "scriptTime": "4:16"
+  },
+  {
+   "id": "s26",
+   "beat": "mode-change",
+   "vo": "Ball one. Subah gyarah baje call. \"Sir, EMI pending hai, kab tak ho jaayegi?\" Legal! Paisa maangna uska kaam hai.",
+   "notes": [
+    "[ON-SCREEN: 4:29 \"LEGAL\" in green]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "4:23"
+  },
+  {
+   "id": "s27",
+   "beat": "mode-change",
+   "vo": "Ball two. Call aata hai, naam nahi batata. \"Kal tak paisa nahi aaya, toh photo sabko bhej dunga.\" [shocked] No-ball! Dhamki wala call bhi mana hai, aur bina naam wala bhi.",
+   "notes": [
+    "[ON-SCREEN: 4:39 \"NO-BALL\" in yellow, source tag \"RBI, para 454Z(5) / 100Z(5)\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "4:32"
+  },
+  {
+   "id": "s28",
+   "beat": "mode-change",
+   "vo": "Ball three, thodi tricky. \"Sir, aapka due ek lakh tees hazaar hai.\" Par bank ne aaj hi likh ke diya hai, sab charges jod ke, ek lakh. Socho. [excited] No-ball! Due ke baare mein jhooth bolna bhi mana hai.",
+   "notes": [
+    "[ON-SCREEN: 4:52 \"₹1,30,000 bola · ₹1,00,000 aaj ka total due\" then \"NO-BALL\" in yellow, source tag \"para 454Z(8) / 100Z(8)\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "4:45"
+  },
+  {
+   "id": "s29",
+   "beat": "other",
+   "vo": "Yeh thi line number three, zubaan. Gaali nahi. Dhamki nahi. Jhooth nahi. Aur social media pe aapka naam uchhaalna toh bilkul nahi. Haan, legal notice ki baat karna alag hai. Darana alag.",
+   "notes": [
+    "[VISUAL: 5:01 Pitch; the agent opens his mouth and umpire Nikhil calmly holds up one finger to his lips]",
+    "[VISUAL: 5:13 The pitch becomes the flat's front door. Rahul looks through the peephole: the agent outside holds up an ID card, then pats his pockets for the letter]",
+    "[ON-SCREEN: 5:03 \"Gaali · Dhamki · Jhooth · Social media\" with yellow crosses, source tag \"RBI, para 454Z / 100Z\"]",
+    "Retention: the count of four is complete; the word is still open."
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "5:01"
+  },
+  {
+   "id": "s30",
+   "beat": "other",
+   "vo": "Line number four, darwaza. Agency ka banda pehli baar ghar aaye, toh kam se kam ek din pehle, bank ko uski agency ki details aapko batani hai. Aur aane wale ke paas ID card, aur authorisation letter hona chahiye. Bina bataye aa gaya? No-ball!",
+   "notes": [
+    "[ON-SCREEN: 5:15 \"at least one day prior to the first visit\", yellow on \"one day\", source tag \"para 454L / 100L\"]",
+    "[ON-SCREEN: 5:23 \"ID card + authorisation letter\" in green, source tag \"para 454X / 100X\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "5:13"
+  },
+  {
+   "id": "s31",
+   "beat": "other",
+   "vo": "Aur ghar mein shaadi hai, ya koi beemar hai? RBI kehta hai, us waqt aane se bacho. [laughs] Itna khayal toh rishtedaar bhi nahi rakhte!",
+   "notes": [
+    "[VISUAL: 5:30 A wedding band passes by; the agent politely steps back with a sweet in his hand]",
+    "[ON-SCREEN: 5:31 \"Shaadi, beemari, dukh: us waqt aane se bacho\", source tag \"para 454Y(6) / 100Y(6)\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "5:30"
+  },
+  {
+   "id": "s32",
+   "beat": "who-benefits",
+   "vo": "Chaar lines ho gayi. Ab woh ball, jo sabse khatarnak hai. Kyunki woh legal hai!",
+   "notes": [
+    "[VISUAL: 5:39 Evening light. The agent swaps the ball for a gift box with a ribbon and tiptoes in, smiling]",
+    "Retention: **[LOOP 2 PAID, 6:05]** **[LOOP 5 PAID, 6:25]** Climax and reframe. **[LOOP 6 OPEN: toh call aaye toh kya bolna hai?]**"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "5:39"
+  },
+  {
+   "id": "s33",
+   "beat": "who-benefits",
+   "vo": "[whispering] Agent achanak sweet ho jaata hai. \"Sir, special offer. Ek lakh chhodo. Saath hazaar do, file khatam.\"",
+   "notes": [
+    "[ON-SCREEN: 5:48 \"₹1,00,000 → ₹60,000\", small text \"Example\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "5:45"
+  },
+  {
+   "id": "s34",
+   "beat": "who-benefits",
+   "vo": "[excited] Chaalees hazaar bach gaye! Rahul toh naachne laga.",
+   "notes": [
+    "[VISUAL: 5:52 Rahul dances with the bat]",
+    "[ON-SCREEN: 5:53 \"₹40,000 bache\" in green]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "5:51"
+  },
+  {
+   "id": "s35",
+   "beat": "who-benefits",
+   "vo": "Ruko. CIBIL ki website kehti hai, poora paisa diya hota, toh report mein aata \"closed.\" Kam diya, toh aata hai, \"settled.\" Yahi hai woh ek word. Aur lenders ko yeh word, risky lagta hai. Ek bank likhta hai, yeh saat saal tak report mein dikhta hai. Yaani kal home loan lene jaoge, toh yeh word aapse pehle pahunch jaayega.",
+   "notes": [
+    "[VISUAL: 5:59 Nikhil lifts the ribbon: under it, a rubber stamp. It lands slowly on Rahul's report: \"SETTLED\"]",
+    "[VISUAL: 6:13 A home loan desk; the stamped page is already sitting there when Rahul arrives]",
+    "[ON-SCREEN: 6:01 \"CLOSED\" vs \"SETTLED\", yellow on \"SETTLED\"]",
+    "[ON-SCREEN: 6:07 \"Lenders view 'settled' as risky\", source tag \"CIBIL blog\"]",
+    "[ON-SCREEN: 6:10 \"visible on your credit report for seven years from the date of settlement\", yellow on \"seven years\", source tag \"Kotak Mahindra Bank website\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [],
+    "paid": [
+     2
+    ]
+   },
+   "scriptTime": "5:54"
+  },
+  {
+   "id": "s36",
+   "beat": "who-benefits",
+   "vo": "Ab scoreboard dekho. Bank ko mila saath hazaar. Us policy ke hisaab se, agency ko teen hazaar. Settlement pe bhi commission, yaad hai? Aur aapko? Chaalees hazaar ki chhoot, aur ek word.",
+   "notes": [
+    "[VISUAL: 6:22 The wooden scoreboard turns three tiles: bank, agency, aap]",
+    "[ON-SCREEN: 6:22 \"Bank ₹60,000 · Agency ₹3,000 · Aap: 'SETTLED'\", yellow on \"SETTLED\", small text \"5% commission, PNB policy ke hisaab se\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [],
+    "paid": [
+     5
+    ]
+   },
+   "scriptTime": "6:16"
+  },
+  {
+   "id": "s37",
+   "beat": "who-benefits",
+   "vo": "Kya settlement hamesha galat hai? Nahi. Naukri chali gayi, paisa sach mein nahi hai, toh kabhi yahi raasta bachta hai. Par yeh offer nahi hai, decision hai. Aur haan bolne se pehle, bank se likhwa ke lo.",
+   "notes": [
+    "[VISUAL: 6:39 Slow move in on Nikhil, hat off, looking at us]",
+    "[ON-SCREEN: 6:41 \"Report mein kya likhoge?\" in yellow]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "6:28"
+  },
+  {
+   "id": "s38",
+   "beat": "who-benefits",
+   "vo": "Problem recovery call kabhi tha hi nahi. Problem woh darr hai, jismein hum yeh poochna bhool jaate hain, ki report mein kya likhoge?",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [
+     6
+    ],
+    "paid": []
+   },
+   "scriptTime": "6:42"
+  },
+  {
+   "id": "s39",
+   "beat": "fix",
+   "vo": "[warm] Toh agli call pe kya karna hai? Chaar steps. Iska screenshot le lo.",
+   "notes": [
+    "[VISUAL: 6:50 Flat, morning. Rahul, relaxed with chai, writes on a small whiteboard; each step appears beside Nikhil with a green tick]",
+    "[ON-SCREEN: 6:53 \"Iska screenshot le lo\"]",
+    "[ON-SCREEN: 6:55 \"1. Pehle batao, likh ke\", source tag \"RBI, para 454D / 100D\"]",
+    "Retention: **[LOOP 6 PAID, 6:53]** **[LOOP 4 PAID, 7:22]** **[LOOP 7 OPEN: Trap Score kitna?]** (the badge outline sits empty in its corner)"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [],
+    "paid": [
+     6
+    ]
+   },
+   "scriptTime": "6:50"
+  },
+  {
+   "id": "s40",
+   "beat": "fix",
+   "vo": "Step one. Chhupo mat. EMI miss hone wali hai, toh bank ko pehle batao, likh ke. Naye rules mein, paise ki dikkat wale cases ke liye, bank ke paas likha hua process hona chahiye. Usi ke baare mein poocho.",
+   "notes": [
+    "[ON-SCREEN: 7:07 \"2. Agency ka naam bank ki list mein dekho\", source tag \"para 454K / 100K\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "6:55"
+  },
+  {
+   "id": "s41",
+   "beat": "fix",
+   "vo": "Step two. Agent ka naam aur agency ka naam lo. Phir bank ki website pe, recovery agencies ki list mein check karo. Naam nahi mila? Toh pehle bank ko call karo, paisa baad mein.",
+   "notes": [
+    "[VISUAL: 7:22 Rahul types the message]",
+    "[ON-SCREEN: 7:17 \"3. Paisa loan account mein + receipt\", source tag \"para 454Y(9) / 100Y\"]",
+    "[ON-SCREEN: 7:22 \"4. Free hit: likh ke complaint\", all green]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [],
+    "paid": [
+     4
+    ]
+   },
+   "scriptTime": "7:10"
+  },
+  {
+   "id": "s42",
+   "beat": "fix",
+   "vo": "Step three. Paisa seedha loan account mein. Aur receipt zaroor lo.",
+   "notes": [
+    "[ON-SCREEN: 7:26 the English message in a green box, small text \"Jo line cross hui, woh likho\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "7:22"
+  },
+  {
+   "id": "s43",
+   "beat": "fix",
+   "vo": "Step four, aapka free hit! Line cross hui? Date, time, screenshot rakho. Aur bank ke grievance officer ko bhejo. \"Your recovery agent contacted me outside the permitted hours. Please preserve the call recording and reply in writing.\"",
+   "notes": [
+    "[VISUAL: 7:34 The pitch again for one shot: free hit, a slow clean swing, the ball sails over the building; Mummy claps from the balcony]",
+    "[ON-SCREEN: 7:37 \"30 din → cms.rbi.org.in (free)\", small text \"Jaldi karo: recording 6 mahine, Ombudsman ke liye uske baad 90 din\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "7:26"
+  },
+  {
+   "id": "s44",
+   "beat": "fix",
+   "vo": "Tees din mein baat nahi bani? RBI Ombudsman. Complaint free hai. Aur pareshani ke liye, woh teen lakh rupaye tak ka compensation dila sakta hai. Guarantee nahi hai, par power hai.",
+   "notes": [
+    "[VISUAL: 7:50 The \"SETTLED\" stamp fades and \"CLOSED\" settles in its place]",
+    "[ON-SCREEN: 7:41 \"up to ₹3 lakh: harassment / mental anguish\", small text \"guarantee nahi; kuch lenders cover nahi hote\", source tag \"RBI Ombudsman Scheme 2026, FAQ 22\"]",
+    "[ON-SCREEN: 7:50 \"SETTLED → CLOSED\" in green, source tag \"CIBIL blog\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "7:40"
+  },
+  {
+   "id": "s45",
+   "beat": "fix",
+   "vo": "Aur \"settled\" pehle se laga hua hai? Baaki paisa do, bank se NOC lo, phir CIBIL pe status theek karwao.",
+   "notes": [],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [
+     7
+    ],
+    "paid": []
+   },
+   "scriptTime": "7:52"
+  },
+  {
+   "id": "s46",
+   "beat": "trap-score",
+   "vo": "Toh Trap Score. Recovery call ko, das mein se chhe.",
+   "notes": [
+    "[VISUAL: 7:59 Flat, night again, same lamp, same dinner]",
+    "[ON-SCREEN: 8:00 Trap Score badge \"6/10\"]",
+    "Retention: **[LOOP 7 PAID, 8:01]** Bookend: same call, new Rahul. One easy comment, one next video."
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [],
+    "paid": [
+     7
+    ]
+   },
+   "scriptTime": "7:59"
+  },
+  {
+   "id": "s47",
+   "beat": "trap-score",
+   "vo": "Kyun? Rules ab strong hain. Par jahan kamai recovery se judi hai, wahan galat agent isi pe khelega, ki aapko lines pata nahi. Ab pata hain.",
+   "notes": [
+    "[VISUAL: 8:09 The phone lights up at 9:00; Rahul looks at the clock, smiles, turns it face down and takes his bite]",
+    "[ON-SCREEN: 8:10 \"Paisa dena hai. Darna nahi hai.\" in yellow]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "8:03"
+  },
+  {
+   "id": "s48",
+   "beat": "trap-score",
+   "vo": "Paisa dena hai, toh dena hai. Lekin darna nahi hai.",
+   "notes": [
+    "[ON-SCREEN: 8:16 \"Kitne baje aayi thi?\"]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "8:13"
+  },
+  {
+   "id": "s49",
+   "beat": "trap-score",
+   "vo": "Comment mein sirf time likho. Aapko sabse ajeeb recovery call, kitne baje aayi thi? Dekhte hain, sabse badi no-ball kiski nikalti hai.",
+   "notes": [
+    "[VISUAL: 8:19 Nikhil hangs the umpire's hat on the door. Space opens on the right for the end screen, held about 12 seconds]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "8:16"
+  },
+  {
+   "id": "s50",
+   "beat": "trap-score",
+   "vo": "Aur yeh loan shuru kahan se hua tha? Shayad ek app ke banner se. Us app ko aapke loan pe kitna milta hai? Woh is video mein hai.",
+   "notes": [
+    "[ON-SCREEN: 8:27 end screen card: Har App Aapko Loan Kyun Dena Chahta Hai?]"
+   ],
+   "layers": [],
+   "sounds": [],
+   "minDuration": 0,
+   "pauseAfter": 0.25,
+   "scriptTime": "8:25"
+  }
+ ]
+}

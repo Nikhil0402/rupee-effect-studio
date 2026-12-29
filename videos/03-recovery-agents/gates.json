@@ -1,6 +1,9 @@
 {
   "g1": {
-    "approved": false
+    "approved": true,
+    "by": "Nikhil",
+    "at": "2026-12-29T19:55:14Z",
+    "notes": "\"Start creating voice over properly script is approved\""
   },
   "g2": {
     "approved": false

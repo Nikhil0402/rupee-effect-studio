@@ -4,7 +4,7 @@
 |---|---|
 | Format | Investigation |
 | Pillar | Know Your Rights |
-| Status | Waiting for Nikhil (Gate 1) |
+| Status | Approved by Nikhil, 30 Dec 2026 |
 | Target length | about 8:47 (voice, sting, quiz pauses and a 12 s end screen; clone speed about 163 words a minute, measured on videos 1 and 2) |
 | Voiceover words | 1,347 |
 | Hook type | In medias res + contradiction |
