@@ -41,7 +41,8 @@
  },
  "s11": {
   "vo": "Pehle yeh batao. Call bank ka hai, toh awaaz har baar nayi kyun hai?",
-  "say": "पहले ये बताओ। कॉल बैंक का है, तो आवाज़ हर बार नई क्यों है?"
+  "say": "पहले ये बताओ। कॉल बैंक का है, तो आवाज़ हर बार नयी क्यों है?",
+  "seed": 12
  },
  "s13": {
   "vo": "Pehle scoreboard dekho. Ek lakh ka loan, baarah mahine, EMI lagbhag nau hazaar. Ek bade bank ki rate list kehti hai, EMI bounce hui toh paanch sau rupaye. Aur jo EMI reh gayi, uspe saal ka paanch percent. Ek mahina late, toh yeh do charge milake, paanch sau saintees rupaye. GST alag. Aur CIBIL score pe bhi asar pad sakta hai.",
@@ -73,7 +74,8 @@
  },
  "s20": {
   "vo": "Aur ek baat yaad rakhna. Us policy mein, commission settlement pe bhi milta hai. Yeh kyun zaroori hai, thodi der mein. Pehle, chaar lines.",
-  "say": "[whispering] और एक बात याद रखना। उस पॉलिसी में, कमीशन सेटलमेंट पे भी मिलता है! ये क्यों ज़रूरी है, थोड़ी देर में। [excited] पहले, चार लाइन्स!"
+  "say": "[warm] और एक बात याद रखना। उस पॉलिसी में, कमीशन सेटलमेंट पे भी मिलता है! ये क्यों ज़रूरी है, थोड़ी देर में। [excited] पहले, चार लाइन्स!",
+  "seed": 11
  },
  "s21": {
   "vo": "Fine Print Scan. Line number one, time. RBI ka rule kehta hai, agent call ya visit karega, \"only between 08:00 hours and 19:00 hours.\" Subah aath se shaam saat. Raat ke nau baje? No-ball! Haan, aap khud raat ka time do, toh alag baat hai.",
@@ -89,7 +91,8 @@
  },
  "s24": {
   "vo": "Aur phone ke contacts, photos? Naye rules mein, recovery ke liye bank inhe chhoo bhi nahi sakta. Waise bhi, aapki gallery mein screenshots ke alawa hai kya?",
-  "say": "और फ़ोन के कॉन्टैक्ट्स, फ़ोटोज़? [excited] नए रूल्स में, रिकवरी के लिए बैंक इन्हें छू भी नहीं सकता! [sarcastic] वैसे भी, आपकी गैलरी में स्क्रीनशॉट्स के अलावा है क्या?"
+  "say": "और फ़ोन के कॉन्टैक्ट्स, फ़ोटोज़? [excited] नए रूल्स में, रिकवरी के लिए बैंक इन्हें छू भी नहीं सकता! [sarcastic] वैसे भी, आपकी गैलरी में स्क्रीनशॉट्स के अलावा है क्या?",
+  "seed": 12
  },
  "s25": {
   "vo": "Ab hat aap pehno. Aap umpire ho. Teen ball aayengi. Har ball pe bolo, legal, ya no-ball.",
@@ -101,11 +104,13 @@
  },
  "s27": {
   "vo": "Ball two. Call aata hai, naam nahi batata. \"Kal tak paisa nahi aaya, toh photo sabko bhej dunga.\" [shocked] No-ball! Dhamki wala call bhi mana hai, aur bina naam wala bhi.",
-  "say": "[excited] बॉल टू! कॉल आता है, नाम नहीं बताता। [whispering] कल तक पैसा नहीं आया, तो फ़ोटो सबको भेज दूँगा। [shocked] नो-बॉल! धमकी वाला कॉल भी मना है, और बिना नाम वाला भी!"
+  "say": "[excited] बॉल टू! कॉल आता है, नाम नहीं बताता। [sarcastic] कल तक पैसा नहीं आया, तो फ़ोटो सबको भेज दूँगा। [shocked] नो-बॉल! धमकी वाला कॉल भी मना है, और बिना नाम वाला भी!",
+  "seed": 11
  },
  "s28": {
   "vo": "Ball three, thodi tricky. \"Sir, aapka due ek lakh tees hazaar hai.\" Par bank ne aaj hi likh ke diya hai, sab charges jod ke, ek lakh. Socho. [excited] No-ball! Due ke baare mein jhooth bolna bhi mana hai.",
-  "say": "[excited] बॉल थ्री, थोड़ी ट्रिकी! सर, आपका ड्यू एक लाख तीस हज़ार है। पर बैंक ने आज ही लिख के दिया है, सब चार्जेस जोड़ के, एक लाख। सोचो! [excited] नो-बॉल! ड्यू के बारे में झूठ बोलना भी मना है!"
+  "say": "[excited] बॉल थ्री, थोड़ी ट्रिकी! सर, आपका ड्यू एक लाख तीस हज़ार है। पर बैंक ने आज ही लिख के दिया है, सब चार्जेस जोड़ के, एक लाख। सोचो! [excited] नो-बॉल! ड्यू के बारे में झूठ बोलना भी मना है!",
+  "seed": 11
  },
  "s29": {
   "vo": "Yeh thi line number three, zubaan. Gaali nahi. Dhamki nahi. Jhooth nahi. Aur social media pe aapka naam uchhaalna toh bilkul nahi. Haan, legal notice ki baat karna alag hai. Darana alag.",
@@ -121,11 +126,13 @@
  },
  "s32": {
   "vo": "Chaar lines ho gayi. Ab woh ball, jo sabse khatarnak hai. Kyunki woh legal hai!",
-  "say": "चार लाइन्स हो गईं। अब वो बॉल, जो सबसे ख़तरनाक है। [shocked] क्योंकि वो लीगल है!"
+  "say": "चार लाइन्स हो गईं। [excited] अब वो बॉल, जो सबसे ख़तरनाक है। [shocked] क्योंकि वो लीगल है!",
+  "seed": 12
  },
  "s33": {
   "vo": "[whispering] Agent achanak sweet ho jaata hai. \"Sir, special offer. Ek lakh chhodo. Saath hazaar do, file khatam.\"",
-  "say": "[whispering] एजेंट अचानक स्वीट हो जाता है। सर, स्पेशल ऑफ़र। एक लाख छोड़ो। साठ हज़ार दो, फ़ाइल ख़त्म।"
+  "say": "[whispering] एजेंट अचानक स्वीट हो जाता है। सर, स्पेशल ऑफ़र। एक लाख छोड़ो। साठ हज़ार दो, फ़ाइल ख़त्म।",
+  "seed": 11
  },
  "s34": {
   "vo": "[excited] Chaalees hazaar bach gaye! Rahul toh naachne laga.",
