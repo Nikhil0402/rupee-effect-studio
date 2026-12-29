@@ -315,7 +315,7 @@ This Hinglish copy replaces the English copy. Nikhil pastes it into YouTube and 
 
 ## 12. First 90 days
 
-The plan has 26 dated videos and 9 backups. Launch is Tuesday 12 January 2027, then every Tuesday and Friday until 9 April.
+The plan has 27 dated videos and 8 backups. Launch is Tuesday 12 January 2027, then every Tuesday and Friday until 13 April. Five are economy videos (The Big Picture): 7, 12, 18, 24 and 27, labelled in the plan.
 
 1. **Videos 1 to 3 (Investigations), the strongest hooks:** no-cost EMI; why every app wants to give you a loan; what recovery agents can't do. Claim rejection follows as video 9 (changed 30 December 2026)
 2. **After that:** two long videos a week in the 1 Investigation to 2 Decoders mix, with 3 to 5 Shorts cut from each and pointing back to it

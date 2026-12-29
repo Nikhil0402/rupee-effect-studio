@@ -2,7 +2,8 @@
 
 Updated 30 Dec 2026 after YouTube research (https://claude.ai/artifact/7ViEsXwGJN61WhQQPTtrus), approved by Nikhil. Matches the Channel Bible: simple Hinglish, 8 to 10 minutes, economic history inside The Big Picture. Same content as the published plan (https://claude.ai/artifact/6NKZYeoyP9EiTsTgFCVtWR, source `docs/plans/90-day-plan.html`), which is the living version.
 
-- 26 scheduled (10 Investigations at 9:30, 16 Decoders at 8:40) over 13 weeks, plus 9 backups. **Launch: Tuesday 12 January 2027**, then every Tuesday and Friday until 9 April.
+- 27 scheduled (11 Investigations at 9:30, 16 Decoders at 8:40) over 14 weeks, plus 8 backups. **Launch: Tuesday 12 January 2027**, then every Tuesday and Friday until 13 April.
+- **Economy videos** sit under The Big Picture pillar: 2 economy explainers (7, 24) and 3 economic history videos (12, 18, 27), one history video each in February, March and April. Investigation and Decoder are only the format.
 - "Ready by" is one week before posting, so two finished videos stay in hand. With fewer than two in hand, drop to one a week and keep the date-tied ones.
 - **Numbers changed on 30 Dec 2026.** "Was" gives the number in the 26 Dec plan.
 - Loop times are "opens → answered". Mid-video reset: 4:45 in an Investigation, 4:20 in a Decoder.
@@ -11,52 +12,52 @@ Updated 30 Dec 2026 after YouTube research (https://claude.ai/artifact/7ViEsXwGJ
 
 ## Schedule
 
-| # | Post on | Ready by | Type | Pillar | Title | Status | Was |
-|---|---|---|---|---|---|---|---|
-| 1 | Tue 12 Jan | Made | Investigation | Loan & EMI Math | No-Cost EMI Kabhi Free Thi Hi Nahi (obviously) | Final ready, not uploaded | 1 |
-| 2 | Fri 15 Jan | Made | Investigation | Loan & EMI Math | Har App Aapko Loan Kyun Dena Chahta Hai? | Final ready, not uploaded | 2 |
-| 3 | Tue 19 Jan | 12 Jan | Investigation | Know Your Rights | Raat 9 Baje Recovery Call? Ab Rule Aapke Saath Hai | To make | 15 |
-| 4 | Fri 22 Jan | 15 Jan | Decoder | Loan & EMI Math | Repo Rate Badha Toh EMI Ya Tenure? Bank Ka Quiet Option | To make | 4 |
-| 5 | Tue 26 Jan | 19 Jan | Decoder | Know Your Rights | Loan App RBI Registered Hai Ya Nahi? 60 Second Check | To make | 5 |
-| 6 | Fri 29 Jan | 22 Jan | Investigation | Loan & EMI Math | EMI Time Pe Bhari, Phir Bhi Gold Auction? | To make | new |
-| 7 | Tue 2 Feb | After the speech | Decoder | The Big Picture | Budget 2027 Income Tax: Aapki Salary Mein Kya Badla? | To make | 8 |
-| 8 | Fri 5 Feb | 29 Jan | Decoder | Know Your Rights | UPI Fraud Complaint: Pehle 1 Ghante Mein Kya Karein | To make | 14 |
-| 9 | Tue 9 Feb | 2 Feb | Investigation | Policy Gaps | Insurance Claim Reject Karne Ka Business | To make | 3 |
-| 10 | Fri 12 Feb | 5 Feb | Decoder | Policy Gaps | Room Rent Limit in Health Insurance: ₹3,000 Ka ₹37,500 | To make | 7 |
-| 11 | Tue 16 Feb | 9 Feb | Decoder | Loan & EMI Math | Prepayment: EMI Kam Karein Ya Tenure? ₹3.4 Lakh Ka Farak | To make | 11 |
-| 12 | Fri 19 Feb | 12 Feb | Investigation | The Big Picture | UPI Roz Ki Aadat Kaise Bani? Asli Kahani 2016 Ki | To make | 12 |
-| 13 | Tue 23 Feb | 16 Feb | Decoder | Card Traps | CIBIL Score Kaise Badhaye: 3 Cheezein Jo Kaam Karti Hain | To make | 13 |
-| 14 | Fri 26 Feb | 19 Feb | Decoder | Know Your Rights | Bank Account Freeze Ho Gaya? Pehle Yeh 3 Cheezein Poocho | To make | new |
-| 15 | Tue 2 Mar | 23 Feb | Investigation | Card Traps | Bank Chahta Hai Aap Sirf Minimum Due Bharo | To make | 9 |
-| 16 | Fri 5 Mar | 26 Feb | Decoder | Know Your Rights | RBI Ombudsman Complaint Kaise Kare: Yeh Step Mat Chhodo | To make | 16 |
-| 17 | Tue 9 Mar | 2 Mar | Decoder | Policy Gaps | Health Insurance Waiting Period: Cover Asal Mein Kab Shuru? | To make | 17 |
-| 18 | Fri 12 Mar | 5 Mar | Investigation | The Big Picture | Dollar Sasta Hua, Laptop Kyun Nahi? (1991 se samjho) | To make | 6 |
-| 19 | Tue 16 Mar | 9 Mar | Decoder | Card Traps | Credit Card Late Payment Charges: 3 Din Ka RBI Rule | To make | 10 |
-| 20 | Fri 19 Mar | 12 Mar | Decoder | Policy Gaps | Free Look Period: Insurance Policy Wapas Kaise Kare | To make | 23 |
-| 21 | Tue 23 Mar | 16 Mar | Investigation | Policy Gaps | Loan Ke Saath Insurance? Aapne Maanga Kab Tha? | To make | 21 |
-| 22 | Fri 26 Mar | 19 Mar | Decoder | Card Traps | Credit Card Close Karne Se CIBIL Score Girta Hai? | To make | 22 |
-| 23 | Tue 30 Mar | 23 Mar | Decoder | Know Your Rights | Credit Card Wrong Transaction: Dispute Kaise Kare | To make | 20 |
-| 24 | Fri 2 Apr | 26 Mar | Investigation | The Big Picture | 8% Ka Hike Asal Mein 2% Kyun Hai (roughly) | To make | 24 |
-| 25 | Tue 6 Apr | 30 Mar | Decoder | Loan & EMI Math | Personal Loan Foreclosure Charges: Jaldi Band Karna Sahi? | To make | 25 |
-| 26 | Fri 9 Apr | 2 Apr | Decoder | Card Traps | Credit Card Annual Fee Kaise Hataye: Bank Ko Kya Bolna Hai | To make | 26 |
+| # | Post on | Ready by | Type | Economy? | Pillar | Title | Status | Was |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Tue 12 Jan | Made | Investigation |  | Loan & EMI Math | No-Cost EMI Kabhi Free Thi Hi Nahi (obviously) | Final ready, not uploaded | 1 |
+| 2 | Fri 15 Jan | Made | Investigation |  | Loan & EMI Math | Har App Aapko Loan Kyun Dena Chahta Hai? | Final ready, not uploaded | 2 |
+| 3 | Tue 19 Jan | 12 Jan | Investigation |  | Know Your Rights | Raat 9 Baje Recovery Call? Ab Rule Aapke Saath Hai | To make | 15 |
+| 4 | Fri 22 Jan | 15 Jan | Decoder |  | Loan & EMI Math | Repo Rate Badha Toh EMI Ya Tenure? Bank Ka Quiet Option | To make | 4 |
+| 5 | Tue 26 Jan | 19 Jan | Decoder |  | Know Your Rights | Loan App RBI Registered Hai Ya Nahi? 60 Second Check | To make | 5 |
+| 6 | Fri 29 Jan | 22 Jan | Investigation |  | Loan & EMI Math | EMI Time Pe Bhari, Phir Bhi Gold Auction? | To make | new |
+| 7 | Tue 2 Feb | After the speech | Decoder | Economy explainer | The Big Picture | Budget 2027 Income Tax: Aapki Salary Mein Kya Badla? | To make | 8 |
+| 8 | Fri 5 Feb | 29 Jan | Decoder |  | Know Your Rights | UPI Fraud Complaint: Pehle 1 Ghante Mein Kya Karein | To make | 14 |
+| 9 | Tue 9 Feb | 2 Feb | Investigation |  | Policy Gaps | Insurance Claim Reject Karne Ka Business | To make | 3 |
+| 10 | Fri 12 Feb | 5 Feb | Decoder |  | Policy Gaps | Room Rent Limit in Health Insurance: ₹3,000 Ka ₹37,500 | To make | 7 |
+| 11 | Tue 16 Feb | 9 Feb | Decoder |  | Loan & EMI Math | Prepayment: EMI Kam Karein Ya Tenure? ₹3.4 Lakh Ka Farak | To make | 11 |
+| 12 | Fri 19 Feb | 12 Feb | Investigation | Economic history | The Big Picture | UPI Roz Ki Aadat Kaise Bani? Asli Kahani 2016 Ki | To make | 12 |
+| 13 | Tue 23 Feb | 16 Feb | Decoder |  | Card Traps | CIBIL Score Kaise Badhaye: 3 Cheezein Jo Kaam Karti Hain | To make | 13 |
+| 14 | Fri 26 Feb | 19 Feb | Decoder |  | Know Your Rights | Bank Account Freeze Ho Gaya? Pehle Yeh 3 Cheezein Poocho | To make | new |
+| 15 | Tue 2 Mar | 23 Feb | Investigation |  | Card Traps | Bank Chahta Hai Aap Sirf Minimum Due Bharo | To make | 9 |
+| 16 | Fri 5 Mar | 26 Feb | Decoder |  | Know Your Rights | RBI Ombudsman Complaint Kaise Kare: Yeh Step Mat Chhodo | To make | 16 |
+| 17 | Tue 9 Mar | 2 Mar | Decoder |  | Policy Gaps | Health Insurance Waiting Period: Cover Asal Mein Kab Shuru? | To make | 17 |
+| 18 | Fri 12 Mar | 5 Mar | Investigation | Economic history | The Big Picture | Dollar Sasta Hua, Laptop Kyun Nahi? (1991 se samjho) | To make | 6 |
+| 19 | Tue 16 Mar | 9 Mar | Decoder |  | Card Traps | Credit Card Late Payment Charges: 3 Din Ka RBI Rule | To make | 10 |
+| 20 | Fri 19 Mar | 12 Mar | Decoder |  | Policy Gaps | Free Look Period: Insurance Policy Wapas Kaise Kare | To make | 23 |
+| 21 | Tue 23 Mar | 16 Mar | Investigation |  | Policy Gaps | Loan Ke Saath Insurance? Aapne Maanga Kab Tha? | To make | 21 |
+| 22 | Fri 26 Mar | 19 Mar | Decoder |  | Card Traps | Credit Card Close Karne Se CIBIL Score Girta Hai? | To make | 22 |
+| 23 | Tue 30 Mar | 23 Mar | Decoder |  | Know Your Rights | Credit Card Wrong Transaction: Dispute Kaise Kare | To make | 20 |
+| 24 | Fri 2 Apr | 26 Mar | Investigation | Economy explainer | The Big Picture | 8% Ka Hike Asal Mein 2% Kyun Hai (roughly) | To make | 24 |
+| 25 | Tue 6 Apr | 30 Mar | Decoder |  | Loan & EMI Math | Personal Loan Foreclosure Charges: Jaldi Band Karna Sahi? | To make | 25 |
+| 26 | Fri 9 Apr | 2 Apr | Decoder |  | Card Traps | Credit Card Annual Fee Kaise Hataye: Bank Ko Kya Bolna Hai | To make | 26 |
+| 27 | Tue 13 Apr | 6 Apr | Investigation | Economic history | The Big Picture | Sarkari Bank Pe Itna Trust Kyun? (1969 se samjho) | To make | 18 |
 
 ### Backup
 
 | # | Type | Pillar | Title | Was |
 |---|---|---|---|---|
-| 27 | Investigation | Card Traps | Card Limit Badh Gayi. Aapne Haan Bola Tha? | 27 |
-| 28 | Decoder | Card Traps | Credit Card Se Cash Nikalne Ka Charge: Day 1 Se Interest | 28 |
-| 29 | Decoder | Know Your Rights | Galat UPI ID Pe Paisa Bhej Diya? Wapas Kaise Laye | 29 |
-| 30 | Decoder | Policy Gaps | Term Insurance Claim Reject Kyun? Form Ka Ek Answer | 30 |
-| 31 | Investigation | Card Traps | Reward Points Jo Aapka Hi Paisa Khaate Hain | 31 |
-| 32 | Investigation | Loan & EMI Math | Pre-Approved Loan Compliment Nahi Hai | 32 |
-| 33 | Investigation | Policy Gaps | Credit Card Ka 'Free' Insurance (clause toh padho) | 33 |
-| 34 | Investigation | The Big Picture | Sarkari Bank Pe Itna Trust Kyun? (1969 se samjho) | 18 |
+| 28 | Investigation | Card Traps | Card Limit Badh Gayi. Aapne Haan Bola Tha? | 27 |
+| 29 | Decoder | Card Traps | Credit Card Se Cash Nikalne Ka Charge: Day 1 Se Interest | 28 |
+| 30 | Decoder | Know Your Rights | Galat UPI ID Pe Paisa Bhej Diya? Wapas Kaise Laye | 29 |
+| 31 | Decoder | Policy Gaps | Term Insurance Claim Reject Kyun? Form Ka Ek Answer | 30 |
+| 32 | Investigation | Card Traps | Reward Points Jo Aapka Hi Paisa Khaate Hain | 31 |
+| 33 | Investigation | Loan & EMI Math | Pre-Approved Loan Compliment Nahi Hai | 32 |
+| 34 | Investigation | Policy Gaps | Credit Card Ka 'Free' Insurance (clause toh padho) | 33 |
 | 35 | Decoder | Loan & EMI Math | Pay Later Se CIBIL Score Pe Asar: Yeh Loan Hai | 19 |
 
 ## Timing
 
-- **Video 7 (Budget 2027):** expected 1 Feb, date not officially confirmed when checked. Publish within 48 hours of the speech. If the Budget moves, swap it with video 8. If the channel isn't live by then, drop it and use backup 29.
+- **Video 7 (Budget 2027):** expected 1 Feb, date not officially confirmed when checked. Publish within 48 hours of the speech. If the Budget moves, swap it with video 8. If the channel isn't live by then, drop it and use backup 30.
 - **Video 4 (repo rate):** before the RBI meeting of 3 to 5 Feb 2027; if it slips, update the rate.
 - **Video 6 (gold loan):** depends on the gold price. Recheck it before scripting; if the topic has cooled, swap with video 9 or 15.
 - **Video 20 (free look):** before 31 March. **Video 24 (8% hike):** March or April, when appraisal letters come.
@@ -68,7 +69,7 @@ Updated 30 Dec 2026 after YouTube research (https://claude.ai/artifact/7ViEsXwGJ
 - **Recovery agents (video 3):** 1 January 2027 se banks aur NBFC ke liye naye rules: 8 am se 7 pm, call recording, pehli visit se 1 din pehle batana. https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13665
 - **Loan ke saath insurance (video 21):** 1 January 2027 se zabardasti bundling band, aur mis-selling prove hui toh poora paisa wapas. Isliye yeh video main list mein hi rakha. https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13485
 - **RBI Ombudsman (video 16):** 1 July 2026 ki nayi scheme: ₹30 lakh tak aur ₹3 lakh tak. Purane plan mein ₹20 lakh aur ₹1 lakh tha. Yeh ek bank ke page se check hua, RBI ka original khul nahi paya, toh VERIFY. https://www.canarabank.bank.in/documents/d/guest/salient-features-of-the-scheme-2026
-- **Card rules (video 1, 15, 19, 22, 23, 27):** Ab RBI ke 2025 card directions lagte hain, 2022 wale nahi. No-cost EMI wali line isi mein hai. https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13155
+- **Card rules (video 1, 15, 19, 22, 23, 28):** Ab RBI ke 2025 card directions lagte hain, 2022 wale nahi. No-cost EMI wali line isi mein hai. https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13155
 - **CIBIL (video 13):** Lenders ab har hafte data bhejte hain, 15 din mein nahi. Start date do news pages pe alag hai (1 April ya 1 July 2026), toh VERIFY. https://www.taxmann.com/post/blog/rbi-amends-credit-information-reporting-directions-to-mandate-weekly-credit-data-submission/
 - **Gold loan (video 6):** RBI ke 2025 gold loan directions, 1 April 2026 se: loan limit poore time maintain karni hai. RBI ke text ki copy yahan padhi, original script ke time kholna. https://taxguru.in/rbi/rbi-issues-gold-silver-loan-directions.html
 - **Recovery, NBFC wale rules (video 3):** summary yahan padhi, RBI ka PDF script ke time kholna. https://taxguru.in/rbi/rbi-issues-comprehensive-nbfc-recovery-agent-loan-recovery-conduct-directions-january-2027.html
@@ -168,7 +169,7 @@ Updated 30 Dec 2026 after YouTube research (https://claude.ai/artifact/7ViEsXwGJ
 
 ### 7. Budget 2027 Income Tax: Aapki Salary Mein Kya Badla?
 
-- **Format / pillar:** Decoder · The Big Picture · week 4, Tue 2 Feb (was 8)
+- **Format / pillar:** Decoder · The Big Picture · **Economy explainer** · week 4, Tue 2 Feb (was 8)
 - **Hook type / trigger:** Authority trigger · Real-time trend
 - **Cold open:** Budget aa gaya. ₹6, ₹10 aur ₹15 LPA pe har mahine haath mein kitna aayega, seedha bataata hoon. Lekin ek catch hai jo zyadatar log miss karte hain: jo nahi badla, woh bhi aapka paisa kaat raha hai. Teen salaries, teen seedhe answers.
 - **Countable promise:** 3 salaries, 3 answers
@@ -243,7 +244,7 @@ Updated 30 Dec 2026 after YouTube research (https://claude.ai/artifact/7ViEsXwGJ
 
 ### 12. UPI Roz Ki Aadat Kaise Bani? Asli Kahani 2016 Ki
 
-- **Format / pillar:** Investigation · The Big Picture · week 6, Fri 19 Feb (was 12)
+- **Format / pillar:** Investigation · The Big Picture · **Economic history** · week 6, Fri 19 Feb (was 12)
 - **Hook type / trigger:** You've noticed · Pattern disruption
 - **Cold open:** Chai ₹20, auto ₹80, snacks ₹60. Sab UPI. Mahine ke end mein paisa gaya kahan, yaad nahi. Yeh aadat bani kaise? Zyadatar log kehte hain notebandi se. Lekin UPI usse pehle aa chuka tha. Aaj asli kahani, aur aapke UPI app ki teen settings jo aaj raat check karni hain.
 - **Countable promise:** 1 kahani, 3 settings
@@ -253,7 +254,7 @@ Updated 30 Dec 2026 after YouTube research (https://claude.ai/artifact/7ViEsXwGJ
 - **Close line:** UPI ne paisa dena aasan kiya. Dhyan rakhna abhi bhi aapka kaam hai.
 - **Core clause:** History: UPI 11 April 2016 ko launch hua (NPCI). ₹500 aur ₹1,000 ke note 8 November 2016 ko band hue (RBI). Kabhi mat bolna ki notebandi ne UPI banaya. Aaj ka clause: UPI autopay ki terms. VERIFY: autopay rules aur 2016 se aaj tak ke NPCI numbers.
 - **₹ example:** Roz ₹275 ke chhote UPI kharche = saal mein ₹1 lakh (₹275 × 365 = ₹1,00,375).
-- **End screen:** video 8; later 14
+- **End screen:** video 8; later 18
 - **Shorts:** Kal kitni baar UPI kiya? · UPI notebandi se pehle aaya tha · Roz ₹275 = saal ka ₹1 lakh · Autopay list yahan check karo
 
 ### 13. CIBIL Score Kaise Badhaye: 3 Cheezein Jo Kaam Karti Hain
@@ -333,7 +334,7 @@ Updated 30 Dec 2026 after YouTube research (https://claude.ai/artifact/7ViEsXwGJ
 
 ### 18. Dollar Sasta Hua, Laptop Kyun Nahi? (1991 se samjho)
 
-- **Format / pillar:** Investigation · The Big Picture · week 9, Fri 12 Mar (was 6)
+- **Format / pillar:** Investigation · The Big Picture · **Economic history** · week 9, Fri 12 Mar (was 6)
 - **Hook type / trigger:** Promise vs reality · Curiosity gap
 - **Cold open:** Dollar ₹94 se ₹92 pe aa gaya. Rahul khush: ab laptop sasta milega. Dukaan pe price wahi hai. Kyun? Isko samjhne ke liye 1991 mein chalte hain, jab desh ko apna gold bahar bhejna pada tha. Aaj dekhenge rupaya upar-neeche hone se aapke teen kharche kaise badalte hain, aur fayda aap tak pahunchne se pehle kaun rok leta hai.
 - **Countable promise:** 1 kahani, aapke 3 kharche, 3 kaam
@@ -343,7 +344,7 @@ Updated 30 Dec 2026 after YouTube research (https://claude.ai/artifact/7ViEsXwGJ
 - **Close line:** Rupaya aapke control mein nahi. Dollar wale kharche ki timing aur card ki fee, woh hai.
 - **Core clause:** History: RBI ne July 1991 mein 46.91 tonne gold Bank of England bheja (Finance Minister, Lok Sabha, 18 July 1991). 1 aur 3 July ko rupaya do step mein gira, dollar ke saamne kul lagbhag 18% (RBI). Aaj ka clause: card ka foreign currency markup. VERIFY: gold ke figures original record se, card ka MITC, laptop ke price ki wajah, aur script ke time dollar ka rate.
 - **₹ example:** ₹1 lakh ki foreign fees: dollar ₹94.7 se ₹92.05 hua toh lagbhag ₹2,800 bache. Card pe 3.5% markup aur GST ho toh ₹4,130 gaye. Bachat se zyada. VERIFY: dono rate RBI ke reference rate se, aur asli card ka markup.
-- **End screen:** video 4; later 24
+- **End screen:** video 12; later 27
 - **Shorts:** Dollar sasta, laptop nahi · Jab desh ka gold bahar gaya · ₹2,800 bache, ₹4,130 gaye · Card ka foreign markup check karo
 
 ### 19. Credit Card Late Payment Charges: 3 Din Ka RBI Rule
@@ -423,7 +424,7 @@ Updated 30 Dec 2026 after YouTube research (https://claude.ai/artifact/7ViEsXwGJ
 
 ### 24. 8% Ka Hike Asal Mein 2% Kyun Hai (roughly)
 
-- **Format / pillar:** Investigation · The Big Picture · week 12, Fri 2 Apr (was 24)
+- **Format / pillar:** Investigation · The Big Picture · **Economy explainer** · week 12, Fri 2 Apr (was 24)
 - **Hook type / trigger:** Promise vs reality · Real-time trend
 - **Cold open:** Appraisal letter mein likha hai ₹80,000 zyada. Mubarak ho. Lekin ₹61,700 toh prices pehle hi kha gaye. Bacha kitna? Lagbhag ₹18,000. Aaj dekhenge inflation aapki salary kaise khaata hai, yeh number banta kaise hai, aur appraisal meeting mein kaunsa ek number lekar jaana hai.
 - **Countable promise:** 1 hike, 2 numbers, 1 sawaal
@@ -463,10 +464,25 @@ Updated 30 Dec 2026 after YouTube research (https://claude.ai/artifact/7ViEsXwGJ
 - **Close line:** Fee bharne se pehle poocho: hata sakte ho, ya free card de sakte ho?
 - **Search phrases:** credit card annual fee kaise hataye · credit card annual fee waiver
 - **₹ example:** ₹999 + 18% GST = ₹1,179. Agar ₹1 lakh kharch pe fee maaf hai aur aap ₹80,000 pe ho, toh ₹1,179 bachane ke liye ₹20,000 kharch mat karo. VERIFY: ek asli card ki fee aur limit.
-- **End screen:** video 22; later 31
+- **End screen:** video 22; later 32
 - **Shorts:** ₹999 nahi, ₹1,179 · Fee maaf hone ki limit · Call pe yeh bolo · Band mat karo, downgrade karo
 
-### 27. Card Limit Badh Gayi. Aapne Haan Bola Tha?
+### 27. Sarkari Bank Pe Itna Trust Kyun? (1969 se samjho)
+
+- **Format / pillar:** Investigation · The Big Picture · **Economic history** · week 14, Tue 13 Apr (was 18)
+- **Hook type / trigger:** Promise vs reality · Curiosity gap
+- **Cold open:** Papa kehte hain, paisa sarkari bank mein rakho, safe hai. Par ₹6 lakh rakhe hain, aur bank doob gaya, toh insurance kitna milega? ₹5 lakh. Baaki ₹1 lakh ka kya? Aur papa ka trust samajhna hai toh 1969 mein chalo. Aaj woh kahani, ek rule, aur teen steps jo aapke paise ko safe karte hain.
+- **Countable promise:** 1 raat, 1 rule, 3 steps
+- **Open loops:** 0:25 → 6:20 "Bank band hua toh ₹1 lakh ka kya hoga?"; 3:20 → 7:30 "1969 mein bank sarkari hue, toh aam aadmi ko kya mila?"; 7:25 → 9:20 "Paisa kaise rakhein ki poora insured ho?"
+- **Mid-video reset:** Pause karo. Apne sab accounts gino: ek hi bank mein kul kitna hai?
+- **Escalation ladder:** FD aur savings alag nahi, jod ke gine jaate hain → interest bhi usi ₹5 lakh mein → alag branch se bhi limit nahi badhti
+- **Close line:** Trust papa se lo, limit DICGC se. Ek bank mein ₹5 lakh yaad rakho.
+- **Core clause:** History: 19 July 1969 ko ₹50 crore se zyada deposits wale 14 bank sarkari hue, aur 15 April 1980 ko 6 aur (RBI). Aaj ka rule: DICGC har depositor ko har bank mein ₹5 lakh tak insure karta hai, principal aur interest jod ke. VERIFY: script ke din limit badhi toh nahi.
+- **₹ example:** Ek bank mein ₹6 lakh: ₹5 lakh insured, ₹1 lakh limit se bahar. Do banks mein ₹3-3 lakh: poora insured.
+- **End screen:** video 18
+- **Shorts:** Bank band hua toh kitna milega? · 1969 ki woh raat · ₹6 lakh mein ₹1 lakh bahar · Paisa aise baanto
+
+### 28. Card Limit Badh Gayi. Aapne Haan Bola Tha?
 
 - **Format / pillar:** Investigation · Card Traps · backup (was 27)
 - **Hook type / trigger:** You've noticed · Polarizing angle
@@ -481,7 +497,7 @@ Updated 30 Dec 2026 after YouTube research (https://claude.ai/artifact/7ViEsXwGJ
 - **End screen:** video 15; later 13
 - **Shorts:** Limit badhi, haan kab bola? · RBI ki woh line · ₹1 lakh extra = ₹3,750 mahina · App mein mana karo
 
-### 28. Credit Card Se Cash Nikalne Ka Charge: Day 1 Se Interest
+### 29. Credit Card Se Cash Nikalne Ka Charge: Day 1 Se Interest
 
 - **Format / pillar:** Decoder · Card Traps · backup (was 28)
 - **Hook type / trigger:** Promise vs reality · Pattern disruption
@@ -496,7 +512,7 @@ Updated 30 Dec 2026 after YouTube research (https://claude.ai/artifact/7ViEsXwGJ
 - **End screen:** video 15; later 26
 - **Shorts:** Pehle din se interest · ₹1 lakh pe ₹2,950 · Emergency mein yeh karo · MITC mein yeh line
 
-### 29. Galat UPI ID Pe Paisa Bhej Diya? Wapas Kaise Laye
+### 30. Galat UPI ID Pe Paisa Bhej Diya? Wapas Kaise Laye
 
 - **Format / pillar:** Decoder · Know Your Rights · backup (was 29)
 - **Hook type / trigger:** In medias res · Authority
@@ -511,7 +527,7 @@ Updated 30 Dec 2026 after YouTube research (https://claude.ai/artifact/7ViEsXwGJ
 - **End screen:** video 8; later 16
 - **Shorts:** Galat UPI? Pehle yeh karo · Bank kya nahi kar sakta · 4 steps ka order · Pehle ₹1 bhejo
 
-### 30. Term Insurance Claim Reject Kyun? Form Ka Ek Answer
+### 31. Term Insurance Claim Reject Kyun? Form Ka Ek Answer
 
 - **Format / pillar:** Decoder · Policy Gaps · backup (was 30)
 - **Hook type / trigger:** Stat plus scoreboard · Curiosity gap
@@ -526,7 +542,7 @@ Updated 30 Dec 2026 after YouTube research (https://claude.ai/artifact/7ViEsXwGJ
 - **End screen:** video 9; later 17
 - **Shorts:** Ek answer, ₹0 claim · 3 saal ka rule · Form mein yeh mat chhupao · Nominee checklist
 
-### 31. Reward Points Jo Aapka Hi Paisa Khaate Hain
+### 32. Reward Points Jo Aapka Hi Paisa Khaate Hain
 
 - **Format / pillar:** Investigation · Card Traps · backup (was 31)
 - **Hook type / trigger:** Stat plus scoreboard · Pattern disruption
@@ -541,7 +557,7 @@ Updated 30 Dec 2026 after YouTube research (https://claude.ai/artifact/7ViEsXwGJ
 - **End screen:** video 13; later 26
 - **Shorts:** 1 point = kitne rupaye? · Use karne ki bhi fee · In kharchon pe zero points · Cashback vs points
 
-### 32. Pre-Approved Loan Compliment Nahi Hai
+### 33. Pre-Approved Loan Compliment Nahi Hai
 
 - **Format / pillar:** Investigation · Loan & EMI Math · backup (was 32)
 - **Hook type / trigger:** Promise vs reality · Polarizing angle
@@ -556,7 +572,7 @@ Updated 30 Dec 2026 after YouTube research (https://claude.ai/artifact/7ViEsXwGJ
 - **End screen:** video 5; later 2
 - **Shorts:** Pre-approved ka asli matlab · ₹2,360 interest se pehle · Ek tap mein kya skip hua · APR compare karo
 
-### 33. Credit Card Ka 'Free' Insurance (clause toh padho)
+### 34. Credit Card Ka 'Free' Insurance (clause toh padho)
 
 - **Format / pillar:** Investigation · Policy Gaps · backup (was 33)
 - **Hook type / trigger:** Promise vs reality · Curiosity gap
@@ -568,23 +584,8 @@ Updated 30 Dec 2026 after YouTube research (https://claude.ai/artifact/7ViEsXwGJ
 - **Close line:** Free cover bonus hai, plan nahi. Term insurance ki jagah yeh nahi le sakta.
 - **Core clause:** Air accident cover ki terms: ticket usi card se kharida ho, ya card kuch din pehle use hua ho. VERIFY: ek asli card ki conditions.
 - **₹ example:** Har ₹1 lakh ke 'free' cover ki value ₹0, agar ek condition miss hui. VERIFY: ek asli card ka cover.
-- **End screen:** video 17; later 30
+- **End screen:** video 17; later 31
 - **Shorts:** Free cover, ₹0 claim · Ticket wali condition · Terms kahan likhi hain · Yeh term insurance nahi hai
-
-### 34. Sarkari Bank Pe Itna Trust Kyun? (1969 se samjho)
-
-- **Format / pillar:** Investigation · The Big Picture · backup (was 18)
-- **Hook type / trigger:** Promise vs reality · Curiosity gap
-- **Cold open:** Papa kehte hain, paisa sarkari bank mein rakho, safe hai. Par ₹6 lakh rakhe hain, aur bank doob gaya, toh insurance kitna milega? ₹5 lakh. Baaki ₹1 lakh ka kya? Aur papa ka trust samajhna hai toh 1969 mein chalo. Aaj woh kahani, ek rule, aur teen steps jo aapke paise ko safe karte hain.
-- **Countable promise:** 1 raat, 1 rule, 3 steps
-- **Open loops:** 0:25 → 6:20 "Bank band hua toh ₹1 lakh ka kya hoga?"; 3:20 → 7:30 "1969 mein bank sarkari hue, toh aam aadmi ko kya mila?"; 7:25 → 9:20 "Paisa kaise rakhein ki poora insured ho?"
-- **Mid-video reset:** Pause karo. Apne sab accounts gino: ek hi bank mein kul kitna hai?
-- **Escalation ladder:** FD aur savings alag nahi, jod ke gine jaate hain → interest bhi usi ₹5 lakh mein → alag branch se bhi limit nahi badhti
-- **Close line:** Trust papa se lo, limit DICGC se. Ek bank mein ₹5 lakh yaad rakho.
-- **Core clause:** History: 19 July 1969 ko ₹50 crore se zyada deposits wale 14 bank sarkari hue, aur 15 April 1980 ko 6 aur (RBI). Aaj ka rule: DICGC har depositor ko har bank mein ₹5 lakh tak insure karta hai, principal aur interest jod ke. VERIFY: script ke din limit badhi toh nahi.
-- **₹ example:** Ek bank mein ₹6 lakh: ₹5 lakh insured, ₹1 lakh limit se bahar. Do banks mein ₹3-3 lakh: poora insured.
-- **End screen:** video 16; later 24
-- **Shorts:** Bank band hua toh kitna milega? · 1969 ki woh raat · ₹6 lakh mein ₹1 lakh bahar · Paisa aise baanto
 
 ### 35. Pay Later Se CIBIL Score Pe Asar: Yeh Loan Hai
 
@@ -607,8 +608,8 @@ Updated 30 Dec 2026 after YouTube research (https://claude.ai/artifact/7ViEsXwGJ
 - MOSPI, November 2026 CPI: 6.17% (video 24, number search results se liya, PDF script ke time kholna): https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf
 - Finance Minister, Lok Sabha, 18 July 1991: gold (video 18, scan saaf nahi hai): https://eparlib.sansad.in/bitstream/123456789/7941/1/10_I_18071991_p152_p153_t141.pdf
 - RBI history: July 1991 mein rupaya (video 18): https://rbi.org.in/Commonman/English/History/Scripts/Chron1991to2000.aspx
-- RBI: 1969 aur 1980 ke bank (backup 34): https://rbi.org.in/scripts/chro_1968.aspx
-- DICGC: ₹5 lakh ka deposit insurance (backup 34): https://dicgc.org.in/FAQs
+- RBI: 1969 aur 1980 ke bank (video 27): https://rbi.org.in/scripts/chro_1968.aspx
+- DICGC: ₹5 lakh ka deposit insurance (video 27): https://dicgc.org.in/FAQs
 - NPCI: UPI launch, 11 April 2016 (video 12): https://www.npci.org.in/PDF/npci/press-releases/2016/UPI_Launch_Press_Release_April_11_2016.pdf
 - RBI: 8 November 2016 ka notice (video 12): https://rbi.org.in/scripts/bs_pressreleasedisplay.aspx?prid=38520
 - RBI prepayment charges rules, 2025 (video 11, 25): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12878

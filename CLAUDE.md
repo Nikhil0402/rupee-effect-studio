@@ -6,7 +6,7 @@ Production pipeline for **The Rupee Effect** (@TheRupeeEffect), a faceless Hingl
 
 - `bible/channel-bible.md` is the Channel Bible. If a request conflicts with it, say so before doing it.
 - `bible/retention-template.md` is the retention template (loops, rehooks, word budgets). Where it differs from the Bible, the Bible wins.
-- `docs/90-day-plan.md` has all 35 concepts in Hinglish (26 dated from 12 January 2027, 9 backups): cold open, loops, reset, ladder, close. Start every new video from its concept there, and use its number in the slug. Check every VERIFY in it before Gate 1.
+- `docs/90-day-plan.md` has all 35 concepts in Hinglish (27 dated from 12 January 2027, 8 backups; economy and history ones are labelled): cold open, loops, reset, ladder, close. Start every new video from its concept there, and use its number in the slug. Check every VERIFY in it before Gate 1.
 - Paths in the Bible such as `characters/v2/`, `style-samples/` and `voice-tests/` are in the project's shared files, not in this repo.
 - Viewer: "Rahul, 27", salaried metro professional on ₹6–15 LPA who signs money products without reading them.
 - Pillars: Card Traps, Loan & EMI Math, Policy Gaps, Know Your Rights, The Big Picture (includes economic history, about one a month).
