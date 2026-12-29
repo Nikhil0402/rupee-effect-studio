@@ -1,6 +1,6 @@
 # The Rupee Effect: Channel Bible
 
-Project knowledge file. Last updated 26 December 2026. The rules are in plain English; everything a viewer hears or reads is Hinglish.
+Project knowledge file. Last updated 30 December 2026. The rules are in plain English; everything a viewer hears or reads is Hinglish.
 
 **Changed on 26 December 2026**
 
@@ -315,9 +315,9 @@ This Hinglish copy replaces the English copy. Nikhil pastes it into YouTube and 
 
 ## 12. First 90 days
 
-The 30-video plan was written in English for longer videos. Its topics stand, but its titles, timings and dates need a rewrite once video 1 is done.
+The plan has 26 dated videos and 9 backups. Launch is Tuesday 12 January 2027, then every Tuesday and Friday until 9 April.
 
-1. **Videos 1 to 3 (Investigations), the strongest hooks:** no-cost EMI; why every app wants to give you a loan; the business of rejecting your insurance claim
+1. **Videos 1 to 3 (Investigations), the strongest hooks:** no-cost EMI; why every app wants to give you a loan; what recovery agents can't do. Claim rejection follows as video 9 (changed 30 December 2026)
 2. **After that:** two long videos a week in the 1 Investigation to 2 Decoders mix, with 3 to 5 Shorts cut from each and pointing back to it
 3. **Economic history:** about one a month, after the first three videos
 4. **From week 4:** launch the first free calculator and link it in every description
