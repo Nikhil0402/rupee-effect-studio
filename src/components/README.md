@@ -11,7 +11,7 @@ Slots (16:9 → 9:16): `full`, `center`, `left`, `right`, `top`, `bottom`, `lowe
 | `Headline` | Big line, hooks, reframes, section titles | `text`, `highlight` (phrase), `tone`, `sub`, `typed` (letter by letter), `strike` + `replace` (cross out, write correction), `size` (96), `align` |
 | `ClauseCard` | Fine Print Scan "Highlight": real clause in mono on Paper | `text` (verbatim), `label` ("CLAUSE 1 · Processing fee"), `highlights` [phrases], `tone` (highlight colour), `border` (tone, e.g. `fix` for an RBI rule), `source`, `sweepAt`, `sweepGap`, `variant` (`card`/`letter`), `blurUntil` (letter: un-blur time), `fontSize` |
 | `ClauseSide`, `ClauseWide` | `ClauseCard` shaped for the `left`/`right` slots and for `top` (readable on a phone) | as `ClauseCard`, plus `meaning`, `meaningAt`: the clause in one Hinglish line |
-| `NoteCard`, `NoteWide` | The everyday card beside a person; rows arrive one at a time. `NoteWide` is for `top` | `title`, `rows` [{`text`, `value`, `tone`, `at`, `tick`, `strike`}], `note`, `noteAt`, `source`, `tone` (top line), `size` (54), `ring` (countdown seconds for "pause and check"), `carryIn`/`carryOut` (the same card continues from or into the next scene) |
+| `NoteCard`, `NoteWide` | The everyday card beside a person; rows arrive one at a time. `NoteWide` is for `top` | `title`, `rows` [{`text`, `value`, `tone`, `at`, `tick`, `strike`}], `note`, `noteAt`, `source`, `tone` (top line), `size` (54), `across` (rows side by side, for `NoteWide`), `ring` (countdown seconds for "pause and check"), `carryIn`/`carryOut` (the same card continues from or into the next scene) |
 | `EndPanel` | End screen beside the characters, with an empty box for YouTube's next-video element | `title`, `next`, `subscribeAt` |
 | `SourceTag` | Where it's from; the only place a bank name appears | `text`, `note` (e.g. "past offer, Jan–Feb 2026") |
 | `RupeeMeter` | Fine Print Scan "Calculate": counts up through steps | `steps` [{`value`, `at`, `label`}], `start`, `tone` (cost), `label` ("Cost #1"), `sign` ("+"/"−"), `formula` ("₹67,491 × 3% = ₹2,025"), `countSeconds` |
@@ -22,6 +22,11 @@ Slots (16:9 → 9:16): `full`, `center`, `left`, `right`, `top`, `bottom`, `lowe
 | `ChipRow` | Monthly drips, lists of ₹ | `chips` ["₹225", …], `total`, `tone`, `stagger`, `label` |
 | `Drip` | Bucket filling | `drops`, `tone`, `label` |
 | `PhoneMock` | Generic phone: `product`, `statement`, `search`, `message`, `portal` | `screen`, `title`, `price`, `sticker`, `lines` [{`text`, `amount`, `tone`, `at`, `glow`}], `query`, `body`, `tilt`, `glowLine` + `glowAt` (highlight one statement line), `carryIn`/`carryOut` |
+| `OfferBanner` | A made-up loan offer on a phone screen; `*` is always yellow | `greeting`, `amount`, `amountAt`, `line`, `lineAt`, `button`, `source` |
+| `OfferRow` | For `top`: what you did, then the loan offer that followed, side by side | `items` [{`did`, `icon`, `at`, `offerAt`}] |
+| `GroupChat` | A generic group chat; messages arrive one at a time | `title`, `sub`, `messages` [{`from`, `text`, `at`, `me`, `left` ("X left the group")}], `strikeAt` |
+| `KfsPage` | A redrawn Key Fact Statement | `title`, `note`, `rows` [{`text`, `value`, `at`, `markAt` (highlighter), `tone`, `revealAt` (shows "?" until then)}], `ring` + `ringAt` + `ask` (guess countdown), `source`, `carryIn`/`carryOut` |
+| `FeeBounce` | A fee that isn't in the KFS floats back out | `fee`, `rows`, `hitAt`, `verdict` |
 | `Product` | Phone, card, laptop, tv, policy, box | `kind`, `sticker`, `stickerTone` |
 | `Sticker` | "No Cost EMI" tag | `text`, `tone`, `rotate`, `peelAt`, `strike` |
 | `Bubble` | Salesperson line, ad copy, thought | `text`, `tail` (`left`/`right`/`none`), `tone`, `thought` |
@@ -30,6 +35,7 @@ Slots (16:9 → 9:16): `full`, `center`, `left`, `right`, `top`, `bottom`, `lowe
 | `Stamp` | "SCREENSHOT THIS", "NOT FREE" | `text`, `tone`, `rotate` |
 | `Checklist` | The fix, with stamp | `title`, `items` [{`text`, `sub`, `at`}], `stamp`, `stampAt` |
 | `TrapScore` | The badge | `score` (1–10), `verdict`, `compact` |
+| `TrapPending` | The same badge still empty ("?"), small in the top-right corner, to keep the loop open before the reveal | `carryIn`/`carryOut` |
 | `Logo` | ₹ mark | `size` |
 | `Sting` | 3 s channel sting (slot ignored, full frame) | none |
 | `EndCard` | `mode: "long"` end-screen backdrop; `"short"` is added to Shorts automatically | `mode`, `next`, `line` |

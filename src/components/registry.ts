@@ -7,6 +7,7 @@ import { RupeeMeter } from "./RupeeMeter";
 import { Character } from "./Character";
 import { MoneyFlow } from "./MoneyFlow";
 import { TrapScore } from "./TrapScore";
+import { TrapPending } from "./TrapPending";
 import { Checklist } from "./Checklist";
 import { SplitCompare } from "./SplitCompare";
 import { Sting } from "./Sting";
@@ -14,6 +15,9 @@ import { EndCard } from "./EndCard";
 import { PhoneMock } from "./PhoneMock";
 import { SourceTag } from "./SourceTag";
 import { Logo } from "./Logo";
+import { OfferBanner, OfferRow } from "./OfferBanner";
+import { GroupChat } from "./GroupChat";
+import { KfsPage, FeeBounce } from "./KfsPage";
 import { CostSlots, ChipRow, Countdown, Stamp, Sticker, Bubble, ButtonTap, Product, Drip } from "./Bits";
 
 // Every component the animator may use in scenes.json, with its design size (w x h).
@@ -45,7 +49,13 @@ export const registry: Record<string, { C: React.FC<any>; w: number; h: number; 
   ButtonTap: { C: ButtonTap, w: 900, h: 400 },
   Product: { C: Product, w: 700, h: 600 },
   Drip: { C: Drip, w: 500, h: 620 },
+  OfferBanner: { C: OfferBanner, w: 840, h: 810 },
+  OfferRow: { C: OfferRow, w: 1600, h: 460 },
+  GroupChat: { C: GroupChat, w: 840, h: 810 },
+  KfsPage: { C: KfsPage, w: 840, h: 810 },
+  FeeBounce: { C: FeeBounce, w: 840, h: 810 },
   Sting: { C: Sting, w: 1920, h: 1080, full: true },
+  TrapPending: { C: TrapPending, w: 1920, h: 1080, full: true },
   EndCard: { C: EndCard, w: 1920, h: 1080, full: true },
 };
 

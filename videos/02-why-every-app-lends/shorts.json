@@ -1,0 +1,76 @@
+{
+ "shorts": [
+  {
+   "id": "sh1",
+   "type": "hook",
+   "title": "₹1 lakh ka loan, account mein ₹97,640 kyun? #Shorts",
+   "segments": [
+    {
+     "from": "s01",
+     "to": "s03"
+    },
+    {
+     "from": "s22",
+     "to": "s24"
+    }
+   ],
+   "opener": null
+  },
+  {
+   "id": "sh2",
+   "type": "maths",
+   "title": "Loan app asal mein rishte wali aunty hai #Shorts",
+   "segments": [
+    {
+     "from": "s13",
+     "to": "s15"
+    },
+    {
+     "from": "s41",
+     "to": "s42"
+    }
+   ],
+   "opener": null
+  },
+  {
+   "id": "sh3",
+   "type": "clause",
+   "title": "Kaagaz pe 36%. Asli rate kitna? Guess karo #Shorts",
+   "segments": [
+    {
+     "from": "s27",
+     "to": "s33"
+    }
+   ],
+   "opener": null
+  },
+  {
+   "id": "sh4",
+   "type": "fix",
+   "title": "Loan 'Accept' karne se pehle 3 number dekho #Shorts",
+   "segments": [
+    {
+     "from": "s47",
+     "to": "s52"
+    }
+   ],
+   "opener": null
+  },
+  {
+   "id": "sh5",
+   "type": "verdict",
+   "title": "App wale loan ko maine diye 10 mein se 7 #Shorts",
+   "segments": [
+    {
+     "from": "s46",
+     "to": "s46"
+    },
+    {
+     "from": "s56",
+     "to": "s58"
+    }
+   ],
+   "opener": null
+  }
+ ]
+}

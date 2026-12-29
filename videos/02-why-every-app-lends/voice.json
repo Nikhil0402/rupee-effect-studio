@@ -1,0 +1,249 @@
+{
+ "s01": {
+  "vo": "Rahul ne app se ek lakh ka loan liya. Account mein aaye, sattaanve hazaar chhe sau chaalees.",
+  "say": "[excited] राहुल ने ऐप से एक लाख का लोन लिया! अकाउंट में आए, सत्तानवे हज़ार छह सौ चालीस।",
+  "seed": 11
+ },
+ "s02": {
+  "vo": "[shocked] Aur EMI? Poore ek lakh pe!",
+  "say": "[shocked] और ई-एम-आई? पूरे एक लाख पे!",
+  "seed": 11
+ },
+ "s03": {
+  "vo": "Subah recharge kiya, loan offer. Shopping ki, loan offer. Dost ko chai ke bees rupaye bheje, phir loan offer! Itna toh rishtedaar bhi nahi poochte, \"beta, paise chahiye?\"",
+  "say": "सुबह रीचार्ज किया, लोन ऑफ़र! शॉपिंग की, लोन ऑफ़र! दोस्त को चाय के बीस रुपये भेजे, [shocked] फिर लोन ऑफ़र! [sarcastic] इतना तो रिश्तेदार भी नहीं पूछते, बेटा, पैसे चाहिए?"
+ },
+ "s04": {
+  "vo": "Yeh pyaar nahi hai, business hai. Aaj ek loan, teen log, aur teen number. Teesra number dekh liya, toh koi banner aapko ghuma nahi payega.",
+  "say": "[excited] ये प्यार नहीं है, बिज़नेस है! आज एक लोन, तीन लोग, और तीन नंबर। तीसरा नंबर देख लिया, तो कोई बैनर आपको घुमा नहीं पाएगा!"
+ },
+ "s05": {
+  "vo": "Scene sabko pata hai. Goa ka plan chal raha hai. Aur is baar, chamatkaar! Plan WhatsApp group se bahar aa gaya.",
+  "say": "[warm] सीन सबको पता है। गोवा का प्लान चल रहा है। [excited] और इस बार, चमत्कार! प्लान वॉट्सऐप ग्रुप से बाहर आ गया!"
+ },
+ "s06": {
+  "vo": "Bas budget thoda tight hai. Tabhi phone pe banner aata hai. \"Congratulations Rahul! Aapka ek lakh ka loan ready hai. Interest, chaudah percent se shuru.\"",
+  "say": "बस बजट थोड़ा टाइट है। तभी फ़ोन पे बैनर आता है। [excited] कॉन्ग्रैचुलेशन्स राहुल! आपका एक लाख का लोन रेडी है! इंटरेस्ट, चौदह परसेंट से शुरू!"
+ },
+ "s07": {
+  "vo": "Na bank ki line, na manager ke nakhre, na papa ka lecture. Do minute, paanch tap, paisa account mein.",
+  "say": "[excited] ना बैंक की लाइन, ना मैनेजर के नखरे, ना पापा का लेक्चर! दो मिनट, पाँच टैप, पैसा अकाउंट में!"
+ },
+ "s08": {
+  "vo": "[sarcastic] Aur app kitna caring hai! Naam se bulata hai. Itni izzat toh office mein bhi nahi milti.",
+  "say": "[sarcastic] और ऐप कितना केयरिंग है! नाम से बुलाता है। [laughs] इतनी इज़्ज़त तो ऑफ़िस में भी नहीं मिलती!"
+ },
+ "s09": {
+  "vo": "Aur yahi woh chahte hain ki aap sochein. Ki app aapko paisa de raha hai.",
+  "say": "[sarcastic] और यही, वो चाहते हैं, कि आप सोचें! कि ऐप आपको पैसा दे रहा है।"
+ },
+ "s10": {
+  "vo": "Ab ek twist. Ek bahut badi payment app ki apni terms mein, loan ke baare mein ek line hai. Woh padhoge, toh samajh aayega ki jisko aap thank you bol rahe the, usne toh ek rupaya bhi nahi diya.",
+  "say": "[excited] अब एक ट्विस्ट! एक बहुत बड़ी पेमेंट ऐप की अपनी टर्म्स में, लोन के बारे में एक लाइन है। वो पढ़ोगे, तो समझ आएगा कि जिसको आप थैंक यू बोल रहे थे, [shocked] उसने तो एक रुपया भी नहीं दिया!"
+ },
+ "s12": {
+  "vo": "Toh woh line yeh rahi. App bolta hai, main bas \"a technology platform for display of Loan Facility offers\" hoon. Yaani, main sirf offer dikhata hoon. Aur loan agreement? Usme app party hi nahi hai!",
+  "say": "[excited] तो वो लाइन ये रही! ऐप बोलता है, मैं बस अ टेक्नोलॉजी प्लैटफ़ॉर्म फ़ॉर डिस्प्ले ऑफ़ लोन फ़सिलिटी ऑफ़र्स हूँ। यानी, मैं सिर्फ़ ऑफ़र दिखाता हूँ। और लोन अग्रीमेंट? [shocked] उसमें ऐप पार्टी ही नहीं है!"
+ },
+ "s13": {
+  "vo": "[laughs] Matlab app hai, rishte wali aunty!",
+  "say": "[laughs] मतलब ऐप है, रिश्ते वाली आंटी!",
+  "seed": 12
+ },
+ "s14": {
+  "vo": "Socho. Aunty photo dikhati hai. \"Beta, bahut achha rishta hai, haath se nikal jaayega!\" Dono taraf baat karati hai. Rishta pakka, aunty khush. Par shaadi kiske saath nibhani hai? Aunty ke saath toh nahi!",
+  "say": "[warm] सोचो! आंटी फ़ोटो दिखाती है। [excited] बेटा, बहुत अच्छा रिश्ता है, हाथ से निकल जाएगा! दोनों तरफ़ बात कराती है। रिश्ता पक्का, आंटी ख़ुश! [sarcastic] पर शादी किसके साथ निभानी है? आंटी के साथ तो नहीं!"
+ },
+ "s15": {
+  "vo": "Yahan bhi teen log hain. Ek, aap. Do, app, yaani aunty. Teen, lender. Woh bank ya loan company, jiska paisa hai, jisko EMI jaati hai, aur jiska naam aapne shayad padha hi nahi.",
+  "say": "यहाँ भी तीन लोग हैं। एक, आप। दो, ऐप, यानी आंटी। तीन, लेंडर! वो बैंक या लोन कंपनी, जिसका पैसा है, जिसको ई-एम-आई जाती है, [sarcastic] और जिसका नाम आपने शायद पढ़ा ही नहीं!"
+ },
+ "s16": {
+  "vo": "Ek badi shopping app bhi yahi likhti hai. Hum sirf platform dete hain, paisa bank ya loan company deti hai. Haan, kuch loan apps ki apni loan company bhi hoti hai. Yaani kabhi-kabhi aunty apne hi bete ka rishta le aati hai! Isliye lender ka naam padhna zaroori hai.",
+  "say": "एक बड़ी शॉपिंग ऐप भी यही लिखती है। हम सिर्फ़ प्लैटफ़ॉर्म देते हैं, पैसा बैंक या लोन कंपनी देती है। हाँ, कुछ लोन ऐप्स की अपनी लोन कंपनी भी होती है। [laughs] यानी कभी-कभी आंटी अपने ही बेटे का रिश्ता ले आती है! इसलिए लेंडर का नाम पढ़ना ज़रूरी है।"
+ },
+ "s17": {
+  "vo": "Aur RBI ka rule bhi dekho. Aam taur pe loan ka paisa lender se seedha aapke account mein aana chahiye, app ke account se ghoom ke nahi.",
+  "say": "और आर-बी-आई का रूल भी देखो। आम तौर पे लोन का पैसा लेंडर से सीधा आपके अकाउंट में आना चाहिए, ऐप के अकाउंट से घूम के नहीं!"
+ },
+ "s18": {
+  "vo": "Toh paisa lender ka. Agreement lender ka. EMI bhi lender ki. Phir app itni mehnat kyun kar raha hai? Roz notification, roz banner, muft mein?",
+  "say": "तो पैसा लेंडर का। अग्रीमेंट लेंडर का। ई-एम-आई भी लेंडर की। [excited] फिर ऐप इतनी मेहनत क्यों कर रहा है? रोज़ नोटिफ़िकेशन, रोज़ बैनर, [sarcastic] मुफ़्त में?"
+ },
+ "s19": {
+  "vo": "Aunty muft mein rishta karati hai kya?",
+  "say": "[laughs] आंटी, मुफ़्त में, रिश्ता कराती है क्या?!"
+ },
+ "s20": {
+  "vo": "Aunty ki fee kitni hai, woh number bhi mila hai. Ek company ne khud apne investors ko bataya tha. Us pe aate hain. Lekin pehle, aapke do hazaar teen sau saath rupaye dhoondhte hain.",
+  "say": "आंटी की फ़ी कितनी है, वो नंबर भी मिला है! एक कंपनी ने ख़ुद अपने इन्वेस्टर्स को बताया था। उस पे आते हैं। [excited] लेकिन पहले, आपके दो हज़ार तीन सौ साठ रुपये ढूँढते हैं!"
+ },
+ "s21": {
+  "vo": "Fine Print Scan. Pehla number, haath mein kitna aaya.",
+  "say": "[excited] फ़ाइन प्रिंट स्कैन! पहला नंबर, हाथ में कितना आया?"
+ },
+ "s22": {
+  "vo": "Ek loan app apni website pe likhta hai, processing fee do percent se shuru. Aur yeh fee, \"will be deducted from your loan amount.\" Yaani paisa aane se pehle hi, kat gaya.",
+  "say": "एक लोन ऐप अपनी वेबसाइट पे लिखता है, प्रोसेसिंग फ़ी दो परसेंट से शुरू। और ये फ़ी, विल बी डिडक्टेड फ़्रॉम योर लोन अमाउंट। [shocked] यानी पैसा आने से पहले ही, कट गया!"
+ },
+ "s23": {
+  "vo": "Ek lakh pe do hazaar. Upar se atharah percent GST. Total, do hazaar teen sau saath. Yeh raha woh gayab paisa!",
+  "say": "एक लाख पे दो हज़ार। ऊपर से अठारह परसेंट जी-एस-टी। टोटल, दो हज़ार तीन सौ साठ! [excited] ये रहा वो ग़ायब पैसा!"
+ },
+ "s24": {
+  "vo": "Yeh toh waisa hua, pizza order kiya, delivery wala ek slice kha ke aaya, aur bill poore pizza ka!",
+  "say": "[laughs] ये तो वैसा हुआ, पिज़्ज़ा ऑर्डर किया, डिलीवरी वाला एक स्लाइस खा के आया, [shocked] और बिल पूरे पिज़्ज़ा का!",
+  "seed": 12
+ },
+ "s25": {
+  "vo": "Aur do percent toh shuruaat hai. Ek recharge app khud likhta hai, fee do se paanch percent, plus GST. Paanch percent matlab, paanch hazaar nau sau rupaye. Do slice gaye!",
+  "say": "और दो परसेंट तो शुरुआत है! एक रीचार्ज ऐप ख़ुद लिखता है, फ़ी दो से पाँच परसेंट, प्लस जी-एस-टी। [shocked] पाँच परसेंट मतलब, पाँच हज़ार नौ सौ रुपये! [laughs] दो स्लाइस गए!"
+ },
+ "s26": {
+  "vo": "Ab phone chhodo, kaagaz kholte hain. Naam hai, Key Fact Statement. Short mein, KFS. Yeh loan ki asli kundli hai. Aur kundli dekhe bina rishta? Mummy maanegi kya?",
+  "say": "[excited] अब फ़ोन छोड़ो, काग़ज़ खोलते हैं! नाम है, की फ़ैक्ट स्टेटमेंट। शॉर्ट में, के-एफ़-एस। ये लोन की असली कुंडली है! [sarcastic] और कुंडली देखे बिना रिश्ता? मम्मी मानेगी क्या?",
+  "seed": 12
+ },
+ "s27": {
+  "vo": "Ek lender ne apni website pe ek sample KFS daala hai. App wale loan ka sample. Bees hazaar, saat mahine ke liye. Interest rate ke saamne likha hai, chhattees percent.",
+  "say": "एक लेंडर ने अपनी वेबसाइट पे एक सैंपल के-एफ़-एस डाला है। ऐप वाले लोन का सैंपल। बीस हज़ार, सात महीने के लिए। इंटरेस्ट रेट के सामने लिखा है, छत्तीस परसेंट।"
+ },
+ "s28": {
+  "vo": "Ab guess karo. Saari fees jod ke, asli rate kitna? Chaalees? Paintaalees?",
+  "say": "[excited] अब गेस करो! सारी फ़ीज़ जोड़ के, असली रेट कितना? चालीस? पैंतालीस?"
+ },
+ "s29": {
+  "vo": "[shocked] Unsath point eight three percent! Lagbhag saath!",
+  "say": "[shocked] उनसठ पॉइंट एट थ्री परसेंट! लगभग साठ!",
+  "seed": 11
+ },
+ "s30": {
+  "vo": "Same loan. Same kaagaz. Do alag number.",
+  "say": "[shocked] सेम लोन! सेम काग़ज़! दो अलग नंबर!",
+  "seed": 12
+ },
+ "s31": {
+  "vo": "Rupaye mein dekho. Account mein aaye atharah hazaar paanch sau chaurasi. Wapas dene hain, baais hazaar chaar sau sattar. Yaani saat mahine ka kharcha, teen hazaar aath sau chhiyaasi rupaye.",
+  "say": "रुपये में देखो। अकाउंट में आए अठारह हज़ार पाँच सौ चौरासी। वापस देने हैं, बाईस हज़ार चार सौ सत्तर। [shocked] यानी सात महीने का ख़र्चा, तीन हज़ार आठ सौ छियासी रुपये!"
+ },
+ "s32": {
+  "vo": "Banner pe kaunsa number dikhta hai? Aap samajhdaar ho.",
+  "say": "[sarcastic] बैनर पे कौनसा नंबर दिखता है? आप समझदार हो!"
+ },
+ "s33": {
+  "vo": "Is number ka naam hai APR. Annual Percentage Rate. Interest plus saari fees, saal ka poora kharcha, ek number mein.",
+  "say": "इस नंबर का नाम है ए-पी-आर। ऐनुअल परसेंटेज रेट। [excited] इंटरेस्ट प्लस सारी फ़ीज़, साल का पूरा ख़र्चा, एक नंबर में!"
+ },
+ "s34": {
+  "vo": "Toh Rahul ke loan pe lagao. Banner bola, chaudah percent. Ek saal, EMI lagbhag nau hazaar. Fee jodo, toh APR? Atharah point six.",
+  "say": "तो राहुल के लोन पे लगाओ। बैनर बोला, चौदह परसेंट। एक साल, ई-एम-आई लगभग नौ हज़ार। फ़ी जोड़ो, तो ए-पी-आर? [shocked] अठारह पॉइंट सिक्स!"
+ },
+ "s35": {
+  "vo": "Banner ke hisaab se kharcha tha, saat hazaar saat sau paintaalees. Meter bol raha hai, das hazaar ek sau paanch. Yeh hai woh teesra number, jo banner pe nahi tha.",
+  "say": "बैनर के हिसाब से ख़र्चा था, सात हज़ार सात सौ पैंतालीस। [shocked] मीटर बोल रहा है, दस हज़ार एक सौ पाँच! ये है वो तीसरा नंबर, जो बैनर पे नहीं था!"
+ },
+ "s36": {
+  "vo": "Aur yeh sirf hamara example nahi hai. Ek shopping app ki apni listing mein ek purana example hai. Loan, ek lakh do hazaar aath. Account mein aaye, ninyanve hazaar paanch sau ikyaasi. Interest saadhe bees percent. Humne hisaab lagaya, toh APR nikla lagbhag chaubees. Interest ka number chhota, APR ka bada.",
+  "say": "और ये सिर्फ़ हमारा एग्ज़ाम्पल नहीं है। एक शॉपिंग ऐप की अपनी लिस्टिंग में एक पुराना एग्ज़ाम्पल है। लोन, एक लाख दो हज़ार आठ। अकाउंट में आए, निन्यानवे हज़ार पाँच सौ इक्यासी। इंटरेस्ट साढ़े बीस परसेंट। [excited] हमने हिसाब लगाया, तो ए-पी-आर निकला लगभग चौबीस! इंटरेस्ट का नंबर छोटा, ए-पी-आर का बड़ा!"
+ },
+ "s37": {
+  "vo": "Arre, doosra number toh reh gaya! Woh sabse chhupa hua hai.",
+  "say": "[excited] अरे, दूसरा नंबर तो रह गया! वो सबसे छुपा हुआ है।"
+ },
+ "s38": {
+  "vo": "Loan le liya. Agli subah group pe message aata hai, \"Bhai, chhutti approve nahi hui.\" Phir doosra message. Phir teesra. Goa plan cancel. Obviously! Ab is loan ka kya karein?",
+  "say": "लोन ले लिया। अगली सुबह ग्रुप पे मैसेज आता है, [sighs] भाई, छुट्टी अप्रूव नहीं हुई। फिर दूसरा मैसेज। फिर तीसरा। [laughs] गोवा प्लान कैंसल! ऑब्वियसली! अब इस लोन का क्या करें?",
+  "seed": 11
+ },
+ "s39": {
+  "vo": "RBI ka rule kehta hai, har digital loan mein cooling-off period hona chahiye. Kam se kam ek din. Us time mein loan wapas karo, sirf principal aur utne din ka kharcha. Koi penalty nahi.",
+  "say": "[warm] आर-बी-आई का रूल कहता है, हर डिजिटल लोन में कूलिंग-ऑफ़ पीरियड होना चाहिए। कम से कम एक दिन। उस टाइम में लोन वापस करो, सिर्फ़ प्रिंसिपल और उतने दिन का ख़र्चा। [excited] कोई पेनल्टी नहीं!"
+ },
+ "s40": {
+  "vo": "Par ek catch hai. Processing fee lender rakh sakta hai, agar KFS mein pehle se likha ho. Rishta toot gaya, par hall ka advance gaya!",
+  "say": "पर एक कैच है! प्रोसेसिंग फ़ी लेंडर रख सकता है, अगर के-एफ़-एस में पहले से लिखा हो। [laughs] रिश्ता टूट गया, पर हॉल का एडवांस गया!"
+ },
+ "s41": {
+  "vo": "[whispering] Ab aunty ki fee.",
+  "say": "[whispering] अब, आंटी की फ़ी!",
+  "seed": 11
+ },
+ "s42": {
+  "vo": "Ek badi payment company ne, do hazaar baais ki December quarter report mein, apne investors ko bataya. Loan milte hi, humein loan ka dhaai se saadhe teen percent milta hai. Ek lakh pe? Dhaai se saadhe teen hazaar rupaye. Upar se, collection ke liye alag paisa.",
+  "say": "एक बड़ी पेमेंट कंपनी ने, दो हज़ार बाईस की डिसेंबर क्वार्टर रिपोर्ट में, अपने इन्वेस्टर्स को बताया। लोन मिलते ही, हमें लोन का ढाई से साढ़े तीन परसेंट मिलता है। एक लाख पे? [shocked] ढाई से साढ़े तीन हज़ार रुपये! ऊपर से, कलेक्शन के लिए अलग पैसा!"
+ },
+ "s43": {
+  "vo": "[excited] Toh ab samajh aaya, apps loan kyun dena chahte hain? Paisa lender ka lagta hai, aur is company ko toh loan milte hi fee mil jaati thi!",
+  "say": "[excited] तो अब समझ आया, ऐप्स लोन क्यों देना चाहते हैं? पैसा लेंडर का लगता है, और इस कंपनी को तो लोन मिलते ही फ़ी मिल जाती थी!"
+ },
+ "s44": {
+  "vo": "Dhyan do, yeh fee aapse alag se nahi li ja sakti. RBI ka rule hai, app ko paisa lender dega. Par lender kahan se kamata hai? Aapke interest aur aapki fee se.",
+  "say": "ध्यान दो, ये फ़ी आपसे अलग से नहीं ली जा सकती। आर-बी-आई का रूल है, ऐप को पैसा लेंडर देगा। पर लेंडर कहाँ से कमाता है? [sarcastic] आपके इंटरेस्ट और आपकी फ़ी से!"
+ },
+ "s45": {
+  "vo": "Isme illegal kuch nahi hai. Aunty bhi mehnat karti hai. Bas yeh yaad rakho, aunty ka kaam rishta karana hai. Rishta sasta hai ya mehenga, yeh check karna aapka kaam hai.",
+  "say": "[warm] इसमें इल्लीगल कुछ नहीं है। आंटी भी मेहनत करती है! बस ये याद रखो, आंटी का काम रिश्ता कराना है। रिश्ता सस्ता है या महँगा, ये चेक करना आपका काम है!"
+ },
+ "s46": {
+  "vo": "Problem loan kabhi tha hi nahi. Problem woh APR hai, jise dekhe bina humne Accept daba diya.",
+  "say": "प्रॉब्लम लोन कभी था ही नहीं। [excited] प्रॉब्लम वो ए-पी-आर है, जिसे देखे बिना हमने एक्सेप्ट दबा दिया!",
+  "seed": 12
+ },
+ "s47": {
+  "vo": "[warm] Toh kya app se loan lena hi nahi chahiye? Zaroorat ho, toh lo. Par rishta pakka karne se pehle, teen number dekho. Iska screenshot le lo.",
+  "say": "[warm] तो क्या ऐप से लोन लेना ही नहीं चाहिए? ज़रूरत हो, तो लो। पर रिश्ता पक्का करने से पहले, तीन नंबर देखो! [excited] इसका स्क्रीनशॉट ले लो!"
+ },
+ "s48": {
+  "vo": "RBI ka rule hai, agreement se pehle KFS dena hi padega. Toh \"Accept\" dabane se pehle, KFS kholo.",
+  "say": "आर-बी-आई का रूल है, अग्रीमेंट से पहले के-एफ़-एस देना ही पड़ेगा! तो एक्सेप्ट दबाने से पहले, के-एफ़-एस खोलो।"
+ },
+ "s49": {
+  "vo": "Number one. Net disbursed amount. Account mein asal mein kitna aayega.",
+  "say": "[excited] नंबर वन! नेट डिस्बर्स्ड अमाउंट। अकाउंट में असल में कितना आएगा।"
+ },
+ "s50": {
+  "vo": "Number two. Cooling-off period. Kitne din mein, bina penalty ke, wapas kar sakte ho.",
+  "say": "[excited] नंबर टू! कूलिंग-ऑफ़ पीरियड। कितने दिन में, बिना पेनल्टी के, वापस कर सकते हो।"
+ },
+ "s51": {
+  "vo": "Number three. APR. Do lender ka APR, saath mein rakho. Same amount, same time. Jiska kam, woh sasta.",
+  "say": "[excited] नंबर थ्री! ए-पी-आर। दो लेंडर का ए-पी-आर, साथ में रखो। सेम अमाउंट, सेम टाइम। जिसका कम, वो सस्ता!"
+ },
+ "s52": {
+  "vo": "Aur lender ka naam bhi padh lo. Shaadi usi se hai.",
+  "say": "[warm] और लेंडर का नाम भी पढ़ लो। [laughs] शादी उसी से है!"
+ },
+ "s53": {
+  "vo": "KFS nahi dikh raha? App ke support ko yeh bhejo. \"Please share the Key Fact Statement with the APR, net disbursed amount and cooling-off period, before I accept this loan.\"",
+  "say": "के-एफ़-एस नहीं दिख रहा? ऐप के सपोर्ट को ये भेजो। प्लीज़ शेयर द की फ़ैक्ट स्टेटमेंट विद द ए-पी-आर, नेट डिस्बर्स्ड अमाउंट ऐंड कूलिंग-ऑफ़ पीरियड, बिफ़ोर आई एक्सेप्ट दिस लोन।"
+ },
+ "s54": {
+  "vo": "Aur baad mein koi nayi fee nikle, jo KFS mein thi hi nahi? RBI kehta hai, aapki clear permission ke bina woh fee lag hi nahi sakti.",
+  "say": "और बाद में कोई नई फ़ी निकले, जो के-एफ़-एस में थी ही नहीं? [excited] आर-बी-आई कहता है, आपकी क्लियर परमिशन के बिना वो फ़ी लग ही नहीं सकती!",
+  "seed": 12
+ },
+ "s55": {
+  "vo": "Phir bhi li? Lender ko complaint karo. Tees din mein baat nahi bani, toh RBI Ombudsman. Free hai.",
+  "say": "फिर भी ली? लेंडर को कंप्लेंट करो। तीस दिन में बात नहीं बनी, तो आर-बी-आई ओम्बड्समैन! [warm] फ़्री है!"
+ },
+ "s56": {
+  "vo": "Toh Trap Score. App wale loan ko, das mein se saat.",
+  "say": "[excited] तो ट्रैप स्कोर! ऐप वाले लोन को, दस में से, सात!"
+ },
+ "s57": {
+  "vo": "Kyun? Loan asli hai, speed asli hai. Par banner aadhi kahani batata hai. Aur poori kahani us kaagaz mein hai, jo hum scroll karke nikal jaate hain.",
+  "say": "क्यों? लोन असली है, स्पीड असली है। पर बैनर आधी कहानी बताता है। [sarcastic] और पूरी कहानी उस काग़ज़ में है, जो हम स्क्रोल करके निकल जाते हैं!"
+ },
+ "s58": {
+  "vo": "Ab aapki baari. Aaj apna phone kholo, aur gino. Kitne apps aapko loan dena chahte hain? Comment mein number likho. Dekhte hain, sabse zyada aunty kiske phone mein hain!",
+  "say": "[excited] अब आपकी बारी! आज अपना फ़ोन खोलो, और गिनो। कितने ऐप्स आपको लोन देना चाहते हैं? कमेंट में नंबर लिखो! [laughs] देखते हैं, सबसे ज़्यादा आंटी किसके फ़ोन में हैं!"
+ },
+ "s59": {
+  "vo": "Aur jis app ne offer bheja, woh asli hai ya nakli? Uska saath second wala check, aage ek video mein.",
+  "say": "और जिस ऐप ने ऑफ़र भेजा, वो असली है या नकली? [excited] उसका साठ सेकंड वाला चेक, आगे एक वीडियो में!"
+ },
+ "s60": {
+  "vo": "Tab tak yeh dekho. No-cost EMI, jo kabhi free thi hi nahi.",
+  "say": "[warm] तब तक ये देखो! नो-कॉस्ट ई-एम-आई, जो कभी फ़्री थी ही नहीं!"
+ }
+}

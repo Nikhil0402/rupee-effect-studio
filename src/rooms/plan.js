@@ -31,6 +31,8 @@ export const POSES = {
   hold: { left: [10, 14, "open"], right: [26, -78, "fist"] },
   show: { left: [10, 14, "open"], right: [30, 78, "open"] },
   "show-left": { left: [30, 78, "open"], right: [10, 14, "open"] },
+  wave: { left: [10, 14, "open"], right: [58, 96, "open"] },
+  namaste: { left: [12, -134, "flat"], right: [12, -134, "flat"] },
   balance: { left: [34, 66, "open"], right: [34, 66, "open"] },
 };
 export const LOOKS = { camera: [0, 0], phone: [0.2, 1], left: [-1, 0], right: [1, 0], up: [0, -1], down: [0, 1] };
@@ -61,7 +63,7 @@ function prepare(run) {
   const L = layouts[run.set];
   for (const [who, keys] of Object.entries(run.cast)) {
     keys.sort((a, b) => a.t - b.t);
-    let mark = null, hidden = false, pose = "rest", expr = "neutral", look = "camera", hold = "", holdLeft = "", shade = false, free = 0;
+    let mark = null, hidden = false, pose = "rest", expr = "neutral", look = "camera", hold = "", holdLeft = "", wear = "", shade = false, free = 0;
     for (const k of keys) {
       if (k.mark && !L.marks[k.mark]) throw new Error(`${run.set}: no mark "${k.mark}" for ${who}. Known: ${Object.keys(L.marks).join(", ")}`);
       if (k.pose && !POSES[k.pose]) throw new Error(`Unknown pose "${k.pose}" for ${who}. Known: ${Object.keys(POSES).join(", ")}`);
@@ -83,6 +85,7 @@ function prepare(run) {
       look = k.look = k.look ?? look;
       hold = k.hold = k.hold ?? hold;
       holdLeft = k.holdLeft = k.holdLeft ?? holdLeft;
+      wear = k.wear = k.wear ?? wear;
       shade = k.shade = k.shade ?? shade;
     }
   }
@@ -111,10 +114,10 @@ export const actorAt = (run, who, t) => {
   // seated and doing nothing = hands on the thighs
   const poseOf = (q) => POSES[q.pose === "rest" && L.marks[q.mark].sit ? "lap" : q.pose];
   const m = ease(t, k.t, k.t + 0.6), from = poseOf(p ?? k), to = poseOf(k);
-  const still = { rest: 1, lap: 0.6, counter: 0.4, phone: 0.8, hold: 0.8 }[k.pose] ?? 2.6; // arms are never frozen; open hands move most
+  const still = { rest: 1, lap: 0.6, counter: 0.4, namaste: 0.4, wave: 0.8, phone: 0.8, hold: 0.8 }[k.pose] ?? 2.6; // arms are never frozen; open hands move most
   const armOf = (s) => {
     const n = seed + (s === "left" ? 0 : 1.9), q = m > 0.5 ? k : p ?? k, held = s === "left" ? q.holdLeft : q.hold;
-    return [lerp(from[s][0], to[s][0], m) + still * Math.sin(t * 1.1 + n), lerp(from[s][1], to[s][1], m) + still * 2 * Math.sin(t * 1.6 + n), held || (m > 0.5 ? to[s][2] : from[s][2])];
+    return [lerp(from[s][0], to[s][0], m) + still * Math.sin(t * 1.1 + n), lerp(from[s][1], to[s][1], m) + still * 2 * Math.sin(t * 1.6 + n) + (k.pose === "wave" && s === "right" ? 11 * m * Math.sin(t * 4.6) : 0), held || (m > 0.5 ? to[s][2] : from[s][2])];
   };
   const lookVec = (l) => {
     if (Array.isArray(l)) return l;
@@ -136,6 +139,7 @@ export const actorAt = (run, who, t) => {
     look: [lerp(la[0], lb[0], lm), lerp(la[1], lb[1], lm)], blink: clamp(blink), talk: clamp(talk * 1.25),
     breath: 0.01 * Math.sin(t * 2.2 + seed), tilt: Math.sin(t * 0.9 + seed) * 1.3 - 4 * back + (talk > 0.1 ? Math.sin(t * 3.1) * 0.8 : 0),
     lean: B.sit ? 1.2 * Math.sin(t * 0.7 + seed) + 2 * lerp(la[0], lb[0], lm) : 0.5 * Math.sin(t * 0.8 + seed),
+    wear: k.wear,
     shade: lerp(Number(p?.shade ?? k.shade), Number(k.shade), m),
     glow: k.pose === "phone" ? m : p?.pose === "phone" ? 1 - m : 0,
   };

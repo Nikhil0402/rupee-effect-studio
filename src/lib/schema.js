@@ -41,15 +41,16 @@ export const RoomSchema = z.object({
     z.strictObject({ at: At.default(0), shot: z.string(), tall: z.string().optional() }), // tall = another shot for the 9:16 version
     z.strictObject({ at: At.default(0), pos: Vec3, look: Vec3, tall: z.string().optional() }),
   ])).default([]),
-  cast: z.partialRecord(z.enum(["rahul", "nikhil", "shopkeeper", "person1", "person2"]), z.array(z.strictObject({
+  cast: z.partialRecord(z.enum(["rahul", "nikhil", "shopkeeper", "person1", "person2", "aunty", "aunty2", "aunty3", "aunty4", "lender", "delivery"]), z.array(z.strictObject({
     at: At.default(0),
     mark: z.string().optional(),       // where they are; a new mark = they walk there
     pose: z.string().optional(),
     expr: z.enum(EXPRESSIONS).optional(),
     look: z.union([z.string(), z.tuple([z.number(), z.number()])]).optional(),
     hide: z.boolean().optional(),
-    hold: z.string().optional(),       // in the hand on screen right: box, slip, book, bag, notes, calc, cup; "bag:1.4" = bigger; "" = put away
+    hold: z.string().optional(),       // in the hand on screen right: box, slip, book, bag, notes, calc, cup, pizza, scroll, frame, handbag, handbag-open, suitcase, apr; "bag:1.4" = bigger; "" = put away
     holdLeft: z.string().optional(),
+    wear: z.enum(["", "sunglasses"]).optional(),
     shade: z.boolean().optional(),     // only an outline: someone we don't know yet
   })).min(1)).default({}),
   // name tags above people and money moving between them. They follow the camera and are drawn over the clip.

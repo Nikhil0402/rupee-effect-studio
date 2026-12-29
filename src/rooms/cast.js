@@ -2,7 +2,7 @@
 import * as THREE from "three";
 import { body } from "./chars.js";
 
-const RIG = { rahul: "rahul", nikhil: "nikhil", shopkeeper: "shop", person1: "cust", person2: "cust2" };
+const RIG = { rahul: "rahul", nikhil: "nikhil", shopkeeper: "shop", person1: "cust", person2: "cust2", aunty: "aunty", aunty2: "aunty2", aunty3: "aunty3", aunty4: "aunty4", lender: "lender", delivery: "delivery" };
 const CW = 1400, CH = 2048, FEET = 2000, SCALE = 1.6, PX = 912; // card pixels; PX = pixels per metre
 const DRAW = 1.1; // the card's drawing size: about 1,000 pixels a metre, so faces stay sharp in a close shot at 1080p
 
@@ -39,7 +39,7 @@ export class Card {
     this.group.position.set(a.x, a.y, a.z);
     this.pivot.rotation.y = Math.atan2(camera.position.x - a.x, camera.position.z - a.z);
     this.mat.color.setRGB(1 - 0.22 * cold, 1 - 0.15 * cold, 1);
-    const o = { sit: a.sit, expr: a.expr, armB: a.left, armF: a.right, look: a.look, blink: a.blink, talk: a.talk, breath: a.breath, tilt: a.tilt, lean: a.lean, walk: a.walk, glow: a.glow, noShadow: 1, shade: a.shade };
+    const o = { sit: a.sit, expr: a.expr, armB: a.left, armF: a.right, look: a.look, blink: a.blink, talk: a.talk, breath: a.breath, tilt: a.tilt, lean: a.lean, walk: a.walk, glow: a.glow, noShadow: 1, shade: a.shade, wear: a.wear };
     const key = JSON.stringify(o, (_, v) => (typeof v === "number" ? Math.round(v * 200) / 200 : v));
     if (key === this.key) return;
     this.key = key;
