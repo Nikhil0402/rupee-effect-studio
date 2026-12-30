@@ -6,7 +6,10 @@
     "notes": "\"Start creating voice over properly script is approved\""
   },
   "g2": {
-    "approved": false
+    "approved": true,
+    "by": "Nikhil",
+    "at": "2026-12-30T05:05:54Z",
+    "notes": "\"Voice is good go ahead and animation create proper animation yes existing elements and create new elements if needed for story\" (voiceover v1)"
   },
   "g3": {
     "approved": false

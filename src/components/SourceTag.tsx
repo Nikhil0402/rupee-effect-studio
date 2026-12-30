@@ -18,3 +18,16 @@ export const SourceTag: React.FC<{ text: string; note?: string }> = ({ text, not
     </div>
   );
 };
+
+// The same tag as a narrow block for the upper-left corner, beside a board or a tall prop.
+export const SourceNote: React.FC<{ text: string; note?: string; width?: number; align?: "left" | "right" }> = ({ text, note, width = 370, align = "left" }) => {
+  const frame = useCurrentFrame();
+  const o = ease(frame, 0, 12);
+  return (
+    <div style={{ width: "100%", height: "100%" }}><div style={{ width, marginLeft: align === "right" ? "auto" : 0, boxSizing: "border-box", background: colors.inkSoft, border: `2px solid ${colors.inkLine}`, borderRadius: 18, padding: "14px 22px 16px", opacity: o, fontFamily: fonts.body, fontWeight: 600, fontSize: 30, lineHeight: 1.25, color: colors.paper }}>
+      <div style={{ fontFamily: fonts.mono, fontWeight: 700, color: colors.paperDim, fontSize: 24, letterSpacing: 2 }}>SOURCE</div>
+      <div>{text}</div>
+      {note && <div style={{ color: colors.highlighter }}>{note}</div>}
+    </div></div>
+  );
+};

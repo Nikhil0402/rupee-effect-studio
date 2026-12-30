@@ -33,6 +33,16 @@ export const POSES = {
   "show-left": { left: [30, 78, "open"], right: [10, 14, "open"] },
   wave: { left: [10, 14, "open"], right: [58, 96, "open"] },
   namaste: { left: [12, -134, "flat"], right: [12, -134, "flat"] },
+  // cricket: the umpire's no-ball (one arm out) and free hit, the batsman, the bowler's arm
+  "no-ball": { left: [90, 0, "open"], right: [10, 14, "open"] },
+  "free-hit": { left: [10, 14, "open"], right: [168, 10, "point"] },
+  bat: { left: [19, -104, "fist"], right: [19, -104, "fist"] },
+  "bat-up": { left: [120, 40, "fist"], right: [128, 34, "fist"] },
+  bowl: { left: [30, 20, "open"], right: [160, 12, "fist"] },
+  call: { left: [10, 14, "open"], right: [104, 115, "phone"] }, // the phone at the ear
+  stop: { left: [10, 14, "open"], right: [46, 118, "open"] },
+  cheer: { left: [140, 22, "open"], right: [140, 22, "open"] },
+  dance: { left: [104, 62, "open"], right: [104, 62, "open"] }, // the arms swing by turns
   balance: { left: [34, 66, "open"], right: [34, 66, "open"] },
 };
 export const LOOKS = { camera: [0, 0], phone: [0.2, 1], left: [-1, 0], right: [1, 0], up: [0, -1], down: [0, 1] };
@@ -45,11 +55,13 @@ export const buildRuns = (timeline, fps) => {
     const room = e.scene.room;
     if (!room) { run = null; continue; }
     if (!layouts[room.set]) throw new Error(`${e.scene.id}: unknown room "${room.set}". Known: ${Object.keys(layouts).join(", ")}`);
-    if (!run || !room.continue || run.set !== room.set) run = { set: room.set, time: room.time, cast: {}, camera: [], mood: [], blocks: [], dur: 0 };
+    if (!run || !room.continue || run.set !== room.set) run = { set: room.set, time: room.time, cast: {}, camera: [], mood: [], props: {}, board: [], blocks: [], dur: 0 };
     const start = run.dur, len = e.durationInFrames / fps;
     const at = (k) => start + clamp((resolveAt(k.at ?? 0, e, fps) ?? 0) / fps, 0, len);
     for (const [who, keys] of Object.entries(room.cast ?? {})) (run.cast[who] ??= []).push(...keys.map((k) => ({ ...k, t: at(k) })));
     run.camera.push(...(room.camera ?? []).map((k) => ({ ...k, t: at(k) })));
+    for (const [name, keys] of Object.entries(room.props ?? {})) (run.props[name] ??= []).push(...keys.map((k) => ({ ...k, t: at(k) })));
+    run.board.push(...(room.board ?? []).map((k) => ({ ...k, t: at(k) })));
     run.mood.push(...(room.mood ?? []).map((k) => ({ ...k, t: at(k) })));
     run.blocks.push({ start, end: start + len, env: e.audio?.env ?? "", speaker: [room.speaker ?? "nikhil"].flat().map((s) => (typeof s === "string" ? { who: s, t: start } : { who: s.who, t: at(s) })) });
     run.dur += len;
@@ -63,7 +75,7 @@ function prepare(run) {
   const L = layouts[run.set];
   for (const [who, keys] of Object.entries(run.cast)) {
     keys.sort((a, b) => a.t - b.t);
-    let mark = null, hidden = false, pose = "rest", expr = "neutral", look = "camera", hold = "", holdLeft = "", wear = "", shade = false, free = 0;
+    let mark = null, hidden = false, pose = "rest", expr = "neutral", look = "camera", hold = "", holdLeft = "", wear = "", shade = false, size = 1, free = 0;
     for (const k of keys) {
       if (k.mark && !L.marks[k.mark]) throw new Error(`${run.set}: no mark "${k.mark}" for ${who}. Known: ${Object.keys(L.marks).join(", ")}`);
       if (k.pose && !POSES[k.pose]) throw new Error(`Unknown pose "${k.pose}" for ${who}. Known: ${Object.keys(POSES).join(", ")}`);
@@ -87,11 +99,14 @@ function prepare(run) {
       holdLeft = k.holdLeft = k.holdLeft ?? holdLeft;
       wear = k.wear = k.wear ?? wear;
       shade = k.shade = k.shade ?? shade;
+      size = k.size = k.size ?? size;
     }
   }
   run.camera.sort((a, b) => a.t - b.t);
   if (!run.camera.length) run.camera.push({ t: 0, shot: "wide" });
   run.mood.sort((a, b) => a.t - b.t);
+  run.board.sort((a, b) => a.t - b.t);
+  for (const keys of Object.values(run.props)) keys.sort((a, b) => a.t - b.t);
   run.ready = true;
 }
 
@@ -114,10 +129,10 @@ export const actorAt = (run, who, t) => {
   // seated and doing nothing = hands on the thighs
   const poseOf = (q) => POSES[q.pose === "rest" && L.marks[q.mark].sit ? "lap" : q.pose];
   const m = ease(t, k.t, k.t + 0.6), from = poseOf(p ?? k), to = poseOf(k);
-  const still = { rest: 1, lap: 0.6, counter: 0.4, namaste: 0.4, wave: 0.8, phone: 0.8, hold: 0.8 }[k.pose] ?? 2.6; // arms are never frozen; open hands move most
+  const still = { rest: 1, lap: 0.6, counter: 0.4, namaste: 0.4, wave: 0.8, phone: 0.8, call: 0.6, "no-ball": 0.5, bat: 0.5, bowl: 0.8, hold: 0.8 }[k.pose] ?? 2.6; // arms are never frozen; open hands move most
   const armOf = (s) => {
     const n = seed + (s === "left" ? 0 : 1.9), q = m > 0.5 ? k : p ?? k, held = s === "left" ? q.holdLeft : q.hold;
-    return [lerp(from[s][0], to[s][0], m) + still * Math.sin(t * 1.1 + n), lerp(from[s][1], to[s][1], m) + still * 2 * Math.sin(t * 1.6 + n) + (k.pose === "wave" && s === "right" ? 11 * m * Math.sin(t * 4.6) : 0), held || (m > 0.5 ? to[s][2] : from[s][2])];
+    return [lerp(from[s][0], to[s][0], m) + still * Math.sin(t * 1.1 + n), lerp(from[s][1], to[s][1], m) + still * 2 * Math.sin(t * 1.6 + n) + (k.pose === "wave" && s === "right" ? 11 * m * Math.sin(t * 4.6) : 0) + (k.pose === "dance" ? 26 * m * Math.sin(t * 4.2 + (s === "left" ? 0 : Math.PI)) : 0), held || (m > 0.5 ? to[s][2] : from[s][2])];
   };
   const lookVec = (l) => {
     if (Array.isArray(l)) return l;
@@ -134,11 +149,11 @@ export const actorAt = (run, who, t) => {
   if (block.speaker[keyAt(block.speaker, t)].who === who) for (let n = -2; n <= 2; n++) talk += Number(block.env[Math.round((t - block.start) * 30) + n] ?? 0) / 45;
   const back = k.expr === "shock" ? m : p?.expr === "shock" ? 1 - m : 0;
   return {
-    who, x, z, y: B.y ?? 0, sit: !!B.sit, walk: walking ? u * strides * 2 * Math.PI : null, headY: (B.y ?? 0) + (B.sit ? HEAD.sit : HEAD.stand),
+    who, x, z, y: B.y ?? 0, sit: !!B.sit, walk: walking ? u * strides * 2 * Math.PI : null, size: k.size, headY: (B.y ?? 0) + (B.sit ? HEAD.sit : HEAD.stand) * k.size,
     left: armOf("left"), right: armOf("right"), expr: changed && t < k.t + 0.09 ? p.expr : k.expr,
     look: [lerp(la[0], lb[0], lm), lerp(la[1], lb[1], lm)], blink: clamp(blink), talk: clamp(talk * 1.25),
     breath: 0.01 * Math.sin(t * 2.2 + seed), tilt: Math.sin(t * 0.9 + seed) * 1.3 - 4 * back + (talk > 0.1 ? Math.sin(t * 3.1) * 0.8 : 0),
-    lean: B.sit ? 1.2 * Math.sin(t * 0.7 + seed) + 2 * lerp(la[0], lb[0], lm) : 0.5 * Math.sin(t * 0.8 + seed),
+    lean: B.sit ? 1.2 * Math.sin(t * 0.7 + seed) + 2 * lerp(la[0], lb[0], lm) : 0.5 * Math.sin(t * 0.8 + seed) + (k.pose === "dance" ? 5 * m * Math.sin(t * 4.2) : 0),
     wear: k.wear,
     shade: lerp(Number(p?.shade ?? k.shade), Number(k.shade), m),
     glow: k.pose === "phone" ? m : p?.pose === "phone" ? 1 - m : 0,
@@ -207,6 +222,21 @@ export const cameraAt = (run, t, kind = "wide") => {
   return { pos: at("pos"), look: at("look"), fov: FOV[kind] };
 };
 
+/** A moving part of the set (a door, a chalk line, the ball): its value at run time t, eased from one key to the next. */
+export const propAt = (run, name, t, rest = 0) => {
+  const keys = run.props[name];
+  if (!keys?.length || t < keys[0].t) return rest;
+  let v = keys[0].to;
+  keys.forEach((k, i) => { if (i) v = lerp(v, k.to, ease(t, k.t, k.t + (k.over ?? 1.2))); else if (k.over) v = lerp(rest, k.to, ease(t, k.t, k.t + k.over)); });
+  return v;
+};
+/** What the painted board shows: the page now, the page before, and how far its tiles have turned (0 to 1). */
+export const boardAt = (run, t) => {
+  if (!run.board.length) return null;
+  const i = keyAt(run.board, t);
+  return { now: run.board[i], was: run.board[i - 1] ?? null, turn: i ? clamp((t - run.board[i].t) / 1.4) : 1 };
+};
+
 /** 0 = the room's normal light, 1 = cold and dim (bad news). */
 export const coldAt = (run, t) => {
   let v = 0;
@@ -226,13 +256,13 @@ export const faceOnScreen = (run, who, t, kind = "wide") => {
   const depth = dot(d, f);
   if (depth < 0.2) return null;
   const k = 0.5 / Math.tan((c.fov * Math.PI) / 360) / depth;
-  return { x: 0.5 + (dot(d, r) * k) / ASPECT[kind], y: 0.5 - dot(d, up) * k, r: 0.24 * k };
+  return { x: 0.5 + (dot(d, r) * k) / ASPECT[kind], y: 0.5 - dot(d, up) * k, r: 0.24 * k * a.size };
 };
 
 /** Changes whenever anything that affects this scene's picture changes. Room clips are stored under it. */
 export const planKey = ({ run, start, end }) => {
-  const { set, time, cast, camera, mood, blocks, dur } = run;
-  const s = JSON.stringify([set, time, cast, camera, mood, blocks, dur, start, end]);
+  const { set, time, cast, camera, mood, props, board, blocks, dur } = run;
+  const s = JSON.stringify([set, time, cast, camera, mood, props, board, blocks, dur, start, end]);
   let a = 0x811c9dc5, b = 0x1000193;
   for (let i = 0; i < s.length; i++) { a = Math.imul(a ^ s.charCodeAt(i), 0x01000193); b = Math.imul(b ^ s.charCodeAt(i), 0x85ebca6b) + i; }
   return ((a >>> 0).toString(16) + (b >>> 0).toString(16)).padStart(16, "0");

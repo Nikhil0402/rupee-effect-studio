@@ -8,7 +8,7 @@ import { fonts } from "../brand/fonts";
 import type { Layer } from "../lib/types";
 
 // A 4-second showcase of each component with sample props. Open "Gallery" in the Studio to see the kit.
-const demos: { name: string; layers: Partial<Layer>[] }[] = [
+export const demos: { name: string; layers: Partial<Layer>[] }[] = [
   { name: "Headline", layers: [{ c: "Headline", props: { text: "No interest. Interest you don't see.", highlight: "don't see" } }] },
   { name: "ClauseCard", layers: [{ c: "ClauseCard", props: { label: "CLAUSE 2 · GST", text: "GST will be applicable on interest amount, processing fee & foreclosure charges.", highlights: ["interest amount"], source: "Sample bank, charges page" } }] },
   { name: "RupeeMeter", layers: [{ c: "RupeeMeter", props: { label: "Cost #1", steps: [{ value: 299, at: 0.3, label: "Processing fee" }, { value: 353, at: 1.8, label: "+ 18% GST" }] } }] },
@@ -41,6 +41,22 @@ const demos: { name: string; layers: Partial<Layer>[] }[] = [
   { name: "KfsPage + FeeBounce", layers: [
     { c: "KfsPage", slot: "left", props: { note: "Sample", rows: [{ text: "Interest rate", value: "36%", at: 0.2 }, { text: "APR", value: "59.83%", at: 0.5, revealAt: 2, markAt: 2 }], ring: 2, ask: "Guess karo" } },
     { c: "FeeBounce", slot: "right", props: {} },
+  ] },
+  { name: "BallCard + DayDial", layers: [
+    { c: "BallCard", slot: "left", props: { n: 1, text: "\"Sir, EMI pending hai.\"", askAt: 0.8, answerAt: 2.2, answer: "LEGAL", tone: "fix", why: "Paisa maangna uska kaam hai", whyAt: 2.5 } },
+    { c: "DayDial", slot: "right", props: { verdictAt: 2.4 } },
+  ] },
+  { name: "OverCard + CoinShare", layers: [
+    { c: "OverCard", slot: "left", props: { step: 2, head: "Naam lo", lines: [{ text: "Bank ki list dekho", at: 0.8 }] } },
+    { c: "CoinShare", slot: "right", props: { from: "₹1,00,000", to: "₹5,000", title: "Example" } },
+  ] },
+  { name: "CallScreen + CreditReport", layers: [
+    { c: "CallScreen", slot: "left", props: { quote: "\"Kab bharoge?\"" } },
+    { c: "CreditReport", slot: "right", props: { secondAt: 2 } },
+  ] },
+  { name: "UmpireCall + Gallery", layers: [
+    { c: "UmpireCall", slot: "top", props: { text: "NO-BALL!" } },
+    { c: "Gallery", slot: "bottom", props: {} },
   ] },
   { name: "Sting", layers: [{ c: "Sting", slot: "full" }] },
 ];
