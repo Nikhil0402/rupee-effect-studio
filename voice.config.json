@@ -3,13 +3,13 @@
   "provider": "drama3",
   "providers": {
     "drama3": {
-      "voice": "nikhil-energetic",
-      "reference": "/mnt/project-files/voice/nikhil-ref.wav",
+      "voice": "nikhil-emotional",
+      "reference": "/mnt/project-files/voice/nikhil-ref-v3.wav",
       "model": "models/drama-3-backbone-8bit-experts-Q2_K.gguf",
       "cli": "models/audio.cpp/build/linux-cpu-release/bin/audiocpp_cli",
       "seed": 7,
-      "tempo": 1.07,
-      "maxPause": 0.25,
+      "tempo": 1.05,
+      "maxPause": 0.3,
       "secondsPerWord": 4.5
     },
     "kokoro": {

@@ -42,7 +42,22 @@ class Drama3Provider(Provider):
         return f"{self.name}|{c['model']}|{ref}"
 
     def synth_scenes(self, items: list[dict], on_ready) -> None:
-        """items: [{id, text, seed}]. Calls on_ready(id, Audio) as soon as each scene is finished, so a stop loses one scene at most."""
+        """items: [{id, text, seed}]. Calls on_ready(id, Audio) as soon as each one is finished, so a stop loses one at most.
+
+        Some seeds crash the program ("nonfinite logits"): that one is tried again with other seeds and the rest carries on."""
+        left, tries = [dict(it) for it in items], 0
+        while left:
+            before = len(left)
+            left = self._batch(left, on_ready)
+            tries = tries + 1 if len(left) == before else 1
+            if left:
+                if tries > 4:
+                    raise SystemExit(f"Drama 3 keeps stopping at {left[0]['id']}. Finished scenes are kept. Log: {ROOT / 'out' / 'drama3.log'}")
+                left[0]["seed"] += 101
+                print(f"  {left[0]['id']}: crashed, trying seed {left[0]['seed']}", flush=True)
+
+    def _batch(self, items: list[dict], on_ready) -> list[dict]:
+        """One run of the program. Returns the items it didn't get to."""
         c = self.config
         ref_text = self.ref_text.read_text(encoding="utf-8").strip()
         with tempfile.TemporaryDirectory() as tmp:
@@ -78,8 +93,7 @@ class Drama3Provider(Provider):
                     if proc.poll() is None:
                         proc.terminate()
                         proc.wait()
-            if pending:
-                raise SystemExit(f"Drama 3 stopped before {pending[0]} (exit {proc.returncode}). Finished scenes are kept; run the same command again to go on. Log: {log}")
+            return [it for it in items if it["id"] in pending]
 
     @staticmethod
     def _read(p: Path) -> Audio:

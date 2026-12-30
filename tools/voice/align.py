@@ -16,7 +16,9 @@ def _listen(x: np.ndarray, sr: int) -> list[tuple[str, float, float]]:
     from faster_whisper import WhisperModel
     _model = _model or WhisperModel("small", device="cpu", compute_type="int8")
     segs, _ = _model.transcribe(librosa.resample(x, orig_sr=sr, target_sr=16000), language="hi", word_timestamps=True, condition_on_previous_text=False)
-    return [(w.word, float(w.start), float(w.end)) for s in segs for w in s.words]
+    out = [(w.word, float(w.start), float(w.end)) for s in segs for w in s.words]
+    _model = None  # give the memory back: the voice clone needs all of it, or it keeps reading its model from disk again
+    return out
 
 
 def _key(w: str) -> str:
@@ -43,6 +45,25 @@ def match(say: list[str], heard: list[tuple[str, float, float]]) -> list[int | N
         else:
             j -= 1
     return out
+
+
+def split_points(x: np.ndarray, sr: int, parts: list[list[str]]) -> list[int]:
+    """Where to cut one take into scenes: the quietest moment between the last word of a scene and the first of the next."""
+    say = [w for p in parts for w in p]
+    timed, _ = time_words(x, sr, say, say)
+    hop, cuts, n = int(0.01 * sr), [], 0
+    db = 20 * np.log10(np.sqrt(np.convolve(x ** 2, np.ones(6 * hop) / (6 * hop), "same"))[::hop] + 1e-9)
+    for p in parts[:-1]:
+        n += len(p)
+        a, b = int((timed[n - 1]["end"] - 0.25) * 100), int((timed[n]["start"] + 0.25) * 100)
+        a = max(a, int(timed[n - 1]["start"] * 100), 0)
+        b = max(b, a + 5)
+        w = db[a:b]
+        low = np.flatnonzero(w <= w.min() + 3)  # the middle of the quietest stretch
+        runs = np.split(low, np.flatnonzero(np.diff(low) > 1) + 1)
+        r = max(runs, key=len)
+        cuts.append(int((a + (r[0] + r[-1]) / 2) * hop))
+    return cuts
 
 
 def time_words(x: np.ndarray, sr: int, say: list[str], roman: list[str]) -> tuple[list[dict], list[str]]:
