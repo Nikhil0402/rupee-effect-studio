@@ -4025,7 +4025,7 @@
      }
     }
    ],
-   "pauseAfter": 1.1,
+   "pauseAfter": 0.5,
    "loops": {
     "open": [],
     "paid": [
@@ -4457,7 +4457,7 @@
      }
     }
    ],
-   "pauseAfter": 1.2,
+   "pauseAfter": 0.5,
    "loops": {
     "open": [],
     "paid": [
