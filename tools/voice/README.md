@@ -14,7 +14,7 @@ The voice is Nikhil's own clone in Fish Audio Drama 3 (Bible §9), wired in as t
 npm install
 npm run setup:drama3      # builds audio.cpp, downloads the 16 GB model, checks it
 ```
-The voice sample is `/mnt/project-files/voice/nikhil-ref-v3.wav` with its transcript in `nikhil-ref-v3.txt` (the emotional voice Nikhil chose on 30 Dec 2026, from video 3 on). Videos 1 and 2 were made with `nikhil-ref.wav`, `tempo` 1.07 and `maxPause` 0.25: set those back before redoing a scene of theirs. It lives in the project's shared files and must never be committed or sent anywhere. Set `RUPEE_VOICE_REF` if it moves. The laptop has 12 GB of memory, so the clone doesn't run there.
+The voice sample is `/mnt/project-files/voice/nikhil-ref-v4.wav` with its transcript in `nikhil-ref-v4.txt` (voice A, the excited part of his second recording, chosen on 30 Dec 2026, from video 3 on). Videos 1 and 2 were made with `nikhil-ref.wav`, `tempo` 1.07 and `maxPause` 0.25: set those back before redoing a scene of theirs. It lives in the project's shared files and must never be committed or sent anywhere. Set `RUPEE_VOICE_REF` if it moves. The laptop has 12 GB of memory, so the clone doesn't run there.
 
 ## The voice copy: `videos/<slug>/voice.json`
 The clone reads Devanagari; captions and `"at": "w:word"` stay in Roman. So each scene has both:
