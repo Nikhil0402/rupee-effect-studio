@@ -238,7 +238,7 @@
        }
       ],
       "note": "Aaj ₹40,000 bachata hai, phir 7 saal peecha kar sakta hai",
-      "noteAt": 9.06
+      "noteAt": 11.01
      },
      "tall": {
       "props": {
@@ -1559,7 +1559,7 @@
       "from": "₹1,00,000",
       "to": "₹5,000",
       "toAt": 2.9,
-      "zeroAt": 4.459999999999999,
+      "zeroAt": 5.390000000000001,
       "zeroFrom": "₹0",
       "zeroTo": "₹0",
       "source": "PNB policy, 8.1 · example"
@@ -1916,6 +1916,7 @@
      "slot": "upper-right",
      "at": 0.4,
      "props": {
+      "align": "right",
       "text": "RBI recovery rules, 6 Aug 2026"
      }
     }
@@ -2017,6 +2018,72 @@
     },
     "board": [
      {
+      "title": "RBI KE RULES",
+      "rows": [
+       [
+        "PURANE",
+        ""
+       ],
+       [
+        "NAYE",
+        ""
+       ],
+       [
+        "BANK",
+        ""
+       ],
+       [
+        "NBFC",
+        ""
+       ]
+      ]
+     },
+     {
+      "at": 2.2,
+      "title": "RBI KE RULES",
+      "rows": [
+       [
+        "PURANE",
+        "KUCH"
+       ],
+       [
+        "NAYE",
+        ""
+       ],
+       [
+        "BANK",
+        ""
+       ],
+       [
+        "NBFC",
+        ""
+       ]
+      ]
+     },
+     {
+      "at": 3.42,
+      "title": "RBI KE RULES",
+      "rows": [
+       [
+        "PURANE",
+        "KUCH"
+       ],
+       [
+        "NAYE",
+        "1 JAN 2027"
+       ],
+       [
+        "BANK",
+        ""
+       ],
+       [
+        "NBFC",
+        ""
+       ]
+      ]
+     },
+     {
+      "at": 4.56,
       "title": "RBI KE RULES",
       "rows": [
        [
@@ -2288,7 +2355,7 @@
         "at": 6.52
        }
       ],
-      "note": "Raat 9 ka proof, aapke apne bank ke paas",
+      "note": "Raat 9 ka proof bank ke paas hona chahiye",
       "noteAt": 10.3,
       "source": "RBI, para 454P / 100P"
      }
@@ -2972,15 +3039,15 @@
      "props": {
       "n": 3,
       "text": "\"Sir, aapka due ₹1,30,000 hai.\"",
-      "textAt": 1.56,
+      "textAt": 2.81,
       "facts": [
        {
         "text": "Bank ne aaj likh ke diya",
         "value": "₹1,00,000",
-        "at": 5.94
+        "at": 8.030000000000001
        }
       ],
-      "askAt": 7.28,
+      "askAt": 8.88,
       "answerAt": 9.95,
       "answer": "NO-BALL!",
       "why": "Due pe jhooth bolna mana hai",
@@ -3545,7 +3612,7 @@
         "at": 0.05
        },
        {
-        "text": "100% legal",
+        "text": "Par legal hai",
         "tone": "catch",
         "at": 2.68
        }
@@ -3804,7 +3871,7 @@
      "c": "CreditReport",
      "slot": "left",
      "at": 0.94,
-     "until": 8.18,
+     "until": 11.19,
      "props": {
       "firstAt": 3.3799999999999994,
       "firstSub": "Poora paisa diya",
@@ -3818,7 +3885,7 @@
     {
      "c": "ClauseSide",
      "slot": "left",
-     "at": 8.21,
+     "at": 11.24,
      "until": 15.6,
      "props": {
       "label": "EK BANK KI WEBSITE",
@@ -3826,7 +3893,7 @@
       "highlights": [
        "seven years"
       ],
-      "sweepAt": 4.319999999999999,
+      "sweepAt": 1.3399999999999994,
       "fontSize": 50,
       "source": "Kotak Mahindra Bank website"
      }
@@ -3958,7 +4025,7 @@
      }
     }
    ],
-   "pauseAfter": 0.25,
+   "pauseAfter": 1.1,
    "loops": {
     "open": [],
     "paid": [
@@ -4115,7 +4182,7 @@
       ]
      },
      {
-      "at": 10.68,
+      "at": 10.11,
       "title": "SETTLEMENT",
       "rows": [
        [
@@ -4360,17 +4427,37 @@
    ],
    "layers": [
     {
-     "c": "OverCard",
+     "c": "NoteCard",
      "slot": "right",
      "at": 0.1,
      "props": {
-      "title": "Agli call pe: aapka over, 4 ball",
+      "title": "Agli call pe: aapka over",
+      "tone": "fix",
+      "size": 52,
+      "rows": [
+       {
+        "text": "1. Bank ko pehle batao",
+        "at": 0.5
+       },
+       {
+        "text": "2. Agent ka naam lo",
+        "at": 0.9
+       },
+       {
+        "text": "3. Paisa loan account mein",
+        "at": 1.3
+       },
+       {
+        "text": "4. Line cross? Likh ke complaint",
+        "at": 1.7
+       }
+      ],
       "note": "Iska screenshot le lo",
       "noteAt": 2.2399999999999998
      }
     }
    ],
-   "pauseAfter": 0.25,
+   "pauseAfter": 1.2,
    "loops": {
     "open": [],
     "paid": [
@@ -4690,7 +4777,7 @@
     "props": {
      "page": [
       {
-       "to": 0
+       "to": -1
       }
      ]
     }
@@ -4916,9 +5003,9 @@
         "at": 5.6
        }
       ],
-      "note": "Guarantee nahi; kuch lenders cover nahi hote. Bank ke jawab ya 30 din ke baad, 90 din ke andar.",
+      "note": "Guarantee nahi, par power hai",
       "noteAt": 8.700000000000001,
-      "source": "RBI Ombudsman Scheme 2026, FAQ 22"
+      "source": "RBI Ombudsman Scheme 2026, FAQ 17, 21-23"
      }
     },
     {
@@ -5109,7 +5196,7 @@
     "props": {
      "page": [
       {
-       "to": 0
+       "to": -1
       }
      ]
     }
@@ -5131,6 +5218,7 @@
      "at": 0.06,
      "props": {
       "score": 6,
+      "scoreAt": 3.0599999999999996,
       "verdict": "Recovery call",
       "carryOut": true
      }
@@ -5216,7 +5304,7 @@
        },
        {
         "text": "Ab pata hain",
-        "at": 0
+        "at": 6.34
        }
       ]
      }
@@ -5246,7 +5334,7 @@
        "look": "rahul"
       },
       {
-       "at": 0.9,
+       "at": 7.98,
        "look": "camera",
        "expr": "happy"
       }
@@ -5257,7 +5345,7 @@
        "expr": "worry"
       },
       {
-       "at": 0.9,
+       "at": 7.98,
        "expr": "happy",
        "look": "camera"
       }

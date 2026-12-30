@@ -35,7 +35,7 @@ Slots (16:9 → 9:16): `full`, `center`, `left`, `right`, `top`, `bottom`, `lowe
 | `Countdown` | Pause-and-check ring | `from` (5), `label` |
 | `Stamp` | "SCREENSHOT THIS", "NOT FREE" | `text`, `tone`, `rotate` |
 | `Checklist` | The fix, with stamp | `title`, `items` [{`text`, `sub`, `at`}], `stamp`, `stampAt` |
-| `TrapScore` | The badge | `score` (1–10), `verdict`, `compact` |
+| `TrapScore` | The badge | `score` (1–10), `scoreAt` (shows "?" until then), `verdict`, `compact` |
 | `TrapPending` | The same badge still empty ("?"), small in a top corner, to keep the loop open before the reveal | `side` (`right`/`left`), `carryIn`/`carryOut` |
 | `UmpireCall` | The umpire's verdict across the top: NO-BALL!, LEGAL | `text`, `tone`, `sub`, `arm` |
 | `BallCard` | "Legal ya no-ball?" quiz card: a line the agent says, facts, countdown, verdict | `n`, `time`, `from`, `text`, `textAt`, `facts` [{`text`, `value`, `at`, `tone`}], `askAt`, `answerAt`, `answer`, `tone`, `why`, `whyAt`, `source` |

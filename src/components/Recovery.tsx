@@ -74,7 +74,7 @@ export const CoinShare: React.FC<{ title?: string; count?: number; mine?: number
           ))}
         </div>
         {note && <div style={{ fontFamily: fonts.body, fontWeight: 600, fontSize: 32, color: colors.paperDim }}>{note}</div>}
-        {source && <div style={{ marginTop: 10, fontFamily: fonts.mono, fontSize: 27, color: colors.paperDim }}>Source: {source}</div>}
+        {source && <div style={{ marginTop: 10, fontFamily: fonts.mono, fontSize: 29, color: colors.paperDim }}>Source: {source}</div>}
       </div>
     </div>
   );
@@ -108,7 +108,7 @@ export const DreamFrame: React.FC<{ label?: string }> = ({ label = "Rahul ke dim
   const o = ease(frame, 0, 0.9 * fps), puffs = Array.from({ length: 34 }, (_, i) => { const u = i / 34, s = u * 4, k = Math.floor(s), f = s - k, r = 120 + ((i * 53) % 70); const [x, y] = [[f * 1920, 0], [1920, f * 1080], [(1 - f) * 1920, 1080], [0, (1 - f) * 1080]][k]; return { x, y, r, i }; });
   return (
     <AbsoluteFill style={{ opacity: o }}>
-      <svg width="100%" height="100%" viewBox="0 0 1920 1080" preserveAspectRatio="none"><g fill="#F4F1E8" opacity={0.94}>{puffs.map(({ x, y, r, i }) => <circle key={i} cx={x} cy={y} r={r + 9 * Math.sin((frame / fps) * 0.9 + i)} />)}</g></svg>
+      <svg width="100%" height="100%" viewBox="0 0 1920 1080" preserveAspectRatio="none"><g fill="#F4F1E8">{puffs.map(({ x, y, r, i }) => <circle key={i} cx={x} cy={y} r={r + 9 * Math.sin((frame / fps) * 0.9 + i)} />)}</g></svg>
       {label && <div style={{ position: "absolute", top: 34, left: 0, right: 0, textAlign: "center" }}><span style={{ fontFamily: fonts.headline, fontSize: 50, color: colors.ink, background: "#F4F1E8", borderRadius: 40, padding: "10px 40px" }}>{label}</span></div>}
     </AbsoluteFill>
   );

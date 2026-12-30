@@ -33,7 +33,7 @@ Some sets have parts that move. `props` on the room gives each one a list of `{a
 - `flat`: `clock` (hour, 0 to 24).
 - `gully`: `lines` (all four chalk lines, 0 to 1) or `line1` to `line4` (one each, 0 to 1), `live` (1 to 4 = that line glows yellow), `ballx`/`bally`/`ballz` (metres; `ballx` 99 hides the ball), `net` (spectators' net, 0 to 1), `cabin` (third-umpire screen).
 - `front-door`: `door` (0 shut, 1 open), `line4`.
-- `loan-desk`: `page` (the credit report).
+- `loan-desk`: `page` (the credit report: 0 lying, 1 standing, -1 not there).
 
 `board` on the room fills the gully scoreboard; rows flip when they change: `"board": [{"title": "SETTLEMENT", "rows": [["BANK", ""]]}, {"at": "w:saath", "title": "SETTLEMENT", "rows": [["BANK", "₹60,000", "fix"]]}]`. Four rows at most.
 

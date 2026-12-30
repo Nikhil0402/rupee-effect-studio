@@ -64,7 +64,7 @@ export const BallCard: React.FC<{ n: number; time?: string; from?: string; text:
             <div><div style={{ fontFamily: fonts.headline, fontSize: 82, lineHeight: 1.05, color: colors.ink }}>{answer}</div>{why && <div style={{ fontFamily: fonts.body, fontWeight: 800, fontSize: 34, height: 48 * y, opacity: y, overflow: "hidden", color: colors.ink, whiteSpace: "nowrap" }}>{why}</div>}</div>
           </div>
         </div>
-        {source && <div style={{ padding: "12px 44px 16px", fontFamily: fonts.mono, fontSize: 27, color: colors.paperDim, opacity: a }}>Source: {source}</div>}
+        {source && <div style={{ padding: "12px 44px 16px", fontFamily: fonts.mono, fontSize: 29, color: colors.paperDim, opacity: a }}>Source: {source}</div>}
       </div>
     </div>
   );
@@ -93,7 +93,7 @@ export const DayDial: React.FC<{ from?: number; to?: number; arcAt?: number; han
           {v > 0 && <span style={{ opacity: v, background: colors.highlighter, color: colors.ink, borderRadius: 16, padding: "4px 24px", fontFamily: fonts.headline, fontSize: 58, whiteSpace: "nowrap" }}>{verdict}</span>}
         </div>
         {note && <div style={{ fontFamily: fonts.body, fontWeight: 700, fontSize: 36, color: colors.paper, opacity: ease(frame, noteAt * fps, noteAt * fps + 12) }}>{note}</div>}
-        {source && <div style={{ marginTop: 8, fontFamily: fonts.mono, fontSize: 27, color: colors.paperDim }}>Source: {source}</div>}
+        {source && <div style={{ marginTop: 8, fontFamily: fonts.mono, fontSize: 29, color: colors.paperDim }}>Source: {source}</div>}
       </div>
     </div>
   );

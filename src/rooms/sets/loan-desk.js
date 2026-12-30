@@ -22,5 +22,5 @@ export function loanDesk(E) {
   const pt = P.paint(512, 660, (g, w, ht) => { g.fillStyle = "#FFFDF4"; g.fillRect(0, 0, w, ht); P.fitText(g, "CREDIT REPORT", w / 2, 62, w - 60, 54, "#26242E", 900); g.fillStyle = "#26242E"; g.fillRect(30, 100, w - 60, 5); for (let i = 0; i < 11; i++) { g.fillStyle = "#CFC9BA"; g.fillRect(36, 136 + i * 46, i % 2 ? 300 : 430, 15); } g.save(); g.translate(w / 2 + 6, 390); g.rotate(-0.2); g.strokeStyle = "#3550A8"; g.lineWidth = 15; g.strokeRect(-205, -66, 410, 132); P.fitText(g, "SETTLED", 0, 6, 370, 96, "#3550A8", 900); g.restore(); });
   const page = P.group(S, 0.28, 0.83, -3.98), pm = new THREE.Mesh(new THREE.PlaneGeometry(0.47, 0.6), new THREE.MeshStandardMaterial({ map: pt, side: THREE.DoubleSide, color: "#C9C6BC" })); pm.position.y = 0.3; pm.castShadow = true; page.add(pm);
   const live = [P.plant(S, 3.1, Z + 0.8, "#24446B"), P.wallClock(S, 3.0, 2.4, Z + 0.13), P.ceilingFan(S, 0, 2.95, -2.6, "#8E9BA6")];
-  return { scene: S, exposure: 0.95, update: (t, p) => { live.forEach((f) => f(t)); page.rotation.x = -1.5 + 1.38 * p("page", 1); } };
+  return { scene: S, exposure: 0.95, update: (t, p) => { live.forEach((f) => f(t)); page.visible = p("page", 1) >= 0; page.rotation.x = -1.5 + 1.38 * p("page", 1); } };
 }
