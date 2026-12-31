@@ -45,6 +45,8 @@ Slots (16:9 → 9:16): `full`, `center`, `left`, `right`, `top`, `bottom`, `lowe
 | `Gallery` | A phone gallery full of screenshots | `title`, `note` |
 | `CoinShare` | A pile of coins, then the share that goes to someone else | `title`, `count`, `mine`, `splitAt`, `from`, `to`, `toAt`, `zeroAt`, `zeroFrom`, `zeroTo`, `source` |
 | `CreditReport` | A generic credit report with a status stamp that can change | `first`, `firstTone`, `firstSub`, `firstAt`, `second`, `secondTone`, `secondSub`, `secondAt`, `foot`, `footAt`, `source` |
+| `Shower` | Rupee notes or confetti drifting down (slot `full`, first in `layers`) | `kind` (`notes`, `confetti`), `count`, `pour` (seconds of new ones), `early` (seconds already falling at the start) |
+| `Pulse` | The edges glow once, for a hit without a camera shake (slot `full`, first in `layers`) | `tone`, `strength` |
 | `DreamFrame` | Soft edge that says "this is in his head" | `label` |
 | `Logo` | ₹ mark | `size` |
 | `Sting` | 3 s channel sting (slot ignored, full frame) | none |

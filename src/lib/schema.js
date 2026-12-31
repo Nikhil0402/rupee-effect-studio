@@ -72,7 +72,7 @@ export const SceneSchema = z.object({
   layers: z.array(LayerSchema).default([]),
   camera: CameraSchema.optional(),     // 2D zoom/pan for the layers of a scene without a room
   room: RoomSchema.optional(),
-  sounds: z.array(z.strictObject({ src: z.string(), at: At.default(0), volume: z.number().default(0.3), fadeIn: z.number().default(0), rise: z.object({ at: At, volume: z.number() }).optional(), fadeOut: z.number().default(0) })).default([]), // files in public/; rise = louder from there (after the voice)
+  sounds: z.array(z.strictObject({ src: z.string(), at: At.default(0), until: At.optional(), volume: z.number().default(0.3), fadeIn: z.number().default(0), rise: z.object({ at: At, volume: z.number() }).optional(), fadeOut: z.number().default(0) })).default([]), // files in public/; rise = louder from there (after the voice), until = cut short there (0.15 s fade, or fadeOut)
   minDuration: z.number().default(0),  // seconds; used for scenes without VO (sting)
   pauseAfter: z.number().default(0.25),// seconds of silence after the VO
   loops: z.object({ open: z.array(z.number()).default([]), paid: z.array(z.number()).default([]) }).partial().optional(),
@@ -88,6 +88,12 @@ export const VideoSchema = z.object({
   targetSeconds: z.number().optional(),
   captions: z.boolean().default(true), // word captions in the 16:9 video (Shorts always have them)
   music: z.object({ src: z.string(), volume: z.number().default(0.08) }).optional(),
+  // music and room sounds that run on under several scenes (a scene's own `sounds` start and stop with it).
+  // from/to: a scene, `at` seconds or "w:word" into it; without `to.at` it runs to the end of that scene.
+  beds: z.array(z.strictObject({
+    src: z.string(), volume: z.number().default(0.1), fadeIn: z.number().default(1), fadeOut: z.number().default(1),
+    from: z.strictObject({ scene: z.string(), at: At.default(0) }), to: z.strictObject({ scene: z.string(), at: At.optional() }),
+  })).default([]),
   endScreen: z.object({ next: z.string(), line: z.string().optional() }).optional(),
   scenes: z.array(SceneSchema),
 });

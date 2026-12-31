@@ -20,6 +20,7 @@ import { GroupChat } from "./GroupChat";
 import { KfsPage, FeeBounce } from "./KfsPage";
 import { UmpireCall, BallCard, DayDial, OverCard } from "./Umpire";
 import { CallScreen, Gallery, CoinShare, CreditReport, DreamFrame } from "./Recovery";
+import { Shower, Pulse } from "./Shower";
 import { CostSlots, ChipRow, Countdown, Stamp, Sticker, Bubble, ButtonTap, Product, Drip } from "./Bits";
 
 // Every component the animator may use in scenes.json, with its design size (w x h).
@@ -66,6 +67,8 @@ export const registry: Record<string, { C: React.FC<any>; w: number; h: number; 
   CoinShare: { C: CoinShare, w: 840, h: 810 },
   CreditReport: { C: CreditReport, w: 840, h: 810 },
   DreamFrame: { C: DreamFrame, w: 1920, h: 1080, full: true },
+  Shower: { C: Shower, w: 1920, h: 1080, full: true },
+  Pulse: { C: Pulse, w: 1920, h: 1080, full: true },
   Sting: { C: Sting, w: 1920, h: 1080, full: true },
   TrapPending: { C: TrapPending, w: 1920, h: 1080, full: true },
   EndCard: { C: EndCard, w: 1920, h: 1080, full: true },

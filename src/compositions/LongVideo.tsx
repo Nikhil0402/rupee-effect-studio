@@ -1,11 +1,11 @@
 import React from "react";
-import { AbsoluteFill, Sequence, useVideoConfig, staticFile } from "remotion";
+import { AbsoluteFill, Sequence, interpolate, useVideoConfig, staticFile } from "remotion";
 import { Audio } from "@remotion/media";
 import { z } from "zod";
 import { Background } from "../components/Background";
 import { LayoutProvider } from "../lib/layout";
 import { SceneView } from "../scenes/SceneView";
-import { buildTimeline, totalFrames } from "../lib/timeline.js";
+import { buildTimeline, resolveAt, totalFrames } from "../lib/timeline.js";
 import { loadRoomClips, loadVideo } from "../lib/load";
 import { useRooms } from "../rooms/RoomView";
 import { CaptionBar } from "../components/CaptionBar";
@@ -53,6 +53,17 @@ const Edit: React.FC<Props> = ({ slug, video, full, manifest, clips, debug }) =>
           {video.captions && <CaptionBar sentences={entry.audio?.sentences ?? []} />}
         </Sequence>
       ))}
+      {(video.beds ?? []).map((b: any, i: number) => {
+        const a = tl.find((e: any) => e.scene.id === b.from.scene), z = tl.find((e: any) => e.scene.id === b.to.scene);
+        if (!a || !z) return null; // outside the previewed range
+        const from = a.startFrame + (resolveAt(b.from.at, a, fps) ?? 0), end = z.startFrame + (resolveAt(b.to.at, z, fps) ?? z.durationInFrames), n = Math.max(2, end - from);
+        const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+        return (
+          <Sequence key={`bed${i}`} from={from} durationInFrames={n} layout="none">
+            <Audio src={staticFile(b.src)} loop loopVolumeCurveBehavior="extend" volume={(f) => b.volume * interpolate(f, [0, Math.max(1, b.fadeIn * fps)], [0, 1], clamp) * interpolate(f, [n - Math.max(1, b.fadeOut * fps), n], [1, 0], clamp)} />
+          </Sequence>
+        );
+      })}
       {video.music && (
         <Audio src={staticFile(video.music.src)} loop volume={video.music.volume ?? 0.08} durationInFrames={total} />
       )}

@@ -41,12 +41,13 @@ export const SceneView: React.FC<{ entry: Entry; slug: string; room?: SceneRoom;
       {withAudio && entry.audio?.file && <Audio src={audioSrc(slug, entry.audio.file)} />}
       {withAudio && (entry.scene.sounds ?? []).map((s: any, i: number) => {
         const from = resolveAt(s.at ?? 0, entry, fps) ?? 0, up = s.rise ? (resolveAt(s.rise.at, entry, fps) ?? 0) - from : Infinity;
+        const stop = s.until === undefined ? dur : Math.min(dur, Math.max(from + 2, resolveAt(s.until, entry, fps) ?? dur)), out = s.fadeOut || (stop < dur ? 0.15 : 0);
         const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
         return (
-          <Sequence key={i} from={from} layout="none">
+          <Sequence key={i} from={from} durationInFrames={Math.max(1, stop - from)} layout="none">
             <Audio src={staticFile(s.src)} volume={(f) => {
               const v = up < Infinity ? interpolate(f, [up, up + 2 * fps], [s.volume, s.rise.volume], clamp) : s.volume;
-              return v * (s.fadeIn ? interpolate(f, [0, s.fadeIn * fps], [0, 1], clamp) : 1) * (s.fadeOut ? interpolate(f, [dur - from - s.fadeOut * fps, dur - from], [1, 0], clamp) : 1);
+              return v * (s.fadeIn ? interpolate(f, [0, s.fadeIn * fps], [0, 1], clamp) : 1) * (out ? interpolate(f, [stop - from - out * fps, stop - from], [1, 0], clamp) : 1);
             }} />
           </Sequence>
         );

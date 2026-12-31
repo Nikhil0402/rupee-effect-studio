@@ -26,12 +26,15 @@ def _key(w: str) -> str:
     return re.sub(r"[^\u0900-\u0963]", "", w)
 
 
-def match(say: list[str], heard: list[tuple[str, float, float]]) -> list[int | None]:
-    """For each written word, the index of the heard word it matches, in order (None = not heard clearly)."""
+def match(say: list[str], heard: list[tuple[str, float, float]], roman: list[str] | None = None) -> list[int | None]:
+    """For each written word, the index of the heard word it matches, in order (None = not heard clearly).
+    Whisper sometimes writes an English word in English letters ("policy"): that is compared with the Roman script."""
     n, m, GAP = len(say), len(heard), -0.35
     a, b = [_key(w) for w in say], [_key(w[0]) for w in heard]
+    low = lambda w: re.sub(r"[^a-z]", "", w.lower())
+    ra, rb = [low(w) for w in roman or [""] * n], [low(w[0]) for w in heard]
     S = np.zeros((n + 1, m + 1)); S[:, 0] = np.arange(n + 1) * GAP; S[0, :] = np.arange(m + 1) * GAP
-    sim = np.array([[SequenceMatcher(None, p, q).ratio() - 0.4 for q in b] for p in a]).reshape(n, m)
+    sim = np.array([[SequenceMatcher(None, *((p, q) if q or not s else (r, s))).ratio() - 0.4 for q, s in zip(b, rb)] for p, r in zip(a, ra)]).reshape(n, m)
     for i in range(1, n + 1):
         for j in range(1, m + 1):
             S[i, j] = max(S[i - 1, j - 1] + sim[i - 1, j - 1], S[i - 1, j] + GAP, S[i, j - 1] + GAP)
@@ -69,8 +72,12 @@ def split_points(x: np.ndarray, sr: int, parts: list[list[str]]) -> list[int]:
 def time_words(x: np.ndarray, sr: int, say: list[str], roman: list[str]) -> tuple[list[dict], list[str]]:
     """Returns ([{w, start, end}] with the Roman words, [Devanagari words that were not heard clearly])."""
     heard, dur = _listen(x, sr), len(x) / sr
-    hit = match(say, heard)
+    hit = match(say, heard, roman)
     spans: list = [heard[h][1:] if h is not None else None for h in hit]
+    used = {h for h in hit if h is not None}
+    for i, h in enumerate(hit):  # "नो-बॉल" heard as two words and matched to the second: start at the first
+        if h and h - 1 not in used and "-" in say[i] and _key(heard[h - 1][0] or "") and _key(say[i]).startswith(_key(heard[h - 1][0])) or h and h - 1 not in used and "-" in roman[i] and re.sub("[^a-z]", "", heard[h - 1][0].lower()) == roman[i].lower().split("-")[0]:
+            spans[i] = (heard[h - 1][1], spans[i][1])
     i = 0
     while i < len(spans):  # share the time between known neighbours among words Whisper misheard
         if spans[i] is None:
