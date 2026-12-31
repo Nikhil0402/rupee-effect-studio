@@ -6,8 +6,10 @@
     "notes": "\"Start creating voice over properly script is approved\""
   },
   "g2": {
-    "approved": false,
-    "notes": "v1 was approved 30 Dec, then replaced: he chose to redo the video in the new voice (A, excited). v3 awaits his listen."
+    "approved": true,
+    "by": "Nikhil",
+    "at": "2026-12-31T09:44:26Z",
+    "notes": "Voiceover v3 (voice A). \"This voiceover is good go ahead with animation make it amazing and also add sound effects where needed to make video engaging\""
   },
   "g3": {
     "approved": false
