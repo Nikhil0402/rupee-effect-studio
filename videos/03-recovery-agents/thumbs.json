@@ -1,0 +1,34 @@
+{
+ "thumbs": [
+  {
+   "id": "t1",
+   "words": [
+    "Yeh",
+    "NO-BALL",
+    "Hai"
+   ],
+   "highlight": "NO-BALL",
+   "visual": "nikhil-noball"
+  },
+  {
+   "id": "t2",
+   "words": [
+    "Agency",
+    "Ki",
+    "KAMAI"
+   ],
+   "highlight": "KAMAI",
+   "visual": "agent-coins"
+  },
+  {
+   "id": "t3",
+   "words": [
+    "Yeh",
+    "WORD",
+    "Dekha?"
+   ],
+   "highlight": "WORD",
+   "visual": "report"
+  }
+ ]
+}

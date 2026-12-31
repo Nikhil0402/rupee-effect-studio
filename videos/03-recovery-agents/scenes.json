@@ -1653,7 +1653,7 @@
        1.22,
        -3.9
       ],
-      "tall": "two"
+      "tall": "mid:agent2"
      },
      {
       "at": 14.5,
@@ -2745,7 +2745,7 @@
        1.28,
        -5.2
       ],
-      "tall": "cabin"
+      "tall": "full:nikhil@left"
      },
      {
       "at": 15,
@@ -2759,7 +2759,7 @@
        1.25,
        -5.2
       ],
-      "tall": "cabin"
+      "tall": "full:nikhil@left"
      }
     ],
     "cast": {
@@ -4258,7 +4258,7 @@
      },
      "tall": {
       "props": {
-       "size": 100,
+       "size": 130,
        "across": false
       }
      }
@@ -4386,6 +4386,20 @@
         1260
        ]
       ]
+     },
+     "tall": {
+      "props": {
+       "avoid": [
+        [
+         40,
+         400
+        ],
+        [
+         760,
+         1080
+        ]
+       ]
+      }
      }
     },
     {
@@ -4402,6 +4416,11 @@
         "at": 0.05
        }
       ]
+     },
+     "tall": {
+      "props": {
+       "size": 130
+      }
      }
     }
    ],
@@ -5146,7 +5165,7 @@
        1.2,
        -3.9
       ],
-      "tall": "mid:rahul"
+      "tall": "two"
      }
     ],
     "cast": {
@@ -5222,6 +5241,21 @@
        }
       ],
       "source": "RBI, para 454D / 100D"
+     },
+     "tall": {
+      "props": {
+       "lines": [
+        {
+         "text": "Bank ko, likh ke",
+         "at": 4.7,
+         "tone": "fix"
+        },
+        {
+         "text": "Poocho: process kya hai?",
+         "at": 6.72
+        }
+       ]
+      }
      }
     },
     {

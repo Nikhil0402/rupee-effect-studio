@@ -21,14 +21,19 @@ export const calculateThumbMetadata = async ({ props }: { props: Props }) => {
 };
 
 // The locked v2 characters, drawn large from the waist up. "rahul-shock", "nikhil-point", "rahul-worry"...
-const ARMS: Record<string, { armB: any[]; armF: any[]; tilt?: number; look?: number[] }> = {
+type Pose = { armB: any[]; armF: any[]; tilt?: number; look?: number[]; expr?: string; wear?: string; x?: number; y?: number; s?: number };
+const ARMS: Record<string, Pose> = {
   shock: { armB: [20, 150, "open"], armF: [-6, 158, "phone"], tilt: -3, look: [0.5, 0.6] },
   worry: { armB: [12, 20, "open"], armF: [-6, 158, "phone"], tilt: 4, look: [0.5, 0.6] },
   point: { armB: [38, 78, "point"], armF: [12, 24, "open"], tilt: -3, look: [-0.9, 0.1] },
+  // the umpire's arm is out behind the words; the recovery agent with his tiffin of coins
+  noball: { armB: [90, 0, "open"], armF: [10, 14, "open"], look: [0, 0], expr: "point", wear: "hat", x: 600, y: 1590, s: 1.42 },
+  coins: { armB: [10, 14, "open"], armF: [26, -78, "tiffin:1"], tilt: 3, look: [-0.7, 0.5], expr: "smug", x: 500, y: 1330, s: 1.25 },
   smug: { armB: [38, 78, "point"], armF: [12, 24, "open"], tilt: -3, look: [-0.9, 0.1] },
 };
+type Who = "rahul" | "nikhil" | "aunty" | "agent";
 const PERSON = { w: 900, h: 720 };
-const Person: React.FC<{ who: "rahul" | "nikhil" | "aunty"; pose: string }> = ({ who, pose }) => {
+const Person: React.FC<{ who: Who; pose: string }> = ({ who, pose }) => {
   const ref = useRef<HTMLCanvasElement>(null);
   useLayoutEffect(() => {
     const ctx = ref.current?.getContext("2d");
@@ -37,7 +42,8 @@ const Person: React.FC<{ who: "rahul" | "nikhil" | "aunty"; pose: string }> = ({
     ctx.clearRect(0, 0, PERSON.w, PERSON.h);
     // feet far below the frame: the head and chest fill it
     const a = who === "aunty"; // her bun needs headroom
-    body(ctx, who, a ? 560 : 590, a ? 1540 : 1645, a ? 1.38 : 1.55, { ...(ARMS[pose] ?? ARMS.shock), expr: pose, noShadow: true });
+    const p = ARMS[pose] ?? ARMS.shock;
+    body(ctx, who, p.x ?? (a ? 560 : 590), p.y ?? (a ? 1540 : 1645), p.s ?? (a ? 1.38 : 1.55), { ...p, expr: p.expr ?? pose, noShadow: true });
   }, [who, pose]);
   return <canvas ref={ref} width={PERSON.w * 2} height={PERSON.h * 2} style={{ display: "block", width: PERSON.w, height: PERSON.h }} />;
 };
@@ -56,6 +62,15 @@ const Bill: React.FC<{ rows: string[][] }> = ({ rows }) => (
     })}
   </div>
 );
+// A credit report whose last word is taped over. visual "report".
+const Report: React.FC = () => (
+  <div style={{ width: 540, height: 600, background: colors.paper, borderRadius: 14, padding: "38px 40px", transform: "rotate(4deg)", boxShadow: "0 30px 70px rgba(0,0,0,.6)", fontFamily: fonts.headline, color: colors.ink, position: "relative" }}>
+    <div style={{ fontSize: 48, borderBottom: `6px solid ${colors.ink}`, paddingBottom: 16 }}>CREDIT REPORT</div>
+    {[420, 350, 390].map((w, i) => <div key={i} style={{ width: w, height: 20, borderRadius: 10, background: "#B9B2A0", marginTop: 32 }} />)}
+    <div style={{ fontSize: 50, marginTop: 44 }}>Status:</div>
+    <div style={{ position: "absolute", left: 40, bottom: 50, transform: "rotate(-6deg)", border: `10px solid ${colors.ink}`, borderRadius: 16, padding: "4px 22px", fontSize: 72, letterSpacing: 2 }}>S<span style={{ filter: "blur(14px)" }}>ETTLED</span></div>
+  </div>
+);
 // A strip of fine print with all but one line greyed out.
 const ClauseStrip: React.FC = () => (
   <div style={{ width: 560, background: colors.paper, borderRadius: 12, padding: "22px 26px", transform: "rotate(-2deg)", display: "flex", flexDirection: "column", gap: 14 }}>
@@ -67,6 +82,7 @@ const ClauseStrip: React.FC = () => (
 const Visual: React.FC<{ v: string; twoAccents?: boolean; rows?: string[][] }> = ({ v, twoAccents, rows }) => {
   const [kind, extra] = v.split("-");
   if (kind === "bill") return <Bill rows={rows ?? []} />;
+  if (kind === "report") return <Report />;
   if (kind === "phone") return <Product kind="phone" sticker={extra === "sticker" ? "No Cost EMI" : undefined} stickerTone={twoAccents ? "neutral" : "fix"} />;
   return <Product kind={(kind as any) || "box"} />;
 };
@@ -78,7 +94,7 @@ export const THUMB_FRAMES = 60;
 export const Thumbnail: React.FC<Props> = ({ spec }) => {
   if (!spec) return null;
   const [kind, pose] = spec.visual.split("-");
-  const person = kind === "rahul" || kind === "nikhil" || kind === "aunty";
+  const person = kind === "rahul" || kind === "nikhil" || kind === "aunty" || kind === "agent";
   const n = spec.words.length;
   const size = n <= 2 ? 150 : n === 3 ? 124 : 108;
   return (
@@ -95,7 +111,7 @@ export const Thumbnail: React.FC<Props> = ({ spec }) => {
       {person ? (
         <>
           <div style={{ position: "absolute", right: -160, top: -60, width: 860, height: 860, background: "radial-gradient(closest-side, #5A5C6B 0%, #2C2D36 58%, transparent 100%)" }} />
-          <div style={{ position: "absolute", right: 0, bottom: 0 }}><Person who={kind as "rahul" | "nikhil" | "aunty"} pose={pose || "shock"} /></div>
+          <div style={{ position: "absolute", right: 0, bottom: 0 }}><Person who={kind as Who} pose={pose || "shock"} /></div>
         </>
       ) : (
         <div style={{ position: "absolute", right: 60, top: 40, width: 560, height: 640, display: "flex", alignItems: "center", justifyContent: "center" }}>

@@ -12,7 +12,10 @@
     "notes": "Voiceover v3 (voice A). \"This voiceover is good go ahead with animation make it amazing and also add sound effects where needed to make video engaging\""
   },
   "g3": {
-    "approved": false
+    "approved": true,
+    "by": "Nikhil",
+    "at": "2026-12-31T21:21:16Z",
+    "notes": "Preview v2 (voice A, sound effects). \"This is approved\""
   },
   "g4": {
     "approved": false

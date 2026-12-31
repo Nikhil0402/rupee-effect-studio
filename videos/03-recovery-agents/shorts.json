@@ -1,0 +1,72 @@
+{
+ "shorts": [
+  {
+   "id": "sh1",
+   "type": "hook",
+   "title": "Raat 9 baje recovery call? Proof kiske paas hai? #Shorts",
+   "segments": [
+    {
+     "from": "s01",
+     "to": "s03"
+    },
+    {
+     "from": "s21",
+     "to": "s22"
+    }
+   ],
+   "opener": null
+  },
+  {
+   "id": "sh2",
+   "type": "maths",
+   "title": "Recovery agent ko commission kaun deta hai? #Shorts",
+   "segments": [
+    {
+     "from": "s15",
+     "to": "s17"
+    }
+   ],
+   "opener": null
+  },
+  {
+   "id": "sh3",
+   "type": "other",
+   "title": "Legal ya no-ball? Aap umpire ho #Shorts",
+   "segments": [
+    {
+     "from": "s25",
+     "to": "s28"
+    }
+   ],
+   "opener": null
+  },
+  {
+   "id": "sh4",
+   "type": "clause",
+   "title": "₹40,000 ki chhoot, 7 saal ka ek word #Shorts",
+   "segments": [
+    {
+     "from": "s33",
+     "to": "s35"
+    },
+    {
+     "from": "s37",
+     "to": "s37"
+    }
+   ],
+   "opener": null
+  },
+  {
+   "id": "sh5",
+   "type": "fix",
+   "title": "Recovery call aaye toh yeh 4 steps #Shorts",
+   "segments": [
+    {
+     "from": "s39",
+     "to": "s43"
+    }
+   ],
+   "opener": null
+  }
+ ]
+}
