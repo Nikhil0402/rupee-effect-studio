@@ -11,7 +11,7 @@ const Umpire: React.FC<{ arm: number; size: number; color: string }> = ({ arm, s
   <svg width={size} height={size} viewBox="0 0 100 100" style={{ flex: "0 0 auto" }}>
     <ellipse cx={50} cy={24} rx={24} ry={5} fill={color} /><path d="M36 24 Q36 8 50 8 Q64 8 64 24Z" fill={color} /><circle cx={50} cy={34} r={11} fill={color} />
     <path d="M34 50 Q50 42 66 50 L62 94 L38 94Z" fill={color} />
-    <g transform={`rotate(${-80 * arm} 36 54)`}><path d="M36 54 L36 86" stroke={color} strokeWidth={9} strokeLinecap="round" /></g><path d="M64 54 L66 84" stroke={color} strokeWidth={9} strokeLinecap="round" />
+    <g transform={`rotate(${80 * arm} 36 54)`}><path d="M36 54 L36 86" stroke={color} strokeWidth={9} strokeLinecap="round" /></g><path d="M64 54 L66 84" stroke={color} strokeWidth={9} strokeLinecap="round" />
   </svg>
 );
 
@@ -89,7 +89,7 @@ export const DayDial: React.FC<{ from?: number; to?: number; arcAt?: number; han
           <circle cx={300} cy={300} r={18} fill={colors.paper} />
         </svg>
         <div style={{ display: "flex", justifyContent: "center", alignItems: "center", gap: 26, minHeight: 110 }}>
-          <span style={{ fontFamily: fonts.headline, fontSize: 70, color: out ? colors.highlighter : colors.green }}>{frame > (handAt - 0.3) * fps ? label : "Subah 8 se shaam 7"}</span>
+          <span style={{ fontFamily: fonts.headline, fontSize: 70, color: out ? colors.highlighter : colors.green }}>{frame > (handAt - 0.3) * fps ? label : "Subah 8 – shaam 7"}</span>
           {v > 0 && <span style={{ opacity: v, background: colors.highlighter, color: colors.ink, borderRadius: 16, padding: "4px 24px", fontFamily: fonts.headline, fontSize: 58, whiteSpace: "nowrap" }}>{verdict}</span>}
         </div>
         {note && <div style={{ fontFamily: fonts.body, fontWeight: 700, fontSize: 36, color: colors.paper, opacity: ease(frame, noteAt * fps, noteAt * fps + 12) }}>{note}</div>}

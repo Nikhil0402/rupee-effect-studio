@@ -12,7 +12,7 @@ export function loanDesk(E) {
   P.ambient(S, "#F4FAFF", "#8F857A", 0.6);
   P.spotLight(S, "#FFF4E2", 7, [-1.4, 3.05, -1.4], [0.2, 0.7, -4.6], { angle: 1.1, dist: 10 });
   P.pointLight(S, "#FFE3BC", 1.6, 6, 2.4, 2.4, -4.2);
-  P.sign(S, 0.9, 2.35, Z + 0.14, 2.9, 0.56, { bg: "#24446B", lit: 0.25, frame: "#1A3350", lines: [{ text: "HOME LOAN", size: 0.66, color: "#FFFFFF" }] });
+  P.sign(S, 0.9, 2.35, Z + 0.14, 2.9, 0.56, { bg: "#24446B", lit: 0.25, frame: "#1A3350", lines: [{ text: "LOAN DESK", size: 0.66, color: "#FFFFFF" }] });
   P.picture(S, -2.45, 2.0, Z + 0.13, 1.05, 1.2, (g, w, h) => { g.fillStyle = "#F4E3B8"; g.fillRect(0, 0, w, h); g.fillStyle = "#E9645A"; g.beginPath(); g.moveTo(w * 0.14, h * 0.46); g.lineTo(w * 0.5, h * 0.18); g.lineTo(w * 0.86, h * 0.46); g.fill(); g.fillStyle = "#FFF9EC"; g.fillRect(w * 0.22, h * 0.46, w * 0.56, h * 0.3); g.fillStyle = "#2F7D6B"; g.fillRect(w * 0.43, h * 0.55, w * 0.15, h * 0.21); P.fitText(g, "Apna ghar, jaldi!", w / 2, h * 0.88, w * 0.86, h * 0.1, "#26242E", 900); }, "#24446B");
   // the desk
   const wood = P.mat({ map: P.planks("#8A5A38", [2, 1]) }); P.box(2.3, 0.06, 0.85, wood, 0.8, 0.8, -4.25, S); P.box(2.2, 0.74, 0.06, P.mat({ color: "#6B4228" }), 0.8, 0.41, -3.92, S); for (const s of [-1, 1]) P.box(0.06, 0.78, 0.8, wood, 0.8 + s * 1.1, 0.39, -4.25, S);

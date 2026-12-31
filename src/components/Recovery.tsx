@@ -81,7 +81,7 @@ export const CoinShare: React.FC<{ title?: string; count?: number; mine?: number
 };
 
 // A redrawn credit report line whose status changes: "closed" first, then a rubber stamp says "settled" (or the other way round).
-export const CreditReport: React.FC<{ note?: string; first?: string; firstTone?: Tone; firstSub?: string; firstAt?: number; second?: string; secondTone?: Tone; secondSub?: string; secondAt?: number; foot?: string; footAt?: number; source?: string }> = ({ note = "Example", first = "CLOSED", firstTone = "fix", firstSub, firstAt = 0.4, second = "SETTLED", secondTone = "catch", secondSub, secondAt = 99, foot, footAt = 99, source }) => {
+export const CreditReport: React.FC<{ note?: string; first?: string; firstTone?: Tone; firstSub?: string; firstSubAt?: number; firstAt?: number; second?: string; secondTone?: Tone; secondSub?: string; secondAt?: number; foot?: string; footAt?: number; source?: string }> = ({ note = "Example", first = "CLOSED", firstTone = "fix", firstSub, firstSubAt = 0, firstAt = 0.4, second = "SETTLED", secondTone = "catch", secondSub, secondAt = 99, foot, footAt = 99, source }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const p = pop(frame, fps), a = ease(frame, firstAt * fps, firstAt * fps + 12), b = ease(frame, secondAt * fps, secondAt * fps + 22), f = ease(frame, footAt * fps, footAt * fps + 12);
@@ -93,7 +93,7 @@ export const CreditReport: React.FC<{ note?: string; first?: string; firstTone?:
         <div style={{ display: "flex", justifyContent: "space-between", padding: "18px 4px", borderBottom: "2px solid #DAD5C7", fontFamily: fonts.body, fontWeight: 800, fontSize: 42 }}><span>Personal loan</span><span>₹1,00,000</span></div>
         <div style={{ padding: "18px 4px 0", fontFamily: fonts.body, fontWeight: 800, fontSize: 42 }}>Status</div>
         <div style={{ position: "relative", height: 190 }}><Status text={first} tone={firstTone} o={a * (1 - b)} k={0} /><Status text={second} tone={secondTone} o={b} k={1 - b} /></div>
-        <div style={{ position: "relative", height: 60, fontFamily: fonts.body, fontWeight: 800, fontSize: 42, textAlign: "center" }}>{[[firstSub, a * (1 - b)], [secondSub, b]].map(([t, o], i) => <div key={i} style={{ position: "absolute", inset: 0, opacity: Number(o) }}>{t}</div>)}</div>
+        <div style={{ position: "relative", height: 60, fontFamily: fonts.body, fontWeight: 800, fontSize: 42, textAlign: "center" }}>{[[firstSub, a * (1 - b) * (firstSubAt ? ease(frame, firstSubAt * fps, firstSubAt * fps + 12) : 1)], [secondSub, b]].map(([t, o], i) => <div key={i} style={{ position: "absolute", inset: 0, opacity: Number(o) }}>{t}</div>)}</div>
         {foot && <div style={{ marginTop: 14, background: colors.ink, color: colors.paper, borderRadius: 14, padding: "18px 26px", fontFamily: fonts.mono, fontWeight: 700, fontSize: 38, lineHeight: 1.3, opacity: f }}>{foot}</div>}
         {source && <div style={{ marginTop: 16, fontFamily: fonts.body, fontWeight: 600, fontSize: 28, color: "#6B675E" }}>Source: {source}</div>}
       </div>

@@ -23,3 +23,6 @@ The independent reviewer read 3 stills of every scene. All 8 blocking items were
 ## Checked
 - Mechanical checks pass, runtime 8:20 vs target 8:35. Longest scene run shared with videos 01 and 02 is 2.
 - Movement was measured by the tool and judged on stills; playback is judged on the preview.
+
+## 31 Dec 2026: retimed to voice A, with sound effects
+Independent review from stills: 2 blocking (umpire's arm folded inwards on NO-BALL; falling notes over faces in s34) and 15 minor, all fixed except: the loan-desk sign now says LOAN DESK, cms.rbi.org.in is backed by script.md source 10. Still open before upload: compare RBI para 454Y and PNB 8.1 with the live pages.
