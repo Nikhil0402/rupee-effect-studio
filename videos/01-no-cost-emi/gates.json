@@ -12,8 +12,10 @@
   "notes": "Voice A voiceover (7:50): \"Voice over is ok go ahead with video 1 animation\". First version approved 2026-12-27"
  },
  "g3": {
-  "approved": false,
-  "notes": "Redo in voice A with sound effects, asked by Nikhil on 1 Jan 2027. The first version was approved on 2026-12-27"
+  "approved": true,
+  "by": "Nikhil",
+  "at": "2027-01-01T18:28:19Z",
+  "notes": "Preview v2 (voice A, sound effects): \"video 1 is approved\". First version approved 2026-12-27"
  },
  "g4": {
   "approved": false,
