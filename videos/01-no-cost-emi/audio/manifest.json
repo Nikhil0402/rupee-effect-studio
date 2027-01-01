@@ -13,63 +13,63 @@
     {
      "text": "Tag pe likha tha, No-cost EMI.",
      "start": 0.0,
-     "end": 2.52,
+     "end": 2.5,
      "words": [
       {
        "w": "Tag",
        "start": 0.0,
-       "end": 0.28
+       "end": 0.24
       },
       {
        "w": "pe",
-       "start": 0.28,
-       "end": 0.42
+       "start": 0.24,
+       "end": 0.4
       },
       {
        "w": "likha",
-       "start": 0.42,
-       "end": 0.7
+       "start": 0.4,
+       "end": 0.66
       },
       {
        "w": "tha",
-       "start": 0.7,
-       "end": 0.98
+       "start": 0.66,
+       "end": 0.96
       },
       {
        "w": "No-cost",
-       "start": 0.98,
+       "start": 1.32,
        "end": 1.94
       },
       {
        "w": "EMI",
-       "start": 1.94,
-       "end": 2.52
+       "start": 2.3,
+       "end": 2.5
       }
      ]
     },
     {
      "text": "Jo interest laga, woh wapas mil gaya.",
-     "start": 2.52,
-     "end": 5.08,
+     "start": 2.66,
+     "end": 4.98,
      "words": [
       {
        "w": "Jo",
-       "start": 2.52,
-       "end": 3.02
+       "start": 2.66,
+       "end": 3.04
       },
       {
        "w": "interest",
-       "start": 3.02,
-       "end": 3.46
+       "start": 3.04,
+       "end": 3.44
       },
       {
        "w": "laga",
-       "start": 3.46,
-       "end": 3.78
+       "start": 3.44,
+       "end": 3.72
       },
       {
        "w": "woh",
-       "start": 3.78,
+       "start": 3.9,
        "end": 4.16
       },
       {
@@ -80,34 +80,34 @@
       {
        "w": "mil",
        "start": 4.54,
-       "end": 4.7
+       "end": 4.72
       },
       {
        "w": "gaya",
-       "start": 4.7,
-       "end": 5.08
+       "start": 4.72,
+       "end": 4.98
       }
      ]
     },
     {
      "text": "Matlab interest zero!",
-     "start": 5.08,
-     "end": 7.56,
+     "start": 5.88,
+     "end": 7.54,
      "words": [
       {
        "w": "Matlab",
-       "start": 5.08,
-       "end": 6.44
+       "start": 5.88,
+       "end": 6.4
       },
       {
        "w": "interest",
-       "start": 6.44,
-       "end": 7.14
+       "start": 6.56,
+       "end": 7.12
       },
       {
        "w": "zero",
-       "start": 7.14,
-       "end": 7.56
+       "start": 7.12,
+       "end": 7.54
       }
      ]
     }
@@ -123,56 +123,56 @@
     {
      "text": "[shocked] Toh card statement mein yeh saat sau chhiyanve rupaye kahan se aaye?",
      "start": 0.0,
-     "end": 3.64,
+     "end": 3.74,
      "words": [
       {
        "w": "Toh",
        "start": 0.0,
-       "end": 0.16
+       "end": 0.18
       },
       {
        "w": "card",
-       "start": 0.16,
-       "end": 0.52
+       "start": 0.18,
+       "end": 0.5
       },
       {
        "w": "statement",
-       "start": 0.52,
-       "end": 0.78
+       "start": 0.5,
+       "end": 0.98
       },
       {
        "w": "mein",
-       "start": 0.78,
-       "end": 1.4
+       "start": 0.98,
+       "end": 1.24
       },
       {
        "w": "yeh",
-       "start": 1.4,
-       "end": 1.6
+       "start": 1.28,
+       "end": 1.64
       },
       {
        "w": "saat",
-       "start": 1.6,
-       "end": 2.0
+       "start": 1.64,
+       "end": 1.98
       },
       {
        "w": "sau",
-       "start": 2.0,
+       "start": 1.98,
        "end": 2.18
       },
       {
        "w": "chhiyanve",
        "start": 2.18,
-       "end": 2.72
+       "end": 2.68
       },
       {
        "w": "rupaye",
-       "start": 2.72,
-       "end": 2.92
+       "start": 2.68,
+       "end": 2.9
       },
       {
        "w": "kahan",
-       "start": 2.92,
+       "start": 2.9,
        "end": 3.26
       },
       {
@@ -183,7 +183,7 @@
       {
        "w": "aaye",
        "start": 3.42,
-       "end": 3.64
+       "end": 3.74
       }
      ]
     }
@@ -199,159 +199,159 @@
     {
      "text": "Is video ke end tak aapko no-cost EMI ke teen charges pata honge, aasaan se mushkil tak.",
      "start": 0.0,
-     "end": 6.74,
+     "end": 6.58,
      "words": [
       {
        "w": "Is",
        "start": 0.0,
-       "end": 0.216
+       "end": 0.24
       },
       {
        "w": "video",
-       "start": 0.216,
-       "end": 0.719
+       "start": 0.24,
+       "end": 0.58
       },
       {
        "w": "ke",
-       "start": 0.719,
-       "end": 0.934
+       "start": 0.58,
+       "end": 0.78
       },
       {
        "w": "end",
-       "start": 0.934,
-       "end": 1.222
+       "start": 0.78,
+       "end": 1.04
       },
       {
        "w": "tak",
-       "start": 1.222,
-       "end": 1.51
+       "start": 1.04,
+       "end": 1.28
       },
       {
        "w": "aapko",
-       "start": 1.51,
-       "end": 1.869
+       "start": 1.4,
+       "end": 1.88
       },
       {
        "w": "no-cost",
-       "start": 1.869,
-       "end": 2.516
+       "start": 1.88,
+       "end": 2.6
       },
       {
        "w": "EMI",
-       "start": 2.516,
-       "end": 3.091
+       "start": 3.0,
+       "end": 3.16
       },
       {
        "w": "ke",
-       "start": 3.091,
-       "end": 3.307
+       "start": 3.16,
+       "end": 3.34
       },
       {
        "w": "teen",
-       "start": 3.307,
-       "end": 3.594
+       "start": 3.34,
+       "end": 3.68
       },
       {
        "w": "charges",
-       "start": 3.594,
-       "end": 4.169
+       "start": 3.68,
+       "end": 4.18
       },
       {
        "w": "pata",
-       "start": 4.169,
-       "end": 4.457
+       "start": 4.18,
+       "end": 4.54
       },
       {
        "w": "honge",
-       "start": 4.457,
-       "end": 4.96
+       "start": 4.54,
+       "end": 4.9
       },
       {
        "w": "aasaan",
-       "start": 4.96,
-       "end": 5.64
+       "start": 5.14,
+       "end": 5.62
       },
       {
        "w": "se",
-       "start": 5.64,
+       "start": 5.62,
        "end": 5.86
       },
       {
        "w": "mushkil",
        "start": 5.86,
-       "end": 6.3
+       "end": 6.28
       },
       {
        "w": "tak",
-       "start": 6.3,
-       "end": 6.74
+       "start": 6.28,
+       "end": 6.58
       }
      ]
     },
     {
      "text": "Aur woh ek sawaal, jo payment se pehle shop pe poochna hai.",
-     "start": 6.74,
-     "end": 10.18,
+     "start": 6.7,
+     "end": 10.26,
      "words": [
       {
        "w": "Aur",
-       "start": 6.74,
+       "start": 6.7,
        "end": 6.92
       },
       {
        "w": "woh",
        "start": 6.92,
-       "end": 7.06
+       "end": 7.04
       },
       {
        "w": "ek",
-       "start": 7.06,
+       "start": 7.04,
        "end": 7.2
       },
       {
        "w": "sawaal",
        "start": 7.2,
-       "end": 7.7
+       "end": 7.68
       },
       {
        "w": "jo",
-       "start": 7.7,
+       "start": 7.84,
        "end": 8.14
       },
       {
        "w": "payment",
        "start": 8.14,
-       "end": 8.58
+       "end": 8.56
       },
       {
        "w": "se",
-       "start": 8.58,
-       "end": 8.74
+       "start": 8.56,
+       "end": 8.72
       },
       {
        "w": "pehle",
-       "start": 8.74,
+       "start": 8.72,
        "end": 9.08
       },
       {
        "w": "shop",
        "start": 9.08,
-       "end": 9.44
+       "end": 9.4
       },
       {
        "w": "pe",
-       "start": 9.44,
+       "start": 9.4,
        "end": 9.56
       },
       {
        "w": "poochna",
        "start": 9.56,
-       "end": 10.04
+       "end": 10.02
       },
       {
        "w": "hai",
-       "start": 10.04,
-       "end": 10.18
+       "start": 10.02,
+       "end": 10.26
       }
      ]
     }
@@ -372,180 +372,180 @@
       {
        "w": "Kahani",
        "start": 0.0,
-       "end": 0.38
+       "end": 0.36
       },
       {
        "w": "sabko",
-       "start": 0.58,
-       "end": 0.68
+       "start": 0.36,
+       "end": 0.66
       },
       {
        "w": "pata",
-       "start": 0.68,
-       "end": 0.94
+       "start": 0.66,
+       "end": 0.96
       },
       {
        "w": "hai",
-       "start": 0.94,
+       "start": 0.96,
        "end": 1.08
       }
      ]
     },
     {
      "text": "Aap phone dekhne gaye.",
-     "start": 1.28,
-     "end": 2.3,
+     "start": 1.24,
+     "end": 2.6,
      "words": [
       {
        "w": "Aap",
-       "start": 1.28,
+       "start": 1.24,
        "end": 1.48
       },
       {
        "w": "phone",
        "start": 1.48,
-       "end": 1.8
+       "end": 1.76
       },
       {
        "w": "dekhne",
-       "start": 1.8,
-       "end": 2.12
+       "start": 1.76,
+       "end": 2.1
       },
       {
        "w": "gaye",
-       "start": 2.12,
-       "end": 2.3
+       "start": 2.1,
+       "end": 2.6
       }
      ]
     },
     {
      "text": "Price ek lakh.",
-     "start": 2.62,
-     "end": 3.76,
+     "start": 2.6,
+     "end": 3.74,
      "words": [
       {
        "w": "Price",
-       "start": 2.62,
-       "end": 3.0
+       "start": 2.6,
+       "end": 2.98
       },
       {
        "w": "ek",
-       "start": 3.0,
-       "end": 3.38
+       "start": 3.22,
+       "end": 3.4
       },
       {
        "w": "lakh",
-       "start": 3.38,
-       "end": 3.76
+       "start": 3.4,
+       "end": 3.74
       }
      ]
     },
     {
      "text": "Aap soch hi rahe the, aur salesperson bola, \"Sir, no-cost EMI hai na!",
-     "start": 4.02,
+     "start": 3.88,
      "end": 8.7,
      "words": [
       {
        "w": "Aap",
-       "start": 4.02,
+       "start": 3.88,
        "end": 4.24
       },
       {
        "w": "soch",
        "start": 4.24,
-       "end": 4.64
+       "end": 4.62
       },
       {
        "w": "hi",
-       "start": 4.64,
-       "end": 4.64
+       "start": 4.62,
+       "end": 4.62
       },
       {
        "w": "rahe",
-       "start": 4.64,
+       "start": 4.62,
        "end": 4.88
       },
       {
        "w": "the",
        "start": 4.88,
-       "end": 5.08
+       "end": 5.04
       },
       {
        "w": "aur",
-       "start": 5.22,
-       "end": 5.38
+       "start": 5.2,
+       "end": 5.36
       },
       {
        "w": "salesperson",
-       "start": 5.38,
-       "end": 5.68
+       "start": 5.36,
+       "end": 6.0
       },
       {
        "w": "bola",
-       "start": 6.02,
+       "start": 6.0,
        "end": 6.32
       },
       {
        "w": "Sir",
-       "start": 6.68,
+       "start": 6.66,
        "end": 7.04
       },
       {
        "w": "no-cost",
-       "start": 7.04,
-       "end": 7.92
+       "start": 7.38,
+       "end": 7.94
       },
       {
        "w": "EMI",
-       "start": 7.92,
+       "start": 8.22,
        "end": 8.36
       },
       {
        "w": "hai",
        "start": 8.36,
-       "end": 8.52
+       "end": 8.54
       },
       {
        "w": "na",
-       "start": 8.52,
+       "start": 8.54,
        "end": 8.7
       }
      ]
     },
     {
      "text": "Same price, bas chhe mahine mein.\"",
-     "start": 8.94,
-     "end": 11.14,
+     "start": 8.88,
+     "end": 11.08,
      "words": [
       {
        "w": "Same",
-       "start": 8.94,
-       "end": 9.3
+       "start": 8.88,
+       "end": 9.28
       },
       {
        "w": "price",
-       "start": 9.3,
-       "end": 9.76
+       "start": 9.28,
+       "end": 9.72
       },
       {
        "w": "bas",
-       "start": 9.98,
-       "end": 10.2
+       "start": 9.96,
+       "end": 10.18
       },
       {
        "w": "chhe",
-       "start": 10.2,
-       "end": 10.48
+       "start": 10.18,
+       "end": 10.5
       },
       {
        "w": "mahine",
-       "start": 10.48,
-       "end": 10.9
+       "start": 10.5,
+       "end": 10.88
       },
       {
        "w": "mein",
-       "start": 10.9,
-       "end": 11.14
+       "start": 10.88,
+       "end": 11.08
       }
      ]
     }
@@ -561,102 +561,102 @@
     {
      "text": "Aur sach bolun?",
      "start": 0.0,
-     "end": 0.88,
+     "end": 0.76,
      "words": [
       {
        "w": "Aur",
        "start": 0.0,
-       "end": 0.18
+       "end": 0.16
       },
       {
        "w": "sach",
-       "start": 0.18,
+       "start": 0.16,
        "end": 0.42
       },
       {
        "w": "bolun",
        "start": 0.42,
-       "end": 0.88
+       "end": 0.76
       }
      ]
     },
     {
      "text": "Baat sahi lagti hai.",
-     "start": 1.0,
+     "start": 0.96,
      "end": 2.08,
      "words": [
       {
        "w": "Baat",
-       "start": 1.0,
-       "end": 1.34
+       "start": 0.96,
+       "end": 1.32
       },
       {
        "w": "sahi",
-       "start": 1.34,
+       "start": 1.32,
        "end": 1.62
       },
       {
        "w": "lagti",
        "start": 1.62,
-       "end": 1.94
+       "end": 1.9
       },
       {
        "w": "hai",
-       "start": 1.94,
+       "start": 1.9,
        "end": 2.08
       }
      ]
     },
     {
      "text": "Screen pe interest ke saamne zero.",
-     "start": 2.36,
+     "start": 2.3,
      "end": 4.06,
      "words": [
       {
        "w": "Screen",
-       "start": 2.36,
-       "end": 2.88
+       "start": 2.3,
+       "end": 2.74
       },
       {
        "w": "pe",
-       "start": 2.88,
-       "end": 2.88
+       "start": 2.74,
+       "end": 2.86
       },
       {
        "w": "interest",
-       "start": 2.88,
-       "end": 3.26
+       "start": 2.86,
+       "end": 3.24
       },
       {
        "w": "ke",
-       "start": 3.26,
-       "end": 3.38
+       "start": 3.24,
+       "end": 3.36
       },
       {
        "w": "saamne",
-       "start": 3.38,
-       "end": 3.7
+       "start": 3.36,
+       "end": 3.72
       },
       {
        "w": "zero",
-       "start": 3.7,
+       "start": 3.72,
        "end": 4.06
       }
      ]
     },
     {
      "text": "Total, wahi ek lakh.",
-     "start": 4.32,
-     "end": 5.76,
+     "start": 4.36,
+     "end": 5.74,
      "words": [
       {
        "w": "Total",
-       "start": 4.32,
-       "end": 4.82
+       "start": 4.36,
+       "end": 4.78
       },
       {
        "w": "wahi",
-       "start": 5.04,
+       "start": 5.0,
        "end": 5.24
       },
       {
@@ -667,33 +667,33 @@
       {
        "w": "lakh",
        "start": 5.44,
-       "end": 5.76
+       "end": 5.74
       }
      ]
     },
     {
      "text": "Ab isme kaunsa catch?",
-     "start": 5.92,
+     "start": 5.86,
      "end": 7.02,
      "words": [
       {
        "w": "Ab",
-       "start": 5.92,
+       "start": 5.86,
        "end": 6.06
       },
       {
        "w": "isme",
-       "start": 6.16,
-       "end": 6.34
+       "start": 6.06,
+       "end": 6.3
       },
       {
        "w": "kaunsa",
-       "start": 6.34,
-       "end": 6.68
+       "start": 6.3,
+       "end": 6.7
       },
       {
        "w": "catch",
-       "start": 6.68,
+       "start": 6.7,
        "end": 7.02
       }
      ]
@@ -710,99 +710,99 @@
     {
      "text": "[sarcastic] Bank aapko ek lakh de raha hai, chhe mahine ke liye, bilkul free.",
      "start": 0.0,
-     "end": 4.1,
+     "end": 4.06,
      "words": [
       {
        "w": "Bank",
        "start": 0.0,
-       "end": 0.42
+       "end": 0.38
       },
       {
        "w": "aapko",
-       "start": 0.42,
-       "end": 0.74
+       "start": 0.38,
+       "end": 0.72
       },
       {
        "w": "ek",
-       "start": 0.74,
-       "end": 1.0
+       "start": 0.72,
+       "end": 1.02
       },
       {
        "w": "lakh",
-       "start": 1.0,
-       "end": 1.28
+       "start": 1.02,
+       "end": 1.26
       },
       {
        "w": "de",
-       "start": 1.28,
+       "start": 1.26,
        "end": 1.44
       },
       {
        "w": "raha",
        "start": 1.44,
-       "end": 1.7
+       "end": 1.68
       },
       {
        "w": "hai",
-       "start": 1.7,
+       "start": 1.68,
        "end": 1.88
       },
       {
        "w": "chhe",
-       "start": 1.88,
-       "end": 2.34
+       "start": 2.04,
+       "end": 2.32
       },
       {
        "w": "mahine",
-       "start": 2.34,
-       "end": 2.74
+       "start": 2.32,
+       "end": 2.7
       },
       {
        "w": "ke",
-       "start": 2.74,
-       "end": 2.9
+       "start": 2.7,
+       "end": 2.86
       },
       {
        "w": "liye",
-       "start": 2.9,
-       "end": 3.2
+       "start": 2.86,
+       "end": 3.06
       },
       {
        "w": "bilkul",
-       "start": 3.28,
-       "end": 3.72
+       "start": 3.22,
+       "end": 3.74
       },
       {
        "w": "free",
-       "start": 3.72,
-       "end": 4.1
+       "start": 3.74,
+       "end": 4.06
       }
      ]
     },
     {
      "text": "Kitne achhe log hain!",
-     "start": 5.18,
-     "end": 6.26,
+     "start": 5.0,
+     "end": 6.3,
      "words": [
       {
        "w": "Kitne",
-       "start": 5.18,
-       "end": 5.54
+       "start": 5.0,
+       "end": 5.52
       },
       {
        "w": "achhe",
-       "start": 5.54,
-       "end": 5.86
+       "start": 5.52,
+       "end": 5.84
       },
       {
        "w": "log",
-       "start": 5.86,
-       "end": 6.12
+       "start": 5.84,
+       "end": 6.1
       },
       {
        "w": "hain",
-       "start": 6.12,
-       "end": 6.26
+       "start": 6.1,
+       "end": 6.3
       }
      ]
     }
@@ -818,47 +818,47 @@
     {
      "text": "Aur yahi woh chahte hain ki aap sochein.",
      "start": 0.0,
-     "end": 2.6,
+     "end": 2.58,
      "words": [
       {
        "w": "Aur",
        "start": 0.0,
-       "end": 0.22
+       "end": 0.2
       },
       {
        "w": "yahi",
-       "start": 0.22,
-       "end": 0.6
+       "start": 0.2,
+       "end": 0.56
       },
       {
        "w": "woh",
-       "start": 0.6,
-       "end": 0.94
+       "start": 0.8,
+       "end": 0.9
       },
       {
        "w": "chahte",
-       "start": 0.94,
-       "end": 1.34
+       "start": 0.9,
+       "end": 1.32
       },
       {
        "w": "hain",
-       "start": 1.34,
-       "end": 1.58
+       "start": 1.32,
+       "end": 1.54
       },
       {
        "w": "ki",
-       "start": 1.58,
-       "end": 1.92
+       "start": 1.64,
+       "end": 1.88
       },
       {
        "w": "aap",
-       "start": 1.92,
-       "end": 2.1
+       "start": 1.88,
+       "end": 2.08
       },
       {
        "w": "sochein",
-       "start": 2.1,
-       "end": 2.6
+       "start": 2.08,
+       "end": 2.58
       }
      ]
     }
@@ -874,56 +874,56 @@
     {
      "text": "Kyunki do hazaar terah mein, RBI ne banks ko ek letter likha tha, zero percent EMI schemes ke baare mein.",
      "start": 0.0,
-     "end": 6.4,
+     "end": 6.18,
      "words": [
       {
        "w": "Kyunki",
        "start": 0.0,
-       "end": 0.262
+       "end": 0.3
       },
       {
        "w": "do",
-       "start": 0.262,
-       "end": 0.36
+       "start": 0.3,
+       "end": 0.52
       },
       {
        "w": "hazaar",
-       "start": 0.36,
-       "end": 0.556
+       "start": 0.52,
+       "end": 0.88
       },
       {
        "w": "terah",
-       "start": 0.556,
-       "end": 0.72
+       "start": 0.88,
+       "end": 1.14
       },
       {
        "w": "mein",
-       "start": 0.72,
-       "end": 1.54
+       "start": 1.14,
+       "end": 1.46
       },
       {
        "w": "RBI",
-       "start": 1.54,
-       "end": 1.96
+       "start": 1.96,
+       "end": 2.08
       },
       {
        "w": "ne",
-       "start": 1.96,
+       "start": 2.08,
        "end": 2.24
       },
       {
        "w": "banks",
        "start": 2.24,
-       "end": 2.64
+       "end": 2.6
       },
       {
        "w": "ko",
-       "start": 2.64,
-       "end": 2.76
+       "start": 2.6,
+       "end": 2.74
       },
       {
        "w": "ek",
-       "start": 2.76,
+       "start": 2.74,
        "end": 2.92
       },
       {
@@ -939,31 +939,31 @@
       {
        "w": "tha",
        "start": 3.54,
-       "end": 3.74
+       "end": 3.7
       },
       {
        "w": "zero",
-       "start": 3.74,
-       "end": 4.174
+       "start": 4.06,
+       "end": 4.4
       },
       {
        "w": "percent",
-       "start": 4.174,
-       "end": 4.68
+       "start": 4.4,
+       "end": 4.82
       },
       {
        "w": "EMI",
-       "start": 4.68,
-       "end": 5.22
+       "start": 5.16,
+       "end": 5.28
       },
       {
        "w": "schemes",
-       "start": 5.22,
-       "end": 5.56
+       "start": 5.28,
+       "end": 5.66
       },
       {
        "w": "ke",
-       "start": 5.56,
+       "start": 5.66,
        "end": 5.8
       },
       {
@@ -974,68 +974,68 @@
       {
        "w": "mein",
        "start": 6.02,
-       "end": 6.4
+       "end": 6.18
       }
      ]
     },
     {
      "text": "Us letter mein ek line hai jo is poore idea ko khatam kar deti hai.",
-     "start": 6.4,
+     "start": 6.38,
      "end": 10.5,
      "words": [
       {
        "w": "Us",
-       "start": 6.4,
-       "end": 6.62
+       "start": 6.38,
+       "end": 6.64
       },
       {
        "w": "letter",
-       "start": 6.62,
-       "end": 7.02
+       "start": 6.64,
+       "end": 7.0
       },
       {
        "w": "mein",
-       "start": 7.02,
-       "end": 7.3
+       "start": 7.0,
+       "end": 7.22
       },
       {
        "w": "ek",
-       "start": 7.3,
+       "start": 7.22,
        "end": 7.48
       },
       {
        "w": "line",
        "start": 7.48,
-       "end": 7.86
+       "end": 7.8
       },
       {
        "w": "hai",
-       "start": 7.86,
-       "end": 7.98
+       "start": 7.8,
+       "end": 8.0
       },
       {
        "w": "jo",
-       "start": 8.26,
-       "end": 8.38
+       "start": 8.16,
+       "end": 8.34
       },
       {
        "w": "is",
-       "start": 8.38,
+       "start": 8.34,
        "end": 8.52
       },
       {
        "w": "poore",
        "start": 8.52,
-       "end": 9.0
+       "end": 8.98
       },
       {
        "w": "idea",
-       "start": 9.0,
-       "end": 9.34
+       "start": 8.98,
+       "end": 9.32
       },
       {
        "w": "ko",
-       "start": 9.34,
+       "start": 9.32,
        "end": 9.48
       },
       {
@@ -1051,39 +1051,39 @@
       {
        "w": "deti",
        "start": 10.08,
-       "end": 10.4
+       "end": 10.36
       },
       {
        "w": "hai",
-       "start": 10.4,
+       "start": 10.36,
        "end": 10.5
       }
      ]
     },
     {
      "text": "Woh line abhi padhenge.",
-     "start": 10.8,
-     "end": 12.1,
+     "start": 10.74,
+     "end": 12.08,
      "words": [
       {
        "w": "Woh",
-       "start": 10.8,
+       "start": 10.74,
        "end": 10.96
       },
       {
        "w": "line",
        "start": 10.96,
-       "end": 11.34
+       "end": 11.28
       },
       {
        "w": "abhi",
-       "start": 11.34,
+       "start": 11.28,
        "end": 11.66
       },
       {
        "w": "padhenge",
        "start": 11.66,
-       "end": 12.1
+       "end": 12.08
       }
      ]
     }
@@ -1099,43 +1099,43 @@
     {
      "text": "Pehle yeh samajh lo.",
      "start": 0.0,
-     "end": 1.12,
+     "end": 1.2,
      "words": [
       {
        "w": "Pehle",
        "start": 0.0,
-       "end": 0.32
+       "end": 0.28
       },
       {
        "w": "yeh",
-       "start": 0.32,
-       "end": 0.44
+       "start": 0.28,
+       "end": 0.46
       },
       {
        "w": "samajh",
-       "start": 0.44,
-       "end": 0.76
+       "start": 0.46,
+       "end": 0.74
       },
       {
        "w": "lo",
-       "start": 0.76,
-       "end": 1.12
+       "start": 0.74,
+       "end": 1.2
       }
      ]
     },
     {
      "text": "Bank interest le raha hai.",
-     "start": 1.12,
-     "end": 2.52,
+     "start": 1.2,
+     "end": 2.66,
      "words": [
       {
        "w": "Bank",
-       "start": 1.12,
-       "end": 1.6
+       "start": 1.2,
+       "end": 1.58
       },
       {
        "w": "interest",
-       "start": 1.6,
+       "start": 1.58,
        "end": 2.02
       },
       {
@@ -1151,51 +1151,51 @@
       {
        "w": "hai",
        "start": 2.4,
-       "end": 2.52
+       "end": 2.66
       }
      ]
     },
     {
      "text": "Poora.",
-     "start": 2.52,
-     "end": 3.1,
+     "start": 2.66,
+     "end": 3.12,
      "words": [
       {
        "w": "Poora",
-       "start": 2.52,
-       "end": 3.1
+       "start": 2.66,
+       "end": 3.12
       }
      ]
     },
     {
      "text": "Bas aapko dikh nahi raha.",
-     "start": 3.1,
-     "end": 4.54,
+     "start": 3.12,
+     "end": 4.64,
      "words": [
       {
        "w": "Bas",
-       "start": 3.1,
-       "end": 3.6
+       "start": 3.12,
+       "end": 3.62
       },
       {
        "w": "aapko",
-       "start": 3.6,
+       "start": 3.62,
        "end": 3.9
       },
       {
        "w": "dikh",
        "start": 3.9,
-       "end": 4.16
+       "end": 4.14
       },
       {
        "w": "nahi",
-       "start": 4.16,
-       "end": 4.36
+       "start": 4.14,
+       "end": 4.34
       },
       {
        "w": "raha",
-       "start": 4.36,
-       "end": 4.54
+       "start": 4.34,
+       "end": 4.64
       }
      ]
     }
@@ -1217,48 +1217,48 @@
     {
      "text": "Toh paise ka raasta dekhte hain.",
      "start": 0.0,
-     "end": 1.76,
+     "end": 1.54,
      "words": [
       {
        "w": "Toh",
        "start": 0.0,
-       "end": 0.18
+       "end": 0.14
       },
       {
        "w": "paise",
-       "start": 0.18,
-       "end": 0.54
+       "start": 0.14,
+       "end": 0.52
       },
       {
        "w": "ka",
-       "start": 0.54,
-       "end": 0.66
+       "start": 0.52,
+       "end": 0.68
       },
       {
        "w": "raasta",
-       "start": 0.66,
-       "end": 1.02
+       "start": 0.68,
+       "end": 1.0
       },
       {
        "w": "dekhte",
-       "start": 1.02,
-       "end": 1.38
+       "start": 1.0,
+       "end": 1.36
       },
       {
        "w": "hain",
-       "start": 1.38,
-       "end": 1.76
+       "start": 1.36,
+       "end": 1.54
       }
      ]
     },
     {
      "text": "Is kahani mein teen log hain.",
-     "start": 1.8,
-     "end": 3.52,
+     "start": 1.66,
+     "end": 3.26,
      "words": [
       {
        "w": "Is",
-       "start": 1.8,
+       "start": 1.66,
        "end": 1.94
       },
       {
@@ -1269,48 +1269,48 @@
       {
        "w": "mein",
        "start": 2.36,
-       "end": 2.58
+       "end": 2.54
       },
       {
        "w": "teen",
-       "start": 2.58,
-       "end": 2.82
+       "start": 2.54,
+       "end": 2.8
       },
       {
        "w": "log",
-       "start": 2.82,
-       "end": 3.08
+       "start": 2.8,
+       "end": 3.06
       },
       {
        "w": "hain",
-       "start": 3.08,
-       "end": 3.52
+       "start": 3.06,
+       "end": 3.26
       }
      ]
     },
     {
      "text": "Aap, shop, aur aapke credit card wala bank.",
-     "start": 3.54,
-     "end": 6.42,
+     "start": 3.44,
+     "end": 6.4,
      "words": [
       {
        "w": "Aap",
-       "start": 3.54,
-       "end": 3.88
+       "start": 3.44,
+       "end": 3.86
       },
       {
        "w": "shop",
-       "start": 3.88,
-       "end": 4.52
+       "start": 4.04,
+       "end": 4.46
       },
       {
        "w": "aur",
-       "start": 4.52,
-       "end": 4.82
+       "start": 4.58,
+       "end": 4.84
       },
       {
        "w": "aapke",
-       "start": 4.82,
+       "start": 4.84,
        "end": 5.14
       },
       {
@@ -1321,17 +1321,17 @@
       {
        "w": "card",
        "start": 5.54,
-       "end": 5.54
+       "end": 5.78
       },
       {
        "w": "wala",
-       "start": 5.54,
+       "start": 5.78,
        "end": 6.06
       },
       {
        "w": "bank",
        "start": 6.06,
-       "end": 6.42
+       "end": 6.4
       }
      ]
     }
@@ -1347,82 +1347,82 @@
     {
      "text": "Step one.",
      "start": 0.0,
-     "end": 0.74,
+     "end": 0.68,
      "words": [
       {
        "w": "Step",
        "start": 0.0,
-       "end": 0.42
+       "end": 0.38
       },
       {
        "w": "one",
-       "start": 0.42,
-       "end": 0.74
+       "start": 0.38,
+       "end": 0.68
       }
      ]
     },
     {
      "text": "Aapne no-cost EMI chuni.",
-     "start": 0.74,
-     "end": 2.82,
+     "start": 0.84,
+     "end": 3.1,
      "words": [
       {
        "w": "Aapne",
-       "start": 0.74,
-       "end": 1.38
+       "start": 0.84,
+       "end": 1.4
       },
       {
        "w": "no-cost",
-       "start": 1.38,
-       "end": 2.04
+       "start": 1.4,
+       "end": 2.02
       },
       {
        "w": "EMI",
-       "start": 2.04,
+       "start": 2.34,
        "end": 2.48
       },
       {
        "w": "chuni",
        "start": 2.48,
-       "end": 2.82
+       "end": 3.1
       }
      ]
     },
     {
      "text": "Bank ne interest lagaya.",
-     "start": 2.82,
-     "end": 4.7,
+     "start": 3.1,
+     "end": 4.74,
      "words": [
       {
        "w": "Bank",
-       "start": 2.82,
-       "end": 3.5
+       "start": 3.1,
+       "end": 3.48
       },
       {
        "w": "ne",
-       "start": 3.5,
-       "end": 3.64
+       "start": 3.48,
+       "end": 3.66
       },
       {
        "w": "interest",
-       "start": 3.64,
+       "start": 3.66,
        "end": 4.08
       },
       {
        "w": "lagaya",
        "start": 4.08,
-       "end": 4.7
+       "end": 4.74
       }
      ]
     },
     {
      "text": "Ek bank ke offer terms mein rate hai pandrah percent saal ka.",
-     "start": 4.7,
-     "end": 8.46,
+     "start": 4.74,
+     "end": 8.58,
      "words": [
       {
        "w": "Ek",
-       "start": 4.7,
+       "start": 4.74,
        "end": 5.0
       },
       {
@@ -1443,16 +1443,16 @@
       {
        "w": "terms",
        "start": 5.78,
-       "end": 6.1
+       "end": 6.08
       },
       {
        "w": "mein",
-       "start": 6.1,
-       "end": 6.54
+       "start": 6.08,
+       "end": 6.4
       },
       {
        "w": "rate",
-       "start": 6.54,
+       "start": 6.42,
        "end": 6.82
       },
       {
@@ -1468,99 +1468,99 @@
       {
        "w": "percent",
        "start": 7.46,
-       "end": 7.84
+       "end": 7.82
       },
       {
        "w": "saal",
-       "start": 7.84,
+       "start": 7.82,
        "end": 8.1
       },
       {
        "w": "ka",
        "start": 8.1,
-       "end": 8.46
+       "end": 8.58
       }
      ]
     },
     {
      "text": "Toh ek lakh pe, chhe mahine ka interest hua, chaar hazaar chaar sau bees rupaye.",
-     "start": 8.46,
-     "end": 13.6,
+     "start": 8.58,
+     "end": 13.68,
      "words": [
       {
        "w": "Toh",
-       "start": 8.46,
-       "end": 8.78
+       "start": 8.58,
+       "end": 8.74
       },
       {
        "w": "ek",
-       "start": 8.78,
-       "end": 9.12
+       "start": 8.74,
+       "end": 9.16
       },
       {
        "w": "lakh",
-       "start": 9.12,
-       "end": 9.44
+       "start": 9.16,
+       "end": 9.4
       },
       {
        "w": "pe",
-       "start": 9.44,
-       "end": 9.76
+       "start": 9.4,
+       "end": 9.68
       },
       {
        "w": "chhe",
-       "start": 9.76,
-       "end": 10.2
+       "start": 9.8,
+       "end": 10.18
       },
       {
        "w": "mahine",
-       "start": 10.2,
-       "end": 10.62
+       "start": 10.18,
+       "end": 10.6
       },
       {
        "w": "ka",
-       "start": 10.62,
-       "end": 10.74
+       "start": 10.6,
+       "end": 10.76
       },
       {
        "w": "interest",
-       "start": 10.74,
-       "end": 11.18
+       "start": 10.76,
+       "end": 11.16
       },
       {
        "w": "hua",
-       "start": 11.18,
-       "end": 11.48
+       "start": 11.16,
+       "end": 11.4
       },
       {
        "w": "chaar",
-       "start": 11.48,
-       "end": 11.754
+       "start": 11.72,
+       "end": 12.06
       },
       {
        "w": "hazaar",
-       "start": 11.754,
-       "end": 12.166
+       "start": 12.06,
+       "end": 12.42
       },
       {
        "w": "chaar",
-       "start": 12.166,
-       "end": 12.44
+       "start": 12.42,
+       "end": 12.74
       },
       {
        "w": "sau",
-       "start": 12.44,
-       "end": 12.646
+       "start": 12.74,
+       "end": 12.94
       },
       {
        "w": "bees",
-       "start": 12.646,
-       "end": 12.92
+       "start": 12.94,
+       "end": 13.3
       },
       {
        "w": "rupaye",
-       "start": 12.92,
-       "end": 13.6
+       "start": 13.3,
+       "end": 13.68
       }
      ]
     }
@@ -1575,59 +1575,59 @@
    "sentences": [
     {
      "text": "[laughs] Haan, chaar sau bees.",
-     "start": 0.0,
-     "end": 2.32,
+     "start": 0.68,
+     "end": 2.18,
      "words": [
       {
        "w": "Haan",
-       "start": 0.0,
-       "end": 0.42
+       "start": 0.68,
+       "end": 1.2
       },
       {
        "w": "chaar",
-       "start": 0.42,
-       "end": 1.053
+       "start": 1.24,
+       "end": 1.58
       },
       {
        "w": "sau",
-       "start": 1.053,
-       "end": 1.528
+       "start": 1.58,
+       "end": 1.78
       },
       {
        "w": "bees",
-       "start": 1.528,
-       "end": 2.32
+       "start": 1.78,
+       "end": 2.18
       }
      ]
     },
     {
      "text": "Number maine nahi chuna, maths ne chuna.",
-     "start": 2.32,
+     "start": 2.3,
      "end": 4.58,
      "words": [
       {
        "w": "Number",
-       "start": 2.32,
-       "end": 2.76
+       "start": 2.3,
+       "end": 2.74
       },
       {
        "w": "maine",
-       "start": 2.76,
-       "end": 3.08
+       "start": 2.74,
+       "end": 3.02
       },
       {
        "w": "nahi",
-       "start": 3.08,
-       "end": 3.26
+       "start": 3.02,
+       "end": 3.24
       },
       {
        "w": "chuna",
-       "start": 3.26,
-       "end": 3.52
+       "start": 3.24,
+       "end": 3.5
       },
       {
        "w": "maths",
-       "start": 3.68,
+       "start": 3.76,
        "end": 4.18
       },
       {
@@ -1654,53 +1654,53 @@
     {
      "text": "Step two.",
      "start": 0.0,
-     "end": 0.72,
+     "end": 0.62,
      "words": [
       {
        "w": "Step",
        "start": 0.0,
-       "end": 0.72
+       "end": 0.36
       },
       {
        "w": "two",
-       "start": 0.72,
-       "end": 0.72
+       "start": 0.36,
+       "end": 0.62
       }
      ]
     },
     {
      "text": "Yeh interest shop ya brand apni jeb se deta hai, discount bana ke.",
-     "start": 0.72,
-     "end": 4.78,
+     "start": 0.74,
+     "end": 4.76,
      "words": [
       {
        "w": "Yeh",
-       "start": 0.72,
-       "end": 1.0
+       "start": 0.74,
+       "end": 1.06
       },
       {
        "w": "interest",
-       "start": 1.0,
-       "end": 1.595
+       "start": 1.06,
+       "end": 1.5
       },
       {
        "w": "shop",
-       "start": 1.595,
-       "end": 1.86
+       "start": 1.5,
+       "end": 1.84
       },
       {
        "w": "ya",
-       "start": 1.86,
+       "start": 1.84,
        "end": 2.04
       },
       {
        "w": "brand",
        "start": 2.04,
-       "end": 2.44
+       "end": 2.4
       },
       {
        "w": "apni",
-       "start": 2.44,
+       "start": 2.4,
        "end": 2.7
       },
       {
@@ -1716,109 +1716,109 @@
       {
        "w": "deta",
        "start": 3.18,
-       "end": 3.44
+       "end": 3.46
       },
       {
        "w": "hai",
-       "start": 3.44,
+       "start": 3.46,
        "end": 3.6
       },
       {
        "w": "discount",
-       "start": 3.6,
-       "end": 4.34
+       "start": 3.84,
+       "end": 4.32
       },
       {
        "w": "bana",
-       "start": 4.34,
-       "end": 4.78
+       "start": 4.32,
+       "end": 4.58
       },
       {
        "w": "ke",
-       "start": 4.78,
-       "end": 4.78
+       "start": 4.58,
+       "end": 4.76
       }
      ]
     },
     {
      "text": "Ek payment company apne merchants ko saaf likhti hai, no-cost EMI ka cost aap uthaoge.",
-     "start": 4.78,
-     "end": 10.72,
+     "start": 4.94,
+     "end": 10.7,
      "words": [
       {
        "w": "Ek",
-       "start": 4.78,
-       "end": 5.3
+       "start": 4.94,
+       "end": 5.28
       },
       {
        "w": "payment",
-       "start": 5.3,
-       "end": 5.62
+       "start": 5.28,
+       "end": 5.64
       },
       {
        "w": "company",
-       "start": 5.62,
-       "end": 6.04
+       "start": 5.64,
+       "end": 6.02
       },
       {
        "w": "apne",
-       "start": 6.04,
-       "end": 6.34
+       "start": 6.02,
+       "end": 6.36
       },
       {
        "w": "merchants",
-       "start": 6.34,
-       "end": 6.82
+       "start": 6.36,
+       "end": 6.84
       },
       {
        "w": "ko",
-       "start": 6.82,
-       "end": 6.98
+       "start": 6.84,
+       "end": 6.96
       },
       {
        "w": "saaf",
-       "start": 6.98,
+       "start": 6.96,
        "end": 7.34
       },
       {
        "w": "likhti",
        "start": 7.34,
-       "end": 7.7
+       "end": 7.68
       },
       {
        "w": "hai",
-       "start": 7.7,
-       "end": 7.88
+       "start": 7.68,
+       "end": 7.82
       },
       {
        "w": "no-cost",
-       "start": 7.88,
-       "end": 8.4
+       "start": 8.18,
+       "end": 8.82
       },
       {
        "w": "EMI",
-       "start": 8.86,
-       "end": 9.32
+       "start": 8.82,
+       "end": 9.28
       },
       {
        "w": "ka",
-       "start": 9.32,
-       "end": 9.5
+       "start": 9.28,
+       "end": 9.52
       },
       {
        "w": "cost",
-       "start": 9.5,
-       "end": 10.0
+       "start": 9.52,
+       "end": 9.94
       },
       {
        "w": "aap",
-       "start": 10.0,
+       "start": 9.94,
        "end": 10.24
       },
       {
        "w": "uthaoge",
        "start": 10.24,
-       "end": 10.72
+       "end": 10.7
       }
      ]
     }
@@ -1834,7 +1834,7 @@
     {
      "text": "Aur yeh discount hamesha turant nahi milta.",
      "start": 0.0,
-     "end": 3.08,
+     "end": 3.38,
      "words": [
       {
        "w": "Aur",
@@ -1849,188 +1849,188 @@
       {
        "w": "discount",
        "start": 1.06,
-       "end": 1.64
+       "end": 1.58
       },
       {
        "w": "hamesha",
-       "start": 1.64,
-       "end": 2.14
+       "start": 1.68,
+       "end": 2.16
       },
       {
        "w": "turant",
-       "start": 2.14,
-       "end": 2.54
+       "start": 2.16,
+       "end": 2.52
       },
       {
        "w": "nahi",
-       "start": 2.54,
-       "end": 2.76
+       "start": 2.52,
+       "end": 2.72
       },
       {
        "w": "milta",
-       "start": 2.76,
-       "end": 3.08
+       "start": 2.72,
+       "end": 3.38
       }
      ]
     },
     {
      "text": "Ek aur bank ke guide mein likha hai, interest ka paisa ya toh price se pehle hi kam hoga, ya nabbe se ek sau bees din mein card pe wapas aayega.",
-     "start": 3.08,
+     "start": 3.38,
      "end": 11.92,
      "words": [
       {
        "w": "Ek",
-       "start": 3.08,
-       "end": 3.62
+       "start": 3.38,
+       "end": 3.6
       },
       {
        "w": "aur",
-       "start": 3.62,
+       "start": 3.6,
        "end": 3.88
       },
       {
        "w": "bank",
        "start": 3.88,
-       "end": 4.26
+       "end": 4.16
       },
       {
        "w": "ke",
-       "start": 4.26,
-       "end": 4.26
+       "start": 4.16,
+       "end": 4.28
       },
       {
        "w": "guide",
-       "start": 4.26,
+       "start": 4.28,
        "end": 4.54
       },
       {
        "w": "mein",
        "start": 4.54,
-       "end": 4.72
+       "end": 4.66
       },
       {
        "w": "likha",
-       "start": 4.72,
+       "start": 4.66,
        "end": 4.94
       },
       {
        "w": "hai",
        "start": 4.94,
-       "end": 5.34
+       "end": 5.14
       },
       {
        "w": "interest",
-       "start": 5.34,
-       "end": 5.92
+       "start": 5.44,
+       "end": 5.9
       },
       {
        "w": "ka",
-       "start": 5.92,
-       "end": 6.06
+       "start": 5.9,
+       "end": 6.02
       },
       {
        "w": "paisa",
-       "start": 6.06,
-       "end": 6.38
+       "start": 6.02,
+       "end": 6.4
       },
       {
        "w": "ya",
-       "start": 6.38,
-       "end": 6.6
+       "start": 6.4,
+       "end": 6.64
       },
       {
        "w": "toh",
-       "start": 6.6,
-       "end": 6.78
+       "start": 6.64,
+       "end": 6.76
       },
       {
        "w": "price",
-       "start": 6.78,
+       "start": 6.76,
        "end": 7.1
       },
       {
        "w": "se",
        "start": 7.1,
-       "end": 7.3
+       "end": 7.26
       },
       {
        "w": "pehle",
-       "start": 7.3,
+       "start": 7.26,
        "end": 7.62
       },
       {
        "w": "hi",
        "start": 7.62,
-       "end": 7.76
+       "end": 7.74
       },
       {
        "w": "kam",
-       "start": 7.76,
+       "start": 7.74,
        "end": 7.94
       },
       {
        "w": "hoga",
        "start": 7.94,
-       "end": 8.28
+       "end": 8.26
       },
       {
        "w": "ya",
-       "start": 8.28,
-       "end": 8.72
+       "start": 8.58,
+       "end": 8.74
       },
       {
        "w": "nabbe",
-       "start": 8.72,
-       "end": 9.14
+       "start": 8.74,
+       "end": 9.12
       },
       {
        "w": "se",
-       "start": 9.14,
+       "start": 9.12,
        "end": 9.36
       },
       {
        "w": "ek",
        "start": 9.36,
-       "end": 9.6
+       "end": 9.62
       },
       {
        "w": "sau",
-       "start": 9.6,
+       "start": 9.62,
        "end": 9.78
       },
       {
        "w": "bees",
        "start": 9.78,
-       "end": 10.12
+       "end": 10.14
       },
       {
        "w": "din",
-       "start": 10.12,
+       "start": 10.14,
        "end": 10.38
       },
       {
        "w": "mein",
        "start": 10.38,
-       "end": 10.6
+       "end": 10.58
       },
       {
        "w": "card",
-       "start": 10.6,
-       "end": 10.96
+       "start": 10.58,
+       "end": 10.92
       },
       {
        "w": "pe",
-       "start": 10.96,
+       "start": 10.92,
        "end": 11.12
       },
       {
        "w": "wapas",
        "start": 11.12,
-       "end": 11.56
+       "end": 11.58
       },
       {
        "w": "aayega",
-       "start": 11.56,
+       "start": 11.58,
        "end": 11.92
       }
      ]
@@ -2047,53 +2047,53 @@
     {
      "text": "Toh ab tak ka score?",
      "start": 0.0,
-     "end": 1.02,
+     "end": 0.98,
      "words": [
       {
        "w": "Toh",
        "start": 0.0,
-       "end": 0.16
+       "end": 0.12
       },
       {
        "w": "ab",
-       "start": 0.16,
+       "start": 0.12,
        "end": 0.32
       },
       {
        "w": "tak",
        "start": 0.32,
-       "end": 0.52
+       "end": 0.48
       },
       {
        "w": "ka",
-       "start": 0.52,
-       "end": 0.68
+       "start": 0.48,
+       "end": 0.66
       },
       {
        "w": "score",
-       "start": 0.68,
-       "end": 1.02
+       "start": 0.66,
+       "end": 0.98
       }
      ]
     },
     {
      "text": "Bank ko poora interest mila.",
-     "start": 1.02,
+     "start": 1.12,
      "end": 2.76,
      "words": [
       {
        "w": "Bank",
-       "start": 1.02,
-       "end": 1.64
+       "start": 1.12,
+       "end": 1.6
       },
       {
        "w": "ko",
-       "start": 1.64,
-       "end": 1.78
+       "start": 1.6,
+       "end": 1.74
       },
       {
        "w": "poora",
-       "start": 1.78,
+       "start": 1.74,
        "end": 2.12
       },
       {
@@ -2110,12 +2110,12 @@
     },
     {
      "text": "Shop ka phone bik gaya.",
-     "start": 3.0,
-     "end": 4.48,
+     "start": 2.9,
+     "end": 4.26,
      "words": [
       {
        "w": "Shop",
-       "start": 3.0,
+       "start": 2.9,
        "end": 3.32
       },
       {
@@ -2126,49 +2126,49 @@
       {
        "w": "phone",
        "start": 3.52,
-       "end": 3.78
+       "end": 3.76
       },
       {
        "w": "bik",
-       "start": 3.78,
-       "end": 3.96
+       "start": 3.76,
+       "end": 3.98
       },
       {
        "w": "gaya",
-       "start": 3.96,
-       "end": 4.48
+       "start": 3.98,
+       "end": 4.26
       }
      ]
     },
     {
      "text": "Aur aapka extra kharcha, zero.",
-     "start": 4.6,
-     "end": 6.46,
+     "start": 4.36,
+     "end": 6.44,
      "words": [
       {
        "w": "Aur",
-       "start": 4.6,
+       "start": 4.36,
        "end": 4.72
       },
       {
        "w": "aapka",
-       "start": 4.9,
-       "end": 5.04
+       "start": 4.72,
+       "end": 5.02
       },
       {
        "w": "extra",
-       "start": 5.04,
-       "end": 5.4
+       "start": 5.02,
+       "end": 5.42
       },
       {
        "w": "kharcha",
-       "start": 5.4,
-       "end": 5.76
+       "start": 5.42,
+       "end": 5.82
       },
       {
        "w": "zero",
-       "start": 5.76,
-       "end": 6.46
+       "start": 5.88,
+       "end": 6.44
       }
      ]
     }
@@ -2184,42 +2184,42 @@
     {
      "text": "Phir woh saat sau chhiyanve kiska hai?",
      "start": 0.0,
-     "end": 2.44,
+     "end": 2.58,
      "words": [
       {
        "w": "Phir",
        "start": 0.0,
-       "end": 0.22
+       "end": 0.24
       },
       {
        "w": "woh",
-       "start": 0.22,
-       "end": 0.38
+       "start": 0.24,
+       "end": 0.42
       },
       {
        "w": "saat",
-       "start": 0.38,
-       "end": 0.76
+       "start": 0.42,
+       "end": 0.74
       },
       {
        "w": "sau",
-       "start": 0.76,
-       "end": 0.92
+       "start": 0.74,
+       "end": 0.94
       },
       {
        "w": "chhiyanve",
-       "start": 0.92,
-       "end": 1.6
+       "start": 0.94,
+       "end": 1.5
       },
       {
        "w": "kiska",
-       "start": 1.6,
-       "end": 2.26
+       "start": 1.66,
+       "end": 2.24
       },
       {
        "w": "hai",
-       "start": 2.26,
-       "end": 2.44
+       "start": 2.24,
+       "end": 2.58
       }
      ]
     }
@@ -2240,132 +2240,132 @@
       {
        "w": "Yahan",
        "start": 0.0,
-       "end": 0.26
+       "end": 0.3
       },
       {
        "w": "dhyan",
-       "start": 0.26,
-       "end": 0.6
+       "start": 0.3,
+       "end": 0.56
       },
       {
        "w": "do",
-       "start": 0.6,
+       "start": 0.56,
        "end": 0.76
       }
      ]
     },
     {
      "text": "Discount sirf interest ka hai.",
-     "start": 1.08,
+     "start": 1.1,
      "end": 2.66,
      "words": [
       {
        "w": "Discount",
-       "start": 1.08,
-       "end": 1.58
+       "start": 1.1,
+       "end": 1.56
       },
       {
        "w": "sirf",
-       "start": 1.82,
-       "end": 1.96
+       "start": 1.56,
+       "end": 1.88
       },
       {
        "w": "interest",
-       "start": 1.96,
-       "end": 2.36
+       "start": 1.88,
+       "end": 2.34
       },
       {
        "w": "ka",
-       "start": 2.36,
-       "end": 2.5
+       "start": 2.34,
+       "end": 2.48
       },
       {
        "w": "hai",
-       "start": 2.5,
+       "start": 2.48,
        "end": 2.66
       }
      ]
     },
     {
      "text": "Interest ke upar jo bhi lagta hai, woh discount mein nahi hai.",
-     "start": 3.1,
-     "end": 6.06,
+     "start": 2.9,
+     "end": 6.08,
      "words": [
       {
        "w": "Interest",
-       "start": 3.1,
-       "end": 3.42
+       "start": 2.9,
+       "end": 3.38
       },
       {
        "w": "ke",
-       "start": 3.42,
+       "start": 3.38,
        "end": 3.5
       },
       {
        "w": "upar",
        "start": 3.5,
-       "end": 3.76
+       "end": 3.74
       },
       {
        "w": "jo",
-       "start": 3.76,
-       "end": 4.02
+       "start": 3.74,
+       "end": 4.0
       },
       {
        "w": "bhi",
-       "start": 4.02,
+       "start": 4.0,
        "end": 4.14
       },
       {
        "w": "lagta",
        "start": 4.14,
-       "end": 4.46
+       "end": 4.48
       },
       {
        "w": "hai",
-       "start": 4.46,
-       "end": 4.76
+       "start": 4.48,
+       "end": 4.64
       },
       {
        "w": "woh",
-       "start": 4.76,
+       "start": 4.78,
        "end": 4.96
       },
       {
        "w": "discount",
        "start": 4.96,
-       "end": 5.5
+       "end": 5.48
       },
       {
        "w": "mein",
-       "start": 5.5,
-       "end": 5.62
+       "start": 5.48,
+       "end": 5.64
       },
       {
        "w": "nahi",
-       "start": 5.62,
+       "start": 5.64,
        "end": 5.92
       },
       {
        "w": "hai",
        "start": 5.92,
-       "end": 6.06
+       "end": 6.08
       }
      ]
     },
     {
      "text": "Aur us upar wale hisse ka maalik koi chautha hai, jo abhi tak kahani mein aaya hi nahi.",
-     "start": 6.06,
-     "end": 11.36,
+     "start": 6.3,
+     "end": 11.3,
      "words": [
       {
        "w": "Aur",
-       "start": 6.06,
-       "end": 6.6
+       "start": 6.3,
+       "end": 6.58
       },
       {
        "w": "us",
-       "start": 6.6,
+       "start": 6.58,
        "end": 6.72
       },
       {
@@ -2376,77 +2376,77 @@
       {
        "w": "wale",
        "start": 7.12,
-       "end": 7.38
+       "end": 7.36
       },
       {
        "w": "hisse",
-       "start": 7.62,
-       "end": 7.7
+       "start": 7.36,
+       "end": 7.68
       },
       {
        "w": "ka",
-       "start": 7.7,
-       "end": 7.82
+       "start": 7.68,
+       "end": 7.84
       },
       {
        "w": "maalik",
-       "start": 7.82,
-       "end": 8.12
+       "start": 7.84,
+       "end": 8.18
       },
       {
        "w": "koi",
-       "start": 8.12,
-       "end": 8.88
+       "start": 8.18,
+       "end": 8.4
       },
       {
        "w": "chautha",
-       "start": 8.88,
-       "end": 8.88
+       "start": 8.4,
+       "end": 8.86
       },
       {
        "w": "hai",
-       "start": 8.88,
-       "end": 9.06
+       "start": 8.86,
+       "end": 9.04
       },
       {
        "w": "jo",
-       "start": 9.38,
-       "end": 9.54
+       "start": 9.28,
+       "end": 9.5
       },
       {
        "w": "abhi",
-       "start": 9.54,
-       "end": 9.8
+       "start": 9.5,
+       "end": 9.82
       },
       {
        "w": "tak",
-       "start": 9.8,
-       "end": 10.0
+       "start": 9.82,
+       "end": 9.96
       },
       {
        "w": "kahani",
-       "start": 10.0,
-       "end": 10.4
+       "start": 9.96,
+       "end": 10.38
       },
       {
        "w": "mein",
-       "start": 10.4,
-       "end": 10.66
+       "start": 10.38,
+       "end": 10.56
       },
       {
        "w": "aaya",
-       "start": 10.66,
-       "end": 10.88
+       "start": 10.56,
+       "end": 10.92
       },
       {
        "w": "hi",
-       "start": 10.88,
+       "start": 10.92,
        "end": 11.04
       },
       {
        "w": "nahi",
        "start": 11.04,
-       "end": 11.36
+       "end": 11.3
       }
      ]
     }
@@ -2462,130 +2462,130 @@
     {
      "text": "Ab RBI ki woh line.",
      "start": 0.0,
-     "end": 1.68,
+     "end": 1.6,
      "words": [
       {
        "w": "Ab",
        "start": 0.0,
-       "end": 0.28
+       "end": 0.24
       },
       {
        "w": "RBI",
-       "start": 0.28,
-       "end": 0.82
+       "start": 0.76,
+       "end": 0.92
       },
       {
        "w": "ki",
-       "start": 0.82,
-       "end": 1.12
+       "start": 0.92,
+       "end": 1.08
       },
       {
        "w": "woh",
-       "start": 1.12,
+       "start": 1.08,
        "end": 1.22
       },
       {
        "w": "line",
        "start": 1.22,
-       "end": 1.68
+       "end": 1.6
       }
      ]
     },
     {
      "text": "September do hazaar terah.",
-     "start": 1.96,
-     "end": 3.3,
+     "start": 1.6,
+     "end": 3.76,
      "words": [
       {
        "w": "September",
-       "start": 1.96,
-       "end": 2.56
+       "start": 1.6,
+       "end": 2.58
       },
       {
        "w": "do",
-       "start": 2.56,
-       "end": 2.708
+       "start": 2.58,
+       "end": 2.82
       },
       {
        "w": "hazaar",
-       "start": 2.708,
-       "end": 3.004
+       "start": 2.82,
+       "end": 3.18
       },
       {
        "w": "terah",
-       "start": 3.004,
-       "end": 3.3
+       "start": 3.18,
+       "end": 3.76
       }
      ]
     },
     {
      "text": "RBI ne likha ki aisi schemes mein interest aksar processing fee ke roop mein customer se le liya jaata hai.",
-     "start": 3.3,
-     "end": 10.24,
+     "start": 4.24,
+     "end": 10.42,
      "words": [
       {
        "w": "RBI",
-       "start": 3.3,
-       "end": 4.26
+       "start": 4.24,
+       "end": 4.36
       },
       {
        "w": "ne",
-       "start": 4.26,
-       "end": 4.52
+       "start": 4.36,
+       "end": 4.5
       },
       {
        "w": "likha",
-       "start": 4.52,
+       "start": 4.5,
        "end": 4.84
       },
       {
        "w": "ki",
-       "start": 5.08,
-       "end": 5.32
+       "start": 4.98,
+       "end": 5.28
       },
       {
        "w": "aisi",
-       "start": 5.32,
-       "end": 5.64
+       "start": 5.28,
+       "end": 5.68
       },
       {
        "w": "schemes",
-       "start": 5.64,
+       "start": 5.68,
        "end": 6.12
       },
       {
        "w": "mein",
        "start": 6.12,
-       "end": 6.34
+       "end": 6.32
       },
       {
        "w": "interest",
-       "start": 6.34,
-       "end": 6.88
+       "start": 6.32,
+       "end": 6.82
       },
       {
        "w": "aksar",
-       "start": 6.88,
-       "end": 7.34
+       "start": 6.82,
+       "end": 7.36
       },
       {
        "w": "processing",
-       "start": 7.34,
-       "end": 8.14
+       "start": 7.36,
+       "end": 7.94
       },
       {
        "w": "fee",
-       "start": 8.14,
-       "end": 8.14
+       "start": 7.94,
+       "end": 8.12
       },
       {
        "w": "ke",
-       "start": 8.14,
-       "end": 8.3
+       "start": 8.12,
+       "end": 8.32
       },
       {
        "w": "roop",
-       "start": 8.3,
+       "start": 8.32,
        "end": 8.54
       },
       {
@@ -2596,21 +2596,21 @@
       {
        "w": "customer",
        "start": 8.76,
-       "end": 9.22
+       "end": 9.2
       },
       {
        "w": "se",
-       "start": 9.22,
-       "end": 9.4
+       "start": 9.2,
+       "end": 9.36
       },
       {
        "w": "le",
-       "start": 9.4,
-       "end": 9.4
+       "start": 9.36,
+       "end": 9.58
       },
       {
        "w": "liya",
-       "start": 9.4,
+       "start": 9.58,
        "end": 9.8
       },
       {
@@ -2621,14 +2621,14 @@
       {
        "w": "hai",
        "start": 10.1,
-       "end": 10.24
+       "end": 10.42
       }
      ]
     },
     {
      "text": "Aur phir, seedha, \"the very concept of zero percent interest is non-existent.\"",
      "start": 10.42,
-     "end": 16.26,
+     "end": 16.2,
      "words": [
       {
        "w": "Aur",
@@ -2638,57 +2638,57 @@
       {
        "w": "phir",
        "start": 10.62,
-       "end": 11.0
+       "end": 10.94
       },
       {
        "w": "seedha",
-       "start": 11.0,
+       "start": 11.18,
        "end": 11.84
       },
       {
        "w": "the",
-       "start": 11.84,
-       "end": 12.08
+       "start": 12.22,
+       "end": 12.32
       },
       {
        "w": "very",
-       "start": 12.08,
-       "end": 12.76
+       "start": 12.32,
+       "end": 12.74
       },
       {
        "w": "concept",
-       "start": 12.76,
-       "end": 13.34
+       "start": 12.74,
+       "end": 13.32
       },
       {
        "w": "of",
-       "start": 13.34,
-       "end": 13.5
+       "start": 13.32,
+       "end": 13.48
       },
       {
        "w": "zero",
-       "start": 13.5,
+       "start": 13.48,
        "end": 13.84
       },
       {
        "w": "percent",
        "start": 13.84,
-       "end": 14.26
+       "end": 14.24
       },
       {
        "w": "interest",
-       "start": 14.26,
-       "end": 14.84
+       "start": 14.24,
+       "end": 14.8
       },
       {
        "w": "is",
-       "start": 14.84,
-       "end": 15.1
+       "start": 15.56,
+       "end": 15.66
       },
       {
        "w": "non-existent",
-       "start": 15.1,
-       "end": 16.26
+       "start": 15.66,
+       "end": 16.2
       }
      ]
     }
@@ -2703,111 +2703,111 @@
    "sentences": [
     {
      "text": "[excited] Non-existent!",
-     "start": 0.36,
-     "end": 1.02,
+     "start": 0.0,
+     "end": 0.96,
      "words": [
       {
        "w": "Non-existent",
-       "start": 0.36,
-       "end": 1.02
+       "start": 0.0,
+       "end": 0.96
       }
      ]
     },
     {
      "text": "Matlab, zero percent interest naam ki cheez hoti hi nahi.",
-     "start": 1.24,
-     "end": 4.96,
+     "start": 1.08,
+     "end": 4.82,
      "words": [
       {
        "w": "Matlab",
-       "start": 1.24,
-       "end": 1.78
+       "start": 1.08,
+       "end": 1.62
       },
       {
        "w": "zero",
-       "start": 1.78,
-       "end": 2.131
+       "start": 1.76,
+       "end": 2.3
       },
       {
        "w": "percent",
-       "start": 2.131,
-       "end": 2.54
+       "start": 2.3,
+       "end": 2.66
       },
       {
        "w": "interest",
-       "start": 2.54,
-       "end": 2.96
+       "start": 2.66,
+       "end": 3.12
       },
       {
        "w": "naam",
-       "start": 2.96,
-       "end": 3.34
+       "start": 3.12,
+       "end": 3.32
       },
       {
        "w": "ki",
-       "start": 3.34,
-       "end": 3.5
+       "start": 3.32,
+       "end": 3.46
       },
       {
        "w": "cheez",
-       "start": 3.5,
-       "end": 3.8
+       "start": 3.46,
+       "end": 3.88
       },
       {
        "w": "hoti",
-       "start": 3.8,
-       "end": 4.36
+       "start": 3.88,
+       "end": 4.34
       },
       {
        "w": "hi",
-       "start": 4.36,
+       "start": 4.34,
        "end": 4.5
       },
       {
        "w": "nahi",
        "start": 4.5,
-       "end": 4.96
+       "end": 4.82
       }
      ]
     },
     {
      "text": "Yeh main nahi, RBI bol raha hai.",
-     "start": 5.84,
+     "start": 5.66,
      "end": 8.28,
      "words": [
       {
        "w": "Yeh",
-       "start": 5.84,
+       "start": 5.66,
        "end": 6.2
       },
       {
        "w": "main",
        "start": 6.2,
-       "end": 6.46
+       "end": 6.44
       },
       {
        "w": "nahi",
-       "start": 6.46,
-       "end": 6.98
+       "start": 6.44,
+       "end": 6.74
       },
       {
        "w": "RBI",
-       "start": 6.98,
-       "end": 7.52
+       "start": 7.5,
+       "end": 7.64
       },
       {
        "w": "bol",
-       "start": 7.52,
+       "start": 7.64,
        "end": 7.88
       },
       {
        "w": "raha",
        "start": 7.88,
-       "end": 8.12
+       "end": 8.14
       },
       {
        "w": "hai",
-       "start": 8.12,
+       "start": 8.14,
        "end": 8.28
       }
      ]
@@ -2824,16 +2824,16 @@
     {
      "text": "Lekin asli kharcha yahan nahi hai.",
      "start": 0.0,
-     "end": 1.64,
+     "end": 1.88,
      "words": [
       {
        "w": "Lekin",
        "start": 0.0,
-       "end": 0.34
+       "end": 0.3
       },
       {
        "w": "asli",
-       "start": 0.34,
+       "start": 0.3,
        "end": 0.62
       },
       {
@@ -2844,24 +2844,24 @@
       {
        "w": "yahan",
        "start": 0.98,
-       "end": 1.24
+       "end": 1.26
       },
       {
        "w": "nahi",
-       "start": 1.24,
-       "end": 1.52
+       "start": 1.26,
+       "end": 1.5
       },
       {
        "w": "hai",
-       "start": 1.52,
-       "end": 1.64
+       "start": 1.5,
+       "end": 1.88
       }
      ]
     },
     {
      "text": "Teen charges mein jo sabse bada hai, woh checkout pe shayad dikhe hi nahi.",
      "start": 1.88,
-     "end": 5.96,
+     "end": 5.98,
      "words": [
       {
        "w": "Teen",
@@ -2871,16 +2871,16 @@
       {
        "w": "charges",
        "start": 2.16,
-       "end": 2.6
+       "end": 2.62
       },
       {
        "w": "mein",
-       "start": 2.6,
-       "end": 2.78
+       "start": 2.62,
+       "end": 2.74
       },
       {
        "w": "jo",
-       "start": 2.78,
+       "start": 2.74,
        "end": 2.88
       },
       {
@@ -2891,109 +2891,109 @@
       {
        "w": "bada",
        "start": 3.3,
-       "end": 3.58
+       "end": 3.56
       },
       {
        "w": "hai",
-       "start": 3.58,
-       "end": 3.82
+       "start": 3.56,
+       "end": 3.74
       },
       {
        "w": "woh",
-       "start": 4.04,
-       "end": 4.16
+       "start": 3.96,
+       "end": 4.18
       },
       {
        "w": "checkout",
-       "start": 4.16,
-       "end": 4.58
+       "start": 4.18,
+       "end": 4.6
       },
       {
        "w": "pe",
-       "start": 4.58,
-       "end": 4.74
+       "start": 4.6,
+       "end": 4.72
       },
       {
        "w": "shayad",
-       "start": 4.74,
-       "end": 5.04
+       "start": 4.72,
+       "end": 5.02
       },
       {
        "w": "dikhe",
-       "start": 5.04,
-       "end": 5.36
+       "start": 5.02,
+       "end": 5.34
       },
       {
        "w": "hi",
-       "start": 5.36,
-       "end": 5.5
+       "start": 5.34,
+       "end": 5.48
       },
       {
        "w": "nahi",
-       "start": 5.5,
-       "end": 5.96
+       "start": 5.48,
+       "end": 5.98
       }
      ]
     },
     {
      "text": "Woh tab nikalta hai, jab aap kuch achha karne jaate ho.",
-     "start": 6.02,
-     "end": 8.96,
+     "start": 5.98,
+     "end": 8.94,
      "words": [
       {
        "w": "Woh",
-       "start": 6.02,
-       "end": 6.14
+       "start": 5.98,
+       "end": 6.18
       },
       {
        "w": "tab",
-       "start": 6.14,
+       "start": 6.18,
        "end": 6.42
       },
       {
        "w": "nikalta",
        "start": 6.42,
-       "end": 6.9
+       "end": 6.88
       },
       {
        "w": "hai",
-       "start": 6.9,
-       "end": 7.02
+       "start": 6.88,
+       "end": 7.06
       },
       {
        "w": "jab",
-       "start": 7.24,
-       "end": 7.38
+       "start": 7.2,
+       "end": 7.42
       },
       {
        "w": "aap",
-       "start": 7.38,
-       "end": 7.56
+       "start": 7.42,
+       "end": 7.58
       },
       {
        "w": "kuch",
-       "start": 7.56,
-       "end": 7.8
+       "start": 7.58,
+       "end": 7.76
       },
       {
        "w": "achha",
-       "start": 7.8,
+       "start": 7.76,
        "end": 8.2
       },
       {
        "w": "karne",
        "start": 8.2,
-       "end": 8.52
+       "end": 8.5
       },
       {
        "w": "jaate",
-       "start": 8.52,
-       "end": 8.82
+       "start": 8.5,
+       "end": 8.8
       },
       {
        "w": "ho",
-       "start": 8.82,
-       "end": 8.96
+       "start": 8.8,
+       "end": 8.94
       }
      ]
     }
@@ -3009,33 +3009,33 @@
     {
      "text": "Fine Print Scan.",
      "start": 0.0,
-     "end": 1.16,
+     "end": 1.2,
      "words": [
       {
        "w": "Fine",
        "start": 0.0,
-       "end": 0.4
+       "end": 0.42
       },
       {
        "w": "Print",
-       "start": 0.4,
+       "start": 0.42,
        "end": 0.74
       },
       {
        "w": "Scan",
        "start": 0.74,
-       "end": 1.16
+       "end": 1.2
       }
      ]
     },
     {
      "text": "Charge number one, sabse aasaan.",
-     "start": 1.52,
-     "end": 3.76,
+     "start": 1.38,
+     "end": 3.74,
      "words": [
       {
        "w": "Charge",
-       "start": 1.52,
+       "start": 1.38,
        "end": 1.92
       },
       {
@@ -3046,34 +3046,34 @@
       {
        "w": "one",
        "start": 2.24,
-       "end": 2.7
+       "end": 2.54
       },
       {
        "w": "sabse",
-       "start": 3.08,
+       "start": 2.68,
        "end": 3.28
       },
       {
        "w": "aasaan",
        "start": 3.28,
-       "end": 3.76
+       "end": 3.74
       }
      ]
     },
     {
      "text": "Processing fee.",
-     "start": 3.76,
-     "end": 4.92,
+     "start": 3.98,
+     "end": 4.82,
      "words": [
       {
        "w": "Processing",
-       "start": 3.76,
-       "end": 4.66
+       "start": 3.98,
+       "end": 4.62
       },
       {
        "w": "fee",
-       "start": 4.66,
-       "end": 4.92
+       "start": 4.62,
+       "end": 4.82
       }
      ]
     }
@@ -3089,103 +3089,103 @@
     {
      "text": "Ek bank ke terms mein likha hai, processing fee aur GST, \"will be borne by\" card holder.",
      "start": 0.0,
-     "end": 6.34,
+     "end": 7.12,
      "words": [
       {
        "w": "Ek",
        "start": 0.0,
-       "end": 0.32
+       "end": 0.3
       },
       {
        "w": "bank",
-       "start": 0.32,
-       "end": 0.78
+       "start": 0.3,
+       "end": 0.66
       },
       {
        "w": "ke",
-       "start": 0.78,
-       "end": 0.78
+       "start": 0.66,
+       "end": 0.82
       },
       {
        "w": "terms",
-       "start": 0.78,
-       "end": 1.24
+       "start": 0.82,
+       "end": 1.22
       },
       {
        "w": "mein",
-       "start": 1.24,
-       "end": 1.42
+       "start": 1.22,
+       "end": 1.38
       },
       {
        "w": "likha",
-       "start": 1.42,
+       "start": 1.38,
        "end": 1.68
       },
       {
        "w": "hai",
        "start": 1.68,
-       "end": 1.9
+       "end": 1.92
       },
       {
        "w": "processing",
-       "start": 2.14,
-       "end": 2.9
+       "start": 2.12,
+       "end": 2.78
       },
       {
        "w": "fee",
-       "start": 2.9,
-       "end": 3.06
+       "start": 2.78,
+       "end": 3.04
       },
       {
        "w": "aur",
-       "start": 3.06,
-       "end": 3.4
+       "start": 3.04,
+       "end": 3.34
       },
       {
        "w": "GST",
-       "start": 3.4,
-       "end": 4.14
+       "start": 3.88,
+       "end": 4.12
       },
       {
        "w": "will",
-       "start": 4.14,
-       "end": 4.74
+       "start": 4.26,
+       "end": 4.62
       },
       {
        "w": "be",
-       "start": 4.74,
-       "end": 4.74
+       "start": 4.62,
+       "end": 4.76
       },
       {
        "w": "borne",
-       "start": 4.74,
-       "end": 5.24
+       "start": 4.76,
+       "end": 5.18
       },
       {
        "w": "by",
-       "start": 5.24,
-       "end": 5.44
+       "start": 5.18,
+       "end": 5.42
       },
       {
        "w": "card",
-       "start": 5.44,
+       "start": 5.42,
        "end": 5.9
       },
       {
        "w": "holder",
        "start": 5.9,
-       "end": 6.34
+       "end": 7.12
       }
      ]
     },
     {
      "text": "Card holder kaun?",
-     "start": 7.28,
-     "end": 8.36,
+     "start": 7.12,
+     "end": 8.3,
      "words": [
       {
        "w": "Card",
-       "start": 7.28,
+       "start": 7.12,
        "end": 7.66
       },
       {
@@ -3196,19 +3196,19 @@
       {
        "w": "kaun",
        "start": 7.98,
-       "end": 8.36
+       "end": 8.3
       }
      ]
     },
     {
      "text": "Aap.",
-     "start": 8.62,
-     "end": 9.06,
+     "start": 8.48,
+     "end": 9.08,
      "words": [
       {
        "w": "Aap",
-       "start": 8.62,
-       "end": 9.06
+       "start": 8.48,
+       "end": 9.08
       }
      ]
     }
@@ -3224,172 +3224,172 @@
     {
      "text": "Rahul ko laga, zero.",
      "start": 0.0,
-     "end": 1.48,
+     "end": 1.78,
      "words": [
       {
        "w": "Rahul",
        "start": 0.0,
-       "end": 0.4
+       "end": 0.38
       },
       {
        "w": "ko",
-       "start": 0.4,
-       "end": 0.5
+       "start": 0.38,
+       "end": 0.52
       },
       {
        "w": "laga",
-       "start": 0.5,
-       "end": 0.8
+       "start": 0.52,
+       "end": 0.82
       },
       {
        "w": "zero",
-       "start": 0.8,
-       "end": 1.48
+       "start": 0.88,
+       "end": 1.78
       }
      ]
     },
     {
      "text": "Asli number?",
-     "start": 1.48,
-     "end": 2.48,
+     "start": 1.78,
+     "end": 2.44,
      "words": [
       {
        "w": "Asli",
-       "start": 1.48,
-       "end": 2.14
+       "start": 1.78,
+       "end": 2.1
       },
       {
        "w": "number",
-       "start": 2.14,
-       "end": 2.48
+       "start": 2.1,
+       "end": 2.44
       }
      ]
     },
     {
      "text": "Do sau ninyanve rupaye.",
-     "start": 2.7,
-     "end": 4.02,
+     "start": 2.54,
+     "end": 4.08,
      "words": [
       {
        "w": "Do",
-       "start": 2.7,
-       "end": 3.16
+       "start": 2.54,
+       "end": 2.98
       },
       {
        "w": "sau",
-       "start": 3.16,
+       "start": 2.98,
        "end": 3.16
       },
       {
        "w": "ninyanve",
        "start": 3.16,
-       "end": 3.72
+       "end": 3.7
       },
       {
        "w": "rupaye",
-       "start": 3.72,
-       "end": 4.02
+       "start": 3.7,
+       "end": 4.08
       }
      ]
     },
     {
      "text": "Upar se atharah percent GST.",
-     "start": 4.38,
-     "end": 6.18,
+     "start": 4.26,
+     "end": 6.16,
      "words": [
       {
        "w": "Upar",
-       "start": 4.38,
+       "start": 4.26,
        "end": 4.68
       },
       {
        "w": "se",
        "start": 4.68,
-       "end": 4.88
+       "end": 4.84
       },
       {
        "w": "atharah",
-       "start": 4.88,
-       "end": 5.3
+       "start": 4.84,
+       "end": 5.28
       },
       {
        "w": "percent",
-       "start": 5.3,
+       "start": 5.28,
        "end": 5.64
       },
       {
        "w": "GST",
-       "start": 5.64,
-       "end": 6.18
+       "start": 6.0,
+       "end": 6.16
       }
      ]
     },
     {
      "text": "Total, teen sau tirepan rupaye.",
-     "start": 6.18,
+     "start": 6.46,
      "end": 8.3,
      "words": [
       {
        "w": "Total",
-       "start": 6.18,
-       "end": 6.86
+       "start": 6.46,
+       "end": 6.82
       },
       {
        "w": "teen",
        "start": 7.04,
-       "end": 7.46
+       "end": 7.28
       },
       {
        "w": "sau",
-       "start": 7.46,
-       "end": 7.8
+       "start": 7.28,
+       "end": 7.48
       },
       {
        "w": "tirepan",
-       "start": 7.8,
-       "end": 7.92
+       "start": 7.48,
+       "end": 7.94
       },
       {
        "w": "rupaye",
-       "start": 7.92,
+       "start": 7.94,
        "end": 8.3
       }
      ]
     },
     {
      "text": "Yahin se, no-cost ka cost shuru.",
-     "start": 8.3,
-     "end": 10.84,
+     "start": 8.4,
+     "end": 10.74,
      "words": [
       {
        "w": "Yahin",
-       "start": 8.3,
-       "end": 8.88
+       "start": 8.4,
+       "end": 8.94
       },
       {
        "w": "se",
-       "start": 8.88,
-       "end": 9.26
+       "start": 8.94,
+       "end": 9.16
       },
       {
        "w": "no-cost",
-       "start": 9.26,
-       "end": 9.96
+       "start": 9.28,
+       "end": 9.92
       },
       {
        "w": "ka",
-       "start": 9.96,
+       "start": 9.92,
        "end": 10.08
       },
       {
        "w": "cost",
        "start": 10.08,
-       "end": 10.44
+       "end": 10.42
       },
       {
        "w": "shuru",
-       "start": 10.44,
-       "end": 10.84
+       "start": 10.42,
+       "end": 10.74
       }
      ]
     }
@@ -3405,37 +3405,37 @@
     {
      "text": "Par yeh toh chhota wala tha.",
      "start": 0.0,
-     "end": 1.54,
+     "end": 1.52,
      "words": [
       {
        "w": "Par",
        "start": 0.0,
-       "end": 0.16
+       "end": 0.18
       },
       {
        "w": "yeh",
-       "start": 0.16,
+       "start": 0.18,
        "end": 0.36
       },
       {
        "w": "toh",
        "start": 0.36,
-       "end": 0.66
+       "end": 0.54
       },
       {
        "w": "chhota",
-       "start": 0.66,
-       "end": 1.1
+       "start": 0.56,
+       "end": 1.08
       },
       {
        "w": "wala",
-       "start": 1.1,
-       "end": 1.34
+       "start": 1.08,
+       "end": 1.36
       },
       {
        "w": "tha",
-       "start": 1.34,
-       "end": 1.54
+       "start": 1.36,
+       "end": 1.52
       }
      ]
     }
@@ -3451,115 +3451,115 @@
     {
      "text": "Ab ek quick check.",
      "start": 0.0,
-     "end": 0.98,
+     "end": 0.96,
      "words": [
       {
        "w": "Ab",
        "start": 0.0,
-       "end": 0.14
+       "end": 0.2
       },
       {
        "w": "ek",
-       "start": 0.14,
-       "end": 0.28
+       "start": 0.2,
+       "end": 0.4
       },
       {
        "w": "quick",
-       "start": 0.28,
-       "end": 0.68
+       "start": 0.4,
+       "end": 0.64
       },
       {
        "w": "check",
-       "start": 0.68,
-       "end": 0.98
+       "start": 0.64,
+       "end": 0.96
       }
      ]
     },
     {
      "text": "Kabhi no-cost EMI li hai?",
-     "start": 0.98,
-     "end": 2.6,
+     "start": 1.08,
+     "end": 2.58,
      "words": [
       {
        "w": "Kabhi",
-       "start": 0.98,
-       "end": 1.38
+       "start": 1.08,
+       "end": 1.36
       },
       {
        "w": "no-cost",
-       "start": 1.38,
-       "end": 1.92
+       "start": 1.36,
+       "end": 1.9
       },
       {
        "w": "EMI",
-       "start": 1.92,
-       "end": 2.32
+       "start": 2.2,
+       "end": 2.3
       },
       {
        "w": "li",
-       "start": 2.32,
-       "end": 2.44
+       "start": 2.3,
+       "end": 2.4
       },
       {
        "w": "hai",
-       "start": 2.44,
-       "end": 2.6
+       "start": 2.4,
+       "end": 2.58
       }
      ]
     },
     {
      "text": "Toh video pause karo, apna card statement kholo, aur GST wali line dhoondho.",
-     "start": 2.8,
-     "end": 7.4,
+     "start": 2.72,
+     "end": 7.28,
      "words": [
       {
        "w": "Toh",
-       "start": 2.8,
-       "end": 2.94
+       "start": 2.72,
+       "end": 2.92
       },
       {
        "w": "video",
-       "start": 2.94,
-       "end": 3.26
+       "start": 2.92,
+       "end": 3.24
       },
       {
        "w": "pause",
-       "start": 3.26,
-       "end": 3.52
+       "start": 3.24,
+       "end": 3.56
       },
       {
        "w": "karo",
-       "start": 3.52,
-       "end": 3.82
+       "start": 3.56,
+       "end": 3.78
       },
       {
        "w": "apna",
-       "start": 3.98,
-       "end": 4.28
+       "start": 3.92,
+       "end": 4.24
       },
       {
        "w": "card",
-       "start": 4.28,
-       "end": 4.56
+       "start": 4.24,
+       "end": 4.52
       },
       {
        "w": "statement",
-       "start": 4.56,
-       "end": 4.78
+       "start": 4.52,
+       "end": 4.94
       },
       {
        "w": "kholo",
-       "start": 4.92,
-       "end": 5.32
+       "start": 4.94,
+       "end": 5.28
       },
       {
        "w": "aur",
-       "start": 5.54,
+       "start": 5.46,
        "end": 5.78
       },
       {
        "w": "GST",
-       "start": 5.78,
+       "start": 6.16,
        "end": 6.28
       },
       {
@@ -3570,12 +3570,12 @@
       {
        "w": "line",
        "start": 6.5,
-       "end": 6.84
+       "end": 6.8
       },
       {
        "w": "dhoondho",
-       "start": 6.84,
-       "end": 7.4
+       "start": 6.8,
+       "end": 7.28
       }
      ]
     }
@@ -3591,83 +3591,83 @@
     {
      "text": "Mili?",
      "start": 0.0,
-     "end": 0.36,
+     "end": 0.38,
      "words": [
       {
        "w": "Mili",
        "start": 0.0,
-       "end": 0.36
+       "end": 0.38
       }
      ]
     },
     {
      "text": "Chhoti si line, jispe aapne kabhi dhyan nahi diya? [whispering] Wahi hai charge number two.",
-     "start": 0.64,
+     "start": 0.54,
      "end": 5.58,
      "words": [
       {
        "w": "Chhoti",
-       "start": 0.64,
-       "end": 1.22
+       "start": 0.54,
+       "end": 1.08
       },
       {
        "w": "si",
-       "start": 1.22,
+       "start": 1.08,
        "end": 1.22
       },
       {
        "w": "line",
        "start": 1.22,
-       "end": 1.66
+       "end": 1.56
       },
       {
        "w": "jispe",
-       "start": 1.76,
-       "end": 2.02
+       "start": 1.7,
+       "end": 2.1
       },
       {
        "w": "aapne",
-       "start": 2.12,
-       "end": 2.42
+       "start": 2.1,
+       "end": 2.4
       },
       {
        "w": "kabhi",
-       "start": 2.42,
-       "end": 2.72
+       "start": 2.4,
+       "end": 2.68
       },
       {
        "w": "dhyan",
-       "start": 2.72,
-       "end": 2.94
+       "start": 2.68,
+       "end": 2.92
       },
       {
        "w": "nahi",
-       "start": 2.94,
+       "start": 2.92,
        "end": 3.1
       },
       {
        "w": "diya",
        "start": 3.1,
-       "end": 3.32
+       "end": 3.34
       },
       {
        "w": "Wahi",
-       "start": 3.64,
+       "start": 3.5,
        "end": 4.04
       },
       {
        "w": "hai",
        "start": 4.04,
-       "end": 4.28
+       "end": 4.3
       },
       {
        "w": "charge",
-       "start": 4.5,
-       "end": 4.9
+       "start": 4.4,
+       "end": 4.92
       },
       {
        "w": "number",
-       "start": 4.9,
+       "start": 4.92,
        "end": 5.26
       },
       {
@@ -3689,82 +3689,82 @@
     {
      "text": "Ek bank ke charges page pe likha hai, \"GST will be applicable on interest amount.\"",
      "start": 0.0,
-     "end": 4.42,
+     "end": 4.6,
      "words": [
       {
        "w": "Ek",
        "start": 0.0,
-       "end": 0.28
+       "end": 0.26
       },
       {
        "w": "bank",
-       "start": 0.28,
+       "start": 0.26,
        "end": 0.54
       },
       {
        "w": "ke",
        "start": 0.54,
-       "end": 0.68
+       "end": 0.64
       },
       {
        "w": "charges",
-       "start": 0.68,
-       "end": 1.04
+       "start": 0.64,
+       "end": 1.08
       },
       {
        "w": "page",
-       "start": 1.04,
+       "start": 1.08,
        "end": 1.28
       },
       {
        "w": "pe",
        "start": 1.28,
-       "end": 1.42
+       "end": 1.4
       },
       {
        "w": "likha",
-       "start": 1.42,
+       "start": 1.4,
        "end": 1.66
       },
       {
        "w": "hai",
        "start": 1.66,
-       "end": 1.84
+       "end": 1.82
       },
       {
        "w": "GST",
-       "start": 2.12,
-       "end": 2.62
+       "start": 2.6,
+       "end": 2.78
       },
       {
        "w": "will",
-       "start": 2.62,
-       "end": 2.88
+       "start": 2.78,
+       "end": 2.9
       },
       {
        "w": "be",
-       "start": 2.88,
-       "end": 3.02
+       "start": 2.9,
+       "end": 3.06
       },
       {
        "w": "applicable",
-       "start": 3.02,
-       "end": 3.5
+       "start": 3.06,
+       "end": 3.64
       },
       {
        "w": "on",
-       "start": 3.5,
-       "end": 3.82
+       "start": 3.64,
+       "end": 3.84
       },
       {
        "w": "interest",
-       "start": 3.82,
-       "end": 4.14
+       "start": 3.84,
+       "end": 4.28
       },
       {
        "w": "amount",
-       "start": 4.14,
-       "end": 4.42
+       "start": 4.28,
+       "end": 4.6
       }
      ]
     }
@@ -3780,97 +3780,97 @@
     {
      "text": "Interest amount pe!",
      "start": 0.0,
-     "end": 0.98,
+     "end": 1.02,
      "words": [
       {
        "w": "Interest",
        "start": 0.0,
-       "end": 0.52
+       "end": 0.5
       },
       {
        "w": "amount",
-       "start": 0.52,
-       "end": 0.84
+       "start": 0.5,
+       "end": 0.78
       },
       {
        "w": "pe",
-       "start": 0.84,
-       "end": 0.98
+       "start": 0.78,
+       "end": 1.02
       }
      ]
     },
     {
      "text": "Interest toh discount ne cover kar liya.",
-     "start": 0.98,
-     "end": 3.18,
+     "start": 1.3,
+     "end": 3.16,
      "words": [
       {
        "w": "Interest",
-       "start": 0.98,
-       "end": 1.8
+       "start": 1.3,
+       "end": 1.78
       },
       {
        "w": "toh",
-       "start": 1.8,
-       "end": 1.9
+       "start": 1.78,
+       "end": 1.86
       },
       {
        "w": "discount",
-       "start": 1.9,
-       "end": 2.38
+       "start": 1.86,
+       "end": 2.34
       },
       {
        "w": "ne",
-       "start": 2.38,
-       "end": 2.5
+       "start": 2.34,
+       "end": 2.46
       },
       {
        "w": "cover",
-       "start": 2.5,
-       "end": 2.72
+       "start": 2.46,
+       "end": 2.7
       },
       {
        "w": "kar",
-       "start": 2.72,
+       "start": 2.7,
        "end": 2.9
       },
       {
        "w": "liya",
        "start": 2.9,
-       "end": 3.18
+       "end": 3.16
       }
      ]
     },
     {
      "text": "Uska GST?",
-     "start": 3.18,
-     "end": 4.32,
+     "start": 3.26,
+     "end": 4.3,
      "words": [
       {
        "w": "Uska",
-       "start": 3.18,
-       "end": 3.72
+       "start": 3.26,
+       "end": 3.74
       },
       {
        "w": "GST",
-       "start": 3.72,
-       "end": 4.32
+       "start": 4.16,
+       "end": 4.3
       }
      ]
     },
     {
      "text": "Woh kisi ne cover nahi kiya.",
-     "start": 4.32,
+     "start": 4.4,
      "end": 5.84,
      "words": [
       {
        "w": "Woh",
-       "start": 4.32,
-       "end": 4.7
+       "start": 4.4,
+       "end": 4.72
       },
       {
        "w": "kisi",
-       "start": 4.7,
+       "start": 4.72,
        "end": 5.02
       },
       {
@@ -3907,48 +3907,48 @@
     {
      "text": "Aur yeh hai hamara chautha character.",
      "start": 0.0,
-     "end": 1.96,
+     "end": 1.92,
      "words": [
       {
        "w": "Aur",
        "start": 0.0,
-       "end": 0.26
+       "end": 0.24
       },
       {
        "w": "yeh",
-       "start": 0.26,
-       "end": 0.48
+       "start": 0.24,
+       "end": 0.46
       },
       {
        "w": "hai",
-       "start": 0.48,
-       "end": 0.66
+       "start": 0.46,
+       "end": 0.6
       },
       {
        "w": "hamara",
-       "start": 0.66,
-       "end": 1.06
+       "start": 0.6,
+       "end": 1.04
       },
       {
        "w": "chautha",
-       "start": 1.06,
-       "end": 1.44
+       "start": 1.04,
+       "end": 1.42
       },
       {
        "w": "character",
-       "start": 1.44,
-       "end": 1.96
+       "start": 1.42,
+       "end": 1.92
       }
      ]
     },
     {
      "text": "Government.",
-     "start": 1.96,
+     "start": 2.48,
      "end": 2.96,
      "words": [
       {
        "w": "Government",
-       "start": 1.96,
+       "start": 2.48,
        "end": 2.96
       }
      ]
@@ -3965,7 +3965,7 @@
     {
      "text": "Rahul ne socha, interest zero, toh tax bhi zero.",
      "start": 0.0,
-     "end": 3.42,
+     "end": 3.34,
      "words": [
       {
        "w": "Rahul",
@@ -3975,58 +3975,58 @@
       {
        "w": "ne",
        "start": 0.44,
-       "end": 0.6
+       "end": 0.56
       },
       {
        "w": "socha",
-       "start": 0.6,
-       "end": 0.98
+       "start": 0.56,
+       "end": 1.02
       },
       {
        "w": "interest",
-       "start": 0.98,
+       "start": 1.1,
        "end": 1.74
       },
       {
        "w": "zero",
        "start": 1.74,
-       "end": 2.18
+       "end": 2.14
       },
       {
        "w": "toh",
-       "start": 2.18,
+       "start": 2.26,
        "end": 2.48
       },
       {
        "w": "tax",
        "start": 2.48,
-       "end": 2.84
+       "end": 2.8
       },
       {
        "w": "bhi",
-       "start": 2.84,
-       "end": 2.98
+       "start": 2.8,
+       "end": 3.0
       },
       {
        "w": "zero",
-       "start": 2.98,
-       "end": 3.42
+       "start": 3.0,
+       "end": 3.34
       }
      ]
     },
     {
      "text": "Lekin bank ne interest lagaya tha.",
-     "start": 3.42,
-     "end": 5.56,
+     "start": 3.56,
+     "end": 5.76,
      "words": [
       {
        "w": "Lekin",
-       "start": 3.42,
-       "end": 4.04
+       "start": 3.56,
+       "end": 3.98
       },
       {
        "w": "bank",
-       "start": 4.04,
+       "start": 3.98,
        "end": 4.4
       },
       {
@@ -4037,28 +4037,28 @@
       {
        "w": "interest",
        "start": 4.56,
-       "end": 4.92
+       "end": 4.94
       },
       {
        "w": "lagaya",
-       "start": 4.92,
-       "end": 5.18
+       "start": 4.94,
+       "end": 5.32
       },
       {
        "w": "tha",
        "start": 5.32,
-       "end": 5.56
+       "end": 5.76
       }
      ]
     },
     {
      "text": "Chaar hazaar chaar sau bees ka atharah percent, saat sau chhiyanve rupaye.",
-     "start": 5.56,
-     "end": 9.98,
+     "start": 5.76,
+     "end": 10.08,
      "words": [
       {
        "w": "Chaar",
-       "start": 5.56,
+       "start": 5.76,
        "end": 6.08
       },
       {
@@ -4074,11 +4074,11 @@
       {
        "w": "sau",
        "start": 6.76,
-       "end": 6.92
+       "end": 6.96
       },
       {
        "w": "bees",
-       "start": 6.92,
+       "start": 6.96,
        "end": 7.28
       },
       {
@@ -4094,11 +4094,11 @@
       {
        "w": "percent",
        "start": 7.86,
-       "end": 8.38
+       "end": 8.32
       },
       {
        "w": "saat",
-       "start": 8.52,
+       "start": 8.62,
        "end": 8.92
       },
       {
@@ -4109,12 +4109,12 @@
       {
        "w": "chhiyanve",
        "start": 9.12,
-       "end": 9.7
+       "end": 9.68
       },
       {
        "w": "rupaye",
-       "start": 9.7,
-       "end": 9.98
+       "start": 9.68,
+       "end": 10.08
       }
      ]
     }
@@ -4130,37 +4130,37 @@
     {
      "text": "[excited] Yeh raha aapka saat sau chhiyanve!",
      "start": 0.0,
-     "end": 2.54,
+     "end": 2.5,
      "words": [
       {
        "w": "Yeh",
        "start": 0.0,
-       "end": 0.28
+       "end": 0.24
       },
       {
        "w": "raha",
-       "start": 0.28,
-       "end": 0.58
+       "start": 0.24,
+       "end": 0.56
       },
       {
        "w": "aapka",
-       "start": 0.58,
-       "end": 1.2
+       "start": 0.62,
+       "end": 1.22
       },
       {
        "w": "saat",
-       "start": 1.2,
-       "end": 1.74
+       "start": 1.3,
+       "end": 1.7
       },
       {
        "w": "sau",
-       "start": 1.74,
+       "start": 1.7,
        "end": 1.9
       },
       {
        "w": "chhiyanve",
        "start": 1.9,
-       "end": 2.54
+       "end": 2.5
       }
      ]
     }
@@ -4176,7 +4176,7 @@
     {
      "text": "Aur yeh ek saath nahi aata, isliye dikhta nahi.",
      "start": 0.0,
-     "end": 2.8,
+     "end": 2.56,
      "words": [
       {
        "w": "Aur",
@@ -4186,161 +4186,161 @@
       {
        "w": "yeh",
        "start": 0.16,
-       "end": 0.36
+       "end": 0.34
       },
       {
        "w": "ek",
-       "start": 0.36,
-       "end": 0.6
+       "start": 0.34,
+       "end": 0.58
       },
       {
        "w": "saath",
-       "start": 0.6,
+       "start": 0.58,
        "end": 0.84
       },
       {
        "w": "nahi",
        "start": 0.84,
-       "end": 1.1
+       "end": 1.08
       },
       {
        "w": "aata",
-       "start": 1.1,
-       "end": 1.44
+       "start": 1.08,
+       "end": 1.38
       },
       {
        "w": "isliye",
-       "start": 1.44,
-       "end": 1.94
+       "start": 1.52,
+       "end": 1.88
       },
       {
        "w": "dikhta",
-       "start": 1.94,
-       "end": 2.3
+       "start": 1.88,
+       "end": 2.28
       },
       {
        "w": "nahi",
-       "start": 2.3,
-       "end": 2.8
+       "start": 2.28,
+       "end": 2.56
       }
      ]
     },
     {
      "text": "Pehle mahine do sau pachees.",
-     "start": 2.8,
-     "end": 4.58,
+     "start": 2.7,
+     "end": 4.4,
      "words": [
       {
        "w": "Pehle",
-       "start": 2.8,
+       "start": 2.7,
        "end": 3.16
       },
       {
        "w": "mahine",
        "start": 3.16,
-       "end": 3.56
+       "end": 3.5
       },
       {
        "w": "do",
-       "start": 3.56,
-       "end": 3.779
+       "start": 3.5,
+       "end": 3.78
       },
       {
        "w": "sau",
-       "start": 3.779,
-       "end": 3.997
+       "start": 3.78,
+       "end": 3.9
       },
       {
        "w": "pachees",
-       "start": 3.997,
-       "end": 4.58
+       "start": 3.9,
+       "end": 4.4
       }
      ]
     },
     {
      "text": "Phir ek sau navasi.",
-     "start": 4.58,
-     "end": 5.76,
+     "start": 4.68,
+     "end": 5.74,
      "words": [
       {
        "w": "Phir",
-       "start": 4.58,
+       "start": 4.68,
        "end": 4.88
       },
       {
        "w": "ek",
        "start": 4.88,
-       "end": 5.12
+       "end": 5.14
       },
       {
        "w": "sau",
-       "start": 5.12,
-       "end": 5.28
+       "start": 5.14,
+       "end": 5.3
       },
       {
        "w": "navasi",
-       "start": 5.28,
-       "end": 5.76
+       "start": 5.3,
+       "end": 5.74
       }
      ]
     },
     {
      "text": "Phir aur kam.",
      "start": 6.0,
-     "end": 6.76,
+     "end": 6.98,
      "words": [
       {
        "w": "Phir",
        "start": 6.0,
-       "end": 6.22
+       "end": 6.2
       },
       {
        "w": "aur",
-       "start": 6.22,
-       "end": 6.52
+       "start": 6.2,
+       "end": 6.5
       },
       {
        "w": "kam",
-       "start": 6.52,
-       "end": 6.76
+       "start": 6.5,
+       "end": 6.98
       }
      ]
     },
     {
      "text": "Chhathe mahine, sirf untaalis.",
-     "start": 6.76,
-     "end": 9.1,
+     "start": 6.98,
+     "end": 9.76,
      "words": [
       {
        "w": "Chhathe",
-       "start": 6.76,
+       "start": 6.98,
        "end": 7.38
       },
       {
        "w": "mahine",
        "start": 7.38,
-       "end": 7.84
+       "end": 7.8
       },
       {
        "w": "sirf",
-       "start": 7.84,
-       "end": 8.32
+       "start": 7.8,
+       "end": 8.28
       },
       {
        "w": "untaalis",
-       "start": 8.32,
-       "end": 9.1
+       "start": 8.28,
+       "end": 9.76
       }
      ]
     },
     {
      "text": "Chhe chhoti lines, aur aap kabhi poochte hi nahi.",
-     "start": 9.1,
-     "end": 12.82,
+     "start": 9.76,
+     "end": 12.74,
      "words": [
       {
        "w": "Chhe",
-       "start": 9.1,
+       "start": 9.76,
        "end": 10.24
       },
       {
@@ -4351,37 +4351,37 @@
       {
        "w": "lines",
        "start": 10.66,
-       "end": 11.12
+       "end": 11.08
       },
       {
        "w": "aur",
-       "start": 11.12,
+       "start": 11.22,
        "end": 11.48
       },
       {
        "w": "aap",
        "start": 11.48,
-       "end": 11.66
+       "end": 11.64
       },
       {
        "w": "kabhi",
-       "start": 11.66,
-       "end": 12.0
+       "start": 11.64,
+       "end": 11.96
       },
       {
        "w": "poochte",
-       "start": 12.0,
-       "end": 12.38
+       "start": 11.96,
+       "end": 12.36
       },
       {
        "w": "hi",
-       "start": 12.38,
-       "end": 12.5
+       "start": 12.36,
+       "end": 12.48
       },
       {
        "w": "nahi",
-       "start": 12.5,
-       "end": 12.82
+       "start": 12.48,
+       "end": 12.74
       }
      ]
     }
@@ -4397,113 +4397,113 @@
     {
      "text": "Ab Counter.",
      "start": 0.0,
-     "end": 0.78,
+     "end": 0.74,
      "words": [
       {
        "w": "Ab",
        "start": 0.0,
-       "end": 0.24
+       "end": 0.22
       },
       {
        "w": "Counter",
-       "start": 0.24,
-       "end": 0.78
+       "start": 0.22,
+       "end": 0.74
       }
      ]
     },
     {
      "text": "RBI ka aaj ka rule kehta hai, interest wali EMI ko zero-interest ya no-cost bolkar chhupaya nahi ja sakta.",
-     "start": 1.02,
+     "start": 1.46,
      "end": 8.04,
      "words": [
       {
        "w": "RBI",
-       "start": 1.02,
-       "end": 1.48
+       "start": 1.46,
+       "end": 1.58
       },
       {
        "w": "ka",
-       "start": 1.48,
-       "end": 1.8
+       "start": 1.58,
+       "end": 1.76
       },
       {
        "w": "aaj",
-       "start": 1.8,
-       "end": 1.8
+       "start": 1.76,
+       "end": 2.04
       },
       {
        "w": "ka",
-       "start": 1.8,
-       "end": 2.2
+       "start": 2.04,
+       "end": 2.22
       },
       {
        "w": "rule",
-       "start": 2.2,
-       "end": 2.4
+       "start": 2.22,
+       "end": 2.38
       },
       {
        "w": "kehta",
-       "start": 2.4,
-       "end": 2.74
+       "start": 2.38,
+       "end": 2.72
       },
       {
        "w": "hai",
-       "start": 2.74,
-       "end": 3.1
+       "start": 2.72,
+       "end": 2.92
       },
       {
        "w": "interest",
-       "start": 3.2,
-       "end": 3.72
+       "start": 3.18,
+       "end": 3.7
       },
       {
        "w": "wali",
-       "start": 3.72,
-       "end": 3.98
+       "start": 3.7,
+       "end": 3.96
       },
       {
        "w": "EMI",
-       "start": 3.98,
-       "end": 4.42
+       "start": 4.32,
+       "end": 4.48
       },
       {
        "w": "ko",
-       "start": 4.42,
-       "end": 4.68
+       "start": 4.48,
+       "end": 4.64
       },
       {
        "w": "zero-interest",
-       "start": 4.68,
-       "end": 5.48
+       "start": 4.64,
+       "end": 5.46
       },
       {
        "w": "ya",
-       "start": 5.48,
-       "end": 5.64
+       "start": 5.46,
+       "end": 5.68
       },
       {
        "w": "no-cost",
-       "start": 5.64,
-       "end": 6.28
+       "start": 5.68,
+       "end": 6.26
       },
       {
        "w": "bolkar",
-       "start": 6.28,
+       "start": 6.26,
        "end": 6.72
       },
       {
        "w": "chhupaya",
-       "start": 6.72,
-       "end": 7.36
+       "start": 6.9,
+       "end": 7.32
       },
       {
        "w": "nahi",
-       "start": 7.36,
-       "end": 7.56
+       "start": 7.32,
+       "end": 7.54
       },
       {
        "w": "ja",
-       "start": 7.56,
+       "start": 7.54,
        "end": 7.7
       },
       {
@@ -4524,17 +4524,17 @@
    "sentences": [
     {
      "text": "EMI mein convert karne se pehle, card company ko teen cheezein saaf dikhani hain.",
-     "start": 0.0,
-     "end": 4.76,
+     "start": 0.32,
+     "end": 5.04,
      "words": [
       {
        "w": "EMI",
-       "start": 0.0,
-       "end": 0.44
+       "start": 0.32,
+       "end": 0.48
       },
       {
        "w": "mein",
-       "start": 0.44,
+       "start": 0.48,
        "end": 0.68
       },
       {
@@ -4545,121 +4545,121 @@
       {
        "w": "karne",
        "start": 1.06,
-       "end": 1.38
+       "end": 1.36
       },
       {
        "w": "se",
-       "start": 1.38,
-       "end": 1.56
+       "start": 1.36,
+       "end": 1.52
       },
       {
        "w": "pehle",
-       "start": 1.56,
-       "end": 1.98
+       "start": 1.52,
+       "end": 1.96
       },
       {
        "w": "card",
-       "start": 2.2,
+       "start": 2.04,
        "end": 2.48
       },
       {
        "w": "company",
        "start": 2.48,
-       "end": 2.9
+       "end": 2.88
       },
       {
        "w": "ko",
-       "start": 2.9,
-       "end": 3.06
+       "start": 2.88,
+       "end": 3.08
       },
       {
        "w": "teen",
-       "start": 3.06,
-       "end": 3.48
+       "start": 3.08,
+       "end": 3.44
       },
       {
        "w": "cheezein",
-       "start": 3.48,
-       "end": 3.82
+       "start": 3.44,
+       "end": 3.92
       },
       {
        "w": "saaf",
-       "start": 3.82,
-       "end": 4.18
+       "start": 3.92,
+       "end": 4.2
       },
       {
        "w": "dikhani",
-       "start": 4.18,
-       "end": 4.64
+       "start": 4.2,
+       "end": 4.62
       },
       {
        "w": "hain",
-       "start": 4.64,
-       "end": 4.76
+       "start": 4.62,
+       "end": 5.04
       }
      ]
     },
     {
      "text": "Principal, interest, aur discount.",
-     "start": 5.08,
-     "end": 7.58,
+     "start": 5.04,
+     "end": 7.54,
      "words": [
       {
        "w": "Principal",
-       "start": 5.08,
-       "end": 5.64
+       "start": 5.04,
+       "end": 5.62
       },
       {
        "w": "interest",
-       "start": 5.98,
-       "end": 6.66
+       "start": 5.86,
+       "end": 6.56
       },
       {
        "w": "aur",
-       "start": 6.66,
+       "start": 6.68,
        "end": 6.94
       },
       {
        "w": "discount",
        "start": 6.94,
-       "end": 7.58
+       "end": 7.54
       }
      ]
     },
     {
      "text": "Aur bill mein bhi, alag se.",
-     "start": 7.78,
-     "end": 9.28,
+     "start": 7.64,
+     "end": 9.26,
      "words": [
       {
        "w": "Aur",
-       "start": 7.78,
-       "end": 7.94
+       "start": 7.64,
+       "end": 7.96
       },
       {
        "w": "bill",
-       "start": 7.94,
+       "start": 7.96,
        "end": 8.2
       },
       {
        "w": "mein",
        "start": 8.2,
-       "end": 8.44
+       "end": 8.4
       },
       {
        "w": "bhi",
-       "start": 8.44,
-       "end": 8.7
+       "start": 8.4,
+       "end": 8.58
       },
       {
        "w": "alag",
-       "start": 8.7,
+       "start": 8.86,
        "end": 9.06
       },
       {
        "w": "se",
        "start": 9.06,
-       "end": 9.28
+       "end": 9.26
       }
      ]
     }
@@ -4675,42 +4675,42 @@
     {
      "text": "Yaani yeh number maangna aapka right hai.",
      "start": 0.0,
-     "end": 2.44,
+     "end": 2.42,
      "words": [
       {
        "w": "Yaani",
        "start": 0.0,
-       "end": 0.36
+       "end": 0.34
       },
       {
        "w": "yeh",
-       "start": 0.36,
-       "end": 0.5
+       "start": 0.34,
+       "end": 0.52
       },
       {
        "w": "number",
-       "start": 0.5,
-       "end": 0.88
+       "start": 0.52,
+       "end": 0.86
       },
       {
        "w": "maangna",
-       "start": 0.88,
-       "end": 1.36
+       "start": 0.86,
+       "end": 1.32
       },
       {
        "w": "aapka",
-       "start": 1.36,
-       "end": 1.88
+       "start": 1.32,
+       "end": 1.9
       },
       {
        "w": "right",
-       "start": 1.88,
-       "end": 2.3
+       "start": 1.9,
+       "end": 2.26
       },
       {
        "w": "hai",
-       "start": 2.3,
-       "end": 2.44
+       "start": 2.26,
+       "end": 2.42
       }
      ]
     }
@@ -4736,54 +4736,54 @@
       {
        "w": "charge",
        "start": 0.2,
-       "end": 0.58
+       "end": 0.6
       },
       {
        "w": "number",
-       "start": 0.58,
-       "end": 0.98
+       "start": 0.6,
+       "end": 0.96
       },
       {
        "w": "three",
-       "start": 0.98,
+       "start": 0.96,
        "end": 1.32
       }
      ]
     },
     {
      "text": "Sabse bada, aur sabse chhupa hua.",
-     "start": 1.32,
-     "end": 4.059,
+     "start": 1.46,
+     "end": 3.92,
      "words": [
       {
        "w": "Sabse",
-       "start": 1.32,
-       "end": 2.1
+       "start": 1.46,
+       "end": 2.12
       },
       {
        "w": "bada",
-       "start": 2.1,
-       "end": 2.7
+       "start": 2.12,
+       "end": 2.52
       },
       {
        "w": "aur",
-       "start": 2.7,
+       "start": 2.6,
        "end": 2.84
       },
       {
        "w": "sabse",
-       "start": 2.92,
-       "end": 3.22
+       "start": 2.84,
+       "end": 3.26
       },
       {
        "w": "chhupa",
-       "start": 3.22,
+       "start": 3.26,
        "end": 3.64
       },
       {
        "w": "hua",
        "start": 3.64,
-       "end": 4.059
+       "end": 3.92
       }
      ]
     }
@@ -4799,101 +4799,101 @@
     {
      "text": "Do mahine baad bonus aaya.",
      "start": 0.0,
-     "end": 1.84,
+     "end": 1.62,
      "words": [
       {
        "w": "Do",
        "start": 0.0,
-       "end": 0.3
+       "end": 0.28
       },
       {
        "w": "mahine",
-       "start": 0.3,
+       "start": 0.28,
        "end": 0.7
       },
       {
        "w": "baad",
        "start": 0.7,
-       "end": 0.96
+       "end": 0.94
       },
       {
        "w": "bonus",
-       "start": 0.96,
-       "end": 1.84
+       "start": 0.94,
+       "end": 1.36
       },
       {
        "w": "aaya",
-       "start": 1.84,
-       "end": 1.84
+       "start": 1.36,
+       "end": 1.62
       }
      ]
     },
     {
      "text": "Aapne socha, EMI band karo, khatam karo.",
-     "start": 1.84,
-     "end": 4.66,
+     "start": 1.74,
+     "end": 4.56,
      "words": [
       {
        "w": "Aapne",
-       "start": 1.84,
-       "end": 2.24
+       "start": 1.74,
+       "end": 2.22
       },
       {
        "w": "socha",
-       "start": 2.24,
+       "start": 2.22,
        "end": 2.62
       },
       {
        "w": "EMI",
-       "start": 2.62,
+       "start": 3.06,
        "end": 3.2
       },
       {
        "w": "band",
        "start": 3.2,
-       "end": 3.5
+       "end": 3.46
       },
       {
        "w": "karo",
-       "start": 3.5,
-       "end": 3.78
+       "start": 3.46,
+       "end": 3.74
       },
       {
        "w": "khatam",
-       "start": 3.78,
+       "start": 3.92,
        "end": 4.26
       },
       {
        "w": "karo",
        "start": 4.26,
-       "end": 4.66
+       "end": 4.56
       }
      ]
     },
     {
      "text": "Achhi aadat hai na?",
-     "start": 4.66,
-     "end": 5.76,
+     "start": 4.72,
+     "end": 5.78,
      "words": [
       {
        "w": "Achhi",
-       "start": 4.66,
-       "end": 5.24
+       "start": 4.72,
+       "end": 5.2
       },
       {
        "w": "aadat",
-       "start": 5.24,
+       "start": 5.2,
        "end": 5.5
       },
       {
        "w": "hai",
        "start": 5.5,
-       "end": 5.64
+       "end": 5.62
       },
       {
        "w": "na",
-       "start": 5.64,
-       "end": 5.76
+       "start": 5.62,
+       "end": 5.78
       }
      ]
     }
@@ -4909,76 +4909,76 @@
     {
      "text": "Ek bank ke page pe merchant EMI jaldi band karne ka charge hai, bache hue principal ka teen percent.",
      "start": 0.0,
-     "end": 6.78,
+     "end": 6.84,
      "words": [
       {
        "w": "Ek",
        "start": 0.0,
-       "end": 0.88
+       "end": 0.86
       },
       {
        "w": "bank",
-       "start": 0.88,
-       "end": 1.26
+       "start": 0.86,
+       "end": 1.16
       },
       {
        "w": "ke",
-       "start": 1.26,
+       "start": 1.16,
        "end": 1.26
       },
       {
        "w": "page",
        "start": 1.26,
-       "end": 1.52
+       "end": 1.5
       },
       {
        "w": "pe",
-       "start": 1.52,
-       "end": 1.74
+       "start": 1.5,
+       "end": 1.7
       },
       {
        "w": "merchant",
-       "start": 1.74,
+       "start": 1.88,
        "end": 2.46
       },
       {
        "w": "EMI",
-       "start": 2.46,
-       "end": 2.9
+       "start": 2.8,
+       "end": 2.94
       },
       {
        "w": "jaldi",
-       "start": 2.9,
-       "end": 3.34
+       "start": 2.94,
+       "end": 3.32
       },
       {
        "w": "band",
-       "start": 3.34,
-       "end": 3.56
+       "start": 3.32,
+       "end": 3.54
       },
       {
        "w": "karne",
-       "start": 3.56,
-       "end": 3.94
+       "start": 3.54,
+       "end": 3.8
       },
       {
        "w": "ka",
-       "start": 3.94,
-       "end": 3.94
+       "start": 3.8,
+       "end": 3.9
       },
       {
        "w": "charge",
-       "start": 3.94,
-       "end": 4.26
+       "start": 3.9,
+       "end": 4.28
       },
       {
        "w": "hai",
-       "start": 4.26,
-       "end": 4.42
+       "start": 4.28,
+       "end": 4.38
       },
       {
        "w": "bache",
-       "start": 4.72,
+       "start": 4.68,
        "end": 5.04
       },
       {
@@ -4994,34 +4994,34 @@
       {
        "w": "ka",
        "start": 5.76,
-       "end": 6.0
+       "end": 5.98
       },
       {
        "w": "teen",
-       "start": 6.0,
-       "end": 6.36
+       "start": 5.98,
+       "end": 6.32
       },
       {
        "w": "percent",
-       "start": 6.36,
-       "end": 6.78
+       "start": 6.32,
+       "end": 6.84
       }
      ]
     },
     {
      "text": "Plus GST.",
-     "start": 6.78,
-     "end": 7.96,
+     "start": 6.84,
+     "end": 7.94,
      "words": [
       {
        "w": "Plus",
-       "start": 6.78,
+       "start": 6.84,
        "end": 7.28
       },
       {
        "w": "GST",
-       "start": 7.28,
-       "end": 7.96
+       "start": 7.76,
+       "end": 7.94
       }
      ]
     }
@@ -5037,150 +5037,150 @@
     {
      "text": "Do EMI ke baad saadhe sadsath hazaar baaki hain.",
      "start": 0.0,
-     "end": 3.02,
+     "end": 3.06,
      "words": [
       {
        "w": "Do",
        "start": 0.0,
-       "end": 0.28
+       "end": 0.3
       },
       {
        "w": "EMI",
-       "start": 0.28,
-       "end": 0.64
+       "start": 0.56,
+       "end": 0.68
       },
       {
        "w": "ke",
-       "start": 0.64,
-       "end": 0.84
+       "start": 0.68,
+       "end": 0.82
       },
       {
        "w": "baad",
-       "start": 0.84,
-       "end": 1.16
+       "start": 0.82,
+       "end": 1.14
       },
       {
        "w": "saadhe",
-       "start": 1.16,
-       "end": 1.62
+       "start": 1.32,
+       "end": 1.64
       },
       {
        "w": "sadsath",
-       "start": 1.62,
-       "end": 2.1
+       "start": 1.64,
+       "end": 2.08
       },
       {
        "w": "hazaar",
-       "start": 2.1,
-       "end": 2.42
+       "start": 2.08,
+       "end": 2.4
       },
       {
        "w": "baaki",
-       "start": 2.42,
+       "start": 2.4,
        "end": 2.72
       },
       {
        "w": "hain",
        "start": 2.72,
-       "end": 3.02
+       "end": 3.06
       }
      ]
     },
     {
      "text": "Toh charge? [shocked] Do hazaar teen sau navasi rupaye!",
-     "start": 3.02,
-     "end": 5.7,
+     "start": 3.06,
+     "end": 5.74,
      "words": [
       {
        "w": "Toh",
-       "start": 3.02,
+       "start": 3.06,
        "end": 3.16
       },
       {
        "w": "charge",
        "start": 3.16,
-       "end": 3.62
+       "end": 3.6
       },
       {
        "w": "Do",
-       "start": 3.62,
-       "end": 3.833
+       "start": 3.7,
+       "end": 4.14
       },
       {
        "w": "hazaar",
-       "start": 3.833,
-       "end": 4.258
+       "start": 4.14,
+       "end": 4.56
       },
       {
        "w": "teen",
-       "start": 4.258,
-       "end": 4.542
+       "start": 4.56,
+       "end": 4.82
       },
       {
        "w": "sau",
-       "start": 4.542,
-       "end": 4.755
+       "start": 4.82,
+       "end": 4.98
       },
       {
        "w": "navasi",
-       "start": 4.755,
-       "end": 5.18
+       "start": 4.98,
+       "end": 5.4
       },
       {
        "w": "rupaye",
-       "start": 5.18,
-       "end": 5.7
+       "start": 5.4,
+       "end": 5.74
       }
      ]
     },
     {
      "text": "Pehle do charges jod do, tab bhi yeh unke double se zyada hai.",
-     "start": 5.7,
-     "end": 9.22,
+     "start": 5.84,
+     "end": 9.2,
      "words": [
       {
        "w": "Pehle",
-       "start": 5.7,
-       "end": 6.3
+       "start": 5.84,
+       "end": 6.32
       },
       {
        "w": "do",
-       "start": 6.3,
-       "end": 6.5
+       "start": 6.32,
+       "end": 6.52
       },
       {
        "w": "charges",
-       "start": 6.5,
+       "start": 6.52,
        "end": 6.94
       },
       {
        "w": "jod",
        "start": 6.94,
-       "end": 7.16
+       "end": 7.22
       },
       {
        "w": "do",
-       "start": 7.16,
+       "start": 7.22,
        "end": 7.34
       },
       {
        "w": "tab",
-       "start": 7.34,
-       "end": 7.74
+       "start": 7.52,
+       "end": 7.76
       },
       {
        "w": "bhi",
-       "start": 7.74,
-       "end": 7.88
+       "start": 7.76,
+       "end": 7.86
       },
       {
        "w": "yeh",
-       "start": 7.88,
-       "end": 8.02
+       "start": 7.86,
+       "end": 8.0
       },
       {
        "w": "unke",
-       "start": 8.02,
+       "start": 8.0,
        "end": 8.28
       },
       {
@@ -5196,12 +5196,12 @@
       {
        "w": "zyada",
        "start": 8.76,
-       "end": 9.08
+       "end": 9.06
       },
       {
        "w": "hai",
-       "start": 9.08,
-       "end": 9.22
+       "start": 9.06,
+       "end": 9.2
       }
      ]
     }
@@ -5217,16 +5217,16 @@
     {
      "text": "Ab fair baat bhi sun lo.",
      "start": 0.0,
-     "end": 1.28,
+     "end": 1.54,
      "words": [
       {
        "w": "Ab",
        "start": 0.0,
-       "end": 0.22
+       "end": 0.2
       },
       {
        "w": "fair",
-       "start": 0.22,
+       "start": 0.2,
        "end": 0.52
       },
       {
@@ -5242,12 +5242,12 @@
       {
        "w": "sun",
        "start": 0.9,
-       "end": 1.16
+       "end": 1.12
       },
       {
        "w": "lo",
-       "start": 1.16,
-       "end": 1.28
+       "start": 1.12,
+       "end": 1.54
       }
      ]
     },
@@ -5264,21 +5264,21 @@
       {
        "w": "band",
        "start": 1.96,
-       "end": 2.22
+       "end": 2.18
       },
       {
        "w": "karne",
-       "start": 2.22,
-       "end": 2.52
+       "start": 2.18,
+       "end": 2.5
       },
       {
        "w": "se",
-       "start": 2.52,
-       "end": 2.78
+       "start": 2.5,
+       "end": 2.72
       },
       {
        "w": "aage",
-       "start": 2.78,
+       "start": 2.72,
        "end": 3.06
       },
       {
@@ -5289,46 +5289,46 @@
       {
        "w": "interest",
        "start": 3.2,
-       "end": 3.72
+       "end": 3.68
       },
       {
        "w": "aur",
-       "start": 3.72,
-       "end": 3.96
+       "start": 3.68,
+       "end": 3.94
       },
       {
        "w": "GST",
-       "start": 3.96,
-       "end": 4.46
+       "start": 4.34,
+       "end": 4.44
       },
       {
        "w": "ruk",
-       "start": 4.46,
-       "end": 4.66
+       "start": 4.44,
+       "end": 4.64
       },
       {
        "w": "jaaye",
-       "start": 4.66,
-       "end": 4.94
+       "start": 4.64,
+       "end": 4.9
       },
       {
        "w": "toh",
-       "start": 5.1,
-       "end": 5.32
+       "start": 5.04,
+       "end": 5.3
       },
       {
        "w": "dhai",
-       "start": 5.32,
-       "end": 5.62
+       "start": 5.3,
+       "end": 5.6
       },
       {
        "w": "hazaar",
-       "start": 5.62,
-       "end": 5.94
+       "start": 5.6,
+       "end": 5.92
       },
       {
        "w": "bachte",
-       "start": 5.94,
+       "start": 5.92,
        "end": 6.26
       },
       {
@@ -5341,7 +5341,7 @@
     {
      "text": "Yaani dhai hazaar bachane ke liye, lagbhag utna hi charge.",
      "start": 6.7,
-     "end": 10.08,
+     "end": 10.06,
      "words": [
       {
        "w": "Yaani",
@@ -5351,16 +5351,16 @@
       {
        "w": "dhai",
        "start": 6.96,
-       "end": 7.36
+       "end": 7.34
       },
       {
        "w": "hazaar",
-       "start": 7.36,
-       "end": 7.68
+       "start": 7.34,
+       "end": 7.66
       },
       {
        "w": "bachane",
-       "start": 7.68,
+       "start": 7.66,
        "end": 8.08
       },
       {
@@ -5371,61 +5371,61 @@
       {
        "w": "liye",
        "start": 8.24,
-       "end": 8.68
+       "end": 8.42
       },
       {
        "w": "lagbhag",
-       "start": 8.68,
-       "end": 9.18
+       "start": 8.66,
+       "end": 9.14
       },
       {
        "w": "utna",
-       "start": 9.18,
+       "start": 9.14,
        "end": 9.54
       },
       {
        "w": "hi",
        "start": 9.54,
-       "end": 9.68
+       "end": 9.66
       },
       {
        "w": "charge",
-       "start": 9.68,
-       "end": 10.08
+       "start": 9.66,
+       "end": 10.06
       }
      ]
     },
     {
      "text": "Fayda?",
-     "start": 10.24,
-     "end": 11.3,
+     "start": 10.74,
+     "end": 11.26,
      "words": [
       {
        "w": "Fayda",
-       "start": 10.24,
-       "end": 11.3
+       "start": 10.74,
+       "end": 11.26
       }
      ]
     },
     {
      "text": "Chai ke paise.",
-     "start": 11.3,
-     "end": 12.4,
+     "start": 11.34,
+     "end": 12.3,
      "words": [
       {
        "w": "Chai",
-       "start": 11.3,
-       "end": 11.78
+       "start": 11.34,
+       "end": 11.76
       },
       {
        "w": "ke",
-       "start": 11.78,
+       "start": 11.76,
        "end": 11.94
       },
       {
        "w": "paise",
        "start": 11.94,
-       "end": 12.4
+       "end": 12.3
       }
      ]
     }
@@ -5441,16 +5441,16 @@
     {
      "text": "Toh is zero se fayda kiska hai?",
      "start": 0.0,
-     "end": 2.04,
+     "end": 2.06,
      "words": [
       {
        "w": "Toh",
        "start": 0.0,
-       "end": 0.18
+       "end": 0.14
       },
       {
        "w": "is",
-       "start": 0.18,
+       "start": 0.14,
        "end": 0.34
       },
       {
@@ -5461,22 +5461,22 @@
       {
        "w": "se",
        "start": 0.68,
-       "end": 1.04
+       "end": 0.94
       },
       {
        "w": "fayda",
-       "start": 1.04,
-       "end": 1.58
+       "start": 1.0,
+       "end": 1.54
       },
       {
        "w": "kiska",
-       "start": 1.58,
-       "end": 1.92
+       "start": 1.54,
+       "end": 1.9
       },
       {
        "w": "hai",
-       "start": 1.92,
-       "end": 2.04
+       "start": 1.9,
+       "end": 2.06
       }
      ]
     }
@@ -5497,244 +5497,244 @@
       {
        "w": "Bank",
        "start": 0.0,
-       "end": 0.4
+       "end": 0.36
       },
       {
        "w": "ko",
-       "start": 0.4,
-       "end": 0.54
+       "start": 0.36,
+       "end": 0.52
       },
       {
        "w": "poora",
-       "start": 0.54,
+       "start": 0.52,
        "end": 0.92
       },
       {
        "w": "interest",
        "start": 0.92,
-       "end": 1.32
+       "end": 1.3
       },
       {
        "w": "mila",
-       "start": 1.32,
+       "start": 1.3,
        "end": 1.58
       },
       {
        "w": "plus",
-       "start": 1.58,
-       "end": 2.0
+       "start": 1.68,
+       "end": 1.98
       },
       {
        "w": "fee",
-       "start": 2.0,
+       "start": 1.98,
        "end": 2.22
       }
      ]
     },
     {
      "text": "Government ko dono pe GST.",
-     "start": 2.52,
-     "end": 4.4,
+     "start": 2.62,
+     "end": 4.48,
      "words": [
       {
        "w": "Government",
-       "start": 2.52,
-       "end": 3.12
+       "start": 2.62,
+       "end": 3.1
       },
       {
        "w": "ko",
-       "start": 3.12,
+       "start": 3.1,
        "end": 3.3
       },
       {
        "w": "dono",
        "start": 3.3,
-       "end": 3.8
+       "end": 3.82
       },
       {
        "w": "pe",
-       "start": 3.8,
+       "start": 3.82,
        "end": 3.94
       },
       {
        "w": "GST",
-       "start": 3.94,
-       "end": 4.4
+       "start": 4.34,
+       "end": 4.48
       }
      ]
     },
     {
      "text": "Shop ko sale mili, aur interest wala discount uska marketing kharcha hai.",
-     "start": 4.72,
-     "end": 8.84,
+     "start": 4.64,
+     "end": 8.58,
      "words": [
       {
        "w": "Shop",
-       "start": 4.72,
-       "end": 5.08
+       "start": 4.64,
+       "end": 5.06
       },
       {
        "w": "ko",
-       "start": 5.08,
-       "end": 5.26
+       "start": 5.06,
+       "end": 5.24
       },
       {
        "w": "sale",
-       "start": 5.26,
+       "start": 5.24,
        "end": 5.5
       },
       {
        "w": "mili",
        "start": 5.5,
-       "end": 5.78
+       "end": 5.76
       },
       {
        "w": "aur",
-       "start": 5.92,
+       "start": 5.96,
        "end": 6.2
       },
       {
        "w": "interest",
        "start": 6.2,
-       "end": 6.58
+       "end": 6.56
       },
       {
        "w": "wala",
-       "start": 6.58,
-       "end": 6.78
+       "start": 6.56,
+       "end": 6.8
       },
       {
        "w": "discount",
-       "start": 6.78,
+       "start": 6.8,
        "end": 7.28
       },
       {
        "w": "uska",
        "start": 7.28,
-       "end": 7.6
+       "end": 7.62
       },
       {
        "w": "marketing",
-       "start": 7.6,
-       "end": 8.04
+       "start": 7.62,
+       "end": 8.12
       },
       {
        "w": "kharcha",
-       "start": 8.04,
-       "end": 8.42
+       "start": 8.12,
+       "end": 8.44
       },
       {
        "w": "hai",
-       "start": 8.42,
-       "end": 8.84
+       "start": 8.44,
+       "end": 8.58
       }
      ]
     },
     {
      "text": "Aur aapko?",
-     "start": 8.84,
-     "end": 9.38,
+     "start": 8.74,
+     "end": 9.44,
      "words": [
       {
        "w": "Aur",
-       "start": 8.84,
-       "end": 9.0
+       "start": 8.74,
+       "end": 9.02
       },
       {
        "w": "aapko",
-       "start": 9.0,
-       "end": 9.38
+       "start": 9.02,
+       "end": 9.44
       }
      ]
     },
     {
      "text": "Chhe mahine ka time.",
-     "start": 9.38,
-     "end": 10.76,
+     "start": 9.48,
+     "end": 10.74,
      "words": [
       {
        "w": "Chhe",
-       "start": 9.38,
+       "start": 9.48,
        "end": 9.96
       },
       {
        "w": "mahine",
        "start": 9.96,
-       "end": 10.36
+       "end": 10.34
       },
       {
        "w": "ka",
-       "start": 10.36,
-       "end": 10.5
+       "start": 10.34,
+       "end": 10.52
       },
       {
        "w": "time",
-       "start": 10.5,
-       "end": 10.76
+       "start": 10.52,
+       "end": 10.74
       }
      ]
     },
     {
      "text": "Woh bhi kaam ki cheez hai.",
-     "start": 10.76,
+     "start": 10.92,
      "end": 12.14,
      "words": [
       {
        "w": "Woh",
-       "start": 10.76,
-       "end": 11.2
+       "start": 10.92,
+       "end": 11.18
       },
       {
        "w": "bhi",
-       "start": 11.2,
-       "end": 11.32
+       "start": 11.18,
+       "end": 11.3
       },
       {
        "w": "kaam",
-       "start": 11.32,
-       "end": 11.56
+       "start": 11.3,
+       "end": 11.58
       },
       {
        "w": "ki",
-       "start": 11.56,
-       "end": 11.72
+       "start": 11.58,
+       "end": 11.74
       },
       {
        "w": "cheez",
-       "start": 11.72,
-       "end": 11.98
+       "start": 11.74,
+       "end": 12.0
       },
       {
        "w": "hai",
-       "start": 11.98,
+       "start": 12.0,
        "end": 12.14
       }
      ]
     },
     {
      "text": "Bas free nahi hai.",
-     "start": 12.42,
-     "end": 13.7,
+     "start": 12.34,
+     "end": 13.62,
      "words": [
       {
        "w": "Bas",
-       "start": 12.42,
+       "start": 12.34,
        "end": 12.72
       },
       {
        "w": "free",
        "start": 12.86,
-       "end": 13.26
+       "end": 13.22
       },
       {
        "w": "nahi",
-       "start": 13.26,
-       "end": 13.54
+       "start": 13.22,
+       "end": 13.5
       },
       {
        "w": "hai",
-       "start": 13.54,
-       "end": 13.7
+       "start": 13.5,
+       "end": 13.62
       }
      ]
     }
@@ -5750,140 +5750,140 @@
     {
      "text": "Lekin ek cheez abhi bhi chhupi hai.",
      "start": 0.0,
-     "end": 2.26,
+     "end": 2.44,
      "words": [
       {
        "w": "Lekin",
        "start": 0.0,
-       "end": 0.46
+       "end": 0.38
       },
       {
        "w": "ek",
-       "start": 0.46,
-       "end": 0.72
+       "start": 0.38,
+       "end": 0.74
       },
       {
        "w": "cheez",
-       "start": 0.72,
-       "end": 1.14
+       "start": 0.74,
+       "end": 1.24
       },
       {
        "w": "abhi",
-       "start": 1.14,
-       "end": 1.56
+       "start": 1.28,
+       "end": 1.58
       },
       {
        "w": "bhi",
-       "start": 1.56,
-       "end": 1.72
+       "start": 1.58,
+       "end": 1.7
       },
       {
        "w": "chhupi",
-       "start": 1.72,
-       "end": 2.06
+       "start": 1.7,
+       "end": 2.04
       },
       {
        "w": "hai",
-       "start": 2.06,
-       "end": 2.26
+       "start": 2.04,
+       "end": 2.44
       }
      ]
     },
     {
      "text": "Woh kisi statement mein nahi aayegi, kyunki woh charge hai hi nahi.",
-     "start": 2.52,
-     "end": 6.36,
+     "start": 2.44,
+     "end": 6.1,
      "words": [
       {
        "w": "Woh",
-       "start": 2.52,
-       "end": 2.7
+       "start": 2.44,
+       "end": 2.66
       },
       {
        "w": "kisi",
-       "start": 2.7,
+       "start": 2.66,
        "end": 2.92
       },
       {
        "w": "statement",
        "start": 2.92,
-       "end": 3.48
+       "end": 3.42
       },
       {
        "w": "mein",
-       "start": 3.48,
-       "end": 3.84
+       "start": 3.42,
+       "end": 3.56
       },
       {
        "w": "nahi",
-       "start": 3.84,
-       "end": 3.9
+       "start": 3.56,
+       "end": 3.8
       },
       {
        "w": "aayegi",
-       "start": 3.9,
-       "end": 4.24
+       "start": 3.8,
+       "end": 4.18
       },
       {
        "w": "kyunki",
-       "start": 4.4,
-       "end": 4.74
+       "start": 4.46,
+       "end": 4.72
       },
       {
        "w": "woh",
-       "start": 4.74,
-       "end": 4.88
+       "start": 4.72,
+       "end": 4.9
       },
       {
        "w": "charge",
-       "start": 4.88,
+       "start": 4.9,
        "end": 5.4
       },
       {
        "w": "hai",
        "start": 5.4,
-       "end": 5.66
+       "end": 5.64
       },
       {
        "w": "hi",
-       "start": 5.66,
+       "start": 5.64,
        "end": 5.8
       },
       {
        "w": "nahi",
        "start": 5.8,
-       "end": 6.36
+       "end": 6.1
       }
      ]
     },
     {
      "text": "Woh ek discount hai, jo aapko mila hi nahi.",
-     "start": 6.36,
-     "end": 9.02,
+     "start": 6.32,
+     "end": 8.96,
      "words": [
       {
        "w": "Woh",
-       "start": 6.36,
-       "end": 6.54
+       "start": 6.32,
+       "end": 6.56
       },
       {
        "w": "ek",
-       "start": 6.54,
-       "end": 6.74
+       "start": 6.56,
+       "end": 6.72
       },
       {
        "w": "discount",
-       "start": 6.74,
+       "start": 6.72,
        "end": 7.34
       },
       {
        "w": "hai",
        "start": 7.34,
-       "end": 7.52
+       "end": 7.54
       },
       {
        "w": "jo",
-       "start": 7.76,
+       "start": 7.72,
        "end": 7.92
       },
       {
@@ -5894,17 +5894,17 @@
       {
        "w": "mila",
        "start": 8.2,
-       "end": 8.56
+       "end": 8.54
       },
       {
        "w": "hi",
-       "start": 8.56,
-       "end": 8.7
+       "start": 8.54,
+       "end": 8.68
       },
       {
        "w": "nahi",
-       "start": 8.7,
-       "end": 9.02
+       "start": 8.68,
+       "end": 8.96
       }
      ]
     }
@@ -5920,21 +5920,21 @@
     {
      "text": "Pichhle saal, October aur November mein, ek electronics chain ka offer tha.",
      "start": 0.0,
-     "end": 3.94,
+     "end": 4.18,
      "words": [
       {
        "w": "Pichhle",
        "start": 0.0,
-       "end": 0.32
+       "end": 0.36
       },
       {
        "w": "saal",
-       "start": 0.32,
-       "end": 0.7
+       "start": 0.36,
+       "end": 0.64
       },
       {
        "w": "October",
-       "start": 0.7,
+       "start": 0.82,
        "end": 1.28
       },
       {
@@ -5950,26 +5950,26 @@
       {
        "w": "mein",
        "start": 1.86,
-       "end": 2.28
+       "end": 2.14
       },
       {
        "w": "ek",
-       "start": 2.28,
-       "end": 2.44
+       "start": 2.18,
+       "end": 2.42
       },
       {
        "w": "electronics",
-       "start": 2.44,
-       "end": 3.06
+       "start": 2.42,
+       "end": 3.02
       },
       {
        "w": "chain",
-       "start": 3.06,
-       "end": 3.28
+       "start": 3.02,
+       "end": 3.26
       },
       {
        "w": "ka",
-       "start": 3.28,
+       "start": 3.26,
        "end": 3.44
       },
       {
@@ -5980,105 +5980,105 @@
       {
        "w": "tha",
        "start": 3.74,
-       "end": 3.94
+       "end": 4.18
       }
      ]
     },
     {
      "text": "Kuch select appliances pe, bank card se das hazaar rupaye tak ka instant discount.",
-     "start": 3.94,
-     "end": 9.08,
+     "start": 4.18,
+     "end": 9.04,
      "words": [
       {
        "w": "Kuch",
-       "start": 3.94,
+       "start": 4.18,
        "end": 4.4
       },
       {
        "w": "select",
        "start": 4.4,
-       "end": 4.8
+       "end": 4.78
       },
       {
        "w": "appliances",
-       "start": 4.8,
-       "end": 5.42
+       "start": 4.78,
+       "end": 5.34
       },
       {
        "w": "pe",
-       "start": 5.42,
-       "end": 5.84
+       "start": 5.34,
+       "end": 5.58
       },
       {
        "w": "bank",
-       "start": 5.84,
-       "end": 6.3
+       "start": 5.86,
+       "end": 6.24
       },
       {
        "w": "card",
-       "start": 6.3,
-       "end": 6.56
+       "start": 6.24,
+       "end": 6.52
       },
       {
        "w": "se",
-       "start": 6.56,
+       "start": 6.52,
        "end": 6.74
       },
       {
        "w": "das",
        "start": 6.74,
-       "end": 7.06
+       "end": 6.953
       },
       {
        "w": "hazaar",
-       "start": 7.06,
-       "end": 7.34
+       "start": 6.953,
+       "end": 7.38
       },
       {
        "w": "rupaye",
-       "start": 7.34,
-       "end": 7.64
+       "start": 7.38,
+       "end": 7.72
       },
       {
        "w": "tak",
-       "start": 7.64,
+       "start": 7.72,
        "end": 7.88
       },
       {
        "w": "ka",
        "start": 7.88,
-       "end": 8.06
+       "end": 8.08
       },
       {
        "w": "instant",
-       "start": 8.06,
-       "end": 8.5
+       "start": 8.08,
+       "end": 8.54
       },
       {
        "w": "discount",
-       "start": 8.5,
-       "end": 9.08
+       "start": 8.54,
+       "end": 9.04
       }
      ]
     },
     {
      "text": "Aur usi offer ke terms mein likha tha, no-cost EMI pe yeh discount nahi milega.",
-     "start": 9.08,
+     "start": 9.04,
      "end": 14.58,
      "words": [
       {
        "w": "Aur",
-       "start": 9.08,
-       "end": 9.46
+       "start": 9.04,
+       "end": 9.44
       },
       {
        "w": "usi",
-       "start": 9.46,
-       "end": 9.74
+       "start": 9.44,
+       "end": 9.76
       },
       {
        "w": "offer",
-       "start": 9.74,
+       "start": 9.76,
        "end": 10.06
       },
       {
@@ -6094,51 +6094,51 @@
       {
        "w": "mein",
        "start": 10.54,
-       "end": 10.7
+       "end": 10.66
       },
       {
        "w": "likha",
-       "start": 10.7,
-       "end": 11.14
+       "start": 10.66,
+       "end": 10.94
       },
       {
        "w": "tha",
-       "start": 11.14,
-       "end": 11.14
+       "start": 10.94,
+       "end": 11.16
       },
       {
        "w": "no-cost",
-       "start": 11.14,
-       "end": 12.1
+       "start": 11.42,
+       "end": 12.06
       },
       {
        "w": "EMI",
-       "start": 12.1,
-       "end": 12.66
+       "start": 12.5,
+       "end": 12.62
       },
       {
        "w": "pe",
-       "start": 12.66,
-       "end": 12.9
+       "start": 12.62,
+       "end": 12.88
       },
       {
        "w": "yeh",
-       "start": 12.9,
+       "start": 12.98,
        "end": 13.32
       },
       {
        "w": "discount",
        "start": 13.32,
-       "end": 13.88
+       "end": 13.74
       },
       {
        "w": "nahi",
-       "start": 13.88,
-       "end": 14.22
+       "start": 13.74,
+       "end": 14.18
       },
       {
        "w": "milega",
-       "start": 14.22,
+       "start": 14.18,
        "end": 14.58
       }
      ]
@@ -6160,46 +6160,46 @@
       {
        "w": "Aapne",
        "start": 0.0,
-       "end": 0.48
+       "end": 0.5
       },
       {
        "w": "no-cost",
-       "start": 0.48,
-       "end": 0.72
+       "start": 0.5,
+       "end": 1.04
       },
       {
        "w": "chuna",
        "start": 1.04,
-       "end": 1.4
+       "end": 1.36
       },
       {
        "w": "aur",
-       "start": 1.4,
+       "start": 1.48,
        "end": 1.82
       },
       {
        "w": "discount",
        "start": 1.82,
-       "end": 2.3
+       "end": 2.32
       },
       {
        "w": "chup-chaap",
-       "start": 2.3,
-       "end": 2.86
+       "start": 2.32,
+       "end": 2.88
       },
       {
        "w": "ghar",
-       "start": 2.86,
+       "start": 2.88,
        "end": 3.16
       },
       {
        "w": "chala",
        "start": 3.16,
-       "end": 3.44
+       "end": 3.46
       },
       {
        "w": "gaya",
-       "start": 3.44,
+       "start": 3.46,
        "end": 3.66
       }
      ]
@@ -6216,26 +6216,26 @@
     {
      "text": "Kabhi no-cost EMI hi sasti padegi, kabhi poora payment.",
      "start": 0.0,
-     "end": 3.42,
+     "end": 3.58,
      "words": [
       {
        "w": "Kabhi",
        "start": 0.0,
-       "end": 0.26
+       "end": 0.24
       },
       {
        "w": "no-cost",
-       "start": 0.26,
-       "end": 0.74
+       "start": 0.24,
+       "end": 0.86
       },
       {
        "w": "EMI",
-       "start": 0.74,
-       "end": 1.32
+       "start": 1.2,
+       "end": 1.34
       },
       {
        "w": "hi",
-       "start": 1.32,
+       "start": 1.34,
        "end": 1.46
       },
       {
@@ -6250,75 +6250,75 @@
       },
       {
        "w": "kabhi",
-       "start": 2.44,
-       "end": 2.68
+       "start": 2.38,
+       "end": 2.66
       },
       {
        "w": "poora",
-       "start": 2.68,
-       "end": 3.04
+       "start": 2.66,
+       "end": 3.02
       },
       {
        "w": "payment",
-       "start": 3.04,
-       "end": 3.42
+       "start": 3.02,
+       "end": 3.58
       }
      ]
     },
     {
      "text": "Par dono price saath mein rakhe bina, pata kaise chalega?",
-     "start": 3.62,
-     "end": 6.64,
+     "start": 3.58,
+     "end": 6.62,
      "words": [
       {
        "w": "Par",
-       "start": 3.62,
+       "start": 3.58,
        "end": 3.8
       },
       {
        "w": "dono",
        "start": 3.8,
-       "end": 4.16
+       "end": 4.22
       },
       {
        "w": "price",
-       "start": 4.16,
-       "end": 4.48
+       "start": 4.22,
+       "end": 4.46
       },
       {
        "w": "saath",
-       "start": 4.48,
-       "end": 4.78
+       "start": 4.46,
+       "end": 4.8
       },
       {
        "w": "mein",
-       "start": 4.78,
-       "end": 4.96
+       "start": 4.8,
+       "end": 4.94
       },
       {
        "w": "rakhe",
-       "start": 4.96,
-       "end": 5.18
+       "start": 4.94,
+       "end": 5.16
       },
       {
        "w": "bina",
-       "start": 5.18,
-       "end": 5.46
+       "start": 5.16,
+       "end": 5.48
       },
       {
        "w": "pata",
-       "start": 5.46,
-       "end": 5.88
+       "start": 5.56,
+       "end": 5.9
       },
       {
        "w": "kaise",
-       "start": 5.88,
-       "end": 6.26
+       "start": 5.9,
+       "end": 6.24
       },
       {
        "w": "chalega",
-       "start": 6.26,
-       "end": 6.64
+       "start": 6.24,
+       "end": 6.62
       }
      ]
     }
@@ -6334,58 +6334,58 @@
     {
      "text": "Problem no-cost EMI kabhi thi hi nahi.",
      "start": 0.0,
-     "end": 2.78,
+     "end": 2.58,
      "words": [
       {
        "w": "Problem",
        "start": 0.0,
-       "end": 0.44
+       "end": 0.42
       },
       {
        "w": "no-cost",
-       "start": 0.88,
-       "end": 1.12
+       "start": 0.42,
+       "end": 1.08
       },
       {
        "w": "EMI",
-       "start": 1.12,
-       "end": 1.56
+       "start": 1.4,
+       "end": 1.54
       },
       {
        "w": "kabhi",
-       "start": 1.56,
-       "end": 1.86
+       "start": 1.54,
+       "end": 1.82
       },
       {
        "w": "thi",
-       "start": 1.86,
-       "end": 2.14
+       "start": 1.82,
+       "end": 2.12
       },
       {
        "w": "hi",
-       "start": 2.14,
-       "end": 2.3
+       "start": 2.12,
+       "end": 2.28
       },
       {
        "w": "nahi",
-       "start": 2.3,
-       "end": 2.78
+       "start": 2.28,
+       "end": 2.58
       }
      ]
     },
     {
      "text": "Problem woh doosra price hai, jo aapko dikhaya nahi gaya.",
-     "start": 2.78,
-     "end": 6.0,
+     "start": 2.74,
+     "end": 5.96,
      "words": [
       {
        "w": "Problem",
-       "start": 2.78,
-       "end": 3.26
+       "start": 2.74,
+       "end": 3.22
       },
       {
        "w": "woh",
-       "start": 3.26,
+       "start": 3.22,
        "end": 3.42
       },
       {
@@ -6396,16 +6396,16 @@
       {
        "w": "price",
        "start": 3.92,
-       "end": 4.26
+       "end": 4.24
       },
       {
        "w": "hai",
-       "start": 4.26,
-       "end": 4.4
+       "start": 4.24,
+       "end": 4.42
       },
       {
        "w": "jo",
-       "start": 4.62,
+       "start": 4.54,
        "end": 4.74
       },
       {
@@ -6416,17 +6416,17 @@
       {
        "w": "dikhaya",
        "start": 5.0,
-       "end": 5.5
+       "end": 5.48
       },
       {
        "w": "nahi",
-       "start": 5.5,
-       "end": 5.72
+       "start": 5.48,
+       "end": 5.7
       },
       {
        "w": "gaya",
-       "start": 5.72,
-       "end": 6.0
+       "start": 5.7,
+       "end": 5.96
       }
      ]
     }
@@ -6442,108 +6442,108 @@
     {
      "text": "[warm] Toh ab fix.",
      "start": 0.0,
-     "end": 0.9,
+     "end": 0.84,
      "words": [
       {
        "w": "Toh",
        "start": 0.0,
-       "end": 0.16
+       "end": 0.14
       },
       {
        "w": "ab",
-       "start": 0.16,
-       "end": 0.36
+       "start": 0.14,
+       "end": 0.32
       },
       {
        "w": "fix",
-       "start": 0.36,
-       "end": 0.9
+       "start": 0.32,
+       "end": 0.84
       }
      ]
     },
     {
      "text": "Ek sawaal, teen check.",
-     "start": 0.9,
-     "end": 2.58,
+     "start": 0.96,
+     "end": 2.5,
      "words": [
       {
        "w": "Ek",
-       "start": 0.9,
+       "start": 0.96,
        "end": 1.26
       },
       {
        "w": "sawaal",
        "start": 1.26,
-       "end": 1.72
+       "end": 1.7
       },
       {
        "w": "teen",
-       "start": 1.72,
-       "end": 1.72
+       "start": 1.9,
+       "end": 2.14
       },
       {
        "w": "check",
-       "start": 1.72,
-       "end": 2.58
+       "start": 2.14,
+       "end": 2.5
       }
      ]
     },
     {
      "text": "Iska screenshot le lo.",
-     "start": 2.58,
-     "end": 3.86,
+     "start": 2.62,
+     "end": 3.84,
      "words": [
       {
        "w": "Iska",
-       "start": 2.58,
-       "end": 2.96
+       "start": 2.62,
+       "end": 2.98
       },
       {
        "w": "screenshot",
-       "start": 2.96,
-       "end": 3.56
+       "start": 2.98,
+       "end": 3.52
       },
       {
        "w": "le",
-       "start": 3.56,
-       "end": 3.56
+       "start": 3.52,
+       "end": 3.7
       },
       {
        "w": "lo",
-       "start": 3.56,
-       "end": 3.86
+       "start": 3.7,
+       "end": 3.84
       }
      ]
     },
     {
      "text": "Aur phir, iska Trap Score.",
-     "start": 3.86,
-     "end": 5.9,
+     "start": 3.98,
+     "end": 5.84,
      "words": [
       {
        "w": "Aur",
-       "start": 3.86,
+       "start": 3.98,
        "end": 4.34
       },
       {
        "w": "phir",
        "start": 4.34,
-       "end": 4.62
+       "end": 4.6
       },
       {
        "w": "iska",
-       "start": 4.62,
-       "end": 5.08
+       "start": 4.68,
+       "end": 5.12
       },
       {
        "w": "Trap",
-       "start": 5.08,
-       "end": 5.08
+       "start": 5.12,
+       "end": 5.46
       },
       {
        "w": "Score",
-       "start": 5.08,
-       "end": 5.9
+       "start": 5.46,
+       "end": 5.84
       }
      ]
     }
@@ -6559,85 +6559,85 @@
     {
      "text": "Pehle sawaal.",
      "start": 0.0,
-     "end": 0.66,
+     "end": 0.64,
      "words": [
       {
        "w": "Pehle",
        "start": 0.0,
-       "end": 0.3
+       "end": 0.26
       },
       {
        "w": "sawaal",
-       "start": 0.3,
-       "end": 0.66
+       "start": 0.26,
+       "end": 0.64
       }
      ]
     },
     {
      "text": "Shop pe, payment se pehle, bas itna poocho.",
-     "start": 0.92,
-     "end": 3.58,
+     "start": 0.94,
+     "end": 3.76,
      "words": [
       {
        "w": "Shop",
-       "start": 0.92,
-       "end": 1.3
+       "start": 0.94,
+       "end": 1.26
       },
       {
        "w": "pe",
-       "start": 1.3,
-       "end": 1.62
+       "start": 1.26,
+       "end": 1.54
       },
       {
        "w": "payment",
        "start": 1.62,
-       "end": 2.08
+       "end": 2.06
       },
       {
        "w": "se",
-       "start": 2.08,
-       "end": 2.24
+       "start": 2.06,
+       "end": 2.2
       },
       {
        "w": "pehle",
-       "start": 2.24,
-       "end": 2.58
+       "start": 2.2,
+       "end": 2.6
       },
       {
        "w": "bas",
-       "start": 2.58,
-       "end": 2.96
+       "start": 2.68,
+       "end": 2.94
       },
       {
        "w": "itna",
-       "start": 2.96,
-       "end": 3.24
+       "start": 2.94,
+       "end": 3.22
       },
       {
        "w": "poocho",
-       "start": 3.24,
-       "end": 3.58
+       "start": 3.22,
+       "end": 3.76
       }
      ]
     },
     {
      "text": "\"Aaj poora payment karun toh final price kya hai?",
-     "start": 3.84,
-     "end": 6.24,
+     "start": 3.76,
+     "end": 6.2,
      "words": [
       {
        "w": "Aaj",
-       "start": 3.84,
+       "start": 3.76,
        "end": 4.1
       },
       {
        "w": "poora",
        "start": 4.1,
-       "end": 4.46
+       "end": 4.44
       },
       {
        "w": "payment",
-       "start": 4.46,
+       "start": 4.44,
        "end": 4.78
       },
       {
@@ -6648,73 +6648,73 @@
       {
        "w": "toh",
        "start": 5.02,
-       "end": 5.2
+       "end": 5.18
       },
       {
        "w": "final",
-       "start": 5.2,
+       "start": 5.18,
        "end": 5.58
       },
       {
        "w": "price",
        "start": 5.58,
-       "end": 5.86
+       "end": 5.84
       },
       {
        "w": "kya",
-       "start": 5.86,
-       "end": 6.08
+       "start": 5.84,
+       "end": 6.06
       },
       {
        "w": "hai",
-       "start": 6.08,
-       "end": 6.24
+       "start": 6.06,
+       "end": 6.2
       }
      ]
     },
     {
      "text": "Aur no-cost EMI lene se kaunsa discount chala jaayega?\"",
-     "start": 6.48,
+     "start": 6.34,
      "end": 9.56,
      "words": [
       {
        "w": "Aur",
-       "start": 6.48,
+       "start": 6.34,
        "end": 6.64
       },
       {
        "w": "no-cost",
        "start": 6.64,
-       "end": 7.22
+       "end": 7.2
       },
       {
        "w": "EMI",
-       "start": 7.22,
-       "end": 7.62
+       "start": 7.54,
+       "end": 7.64
       },
       {
        "w": "lene",
-       "start": 7.62,
-       "end": 7.96
+       "start": 7.64,
+       "end": 7.94
       },
       {
        "w": "se",
-       "start": 7.96,
+       "start": 7.94,
        "end": 8.14
       },
       {
        "w": "kaunsa",
        "start": 8.14,
-       "end": 8.56
+       "end": 8.58
       },
       {
        "w": "discount",
-       "start": 8.56,
-       "end": 9.0
+       "start": 8.58,
+       "end": 8.98
       },
       {
        "w": "chala",
-       "start": 9.0,
+       "start": 8.98,
        "end": 9.22
       },
       {
@@ -6726,55 +6726,55 @@
     },
     {
      "text": "Do price, saath mein.",
-     "start": 9.8,
-     "end": 11.44,
+     "start": 9.78,
+     "end": 11.32,
      "words": [
       {
        "w": "Do",
-       "start": 9.8,
+       "start": 9.78,
        "end": 10.12
       },
       {
        "w": "price",
        "start": 10.12,
-       "end": 10.58
+       "end": 10.54
       },
       {
        "w": "saath",
-       "start": 10.58,
-       "end": 11.06
+       "start": 10.66,
+       "end": 11.08
       },
       {
        "w": "mein",
-       "start": 11.06,
-       "end": 11.44
+       "start": 11.08,
+       "end": 11.32
       }
      ]
     },
     {
      "text": "Jo kam, woh aapka.",
-     "start": 11.44,
-     "end": 12.9,
+     "start": 11.5,
+     "end": 12.88,
      "words": [
       {
        "w": "Jo",
-       "start": 11.44,
-       "end": 11.74
+       "start": 11.5,
+       "end": 11.72
       },
       {
        "w": "kam",
-       "start": 11.74,
+       "start": 11.72,
        "end": 12.08
       },
       {
        "w": "woh",
-       "start": 12.08,
-       "end": 12.5
+       "start": 12.2,
+       "end": 12.46
       },
       {
        "w": "aapka",
-       "start": 12.5,
-       "end": 12.9
+       "start": 12.46,
+       "end": 12.88
       }
      ]
     }
@@ -6790,48 +6790,48 @@
     {
      "text": "Check one, fee.",
      "start": 0.0,
-     "end": 0.96,
+     "end": 0.94,
      "words": [
       {
        "w": "Check",
        "start": 0.0,
-       "end": 0.28
+       "end": 0.26
       },
       {
        "w": "one",
-       "start": 0.28,
-       "end": 0.56
+       "start": 0.26,
+       "end": 0.5
       },
       {
        "w": "fee",
-       "start": 0.76,
-       "end": 0.96
+       "start": 0.72,
+       "end": 0.94
       }
      ]
     },
     {
      "text": "Processing fee dekho, aur atharah percent GST jodo.",
-     "start": 1.24,
+     "start": 1.32,
      "end": 4.22,
      "words": [
       {
        "w": "Processing",
-       "start": 1.24,
-       "end": 1.82
+       "start": 1.32,
+       "end": 1.76
       },
       {
        "w": "fee",
-       "start": 1.82,
-       "end": 1.96
+       "start": 1.76,
+       "end": 1.94
       },
       {
        "w": "dekho",
-       "start": 1.96,
-       "end": 2.3
+       "start": 1.94,
+       "end": 2.26
       },
       {
        "w": "aur",
-       "start": 2.4,
+       "start": 2.44,
        "end": 2.7
       },
       {
@@ -6842,16 +6842,16 @@
       {
        "w": "percent",
        "start": 3.1,
-       "end": 3.42
+       "end": 3.44
       },
       {
        "w": "GST",
-       "start": 3.42,
-       "end": 3.98
+       "start": 3.82,
+       "end": 3.94
       },
       {
        "w": "jodo",
-       "start": 3.98,
+       "start": 3.94,
        "end": 4.22
       }
      ]
@@ -6868,7 +6868,7 @@
     {
      "text": "Check two, interest.",
      "start": 0.0,
-     "end": 1.36,
+     "end": 1.32,
      "words": [
       {
        "w": "Check",
@@ -6878,23 +6878,23 @@
       {
        "w": "two",
        "start": 0.26,
-       "end": 0.54
+       "end": 0.52
       },
       {
        "w": "interest",
-       "start": 0.54,
-       "end": 1.36
+       "start": 0.78,
+       "end": 1.32
       }
      ]
     },
     {
      "text": "Convert karne se pehle screen pe interest dekho.",
-     "start": 1.36,
-     "end": 4.36,
+     "start": 1.4,
+     "end": 4.54,
      "words": [
       {
        "w": "Convert",
-       "start": 1.36,
+       "start": 1.4,
        "end": 1.82
       },
       {
@@ -6905,74 +6905,74 @@
       {
        "w": "se",
        "start": 2.12,
-       "end": 2.28
+       "end": 2.26
       },
       {
        "w": "pehle",
-       "start": 2.28,
-       "end": 2.74
+       "start": 2.26,
+       "end": 2.64
       },
       {
        "w": "screen",
        "start": 2.74,
-       "end": 3.32
+       "end": 3.3
       },
       {
        "w": "pe",
-       "start": 3.32,
-       "end": 3.52
+       "start": 3.3,
+       "end": 3.5
       },
       {
        "w": "interest",
-       "start": 3.52,
-       "end": 4.04
+       "start": 3.5,
+       "end": 4.02
       },
       {
        "w": "dekho",
-       "start": 4.04,
-       "end": 4.36
+       "start": 4.02,
+       "end": 4.54
       }
      ]
     },
     {
      "text": "Uska atharah percent, aapka asli kharcha hai.",
-     "start": 4.36,
-     "end": 7.34,
+     "start": 4.54,
+     "end": 7.32,
      "words": [
       {
        "w": "Uska",
-       "start": 4.36,
+       "start": 4.54,
        "end": 4.96
       },
       {
        "w": "atharah",
        "start": 4.96,
-       "end": 5.286
+       "end": 5.32
       },
       {
        "w": "percent",
-       "start": 5.286,
-       "end": 5.72
+       "start": 5.32,
+       "end": 5.8
       },
       {
        "w": "aapka",
-       "start": 5.72,
+       "start": 5.8,
        "end": 6.42
       },
       {
        "w": "asli",
        "start": 6.42,
-       "end": 6.82
+       "end": 6.8
       },
       {
        "w": "kharcha",
-       "start": 6.82,
+       "start": 6.8,
        "end": 7.18
       },
       {
        "w": "hai",
        "start": 7.18,
-       "end": 7.34
+       "end": 7.32
       }
      ]
     }
@@ -6993,111 +6993,111 @@
       {
        "w": "Check",
        "start": 0.0,
-       "end": 0.26
+       "end": 0.24
       },
       {
        "w": "three",
-       "start": 0.26,
-       "end": 0.54
+       "start": 0.24,
+       "end": 0.58
       },
       {
        "w": "exit",
-       "start": 0.54,
+       "start": 0.78,
        "end": 1.26
       }
      ]
     },
     {
      "text": "EMI jaldi band karni ho, toh bank se do number maango.",
-     "start": 1.26,
+     "start": 1.8,
      "end": 4.82,
      "words": [
       {
        "w": "EMI",
-       "start": 1.26,
-       "end": 2.0
+       "start": 1.8,
+       "end": 1.94
       },
       {
        "w": "jaldi",
-       "start": 2.0,
-       "end": 2.3
+       "start": 1.94,
+       "end": 2.32
       },
       {
        "w": "band",
-       "start": 2.3,
-       "end": 2.3
+       "start": 2.32,
+       "end": 2.54
       },
       {
        "w": "karni",
-       "start": 2.3,
+       "start": 2.54,
        "end": 2.84
       },
       {
        "w": "ho",
        "start": 2.84,
-       "end": 3.28
+       "end": 3.02
       },
       {
        "w": "toh",
-       "start": 3.28,
-       "end": 3.46
+       "start": 3.24,
+       "end": 3.42
       },
       {
        "w": "bank",
-       "start": 3.46,
-       "end": 3.82
+       "start": 3.42,
+       "end": 3.76
       },
       {
        "w": "se",
-       "start": 3.82,
-       "end": 3.98
+       "start": 3.76,
+       "end": 3.94
       },
       {
        "w": "do",
-       "start": 3.98,
+       "start": 3.94,
        "end": 4.16
       },
       {
        "w": "number",
        "start": 4.16,
-       "end": 4.48
+       "end": 4.46
       },
       {
        "w": "maango",
-       "start": 4.48,
+       "start": 4.46,
        "end": 4.82
       }
      ]
     },
     {
      "text": "Charge kitna, aur bachega kitna.",
-     "start": 4.82,
-     "end": 7.04,
+     "start": 5.04,
+     "end": 7.02,
      "words": [
       {
        "w": "Charge",
-       "start": 4.82,
+       "start": 5.04,
        "end": 5.42
       },
       {
        "w": "kitna",
        "start": 5.42,
-       "end": 5.94
+       "end": 5.84
       },
       {
        "w": "aur",
-       "start": 6.06,
-       "end": 6.22
+       "start": 5.9,
+       "end": 6.16
       },
       {
        "w": "bachega",
-       "start": 6.22,
+       "start": 6.16,
        "end": 6.64
       },
       {
        "w": "kitna",
        "start": 6.64,
-       "end": 7.04
+       "end": 7.02
       }
      ]
     }
@@ -7123,53 +7123,53 @@
       {
        "w": "agar",
        "start": 0.2,
-       "end": 0.4
+       "end": 0.38
       },
       {
        "w": "bill",
-       "start": 0.4,
+       "start": 0.38,
        "end": 0.66
       },
       {
        "w": "mein",
        "start": 0.66,
-       "end": 0.88
+       "end": 0.84
       },
       {
        "w": "yeh",
-       "start": 0.88,
-       "end": 1.02
+       "start": 0.84,
+       "end": 1.0
       },
       {
        "w": "breakup",
-       "start": 1.02,
-       "end": 1.34
+       "start": 1.0,
+       "end": 1.26
       },
       {
        "w": "nahi",
-       "start": 1.34,
-       "end": 1.68
+       "start": 1.42,
+       "end": 1.66
       },
       {
        "w": "dikhta",
-       "start": 1.68,
+       "start": 1.66,
        "end": 2.04
       }
      ]
     },
     {
      "text": "Bank ko yeh line bhejo.",
-     "start": 2.04,
-     "end": 3.6,
+     "start": 2.24,
+     "end": 3.62,
      "words": [
       {
        "w": "Bank",
-       "start": 2.04,
-       "end": 2.76
+       "start": 2.24,
+       "end": 2.72
       },
       {
        "w": "ko",
-       "start": 2.76,
+       "start": 2.72,
        "end": 2.86
       },
       {
@@ -7180,105 +7180,105 @@
       {
        "w": "line",
        "start": 3.0,
-       "end": 3.3
+       "end": 3.28
       },
       {
        "w": "bhejo",
-       "start": 3.3,
-       "end": 3.6
+       "start": 3.28,
+       "end": 3.62
       }
      ]
     },
     {
      "text": "\"Please share the principal, interest and discount on my EMI, as per RBI card rules.",
-     "start": 3.6,
-     "end": 9.36,
+     "start": 3.8,
+     "end": 9.48,
      "words": [
       {
        "w": "Please",
-       "start": 3.6,
-       "end": 4.28
+       "start": 3.8,
+       "end": 4.2
       },
       {
        "w": "share",
-       "start": 4.28,
-       "end": 4.56
+       "start": 4.2,
+       "end": 4.5
       },
       {
        "w": "the",
-       "start": 4.56,
-       "end": 4.72
+       "start": 4.5,
+       "end": 4.66
       },
       {
        "w": "principal",
-       "start": 4.72,
-       "end": 5.26
+       "start": 4.66,
+       "end": 5.02
       },
       {
        "w": "interest",
-       "start": 5.42,
-       "end": 5.94
+       "start": 5.4,
+       "end": 5.72
       },
       {
        "w": "and",
-       "start": 5.94,
+       "start": 5.72,
        "end": 6.12
       },
       {
        "w": "discount",
        "start": 6.12,
-       "end": 6.72
+       "end": 6.54
       },
       {
        "w": "on",
-       "start": 6.72,
-       "end": 6.874
+       "start": 6.54,
+       "end": 6.82
       },
       {
        "w": "my",
-       "start": 6.874,
-       "end": 7.08
+       "start": 6.82,
+       "end": 6.98
       },
       {
        "w": "EMI",
-       "start": 7.08,
-       "end": 7.54
+       "start": 6.98,
+       "end": 7.52
       },
       {
        "w": "as",
-       "start": 7.54,
-       "end": 7.92
+       "start": 7.52,
+       "end": 7.96
       },
       {
        "w": "per",
-       "start": 7.92,
+       "start": 7.96,
        "end": 8.14
       },
       {
        "w": "RBI",
        "start": 8.14,
-       "end": 8.68
+       "end": 8.7
       },
       {
        "w": "card",
-       "start": 8.68,
-       "end": 9.04
+       "start": 8.7,
+       "end": 9.1
       },
       {
        "w": "rules",
-       "start": 9.04,
-       "end": 9.36
+       "start": 9.1,
+       "end": 9.48
       }
      ]
     },
     {
      "text": "And the GST charged.\"",
-     "start": 9.36,
-     "end": 10.96,
+     "start": 9.48,
+     "end": 11.0,
      "words": [
       {
        "w": "And",
-       "start": 9.36,
+       "start": 9.48,
        "end": 9.88
       },
       {
@@ -7289,12 +7289,12 @@
       {
        "w": "GST",
        "start": 10.04,
-       "end": 10.5
+       "end": 10.54
       },
       {
        "w": "charged",
-       "start": 10.5,
-       "end": 10.96
+       "start": 10.54,
+       "end": 11.0
       }
      ]
     }
@@ -7310,83 +7310,83 @@
     {
      "text": "Tees din mein jawab nahi aaya, ya jawab sahi nahi laga?",
      "start": 0.0,
-     "end": 2.76,
+     "end": 2.74,
      "words": [
       {
        "w": "Tees",
        "start": 0.0,
-       "end": 0.18
+       "end": 0.26
       },
       {
        "w": "din",
-       "start": 0.18,
+       "start": 0.26,
        "end": 0.48
       },
       {
        "w": "mein",
        "start": 0.48,
-       "end": 0.66
+       "end": 0.64
       },
       {
        "w": "jawab",
-       "start": 0.66,
+       "start": 0.64,
        "end": 0.94
       },
       {
        "w": "nahi",
        "start": 0.94,
-       "end": 1.16
+       "end": 1.14
       },
       {
        "w": "aaya",
-       "start": 1.16,
-       "end": 1.5
+       "start": 1.14,
+       "end": 1.42
       },
       {
        "w": "ya",
-       "start": 1.5,
-       "end": 1.72
+       "start": 1.52,
+       "end": 1.74
       },
       {
        "w": "jawab",
-       "start": 1.72,
-       "end": 2.04
+       "start": 1.74,
+       "end": 2.06
       },
       {
        "w": "sahi",
-       "start": 2.04,
-       "end": 2.32
+       "start": 2.06,
+       "end": 2.3
       },
       {
        "w": "nahi",
-       "start": 2.32,
-       "end": 2.52
+       "start": 2.3,
+       "end": 2.5
       },
       {
        "w": "laga",
-       "start": 2.52,
-       "end": 2.76
+       "start": 2.5,
+       "end": 2.74
       }
      ]
     },
     {
      "text": "RBI Ombudsman ko complaint karo, online.",
-     "start": 3.44,
-     "end": 5.8,
+     "start": 3.42,
+     "end": 5.74,
      "words": [
       {
        "w": "RBI",
-       "start": 3.44,
+       "start": 3.42,
        "end": 3.58
       },
       {
        "w": "Ombudsman",
        "start": 3.58,
-       "end": 4.2
+       "end": 4.18
       },
       {
        "w": "ko",
-       "start": 4.2,
+       "start": 4.18,
        "end": 4.32
       },
       {
@@ -7397,71 +7397,71 @@
       {
        "w": "karo",
        "start": 4.78,
-       "end": 5.06
+       "end": 5.04
       },
       {
        "w": "online",
-       "start": 5.44,
-       "end": 5.8
+       "start": 5.22,
+       "end": 5.74
       }
      ]
     },
     {
      "text": "Bilkul free.",
-     "start": 5.8,
-     "end": 6.76,
+     "start": 5.98,
+     "end": 6.72,
      "words": [
       {
        "w": "Bilkul",
-       "start": 5.8,
-       "end": 6.42
+       "start": 5.98,
+       "end": 6.46
       },
       {
        "w": "free",
-       "start": 6.42,
-       "end": 6.76
+       "start": 6.46,
+       "end": 6.72
       }
      ]
     },
     {
      "text": "Yeh wala free, sach mein free hai.",
-     "start": 7.5,
-     "end": 9.6,
+     "start": 7.56,
+     "end": 9.58,
      "words": [
       {
        "w": "Yeh",
-       "start": 7.5,
-       "end": 8.06
+       "start": 7.56,
+       "end": 8.04
       },
       {
        "w": "wala",
-       "start": 8.06,
-       "end": 8.28
+       "start": 8.04,
+       "end": 8.3
       },
       {
        "w": "free",
-       "start": 8.28,
+       "start": 8.3,
        "end": 8.56
       },
       {
        "w": "sach",
-       "start": 8.56,
+       "start": 8.68,
        "end": 9.04
       },
       {
        "w": "mein",
        "start": 9.04,
-       "end": 9.24
+       "end": 9.22
       },
       {
        "w": "free",
-       "start": 9.24,
-       "end": 9.46
+       "start": 9.22,
+       "end": 9.42
       },
       {
        "w": "hai",
-       "start": 9.46,
-       "end": 9.6
+       "start": 9.42,
+       "end": 9.58
       }
      ]
     }
@@ -7482,16 +7482,16 @@
       {
        "w": "Toh",
        "start": 0.0,
-       "end": 0.2
+       "end": 0.18
       },
       {
        "w": "ab",
-       "start": 0.2,
+       "start": 0.18,
        "end": 0.4
       },
       {
        "w": "score",
-       "start": 0.4,
+       "start": 0.66,
        "end": 1.08
       }
      ]
@@ -7508,59 +7508,59 @@
     {
      "text": "Trap Score.",
      "start": 0.0,
-     "end": 1.7,
+     "end": 1.0,
      "words": [
       {
        "w": "Trap",
        "start": 0.0,
-       "end": 1.06
+       "end": 0.4
       },
       {
        "w": "Score",
-       "start": 1.06,
-       "end": 1.7
+       "start": 0.4,
+       "end": 1.0
       }
      ]
     },
     {
      "text": "No-cost EMI ko, das mein se paanch.",
-     "start": 1.7,
-     "end": 4.6,
+     "start": 1.18,
+     "end": 4.64,
      "words": [
       {
        "w": "No-cost",
-       "start": 1.7,
-       "end": 2.02
+       "start": 1.18,
+       "end": 2.0
       },
       {
        "w": "EMI",
-       "start": 2.02,
+       "start": 2.34,
        "end": 2.54
       },
       {
        "w": "ko",
        "start": 2.54,
-       "end": 2.82
+       "end": 2.84
       },
       {
        "w": "das",
-       "start": 2.82,
-       "end": 3.56
+       "start": 2.96,
+       "end": 3.36
       },
       {
        "w": "mein",
-       "start": 3.56,
-       "end": 3.56
+       "start": 3.36,
+       "end": 3.58
       },
       {
        "w": "se",
-       "start": 3.56,
-       "end": 3.86
+       "start": 3.58,
+       "end": 3.82
       },
       {
        "w": "paanch",
-       "start": 3.86,
-       "end": 4.6
+       "start": 3.9,
+       "end": 4.64
       }
      ]
     }
@@ -7576,105 +7576,105 @@
     {
      "text": "Yeh scam nahi hai.",
      "start": 0.0,
-     "end": 1.06,
+     "end": 1.08,
      "words": [
       {
        "w": "Yeh",
        "start": 0.0,
-       "end": 0.24
+       "end": 0.26
       },
       {
        "w": "scam",
-       "start": 0.24,
-       "end": 0.58
+       "start": 0.26,
+       "end": 0.6
       },
       {
        "w": "nahi",
-       "start": 0.58,
-       "end": 0.94
+       "start": 0.6,
+       "end": 0.92
       },
       {
        "w": "hai",
-       "start": 0.94,
-       "end": 1.06
+       "start": 0.92,
+       "end": 1.08
       }
      ]
     },
     {
      "text": "Interest sach mein cover hota hai, aur time bhi milta hai.",
-     "start": 1.34,
-     "end": 4.24,
+     "start": 1.26,
+     "end": 4.2,
      "words": [
       {
        "w": "Interest",
-       "start": 1.34,
-       "end": 1.68
+       "start": 1.26,
+       "end": 1.72
       },
       {
        "w": "sach",
-       "start": 1.68,
-       "end": 1.98
+       "start": 1.72,
+       "end": 1.96
       },
       {
        "w": "mein",
-       "start": 1.98,
-       "end": 2.16
+       "start": 1.96,
+       "end": 2.14
       },
       {
        "w": "cover",
-       "start": 2.16,
-       "end": 2.42
+       "start": 2.14,
+       "end": 2.4
       },
       {
        "w": "hota",
-       "start": 2.42,
+       "start": 2.4,
        "end": 2.7
       },
       {
        "w": "hai",
        "start": 2.7,
-       "end": 2.86
+       "end": 2.88
       },
       {
        "w": "aur",
-       "start": 3.12,
+       "start": 3.06,
        "end": 3.26
       },
       {
        "w": "time",
        "start": 3.26,
-       "end": 3.6
+       "end": 3.56
       },
       {
        "w": "bhi",
-       "start": 3.6,
+       "start": 3.56,
        "end": 3.7
       },
       {
        "w": "milta",
        "start": 3.7,
-       "end": 4.04
+       "end": 4.06
       },
       {
        "w": "hai",
-       "start": 4.04,
-       "end": 4.24
+       "start": 4.06,
+       "end": 4.2
       }
      ]
     },
     {
      "text": "Par ek lakh ke phone pe, poori EMI bharke bhi, lagbhag gyarah sau pachaas rupaye extra gaye.",
-     "start": 4.42,
-     "end": 10.52,
+     "start": 4.38,
+     "end": 10.5,
      "words": [
       {
        "w": "Par",
-       "start": 4.42,
-       "end": 4.62
+       "start": 4.38,
+       "end": 4.56
       },
       {
        "w": "ek",
-       "start": 4.62,
+       "start": 4.56,
        "end": 4.94
       },
       {
@@ -7690,135 +7690,135 @@
       {
        "w": "phone",
        "start": 5.42,
-       "end": 5.74
+       "end": 5.72
       },
       {
        "w": "pe",
-       "start": 5.74,
-       "end": 6.16
+       "start": 5.72,
+       "end": 5.98
       },
       {
        "w": "poori",
-       "start": 6.36,
+       "start": 6.16,
        "end": 6.66
       },
       {
        "w": "EMI",
-       "start": 6.66,
-       "end": 7.14
+       "start": 7.04,
+       "end": 7.16
       },
       {
        "w": "bharke",
-       "start": 7.14,
-       "end": 7.64
+       "start": 7.16,
+       "end": 7.6
       },
       {
        "w": "bhi",
-       "start": 7.64,
-       "end": 7.88
+       "start": 7.6,
+       "end": 7.86
       },
       {
        "w": "lagbhag",
-       "start": 8.26,
+       "start": 8.24,
        "end": 8.64
       },
       {
        "w": "gyarah",
        "start": 8.64,
-       "end": 9.032
+       "end": 9.08
       },
       {
        "w": "sau",
-       "start": 9.032,
-       "end": 9.2
+       "start": 9.08,
+       "end": 9.18
       },
       {
        "w": "pachaas",
-       "start": 9.2,
-       "end": 9.48
+       "start": 9.18,
+       "end": 9.62
       },
       {
        "w": "rupaye",
-       "start": 9.48,
-       "end": 9.88
+       "start": 9.62,
+       "end": 9.96
       },
       {
        "w": "extra",
-       "start": 9.88,
-       "end": 10.26
+       "start": 9.96,
+       "end": 10.28
       },
       {
        "w": "gaye",
-       "start": 10.26,
-       "end": 10.52
+       "start": 10.28,
+       "end": 10.5
       }
      ]
     },
     {
      "text": "Free nahi, bas sasti.",
-     "start": 11.24,
-     "end": 13.12,
+     "start": 11.26,
+     "end": 13.14,
      "words": [
       {
        "w": "Free",
-       "start": 11.24,
-       "end": 11.8
+       "start": 11.26,
+       "end": 11.78
       },
       {
        "w": "nahi",
-       "start": 11.8,
-       "end": 12.3
+       "start": 11.78,
+       "end": 12.14
       },
       {
        "w": "bas",
-       "start": 12.38,
+       "start": 12.44,
        "end": 12.66
       },
       {
        "w": "sasti",
        "start": 12.66,
-       "end": 13.12
+       "end": 13.14
       }
      ]
     },
     {
      "text": "Woh bhi tab, jab aap check karo.",
-     "start": 13.44,
+     "start": 13.32,
      "end": 15.26,
      "words": [
       {
        "w": "Woh",
-       "start": 13.44,
+       "start": 13.32,
        "end": 13.62
       },
       {
        "w": "bhi",
        "start": 13.62,
-       "end": 13.8
+       "end": 13.76
       },
       {
        "w": "tab",
-       "start": 13.8,
-       "end": 14.14
+       "start": 13.76,
+       "end": 14.1
       },
       {
        "w": "jab",
-       "start": 14.14,
-       "end": 14.52
+       "start": 14.3,
+       "end": 14.54
       },
       {
        "w": "aap",
-       "start": 14.52,
-       "end": 14.7
+       "start": 14.54,
+       "end": 14.68
       },
       {
        "w": "check",
-       "start": 14.7,
-       "end": 14.98
+       "start": 14.68,
+       "end": 14.94
       },
       {
        "w": "karo",
-       "start": 14.98,
+       "start": 14.94,
        "end": 15.26
       }
      ]
@@ -7835,91 +7835,91 @@
     {
      "text": "Aap kitna score doge?",
      "start": 0.0,
-     "end": 1.28,
+     "end": 1.24,
      "words": [
       {
        "w": "Aap",
        "start": 0.0,
-       "end": 0.26
+       "end": 0.24
       },
       {
        "w": "kitna",
-       "start": 0.26,
-       "end": 0.66
+       "start": 0.24,
+       "end": 0.64
       },
       {
        "w": "score",
-       "start": 0.66,
-       "end": 0.94
+       "start": 0.64,
+       "end": 0.92
       },
       {
        "w": "doge",
-       "start": 0.94,
-       "end": 1.28
+       "start": 0.92,
+       "end": 1.24
       }
      ]
     },
     {
      "text": "Aur aapke statement mein GST kitna nikla?",
-     "start": 1.28,
-     "end": 3.8,
+     "start": 1.38,
+     "end": 3.76,
      "words": [
       {
        "w": "Aur",
-       "start": 1.28,
+       "start": 1.38,
        "end": 1.7
       },
       {
        "w": "aapke",
        "start": 1.7,
-       "end": 2.0
+       "end": 1.98
       },
       {
        "w": "statement",
-       "start": 2.0,
-       "end": 2.5
+       "start": 1.98,
+       "end": 2.48
       },
       {
        "w": "mein",
-       "start": 2.5,
+       "start": 2.48,
        "end": 2.66
       },
       {
        "w": "GST",
-       "start": 2.66,
-       "end": 3.04
+       "start": 3.0,
+       "end": 3.1
       },
       {
        "w": "kitna",
-       "start": 3.04,
-       "end": 3.44
+       "start": 3.1,
+       "end": 3.46
       },
       {
        "w": "nikla",
-       "start": 3.44,
-       "end": 3.8
+       "start": 3.46,
+       "end": 3.76
       }
      ]
     },
     {
      "text": "Comment mein likho.",
-     "start": 3.8,
-     "end": 4.74,
+     "start": 3.92,
+     "end": 4.84,
      "words": [
       {
        "w": "Comment",
-       "start": 3.8,
-       "end": 4.42
+       "start": 3.92,
+       "end": 4.4
       },
       {
        "w": "mein",
-       "start": 4.42,
-       "end": 4.6
+       "start": 4.4,
+       "end": 4.56
       },
       {
        "w": "likho",
-       "start": 4.6,
-       "end": 4.74
+       "start": 4.56,
+       "end": 4.84
       }
      ]
     }
@@ -7935,31 +7935,31 @@
     {
      "text": "Aur haan, December mein RBI ne interest rate badha diya.",
      "start": 0.0,
-     "end": 3.26,
+     "end": 3.32,
      "words": [
       {
        "w": "Aur",
        "start": 0.0,
-       "end": 0.18
+       "end": 0.2
       },
       {
        "w": "haan",
-       "start": 0.18,
-       "end": 0.68
+       "start": 0.2,
+       "end": 0.72
       },
       {
        "w": "December",
-       "start": 0.82,
+       "start": 0.76,
        "end": 1.2
       },
       {
        "w": "mein",
        "start": 1.2,
-       "end": 1.4
+       "end": 1.38
       },
       {
        "w": "RBI",
-       "start": 1.4,
+       "start": 1.76,
        "end": 1.88
       },
       {
@@ -7970,115 +7970,115 @@
       {
        "w": "interest",
        "start": 2.08,
-       "end": 2.74
+       "end": 2.54
       },
       {
        "w": "rate",
-       "start": 2.74,
+       "start": 2.54,
        "end": 2.74
       },
       {
        "w": "badha",
        "start": 2.74,
-       "end": 3.02
+       "end": 3.0
       },
       {
        "w": "diya",
-       "start": 3.02,
-       "end": 3.26
+       "start": 3.0,
+       "end": 3.32
       }
      ]
     },
     {
      "text": "Toh aapka home loan chup-chaap lamba toh nahi ho raha?",
-     "start": 3.56,
-     "end": 6.18,
+     "start": 3.44,
+     "end": 6.16,
      "words": [
       {
        "w": "Toh",
-       "start": 3.56,
-       "end": 3.68
+       "start": 3.44,
+       "end": 3.66
       },
       {
        "w": "aapka",
-       "start": 3.68,
-       "end": 4.0
+       "start": 3.66,
+       "end": 4.02
       },
       {
        "w": "home",
-       "start": 4.0,
-       "end": 4.28
+       "start": 4.02,
+       "end": 4.26
       },
       {
        "w": "loan",
-       "start": 4.28,
-       "end": 4.54
+       "start": 4.26,
+       "end": 4.52
       },
       {
        "w": "chup-chaap",
-       "start": 4.54,
+       "start": 4.52,
        "end": 5.14
       },
       {
        "w": "lamba",
        "start": 5.14,
-       "end": 5.52
+       "end": 5.5
       },
       {
        "w": "toh",
-       "start": 5.52,
+       "start": 5.5,
        "end": 5.62
       },
       {
        "w": "nahi",
        "start": 5.62,
-       "end": 5.86
+       "end": 5.82
       },
       {
        "w": "ho",
-       "start": 5.86,
-       "end": 5.96
+       "start": 5.82,
+       "end": 5.94
       },
       {
        "w": "raha",
-       "start": 5.96,
-       "end": 6.18
+       "start": 5.94,
+       "end": 6.16
       }
      ]
     },
     {
      "text": "Uska video bhi aa raha hai.",
-     "start": 6.44,
+     "start": 6.32,
      "end": 7.76,
      "words": [
       {
        "w": "Uska",
-       "start": 6.44,
-       "end": 6.74
+       "start": 6.32,
+       "end": 6.76
       },
       {
        "w": "video",
-       "start": 6.74,
-       "end": 7.12
+       "start": 6.76,
+       "end": 7.1
       },
       {
        "w": "bhi",
-       "start": 7.12,
-       "end": 7.26
+       "start": 7.1,
+       "end": 7.22
       },
       {
        "w": "aa",
-       "start": 7.26,
-       "end": 7.26
+       "start": 7.22,
+       "end": 7.34
       },
       {
        "w": "raha",
-       "start": 7.26,
-       "end": 7.62
+       "start": 7.34,
+       "end": 7.6
       },
       {
        "w": "hai",
-       "start": 7.62,
+       "start": 7.6,
        "end": 7.76
       }
      ]
