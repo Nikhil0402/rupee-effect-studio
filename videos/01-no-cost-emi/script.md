@@ -220,7 +220,7 @@ component shall not be camouflaged as zero-interest / no-cost EMI."
 Matlab: pehle principal, interest aur discount dikhao. Interest ko "no-cost" bolkar mat chhupao.
 Source: RBI (Commercial Banks – Credit Cards and Debit Cards: Issuance and Conduct)
 Directions, 2025, para 12(3)
-https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13155
+https://www.rbi.org.in/notifications/reserve-bank-india-commercial-banks-credit-cards-and-debit-cards-issuance-and-conduct-directions-2025-updated-october-1-2026-13155
 ```
 
 ```
@@ -235,7 +235,7 @@ RBI, 2013
 "the interest element is often camouflaged and passed on to customer in the form of processing fee"
 "the very concept of zero percent interest is non-existent"
 Source: RBI/2013-14/292, 17 Sep 2013
-https://www.rbi.org.in/scripts/NotificationUser.aspx?id=8461
+https://www.rbi.org.in/notifications/pernicious-practices-select-banks-deterring-customer-protection-and-accounting-integrity-8461
 ```
 
 The voice says "ek bank", "ek payment company" and "ek electronics chain". Names appear only in the source tag.
@@ -311,15 +311,15 @@ Interest wapas mil gaya, phir bhi statement mein ₹796? Is video mein no-cost E
 Example: ₹1,00,000, 6 mahine, 15% saal ka interest. Aapke bank ke charges alag ho sakte hain.
 
 Sources:
-1. RBI circular, 17 Sep 2013: https://www.rbi.org.in/scripts/NotificationUser.aspx?id=8461
-2. RBI Credit Cards and Debit Cards Directions, 2025, para 12(3): https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13155
+1. RBI circular, 17 Sep 2013: https://www.rbi.org.in/notifications/pernicious-practices-select-banks-deterring-customer-protection-and-accounting-integrity-8461
+2. RBI Credit Cards and Debit Cards Directions, 2025, para 12(3): https://www.rbi.org.in/notifications/reserve-bank-india-commercial-banks-credit-cards-and-debit-cards-issuance-and-conduct-directions-2025-updated-october-1-2026-13155
 3. DBS Bank card EMI offer terms (Oct to Dec 2026): https://www.dbs.bank.in/in/credit-cards/dbs-bank-credit-card-emi-offer-tnc.pdf
 4. Axis Bank, credit card EMI charges: https://www.axis.bank.in/docs/default-source/default-document-library/charges-applicable-on-credit-card-emi-transactions.pdf
 5. Razorpay, No Cost EMI FAQs: https://razorpay.com/docs/payments/offers/no-cost-emi/faqs/
 6. Kotak Mahindra Bank, no-cost EMI guide: https://www.kotak.bank.in/en/stories-in-focus/cards/credit-cards/how-to-avail-amazon-no-cost-emi-on-credit-cards.html
 7. Reliance Digital, bank offer terms (7 Oct to 30 Nov 2026): https://www.reliancedigital.in/page/ibd-offer-on-la-tc-2610
-8. RBI Ombudsman Scheme 2026, FAQs: https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=153 · complaint: https://cms.rbi.org.in
-9. RBI Monetary Policy Statement, 4 Dec 2026: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+8. RBI Ombudsman Scheme 2026, FAQs: https://www.rbi.org.in/faqs/reserve-bank-integrated-ombudsman-scheme-2026-153 · complaint: https://cms.rbi.org.in
+9. RBI Monetary Policy Statement, 4 Dec 2026: https://www.rbi.org.in/press-releases/monetary-policy-statement-2026-27-resolution-monetary-policy-committee-december-2-4-2026-64116
 
 For educational purposes only. This is not financial advice. Always read your own terms and check with your bank or a registered advisor.
 

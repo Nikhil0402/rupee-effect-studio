@@ -18,6 +18,9 @@
     "notes": "Preview v2 (voice A, sound effects). \"This is approved\""
   },
   "g4": {
-    "approved": false
+    "approved": true,
+    "by": "Nikhil",
+    "at": "2027-01-01T06:41:28Z",
+    "notes": "Final video. \"now we are done with video 3\". RBI and PNB pages checked live the same day: all match."
   }
 }

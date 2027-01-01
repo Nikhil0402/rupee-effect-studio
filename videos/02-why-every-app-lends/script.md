@@ -226,7 +226,7 @@ CLAUSE 3 · Cooling-off
 the principal and the proportionate APR without any penalty..."
 Matlab: shuru ke kuch din mein bina penalty ke wapas. Fee lender rakh sakta hai.
 Source: RBI (NBFC – Credit Facilities) Directions, 2025, para 11(1) and 11(2)
-https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12957
+https://www.rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-credit-facilities-directions-2025-updated-july-15-2026-12957
 ```
 
 ```
@@ -236,7 +236,7 @@ the NBFC to the borrower at any stage during the term of the loan without explic
 consent of the borrower."
 Matlab: KFS mein nahi likha, toh aapki permission ke bina nahi lagega.
 Source: RBI (NBFC – Responsible Business Conduct) Directions, 2025, para 29(5)
-https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12942
+https://www.rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-responsible-business-conduct-directions-2025-updated-july-1-2026-12942
 ```
 
 ```
@@ -313,10 +313,10 @@ Pick: **1**, with **2** as the A/B test.
 Example: ₹1,00,000, 12 mahine, 14% saal ka interest, 2% fee + 18% GST. Aapke loan ke numbers alag ho sakte hain.
 
 Sources:
-1. RBI, Key Facts Statement circular, 15 Apr 2024: https://www.rbi.org.in/Scripts/FS_Notification.aspx?Id=12663
-2. RBI (NBFC – Responsible Business Conduct) Directions, 2025: https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12942
-3. RBI (Digital Lending) Directions, 8 May 2025: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12848
-4. RBI (NBFC – Credit Facilities) Directions, 2025: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12957
+1. RBI, Key Facts Statement circular, 15 Apr 2024: https://www.rbi.org.in/notifications/key-facts-statement-kfs-loans-advances-12663
+2. RBI (NBFC – Responsible Business Conduct) Directions, 2025: https://www.rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-responsible-business-conduct-directions-2025-updated-july-1-2026-12942
+3. RBI (Digital Lending) Directions, 8 May 2025: https://www.rbi.org.in/notifications/reserve-bank-india-digital-lending-directions-2025-12848
+4. RBI (NBFC – Credit Facilities) Directions, 2025: https://www.rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-credit-facilities-directions-2025-updated-july-15-2026-12957
 5. Google Pay Terms: https://pay.google.com/intl/en_in/about/terms/
 6. Flipkart app listing (SuperMoney loans): https://play.google.com/store/apps/details?id=com.flipkart.android&hl=en_IN
 7. Moneyview, interest rates and charges: https://moneyview.in/loans/personal-loan-interest-rates
@@ -324,7 +324,7 @@ Sources:
 9. Fibe app listing: https://play.google.com/store/apps/details?id=com.earlysalary.android&hl=en_IN&gl=IN
 10. Komac Investments & Finance, sample KFS: https://www.kifpl.com/policies/key-fact-statement.pdf
 11. Paytm, Q3 FY2023 earnings release: https://paytm.com/document/ir/financial-results/fy2022-23/Paytm_Q3_FY_2023_Earnings_Release_INR.pdf
-12. RBI Ombudsman Scheme 2026, FAQs: https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=153 · complaint: https://cms.rbi.org.in
+12. RBI Ombudsman Scheme 2026, FAQs: https://www.rbi.org.in/faqs/reserve-bank-integrated-ombudsman-scheme-2026-153 · complaint: https://cms.rbi.org.in
 
 For educational purposes only. This is not financial advice. Always read your own terms and check with your bank or a registered advisor.
 
