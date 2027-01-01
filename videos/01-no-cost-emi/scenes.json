@@ -1001,7 +1001,14 @@
       }
      ]
     }
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/flip.mp3",
+     "at": 0.08,
+     "volume": 0.32
+    }
+   ]
   },
   {
    "id": "s14",
@@ -1323,8 +1330,8 @@
      "volume": 0.23
     },
     {
-     "src": "sounds/womp.mp3",
-     "at": 6.18,
+     "src": "sounds/tick.mp3",
+     "at": 5.83,
      "volume": 0.2
     }
    ]
@@ -4921,7 +4928,7 @@
  "beds": [
   {
    "src": "sounds/shop.wav",
-   "volume": 0.16,
+   "volume": 0.2,
    "fadeIn": 0.4,
    "fadeOut": 0.3,
    "from": {
@@ -4947,7 +4954,7 @@
   },
   {
    "src": "sounds/shop.wav",
-   "volume": 0.16,
+   "volume": 0.2,
    "fadeIn": 1,
    "fadeOut": 1,
    "from": {
@@ -4972,7 +4979,7 @@
   },
   {
    "src": "sounds/shop.wav",
-   "volume": 0.16,
+   "volume": 0.2,
    "fadeIn": 1,
    "fadeOut": 1,
    "from": {
@@ -4996,7 +5003,7 @@
   },
   {
    "src": "sounds/shop.wav",
-   "volume": 0.16,
+   "volume": 0.2,
    "fadeIn": 1,
    "fadeOut": 1,
    "from": {
@@ -5009,7 +5016,7 @@
   },
   {
    "src": "sounds/shop.wav",
-   "volume": 0.16,
+   "volume": 0.2,
    "fadeIn": 1,
    "fadeOut": 1,
    "from": {
@@ -5070,7 +5077,7 @@
   },
   {
    "src": "sounds/shop.wav",
-   "volume": 0.128,
+   "volume": 0.16000000000000003,
    "fadeIn": 1,
    "fadeOut": 1,
    "from": {
@@ -5096,7 +5103,7 @@
   },
   {
    "src": "sounds/shop.wav",
-   "volume": 0.16,
+   "volume": 0.2,
    "fadeIn": 1,
    "fadeOut": 1,
    "from": {
