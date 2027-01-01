@@ -37,16 +37,16 @@ Chapters
 7:44 Trap Score
 
 Sources:
-1. RBI, recovery rules for commercial banks, 6 Aug 2026: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13665
-2. RBI, recovery rules for NBFCs, 6 Aug 2026: https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT230A919C5A725694DD78C1C3640B455C4E9.PDF
-3. RBI circular on calling hours, 12 Aug 2022: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12378
+1. RBI, recovery rules for commercial banks, 6 Aug 2026: https://www.rbi.org.in/notifications/reserve-bank-india-commercial-banks-responsible-business-conduct-fourth-amendment-directions-2026-13665
+2. RBI, recovery rules for NBFCs, 6 Aug 2026: https://www.rbi.org.in/notifications/reserve-bank-india-non-banking-financial-companies-responsible-business-conduct-third-amendment-directions-2026-13672
+3. RBI circular on calling hours, 12 Aug 2022: https://www.rbi.org.in/notifications/outsourcing-financial-services-responsibilities-regulated-entities-employing-recovery-agents-12378
 4. Punjab National Bank, recovery agency policy: https://pnb.bank.in/downloadprocess.aspx?fid=cT0Zz2WiAeLAecOeYnil0A%3D%3D
 5. ICICI Bank, personal loan service charges: https://www.icici.bank.in/personal-banking/loans/personal-loan/service-charges
 6. ICICI Bank, debt service channel partners: https://www.icici.bank.in/personal-banking/debt-service/list-of-channel-partners
 7. Bajaj Finserv, missed EMI: https://www.bajajfinserv.in/insights/consequences-of-defaulting-on-a-loan-and-how-to-rectify-it
 8. CIBIL, "settled" status: https://www.cibil.com/blog/impact-of-settled-status-on-cibil-score
 9. Kotak Mahindra Bank, settled status: https://www.kotak.bank.in/en/stories-in-focus/loans/home-loan/settled-status-cibil-score-home-loan.html
-10. RBI Ombudsman Scheme 2026, FAQs: https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=153 · complaint: https://cms.rbi.org.in
+10. RBI Ombudsman Scheme 2026, FAQs: https://www.rbi.org.in/faqs/reserve-bank-integrated-ombudsman-scheme-2026-153 · complaint: https://cms.rbi.org.in
 
 For educational purposes only. This is not financial advice. Always read your own terms and check with your bank or a registered advisor.
 
@@ -141,7 +141,7 @@ No red −₹ figure on purpose: the ₹40,000 in the video is a discount, not a
 ## 8. Upload checklist (Nikhil, in YouTube Studio)
 
 - [ ] Watch `long.mp4` once in full screen, with headphones (Gate 4)
-- [ ] Open the RBI pages (sources 1 to 3) and the Punjab National Bank policy (source 4: 5% in 8.1, "not to be recovered from customers" in 8.5) once. They were read as stored copies only
+- [x] RBI pages (sources 1 to 3, 10) and the Punjab National Bank policy (source 4) opened live on 1 January 2027: every quote matches. RBI links updated, the old ones show an error page
 - [ ] Upload videos 1 and 2 first: this video's end screen points to video 2
 - [ ] Post on or after 1 January 2027: the video says the new rules apply "pehli January se"
 - [ ] Upload, paste title, description and tags

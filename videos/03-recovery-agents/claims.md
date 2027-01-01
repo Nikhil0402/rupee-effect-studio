@@ -31,3 +31,6 @@ One fact-checker pass in fresh context returned FAIL: 11 FAIL and 1 VERIFY, most
 - No stock, fund or crypto recommendation: OK
 - Disclaimer and Fish Audio credit in the description: OK
 - Bank names only in source tags and the source list: OK
+
+## Live check, 1 January 2027
+RBI bank and NBFC directions, the 2022 circular, the RBI Ombudsman FAQs (17, 21 to 23) and the Punjab National Bank policy (8.1, 8.5; file dated 19 Nov 2026) were opened live. Every quote and number used in the video matches. The 2022 circular is now marked withdrawn; the 2026 directions carry the same 8 am to 7 pm rule. RBI's old `.aspx` links show an error page, so the links were updated.
