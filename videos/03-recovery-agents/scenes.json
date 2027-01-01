@@ -1,0 +1,6766 @@
+{
+ "slug": "03-recovery-agents",
+ "title": "Raat 9 Baje Recovery Call? Ab Rule Aapke Saath Hai",
+ "format": "investigation",
+ "targetSeconds": 515,
+ "captions": true,
+ "scenes": [
+  {
+   "id": "s01",
+   "beat": "cold-open",
+   "vo": "Raat ke nau baje. Rahul ka phone bajta hai. \"Paisa kab de rahe ho? Ya main ghar aaun?\"",
+   "notes": [
+    "[VISUAL: 0:00 Flat, night, one lamp on. Rahul is about to eat; his phone lights up on the table and he freezes with the spoon in the air]",
+    "[ON-SCREEN: 0:01 \"9:00 PM\" beside the clock]",
+    "Retention: contradiction by 0:09, promise with a count by 0:25. **[LOOP 1 OPEN: proof kiske paas hai?]** **[LOOP 2 OPEN: woh ek word]**"
+   ],
+   "layers": [
+    {
+     "c": "Pulse",
+     "slot": "full",
+     "at": 4.0,
+     "props": {}
+    },
+    {
+     "c": "CallScreen",
+     "slot": "right",
+     "at": 1.62,
+     "props": {
+      "quote": "\"Paisa kab de rahe ho? Ya main ghar aaun?\"",
+      "quoteAt": 1.16
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "0:00",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "camera": [
+     {
+      "shot": "sofa"
+     },
+     {
+      "at": 2.7,
+      "shot": "mid:rahul@left"
+     },
+     {
+      "at": 5.6,
+      "shot": "close:rahul@left"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "sofa",
+       "pose": "hold",
+       "hold": "thali",
+       "look": "down",
+       "expr": "happy"
+      },
+      {
+       "at": 1.72,
+       "pose": "phone",
+       "hold": "",
+       "look": "phone",
+       "expr": "neutral"
+      },
+      {
+       "at": 2.88,
+       "expr": "worry"
+      },
+      {
+       "at": 4.1,
+       "expr": "shock",
+       "look": "camera"
+      }
+     ]
+    },
+    "speaker": "none",
+    "props": {
+     "clock": [
+      {
+       "to": 21
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/ring.mp3",
+     "at": 1.57,
+     "volume": 0.38,
+     "until": 2.83
+    },
+    {
+     "src": "sounds/boom.mp3",
+     "at": 4.0,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "beat": "cold-open",
+   "vo": "[shocked] EMI Rahul ne miss ki hai. Par is call mein, rule agent tod raha hai!",
+   "notes": [
+    "[VISUAL: 0:09 Nikhil, on the sofa, slowly turns and points at the wall clock: 9:00]",
+    "[ON-SCREEN: 0:08 \"Rule kaun tod raha hai?\" in yellow]"
+   ],
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "left",
+     "at": 0.1,
+     "props": {
+      "tone": "catch",
+      "size": 70,
+      "rows": [
+       {
+        "text": "EMI miss: Rahul ne",
+        "at": 0.2
+       },
+       {
+        "text": "Rule kaun tod raha hai?",
+        "tone": "catch",
+        "at": 1.78
+       },
+       {
+        "text": "Agent!",
+        "at": 3.26
+       }
+      ]
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "0:07",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "camera": [
+     {
+      "shot": "clock",
+      "tall": "mid:nikhil"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "window",
+       "pose": "rest",
+       "expr": "shock",
+       "look": "camera"
+      },
+      {
+       "at": 1.78,
+       "pose": "point-right",
+       "look": [
+        0.8,
+        -0.8
+       ],
+       "expr": "point"
+      },
+      {
+       "at": 3.26,
+       "look": "camera"
+      }
+     ]
+    },
+    "props": {
+     "clock": [
+      {
+       "to": 21
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/stamp.mp3",
+     "at": 3.21,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "beat": "cold-open",
+   "vo": "Aur iska proof bhi hona chahiye. Bas, Rahul ko pata nahi ki kiske paas.",
+   "notes": [
+    "[VISUAL: 0:17 Slow move in on the phone, still ringing. One continuous camera move]"
+   ],
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "left",
+     "at": 0.38,
+     "props": {
+      "tone": "catch",
+      "size": 84,
+      "rows": [
+       {
+        "text": "Proof kiske paas hai?",
+        "tone": "catch",
+        "at": 0.05
+       }
+      ]
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "0:13",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "camera": [
+     {
+      "shot": "mid:rahul@right"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "sofa-right",
+       "pose": "rest",
+       "look": "phone",
+       "expr": "worry"
+      },
+      {
+       "at": 2.88,
+       "pose": "shrug",
+       "look": "camera"
+      }
+     ]
+    },
+    "speaker": "none"
+   }
+  },
+  {
+   "id": "s04",
+   "beat": "cold-open",
+   "vo": "Aaj ek missed EMI ko follow karenge, pehle SMS se ghar ke darwaze tak. Chaar lines, jo agent cross nahi kar sakta. Aur ek word, jo aaj chaalees hazaar bachata hai, par saat saal tak peecha kar sakta hai.",
+   "notes": [
+    "[ON-SCREEN: 0:22 \"1 missed EMI · 4 lines · 1 word\" in yellow]"
+   ],
+   "layers": [
+    {
+     "c": "NoteWide",
+     "slot": "top",
+     "at": 0.2,
+     "until": 8.69,
+     "props": {
+      "tone": "catch",
+      "size": 62,
+      "across": true,
+      "rows": [
+       {
+        "text": "1 missed EMI",
+        "at": 0.2
+       },
+       {
+        "text": "4 lines",
+        "at": 4.24
+       },
+       {
+        "text": "1 word",
+        "tone": "catch",
+        "at": 7.24
+       }
+      ]
+     },
+     "tall": {
+      "props": {
+       "size": 100,
+       "across": false
+      }
+     }
+    },
+    {
+     "c": "NoteWide",
+     "slot": "top",
+     "at": 8.74,
+     "props": {
+      "tone": "catch",
+      "size": 56,
+      "title": "1 word",
+      "rows": [
+       {
+        "text": "Aaj: ₹40,000 bachata hai",
+        "at": 0.05
+       },
+       {
+        "text": "Phir: 7 saal peecha kar sakta hai",
+        "tone": "catch",
+        "at": 2.01
+       }
+      ]
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [
+     1,
+     2
+    ],
+    "paid": []
+   },
+   "scriptTime": "0:18",
+   "room": {
+    "set": "front-door",
+    "time": "night",
+    "camera": [
+     {
+      "shot": "stage",
+      "tall": "wide"
+     },
+     {
+      "at": 6,
+      "shot": "stage"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "inside",
+       "pose": "explain",
+       "expr": "point",
+       "look": "camera"
+      },
+      {
+       "at": 3.3,
+       "look": "right"
+      },
+      {
+       "at": 4.54,
+       "look": "camera"
+      },
+      {
+       "at": 9.04,
+       "expr": "happy"
+      },
+      {
+       "at": 10.6,
+       "expr": "smug",
+       "pose": "shrug"
+      }
+     ],
+     "agent": [
+      {
+       "mark": "off-right-back",
+       "pose": "hold",
+       "hold": "idcard",
+       "expr": "neutral",
+       "look": "left"
+      },
+      {
+       "at": 0.4,
+       "mark": "outside-right"
+      },
+      {
+       "at": 2.7,
+       "mark": "outside"
+      },
+      {
+       "at": 5.82,
+       "expr": "shock",
+       "look": "down",
+       "hold": "",
+       "pose": "rest"
+      }
+     ]
+    },
+    "props": {
+     "line4": [
+      {
+       "to": 0
+      },
+      {
+       "at": 4.7,
+       "to": 1,
+       "over": 1.4
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/steps.mp3",
+     "at": 0.5,
+     "volume": 0.32,
+     "until": 4.6,
+     "fadeOut": 0.5
+    },
+    {
+     "src": "sounds/chalk.mp3",
+     "at": 4.7,
+     "volume": 0.24
+    },
+    {
+     "src": "sounds/riser.mp3",
+     "at": 9.3,
+     "volume": 0.16
+    },
+    {
+     "src": "sounds/boom.mp3",
+     "at": 10.85,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "beat": "popular-story",
+   "vo": "Thoda rewind. Paanch tareekh. Salary aayi, dosto ki shaadi bhi aayi. EMI wale din account mein bacha, sirf chai ka paisa. EMI bounce!",
+   "notes": [
+    "[VISUAL: 0:32 Flat, day. A wedding card and an empty wallet on the table; Rahul in a half-tied safa]",
+    "[ON-SCREEN: 0:40 \"EMI bounce\" in red]",
+    "Retention: situations Rahul knows; turn near the end of the beat. **[LOOP 3 OPEN: awaaz nayi kyun?]** **[LOOP 4 OPEN: free hit kaise?]**"
+   ],
+   "layers": [
+    {
+     "c": "Pulse",
+     "slot": "full",
+     "at": 9.19,
+     "props": {}
+    },
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 0.88,
+     "props": {
+      "title": "5 tareekh",
+      "tone": "cost",
+      "size": 62,
+      "rows": [
+       {
+        "text": "Salary aayi",
+        "at": 0.96
+       },
+       {
+        "text": "Shaadi bhi aayi",
+        "at": 3.38
+       },
+       {
+        "text": "Bacha: chai ka paisa",
+        "at": 7.2
+       },
+       {
+        "text": "EMI BOUNCE",
+        "tone": "cost",
+        "at": 8.26
+       }
+      ]
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "0:32",
+   "room": {
+    "set": "flat",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "mid:rahul@left"
+     },
+     {
+      "at": 6.4,
+      "shot": "mid:rahul@left"
+     },
+     {
+      "at": 10.4,
+      "shot": "close:rahul@left"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "rug",
+       "pose": "relax",
+       "wear": "safa",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 3.56,
+       "pose": "hold",
+       "hold": "shaadi"
+      },
+      {
+       "at": 5.38,
+       "hold": "wallet",
+       "look": "down",
+       "expr": "worry"
+      },
+      {
+       "at": 9.24,
+       "expr": "shock",
+       "look": "camera"
+      }
+     ]
+    },
+    "speaker": "none"
+   },
+   "sounds": [
+    {
+     "src": "sounds/dhol.mp3",
+     "at": 3.56,
+     "volume": 0.24,
+     "until": 5.48,
+     "fadeOut": 0.4
+    },
+    {
+     "src": "sounds/coin.mp3",
+     "at": 8.53,
+     "volume": 0.3
+    },
+    {
+     "src": "sounds/boom.mp3",
+     "at": 9.19,
+     "volume": 0.34
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "beat": "popular-story",
+   "vo": "Rahul ne socha, chalta hai, agle mahine de dunga. Phir SMS aaya. Phir call. Phir naye number se call. Phir ek aur naye number se! Itne call toh birthday pe bhi nahi aaye the.",
+   "notes": [
+    "[VISUAL: 0:45 The phone on the table keeps lighting up with one new number after another]",
+    "[ON-SCREEN: 0:45 \"Unknown number\", \"Unknown number 2\", \"Unknown number 3\"]"
+   ],
+   "layers": [
+    {
+     "c": "CallScreen",
+     "slot": "right",
+     "at": 2.78,
+     "props": {
+      "time": "Aaj",
+      "calls": [
+       {
+        "icon": "✉",
+        "text": "SMS: EMI pending",
+        "at": 0.2
+       },
+       {
+        "text": "Bank ka call",
+        "at": 1.26
+       },
+       {
+        "text": "Unknown number",
+        "at": 2.06
+       },
+       {
+        "text": "Unknown number 2",
+        "at": 3.64
+       }
+      ],
+      "note": "Birthday pe bhi itne call nahi aaye",
+      "noteAt": 5.74
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "0:41",
+   "room": {
+    "set": "flat",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "seats-left"
+     },
+     {
+      "at": 9,
+      "shot": "mid:rahul@left"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "sofa",
+       "pose": "relax",
+       "expr": "smug",
+       "look": "camera"
+      },
+      {
+       "at": 3.08,
+       "pose": "phone",
+       "look": "phone",
+       "expr": "neutral"
+      },
+      {
+       "at": 4.94,
+       "expr": "worry"
+      },
+      {
+       "at": 6.52,
+       "expr": "shock"
+      },
+      {
+       "at": 8.82,
+       "look": "camera",
+       "expr": "worry"
+      }
+     ]
+    },
+    "speaker": "none"
+   },
+   "sounds": [
+    {
+     "src": "sounds/message.mp3",
+     "at": 3.03,
+     "volume": 0.26
+    },
+    {
+     "src": "sounds/buzz.mp3",
+     "at": 4.04,
+     "volume": 0.16
+    },
+    {
+     "src": "sounds/buzz.mp3",
+     "at": 4.89,
+     "volume": 0.2
+    },
+    {
+     "src": "sounds/buzz.mp3",
+     "at": 6.47,
+     "volume": 0.25
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "beat": "popular-story",
+   "vo": "Ab dimaag mein poori film chal rahi hai. Lambe chaude log, darwaze pe thak thak, aur society wale balcony mein, popcorn leke.",
+   "notes": [
+    "[VISUAL: 0:56 Rahul's imagination: a soft thought cloud with two huge silhouettes at a door and neighbours eating popcorn on balconies]"
+   ],
+   "layers": [
+    {
+     "c": "DreamFrame",
+     "slot": "full",
+     "at": 0.1,
+     "props": {}
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "0:53",
+   "room": {
+    "set": "front-door",
+    "time": "night",
+    "camera": [
+     {
+      "shot": "door",
+      "tall": "wide"
+     },
+     {
+      "at": 1.2,
+      "shot": "door"
+     },
+     {
+      "at": 4.78,
+      "shot": "corridor"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "inside",
+       "expr": "worry",
+       "look": "camera"
+      },
+      {
+       "at": 2.22,
+       "expr": "shock",
+       "look": "right"
+      }
+     ],
+     "agent": [
+      {
+       "mark": "off-right-back",
+       "shade": true,
+       "size": 1.32
+      },
+      {
+       "at": 0.1,
+       "mark": "outside"
+      }
+     ],
+     "agent2": [
+      {
+       "mark": "off-right",
+       "shade": true,
+       "size": 1.38
+      },
+      {
+       "at": 0.1,
+       "mark": "outside-right"
+      }
+     ],
+     "aunty3": [
+      {
+       "mark": "landing-1",
+       "pose": "hold",
+       "hold": "popcorn",
+       "expr": "happy",
+       "look": "left"
+      }
+     ],
+     "person1": [
+      {
+       "mark": "landing-2",
+       "pose": "hold",
+       "hold": "popcorn",
+       "expr": "smug",
+       "look": "left"
+      }
+     ]
+    },
+    "speaker": "none"
+   },
+   "sounds": [
+    {
+     "src": "sounds/steps.mp3",
+     "at": 0.7,
+     "volume": 0.42
+    },
+    {
+     "src": "sounds/bang.mp3",
+     "at": 3.99,
+     "volume": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "beat": "popular-story",
+   "vo": "Aur hum maan lete hain, galti meri hai, toh ab woh kuch bhi bol sakta hai.",
+   "notes": [],
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "left",
+     "at": 1.14,
+     "props": {
+      "tone": "catch",
+      "size": 74,
+      "rows": [
+       {
+        "text": "Galti meri hai",
+        "at": 0.1
+       },
+       {
+        "text": "...toh woh kuch bhi bole?",
+        "tone": "catch",
+        "at": 1.48
+       }
+      ]
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "1:01",
+   "room": {
+    "set": "flat",
+    "time": "evening",
+    "camera": [
+     {
+      "shot": "mid:rahul@right"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "sofa-right",
+       "pose": "rest",
+       "expr": "worry",
+       "look": "down"
+      },
+      {
+       "at": 1.34,
+       "look": "camera"
+      }
+     ]
+    },
+    "speaker": "none"
+   }
+  },
+  {
+   "id": "s09",
+   "beat": "popular-story",
+   "vo": "[sarcastic] Aur darane wala agent yahi chahta hai, ki aap sochein.",
+   "notes": [
+    "[ON-SCREEN: 1:08 \"Galti meri = woh kuch bhi bole?\" in yellow]"
+   ],
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 1.14,
+     "props": {
+      "tone": "catch",
+      "size": 84,
+      "rows": [
+       {
+        "text": "\"Darr gaya!\"",
+        "tone": "catch",
+        "at": 0.1
+       }
+      ],
+      "note": "Yahi toh chahiye tha",
+      "noteAt": 0.6
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "1:07",
+   "room": {
+    "set": "gully",
+    "time": "evening",
+    "camera": [
+     {
+      "shot": "mid:agent@left"
+     }
+    ],
+    "cast": {
+     "agent": [
+      {
+       "mark": "bowler",
+       "pose": "hold",
+       "hold": "ball",
+       "expr": "smug",
+       "look": "camera"
+      }
+     ]
+    },
+    "speaker": "none",
+    "tags": [
+     {
+      "who": "agent",
+      "text": "Recovery agent",
+      "at": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "beat": "popular-story",
+   "vo": "Paisa dena aapki zimmedari hai, bilkul. Par rules dono pe lagte hain. Aur yeh game aap bachpan se jaante ho. Cricket! Agent bowler, aap batsman. Line cross ki, toh? [excited] No-ball! Aur no-ball pe free hit bhi milta hai. Woh kaise lena hai, end mein.",
+   "notes": [
+    "[VISUAL: 1:16 The living-room rug gently becomes a gully cricket pitch: an agent (new character, formal shirt, tie loosened, phone and tennis ball in hand) at one end, Rahul with a bat and a cushion as pad at the other. Nikhil walks in wearing an umpire's hat over his headphones]",
+    "[VISUAL: 1:22 Umpire Nikhil stretches one arm out: no-ball]",
+    "[ON-SCREEN: 1:22 \"NO-BALL\" in yellow]",
+    "[ON-SCREEN: 1:25 \"Free hit = ?\" in yellow]"
+   ],
+   "layers": [
+    {
+     "c": "NoteWide",
+     "slot": "top",
+     "at": 0.3,
+     "until": 6.58,
+     "props": {
+      "tone": "fix",
+      "size": 50,
+      "across": true,
+      "rows": [
+       {
+        "text": "Paisa dena: zimmedari",
+        "at": 0.1
+       },
+       {
+        "text": "Rules: dono pe",
+        "tone": "fix",
+        "at": 2.24
+       }
+      ]
+     }
+    },
+    {
+     "c": "UmpireCall",
+     "slot": "top",
+     "at": 11.1,
+     "until": 12.7,
+     "props": {
+      "text": "NO-BALL!"
+     }
+    },
+    {
+     "c": "NoteWide",
+     "slot": "top",
+     "at": 13.02,
+     "props": {
+      "tone": "catch",
+      "size": 84,
+      "rows": [
+       {
+        "text": "Free hit kaise milega?",
+        "tone": "catch",
+        "at": 0.1
+       }
+      ]
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "1:11",
+   "room": {
+    "set": "gully",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "wide"
+     },
+     {
+      "at": 7.5,
+      "shot": "stage"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "batsman",
+       "pose": "bat",
+       "hold": "bat",
+       "wear": "pads",
+       "expr": "worry",
+       "look": "camera"
+      },
+      {
+       "at": 8.26,
+       "expr": "happy"
+      },
+      {
+       "at": 9.44,
+       "look": "agent",
+       "expr": "worry"
+      },
+      {
+       "at": 11.2,
+       "look": "nikhil",
+       "expr": "happy"
+      }
+     ],
+     "nikhil": [
+      {
+       "mark": "off-right",
+       "pose": "relax",
+       "wear": "hat",
+       "expr": "point",
+       "look": "left"
+      },
+      {
+       "at": 0.1,
+       "mark": "umpire"
+      },
+      {
+       "at": 6.48,
+       "look": "camera",
+       "pose": "explain",
+       "expr": "happy"
+      },
+      {
+       "at": 11.05,
+       "pose": "no-ball",
+       "expr": "point"
+      },
+      {
+       "at": 12.92,
+       "pose": "free-hit",
+       "expr": "happy"
+      },
+      {
+       "at": 14.52,
+       "pose": "explain"
+      }
+     ],
+     "agent": [
+      {
+       "mark": "bowler-far",
+       "pose": "hold",
+       "hold": "ball",
+       "expr": "neutral",
+       "look": "camera"
+      },
+      {
+       "at": 7.14,
+       "expr": "smug",
+       "mark": "bowler"
+      },
+      {
+       "at": 9.14,
+       "mark": "over-line",
+       "look": "rahul"
+      },
+      {
+       "at": 11.4,
+       "expr": "shock",
+       "look": "nikhil",
+       "pose": "shrug",
+       "hold": ""
+      }
+     ]
+    },
+    "props": {
+     "line1": [
+      {
+       "to": 0
+      },
+      {
+       "at": 6.48,
+       "to": 1,
+       "over": 1.2
+      }
+     ],
+     "live": [
+      {
+       "to": 1
+      }
+     ]
+    },
+    "tags": [
+     {
+      "who": "agent",
+      "text": "Agent = bowler",
+      "at": 7.14,
+      "until": 9.44
+     },
+     {
+      "who": "rahul",
+      "text": "Aap = batsman",
+      "at": 8.16,
+      "until": 9.44
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "src": "sounds/chalk.mp3",
+     "at": 6.48,
+     "volume": 0.19
+    },
+    {
+     "src": "sounds/bat.mp3",
+     "at": 8.61,
+     "volume": 0.42
+    },
+    {
+     "src": "sounds/bounce.mp3",
+     "at": 9.24,
+     "volume": 0.36
+    },
+    {
+     "src": "sounds/whistle.mp3",
+     "at": 11.1,
+     "volume": 0.3
+    },
+    {
+     "src": "sounds/tick.mp3",
+     "at": 13.07,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "beat": "popular-story",
+   "vo": "Pehle yeh batao. Call bank ka hai, toh awaaz har baar nayi kyun hai?",
+   "notes": [],
+   "layers": [
+    {
+     "c": "NoteWide",
+     "slot": "top",
+     "at": 0.72,
+     "props": {
+      "tone": "catch",
+      "size": 84,
+      "rows": [
+       {
+        "text": "Call bank ka hai",
+        "at": 0.1
+       },
+       {
+        "text": "Awaaz nayi kyun?",
+        "tone": "catch",
+        "at": 1.44
+       }
+      ]
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [
+     3,
+     4
+    ],
+    "paid": []
+   },
+   "scriptTime": "1:28",
+   "room": {
+    "set": "gully",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "stage"
+     }
+    ],
+    "cast": {
+     "agent": [
+      {
+       "mark": "row-1",
+       "pose": "call",
+       "expr": "happy",
+       "look": "camera"
+      }
+     ],
+     "agent2": [
+      {
+       "mark": "row-2",
+       "pose": "call",
+       "expr": "smug",
+       "look": "camera"
+      }
+     ],
+     "agent3": [
+      {
+       "mark": "row-3",
+       "pose": "call",
+       "expr": "point",
+       "look": "camera"
+      }
+     ]
+    },
+    "speaker": "nikhil"
+   },
+   "sounds": [
+    {
+     "src": "sounds/ring.mp3",
+     "at": 0.1,
+     "volume": 0.12,
+     "until": 2.36,
+     "fadeOut": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "beat": "sting",
+   "vo": "",
+   "notes": [
+    "[VISUAL: ₹ logo, one smooth yellow highlighter swipe. No voice.]"
+   ],
+   "layers": [
+    {
+     "c": "Sting",
+     "slot": "full",
+     "props": {}
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "1:33",
+   "sounds": [
+    {
+     "src": "sounds/sting.mp3",
+     "volume": 0.5
+    }
+   ],
+   "minDuration": 3
+  },
+  {
+   "id": "s13",
+   "beat": "machine",
+   "vo": "Pehle scoreboard dekho. Ek lakh ka loan, baarah mahine, EMI lagbhag nau hazaar. Ek bade bank ki rate list kehti hai, EMI bounce hui toh paanch sau rupaye. Aur jo EMI reh gayi, uspe saal ka paanch percent. Ek mahina late, toh yeh do charge milake, paanch sau saintees rupaye. GST alag. Aur CIBIL score pe bhi asar pad sakta hai.",
+   "notes": [
+    "[VISUAL: 1:38 Flat, turned gully ground. A hand-painted wooden scoreboard; small tiles with ₹ turn slowly]",
+    "[VISUAL: 2:00 The bowler at the crease takes off his \"BANK\" cap and hands it to the agent, who jogs in from outside the gate with his own bag]",
+    "[ON-SCREEN: 1:41 \"₹1,00,000 · 12 mahine · EMI ₹8,979\", small text \"Example\"]",
+    "[ON-SCREEN: 1:47 \"Bounce ₹500 + late charge ₹37 = ₹537\" in red, small text \"+ GST\", source tag \"ICICI Bank, Personal Loan service charges\"]",
+    "Retention: **[LOOP 3 PAID, 2:04]** Rehook \"Pehle, chaar lines\" at the end. **[LOOP 5 OPEN: settlement pe bhi commission, kyun zaroori?]**"
+   ],
+   "layers": [
+    {
+     "c": "SourceNote",
+     "slot": "upper-left",
+     "at": 5.94,
+     "until": 19.1,
+     "props": {
+      "text": "ICICI Bank, Personal Loan service charges"
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "1:38",
+   "room": {
+    "set": "gully",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "board"
+     },
+     {
+      "at": 12,
+      "pos": [
+       -0.2,
+       1.75,
+       -1.95
+      ],
+      "look": [
+       0.2,
+       1.75,
+       -6.3
+      ],
+      "tall": "board"
+     },
+     {
+      "at": 22,
+      "shot": "board"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "board-left",
+       "pose": "explain",
+       "wear": "hat",
+       "expr": "point",
+       "look": "camera"
+      },
+      {
+       "at": 7.5,
+       "look": "right"
+      },
+      {
+       "at": 17.8,
+       "look": "camera",
+       "expr": "smug"
+      }
+     ],
+     "rahul": [
+      {
+       "mark": "board-right",
+       "pose": "rest",
+       "expr": "neutral",
+       "look": "left"
+      },
+      {
+       "at": 8.8,
+       "expr": "worry"
+      },
+      {
+       "at": 19.2,
+       "expr": "shock",
+       "look": "camera"
+      }
+     ]
+    },
+    "board": [
+     {
+      "title": "EK EXAMPLE",
+      "rows": [
+       [
+        "LOAN",
+        ""
+       ],
+       [
+        "MAHINE",
+        ""
+       ],
+       [
+        "EMI",
+        ""
+       ],
+       [
+        "",
+        ""
+       ]
+      ]
+     },
+     {
+      "at": 1.14,
+      "title": "EK EXAMPLE",
+      "rows": [
+       [
+        "LOAN",
+        "₹1,00,000"
+       ],
+       [
+        "MAHINE",
+        ""
+       ],
+       [
+        "EMI",
+        ""
+       ],
+       [
+        "",
+        ""
+       ]
+      ]
+     },
+     {
+      "at": 2.04,
+      "title": "EK EXAMPLE",
+      "rows": [
+       [
+        "LOAN",
+        "₹1,00,000"
+       ],
+       [
+        "MAHINE",
+        "12"
+       ],
+       [
+        "EMI",
+        ""
+       ],
+       [
+        "",
+        ""
+       ]
+      ]
+     },
+     {
+      "at": 4.12,
+      "title": "EK EXAMPLE",
+      "rows": [
+       [
+        "LOAN",
+        "₹1,00,000"
+       ],
+       [
+        "MAHINE",
+        "12"
+       ],
+       [
+        "EMI",
+        "₹8,979"
+       ],
+       [
+        "",
+        ""
+       ]
+      ]
+     },
+     {
+      "at": 7.38,
+      "title": "EK MAHINA LATE",
+      "rows": [
+       [
+        "BOUNCE",
+        ""
+       ],
+       [
+        "LATE CHARGE",
+        ""
+       ],
+       [
+        "TOTAL",
+        ""
+       ],
+       [
+        "",
+        ""
+       ]
+      ]
+     },
+     {
+      "at": 8.6,
+      "title": "EK MAHINA LATE",
+      "rows": [
+       [
+        "BOUNCE",
+        "₹500",
+        "cost"
+       ],
+       [
+        "LATE CHARGE",
+        ""
+       ],
+       [
+        "TOTAL",
+        ""
+       ],
+       [
+        "",
+        ""
+       ]
+      ]
+     },
+     {
+      "at": 13.68,
+      "title": "EK MAHINA LATE",
+      "rows": [
+       [
+        "BOUNCE",
+        "₹500",
+        "cost"
+       ],
+       [
+        "LATE CHARGE",
+        "₹37",
+        "cost"
+       ],
+       [
+        "TOTAL",
+        ""
+       ],
+       [
+        "",
+        ""
+       ]
+      ]
+     },
+     {
+      "at": 14.88,
+      "title": "EK MAHINA LATE",
+      "rows": [
+       [
+        "BOUNCE",
+        "₹500",
+        "cost"
+       ],
+       [
+        "LATE CHARGE",
+        "₹37",
+        "cost"
+       ],
+       [
+        "TOTAL",
+        "₹537",
+        "cost"
+       ],
+       [
+        "",
+        ""
+       ]
+      ]
+     },
+     {
+      "at": 17.8,
+      "title": "EK MAHINA LATE",
+      "rows": [
+       [
+        "BOUNCE",
+        "₹500",
+        "cost"
+       ],
+       [
+        "LATE CHARGE",
+        "₹37",
+        "cost"
+       ],
+       [
+        "TOTAL",
+        "₹537",
+        "cost"
+       ],
+       [
+        "GST",
+        "ALAG SE"
+       ]
+      ]
+     },
+     {
+      "at": 19.2,
+      "title": "EK MAHINA LATE",
+      "rows": [
+       [
+        "LATE CHARGE",
+        "₹37",
+        "cost"
+       ],
+       [
+        "TOTAL",
+        "₹537",
+        "cost"
+       ],
+       [
+        "GST",
+        "ALAG SE"
+       ],
+       [
+        "CIBIL",
+        "ASAR?",
+        "cost"
+       ]
+      ]
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "src": "sounds/flip.mp3",
+     "at": 1.14,
+     "volume": 0.35
+    },
+    {
+     "src": "sounds/flip.mp3",
+     "at": 2.04,
+     "volume": 0.35
+    },
+    {
+     "src": "sounds/flip.mp3",
+     "at": 4.12,
+     "volume": 0.35
+    },
+    {
+     "src": "sounds/flip.mp3",
+     "at": 7.38,
+     "volume": 0.35
+    },
+    {
+     "src": "sounds/flip.mp3",
+     "at": 13.68,
+     "volume": 0.35
+    },
+    {
+     "src": "sounds/flip.mp3",
+     "at": 17.8,
+     "volume": 0.35
+    },
+    {
+     "src": "sounds/flip.mp3",
+     "at": 19.2,
+     "volume": 0.35
+    },
+    {
+     "src": "sounds/cash.mp3",
+     "at": 8.6,
+     "volume": 0.24
+    },
+    {
+     "src": "sounds/coins.mp3",
+     "at": 15.68,
+     "volume": 0.31
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "beat": "machine",
+   "vo": "Bura laga? Haan. Zindagi khatam? Nahi.",
+   "notes": [],
+   "layers": [],
+   "pauseAfter": 0.25,
+   "scriptTime": "2:01",
+   "room": {
+    "set": "gully",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "two"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "mid-left",
+       "pose": "rest",
+       "wear": "hat",
+       "expr": "neutral",
+       "look": "rahul"
+      },
+      {
+       "at": 1.66,
+       "look": "camera",
+       "pose": "explain",
+       "expr": "smug"
+      }
+     ],
+     "rahul": [
+      {
+       "mark": "mid",
+       "pose": "rest",
+       "expr": "worry",
+       "look": "nikhil"
+      },
+      {
+       "at": 1.08,
+       "look": "down"
+      },
+      {
+       "at": 2.72,
+       "look": "camera",
+       "expr": "happy"
+      }
+     ]
+    },
+    "tags": [
+     {
+      "who": "rahul",
+      "text": "Bura laga: haan",
+      "at": 0.98,
+      "until": 1.66
+     },
+     {
+      "who": "rahul",
+      "text": "Zindagi khatam: nahi",
+      "tone": "fix",
+      "at": 2.62
+     }
+    ]
+   }
+  },
+  {
+   "id": "s15",
+   "beat": "machine",
+   "vo": "Lekin mahine nikalte gaye, paisa nahi gaya. Ab phone pe awaaz badal gayi. Naam bank ka, banda kisi aur company ka! Ek bank apni website pe khud likhta hai, collection ke liye hum \"outsourced vendors\" rakhte hain. Yaani bank ne bowler, bahar se mangwaya hai.",
+   "notes": [
+    "[VISUAL: 2:18 The agent opens a small tiffin box: 20 coins, one of them his]",
+    "[ON-SCREEN: 2:09 \"outsourced vendors for carrying out collection activity on behalf of the Bank\" yellow, source tag \"ICICI Bank, Debt Service page\"]"
+   ],
+   "layers": [
+    {
+     "c": "ClauseSide",
+     "slot": "right",
+     "at": 6.94,
+     "props": {
+      "label": "EK BANK KI WEBSITE",
+      "text": "\"outsourced vendors for carrying out collection activity on behalf of the Bank\"",
+      "highlights": [
+       "outsourced vendors"
+      ],
+      "sweepAt": 3.7399999999999993,
+      "fontSize": 50,
+      "source": "ICICI Bank, Debt Service page",
+      "meaning": "Matlab: bowler bahar se aaya hai",
+      "meaningAt": 5.6000000000000005
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [],
+    "paid": [
+     3
+    ]
+   },
+   "scriptTime": "2:03",
+   "room": {
+    "set": "gully",
+    "time": "day",
+    "camera": [
+     {
+      "pos": [
+       -1.78,
+       1.5,
+       0.9
+      ],
+      "look": [
+       -1.62,
+       1.22,
+       -3.9
+      ],
+      "tall": "mid:agent2"
+     },
+     {
+      "at": 14.5,
+      "pos": [
+       -1.78,
+       1.5,
+       0.35
+      ],
+      "look": [
+       -1.62,
+       1.22,
+       -3.9
+      ],
+      "tall": "two"
+     }
+    ],
+    "cast": {
+     "agent2": [
+      {
+       "mark": "bowler",
+       "pose": "call",
+       "wear": "cap",
+       "expr": "neutral",
+       "look": "camera"
+      },
+      {
+       "at": 3.46,
+       "look": "left",
+       "pose": "rest"
+      },
+      {
+       "at": 5.34,
+       "wear": "",
+       "pose": "show-left",
+       "holdLeft": "cap"
+      },
+      {
+       "at": 6.54,
+       "holdLeft": "",
+       "pose": "rest",
+       "expr": "happy"
+      },
+      {
+       "at": 13.54,
+       "pose": "wave"
+      }
+     ],
+     "agent": [
+      {
+       "mark": "off-left",
+       "pose": "rest",
+       "hold": "ball",
+       "expr": "happy",
+       "look": "right"
+      },
+      {
+       "at": 2.24,
+       "mark": "bowler-far"
+      },
+      {
+       "at": 5.94,
+       "wear": "cap",
+       "look": "camera",
+       "expr": "smug"
+      },
+      {
+       "at": 12.64,
+       "pose": "hold"
+      }
+     ]
+    },
+    "speaker": "nikhil",
+    "tags": [
+     {
+      "who": "agent2",
+      "text": "Bank",
+      "at": 0.2
+     },
+     {
+      "who": "agent",
+      "text": "Bahar ki company",
+      "tone": "catch",
+      "at": 5.72
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "src": "sounds/whoosh.mp3",
+     "at": 3.36,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/stamp.mp3",
+     "at": 5.72,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/pen.mp3",
+     "at": 10.78,
+     "volume": 0.21
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "beat": "machine",
+   "vo": "Aur bahar ka bowler, muft mein bowling karega? Ek sarkari bank ki policy mein rate likha hai. Jitna paisa wapas aaya, uska paanch percent commission. Rahul poora ek lakh de, toh agency ko paanch hazaar. Rahul kuch na de? [laughs] Zero! Ab samajh aaya, woh aapki EMI ke liye itna emotional kyun hai?",
+   "notes": [
+    "[VISUAL: 2:36 The agent holds out his hand for extra; Nikhil slowly pushes a paper between them]",
+    "[ON-SCREEN: 2:20 \"commission of 5% (including cases of OTS) on the total amount recovered\", yellow on \"5%\", small text \"OTS = settlement\", source tag \"Punjab National Bank, recovery agency policy, 8.1\", then \"₹1,00,000 wapas = ₹5,000 commission\"]",
+    "[ON-SCREEN: 2:36 \"not to be recovered from customers\" in green, source tag \"PNB policy, 8.5\"]"
+   ],
+   "layers": [
+    {
+     "c": "ClauseSide",
+     "slot": "right",
+     "at": 3.8,
+     "until": 10.42,
+     "props": {
+      "label": "EK SARKARI BANK KI POLICY",
+      "text": "\"commission of 5% (including cases of OTS) on the total amount recovered\"",
+      "highlights": [
+       "commission of 5%"
+      ],
+      "sweepAt": 4.96,
+      "fontSize": 48,
+      "source": "Punjab National Bank, recovery agency policy, 8.1",
+      "meaning": "OTS = settlement",
+      "meaningAt": 2.8000000000000003
+     }
+    },
+    {
+     "c": "CoinShare",
+     "slot": "right",
+     "at": 10.5,
+     "props": {
+      "title": "Agency ki kamai (5% ke hisaab se)",
+      "splitAt": 2.3600000000000003,
+      "from": "₹1,00,000",
+      "to": "₹5,000",
+      "toAt": 3.0799999999999996,
+      "zeroAt": 6.029999999999999,
+      "zeroFrom": "₹0",
+      "zeroTo": "₹0",
+      "source": "PNB policy, 8.1 · example"
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "2:20",
+   "room": {
+    "set": "gully",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "mid:agent@left"
+     },
+     {
+      "at": 18,
+      "shot": "mid:agent@left"
+     }
+    ],
+    "cast": {
+     "agent": [
+      {
+       "mark": "bowler",
+       "pose": "hold",
+       "hold": "tiffin",
+       "wear": "cap",
+       "expr": "neutral",
+       "look": "camera"
+      },
+      {
+       "at": 5.3,
+       "look": "down"
+      },
+      {
+       "at": 8.96,
+       "hold": "tiffin:1",
+       "expr": "happy"
+      },
+      {
+       "at": 13.74,
+       "look": "camera",
+       "expr": "smug"
+      },
+      {
+       "at": 15.06,
+       "expr": "worry",
+       "look": "right"
+      },
+      {
+       "at": 16.68,
+       "expr": "shock",
+       "look": "camera",
+       "hold": "",
+       "pose": "shrug"
+      },
+      {
+       "at": 21.02,
+       "pose": "namaste",
+       "expr": "worry"
+      }
+     ]
+    },
+    "speaker": "none"
+   },
+   "sounds": [
+    {
+     "src": "sounds/pen.mp3",
+     "at": 8.86,
+     "volume": 0.21
+    },
+    {
+     "src": "sounds/coins.mp3",
+     "at": 13.48,
+     "volume": 0.39
+    },
+    {
+     "src": "sounds/womp.mp3",
+     "at": 16.98,
+     "volume": 0.24
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "beat": "machine",
+   "vo": "Usi policy mein ek aur line hai. Yeh commission, customer se nahi lena hai. Toh koi bole, \"sir, mere aane ka do hazaar alag se,\" toh pehle bank se poocho, yeh charge likha kahan hai.",
+   "notes": [],
+   "layers": [
+    {
+     "c": "ClauseSide",
+     "slot": "right",
+     "at": 0.2,
+     "until": 4.92,
+     "props": {
+      "label": "USI POLICY KI EK AUR LINE",
+      "border": "fix",
+      "tone": "fix",
+      "text": "\"not to be recovered from customers\"",
+      "highlights": [
+       "not to be recovered"
+      ],
+      "sweepAt": 2.3600000000000003,
+      "fontSize": 58,
+      "source": "Punjab National Bank policy, 8.5",
+      "meaning": "Matlab: commission aapse nahi lena",
+      "meaningAt": 3.32
+     }
+    },
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 5.02,
+     "props": {
+      "title": "\"Mere aane ka do hazaar alag se\"",
+      "tone": "fix",
+      "size": 68,
+      "rows": [
+       {
+        "text": "Pehle bank se poocho:",
+        "at": 3.06
+       },
+       {
+        "text": "yeh charge likha kahan hai?",
+        "tone": "fix",
+        "at": 4.52
+       }
+      ]
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "2:39",
+   "room": {
+    "set": "gully",
+    "time": "day",
+    "camera": [
+     {
+      "pos": [
+       -1.78,
+       1.5,
+       0.5
+      ],
+      "look": [
+       -1.62,
+       1.22,
+       -3.9
+      ],
+      "tall": "two"
+     },
+     {
+      "at": 10.5,
+      "pos": [
+       -1.78,
+       1.5,
+       0.15
+      ],
+      "look": [
+       -1.62,
+       1.22,
+       -3.9
+      ],
+      "tall": "two"
+     }
+    ],
+    "cast": {
+     "agent": [
+      {
+       "mark": "bowler-far",
+       "pose": "rest",
+       "expr": "happy",
+       "look": "nikhil"
+      },
+      {
+       "at": 4.32,
+       "pose": "show",
+       "look": "camera",
+       "expr": "happy"
+      },
+      {
+       "at": 6.96,
+       "expr": "smug"
+      },
+      {
+       "at": 8.58,
+       "look": "nikhil",
+       "expr": "shock",
+       "pose": "rest"
+      }
+     ],
+     "nikhil": [
+      {
+       "mark": "bowler",
+       "pose": "explain",
+       "wear": "hat",
+       "expr": "point",
+       "look": "camera"
+      },
+      {
+       "at": 5.18,
+       "look": "agent",
+       "pose": "rest",
+       "expr": "neutral"
+      },
+      {
+       "at": 7.98,
+       "pose": "show-left",
+       "holdLeft": "letter",
+       "expr": "point"
+      },
+      {
+       "at": 9.84,
+       "look": "camera"
+      }
+     ]
+    },
+    "speaker": [
+     {
+      "who": "nikhil"
+     },
+     {
+      "at": 5.13,
+      "who": "agent"
+     },
+     {
+      "at": 7.97,
+      "who": "nikhil"
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "src": "sounds/pen.mp3",
+     "at": 2.56,
+     "volume": 0.21
+    },
+    {
+     "src": "sounds/paper.mp3",
+     "at": 8.08,
+     "volume": 0.36
+    },
+    {
+     "src": "sounds/tick.mp3",
+     "at": 9.54,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "beat": "machine",
+   "vo": "Toh bank ko paisa chahiye. Agency ko commission chahiye. Aur pressure kisko milta hai? Aapko. Free mein!",
+   "notes": [
+    "[VISUAL: 2:54 Nikhil draws four chalk lines on the pitch, one at a time, unhurried]",
+    "[ON-SCREEN: 2:58 \"RBI rules: commercial banks + NBFC\", small text \"1 January 2027 se lagu\"]"
+   ],
+   "layers": [
+    {
+     "c": "Pulse",
+     "slot": "full",
+     "at": 4.89,
+     "props": {}
+    },
+    {
+     "c": "NoteWide",
+     "slot": "top",
+     "at": 0.1,
+     "props": {
+      "tone": "cost",
+      "size": 48,
+      "across": true,
+      "rows": [
+       {
+        "text": "Bank ko: paisa",
+        "at": 0.38
+       },
+       {
+        "text": "Agency ko: commission",
+        "at": 1.86
+       },
+       {
+        "text": "Aapko: pressure",
+        "tone": "cost",
+        "at": 4.74
+       }
+      ]
+     },
+     "tall": {
+      "props": {
+       "size": 92,
+       "across": false
+      }
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "2:52",
+   "room": {
+    "set": "gully",
+    "time": "evening",
+    "camera": [
+     {
+      "shot": "stage"
+     }
+    ],
+    "cast": {
+     "lender": [
+      {
+       "mark": "row-1",
+       "pose": "rest",
+       "expr": "neutral",
+       "look": "camera"
+      },
+      {
+       "at": 0.58,
+       "pose": "show",
+       "expr": "happy"
+      }
+     ],
+     "agent": [
+      {
+       "mark": "row-2",
+       "pose": "rest",
+       "expr": "neutral",
+       "look": "camera"
+      },
+      {
+       "at": 2.16,
+       "pose": "show",
+       "expr": "happy"
+      },
+      {
+       "at": 3.46,
+       "look": "rahul",
+       "expr": "smug"
+      }
+     ],
+     "rahul": [
+      {
+       "mark": "row-3",
+       "pose": "rest",
+       "expr": "neutral",
+       "look": "left"
+      },
+      {
+       "at": 3.46,
+       "expr": "worry"
+      },
+      {
+       "at": 4.94,
+       "look": "camera",
+       "expr": "shock",
+       "pose": "shrug"
+      }
+     ]
+    },
+    "tags": [
+     {
+      "who": "lender",
+      "text": "Bank",
+      "at": 0.1
+     },
+     {
+      "who": "agent",
+      "text": "Agency",
+      "at": 0.1
+     },
+     {
+      "who": "rahul",
+      "text": "Aap",
+      "at": 0.1
+     }
+    ],
+    "speaker": "nikhil",
+    "flows": [
+     {
+      "from": "agent",
+      "to": "rahul",
+      "text": "Pressure",
+      "at": 3.46,
+      "tone": "cost"
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "src": "sounds/coin.mp3",
+     "at": 0.48,
+     "volume": 0.36
+    },
+    {
+     "src": "sounds/coins.mp3",
+     "at": 1.96,
+     "volume": 0.26
+    },
+    {
+     "src": "sounds/boom.mp3",
+     "at": 4.89,
+     "volume": 0.28
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "beat": "machine",
+   "vo": "Isiliye RBI ne pitch pe lines kheenchi hain. Kuch purani hain, kuch pehli January se nayi. Bank aur loan company, dono ke liye.",
+   "notes": [],
+   "layers": [
+    {
+     "c": "SourceNote",
+     "slot": "upper-right",
+     "at": 0.4,
+     "props": {
+      "align": "right",
+      "text": "RBI, Responsible Business Conduct Directions 2026"
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "2:59",
+   "room": {
+    "set": "gully",
+    "time": "day",
+    "camera": [
+     {
+      "pos": [
+       -0.2,
+       1.9,
+       0.75
+      ],
+      "look": [
+       -0.15,
+       0.95,
+       -4.1
+      ],
+      "tall": "wide"
+     },
+     {
+      "at": 6.8,
+      "pos": [
+       0.1,
+       1.85,
+       1.35
+      ],
+      "look": [
+       -0.05,
+       1.05,
+       -4.1
+      ],
+      "tall": "wide"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "chalker",
+       "pose": "hold",
+       "hold": "chalk",
+       "wear": "hat",
+       "expr": "point",
+       "look": "down"
+      },
+      {
+       "at": 5.26,
+       "look": "camera",
+       "expr": "happy",
+       "pose": "explain",
+       "hold": ""
+      }
+     ]
+    },
+    "props": {
+     "line1": [
+      {
+       "to": 0
+      },
+      {
+       "at": 0.5,
+       "to": 1,
+       "over": 1.3
+      }
+     ],
+     "line2": [
+      {
+       "to": 0
+      },
+      {
+       "at": 1.7,
+       "to": 1,
+       "over": 1.3
+      }
+     ],
+     "line3": [
+      {
+       "to": 0
+      },
+      {
+       "at": 2.9,
+       "to": 1,
+       "over": 1.3
+      }
+     ],
+     "line4": [
+      {
+       "to": 0
+      },
+      {
+       "at": 4.1,
+       "to": 1,
+       "over": 1.3
+      }
+     ]
+    },
+    "board": [
+     {
+      "title": "RBI KE RULES",
+      "rows": [
+       [
+        "PURANE",
+        ""
+       ],
+       [
+        "NAYE",
+        ""
+       ],
+       [
+        "BANK",
+        ""
+       ],
+       [
+        "NBFC",
+        ""
+       ]
+      ]
+     },
+     {
+      "at": 2.28,
+      "title": "RBI KE RULES",
+      "rows": [
+       [
+        "PURANE",
+        "KUCH"
+       ],
+       [
+        "NAYE",
+        ""
+       ],
+       [
+        "BANK",
+        ""
+       ],
+       [
+        "NBFC",
+        ""
+       ]
+      ]
+     },
+     {
+      "at": 3.56,
+      "title": "RBI KE RULES",
+      "rows": [
+       [
+        "PURANE",
+        "KUCH"
+       ],
+       [
+        "NAYE",
+        "1 JAN 2027"
+       ],
+       [
+        "BANK",
+        ""
+       ],
+       [
+        "NBFC",
+        ""
+       ]
+      ]
+     },
+     {
+      "at": 4.76,
+      "title": "RBI KE RULES",
+      "rows": [
+       [
+        "PURANE",
+        "KUCH"
+       ],
+       [
+        "NAYE",
+        "1 JAN 2027"
+       ],
+       [
+        "BANK",
+        "HAAN"
+       ],
+       [
+        "NBFC",
+        "HAAN"
+       ]
+      ]
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "src": "sounds/chalk.mp3",
+     "at": 0.5,
+     "volume": 0.26
+    },
+    {
+     "src": "sounds/chalk.mp3",
+     "at": 1.7,
+     "volume": 0.26
+    },
+    {
+     "src": "sounds/chalk.mp3",
+     "at": 2.9,
+     "volume": 0.26
+    },
+    {
+     "src": "sounds/chalk.mp3",
+     "at": 4.1,
+     "volume": 0.26
+    },
+    {
+     "src": "sounds/flip.mp3",
+     "at": 2.28,
+     "volume": 0.26
+    },
+    {
+     "src": "sounds/flip.mp3",
+     "at": 3.56,
+     "volume": 0.29
+    },
+    {
+     "src": "sounds/flip.mp3",
+     "at": 4.76,
+     "volume": 0.29
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "beat": "machine",
+   "vo": "Aur ek baat yaad rakhna. Us policy mein, commission settlement pe bhi milta hai. Yeh kyun zaroori hai, thodi der mein. Pehle, chaar lines.",
+   "notes": [],
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 0.34,
+     "until": 6.61,
+     "props": {
+      "title": "Yaad rakhna",
+      "tone": "catch",
+      "size": 78,
+      "rows": [
+       {
+        "text": "Settlement pe bhi commission",
+        "tone": "catch",
+        "at": 1.9
+       }
+      ],
+      "note": "Yeh kyun zaroori hai? Thodi der mein.",
+      "noteAt": 4.04
+     }
+    },
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 6.66,
+     "props": {
+      "tone": "catch",
+      "size": 96,
+      "rows": [
+       {
+        "text": "Pehle: 4 lines",
+        "at": 0.05
+       }
+      ]
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [
+     5
+    ],
+    "paid": []
+   },
+   "rehook": true,
+   "scriptTime": "3:07",
+   "room": {
+    "set": "gully",
+    "time": "evening",
+    "camera": [
+     {
+      "shot": "mid:nikhil@left"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "mid-left",
+       "pose": "explain",
+       "wear": "hat",
+       "expr": "point",
+       "look": "camera"
+      },
+      {
+       "at": 4.48,
+       "expr": "smug",
+       "pose": "shrug"
+      },
+      {
+       "at": 6.66,
+       "expr": "happy",
+       "pose": "explain-left"
+      }
+     ]
+    },
+    "props": {
+     "lines": [
+      {
+       "to": 1
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/coin.mp3",
+     "at": 2.54,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/whoosh.mp3",
+     "at": 6.51,
+     "volume": 0.27
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "beat": "other",
+   "vo": "Fine Print Scan. Line number one, time. RBI ka rule kehta hai, agent call ya visit karega, \"only between 08:00 hours and 19:00 hours.\" Subah aath se shaam saat. Raat ke nau baje? No-ball! Haan, aap khud raat ka time do, toh alag baat hai.",
+   "notes": [
+    "[VISUAL: 3:16 The pitch. The chalk line nearest us lights up softly; the wall clock's face shows a green arc from 8 to 7, the rest is dark]",
+    "[VISUAL: 3:28 The agent's shoe slides over the line at 9:00; umpire Nikhil's arm goes out]",
+    "[ON-SCREEN: 3:20 \"shall contact / visit the borrower / guarantor only between 08:00 hours and 19:00 hours\", yellow on the times, source tag \"RBI, Responsible Business Conduct Directions 2026: banks para 454Y(4), NBFC para 100Y(4)\". Then \"Matlab: subah 8 se shaam 7\"]",
+    "Retention: **[LOOP 1 PAID, 3:44]** One line done, three to go."
+   ],
+   "layers": [
+    {
+     "c": "ClauseSide",
+     "slot": "right",
+     "at": 3.16,
+     "until": 10.58,
+     "props": {
+      "label": "LINE 1 · TIME",
+      "text": "\"shall contact / visit the borrower / guarantor only between 08:00 hours and 19:00 hours\"",
+      "highlights": [
+       "only between 08:00 hours and 19:00 hours"
+      ],
+      "sweepAt": 3.7,
+      "fontSize": 45,
+      "source": "RBI, Responsible Business Conduct Directions 2026: banks para 454Y(4), NBFC para 100Y(4)"
+     }
+    },
+    {
+     "c": "DayDial",
+     "slot": "right",
+     "at": 10.63,
+     "props": {
+      "handAt": 1.7800000000000007,
+      "verdictAt": 3.2700000000000005,
+      "note": "Aap khud raat ka time do, toh alag baat",
+      "noteAt": 5.0
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "3:16",
+   "room": {
+    "set": "gully",
+    "time": "evening",
+    "camera": [
+     {
+      "pos": [
+       -0.8,
+       1.5,
+       0.6
+      ],
+      "look": [
+       -0.55,
+       1.22,
+       -3.9
+      ],
+      "tall": "two"
+     },
+     {
+      "at": 16,
+      "pos": [
+       -0.8,
+       1.5,
+       0.25
+      ],
+      "look": [
+       -0.6,
+       1.22,
+       -3.9
+      ],
+      "tall": "two"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "bowler",
+       "pose": "explain",
+       "wear": "hat",
+       "expr": "point",
+       "look": "camera"
+      },
+      {
+       "at": 13.75,
+       "pose": "no-ball"
+      },
+      {
+       "at": 14.86,
+       "pose": "explain",
+       "expr": "happy"
+      }
+     ],
+     "agent": [
+      {
+       "mark": "bowler-line",
+       "pose": "call",
+       "expr": "neutral",
+       "look": "camera"
+      },
+      {
+       "at": 12.26,
+       "mark": "over-line",
+       "expr": "smug"
+      },
+      {
+       "at": 14.0,
+       "pose": "rest",
+       "expr": "shock",
+       "look": "down"
+      }
+     ]
+    },
+    "props": {
+     "lines": [
+      {
+       "to": 1
+      }
+     ],
+     "live": [
+      {
+       "to": 1
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/pen.mp3",
+     "at": 6.96,
+     "volume": 0.22
+    },
+    {
+     "src": "sounds/steps.mp3",
+     "at": 12.36,
+     "volume": 0.32,
+     "until": 13.26
+    },
+    {
+     "src": "sounds/whistle.mp3",
+     "at": 13.8,
+     "volume": 0.32
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "beat": "other",
+   "vo": "Aur proof? Cricket mein kiske paas hota hai? Third umpire! Naye rule mein, recovery calls ki recording rakhni hai. Kam se kam chhe mahine. Aur kisko rakhni hai? [excited] Bank ko! Agent ne raat ke nau baje jo bola, uska proof, uske apne bank ke paas hona chahiye.",
+   "notes": [
+    "[VISUAL: 3:38 A small \"third umpire\" cabin (a cupboard with a TV in it) opens; a cassette with \"9:00 PM\" on it turns slowly]",
+    "[ON-SCREEN: 3:41 \"Call recording: 6 mahine\" in green, source tag \"para 454P / 100P\"]"
+   ],
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "left",
+     "at": 2.4,
+     "props": {
+      "title": "Third umpire",
+      "tone": "fix",
+      "size": 66,
+      "rows": [
+       {
+        "text": "Call ki recording",
+        "at": 1.94
+       },
+       {
+        "text": "Kam se kam 6 mahine",
+        "tone": "fix",
+        "at": 4.3
+       },
+       {
+        "text": "Kaun rakhega? Bank!",
+        "tone": "fix",
+        "at": 7.16
+       }
+      ],
+      "note": "Raat 9 ka proof bank ke paas hona chahiye",
+      "noteAt": 10.920000000000002,
+      "source": "RBI, para 454P / 100P"
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [],
+    "paid": [
+     1
+    ]
+   },
+   "scriptTime": "3:33",
+   "room": {
+    "set": "gully",
+    "time": "day",
+    "camera": [
+     {
+      "pos": [
+       3.35,
+       1.5,
+       -0.75
+      ],
+      "look": [
+       3.3,
+       1.28,
+       -5.2
+      ],
+      "tall": "full:nikhil@left"
+     },
+     {
+      "at": 15,
+      "pos": [
+       3.5,
+       1.48,
+       -1.35
+      ],
+      "look": [
+       3.5,
+       1.25,
+       -5.2
+      ],
+      "tall": "full:nikhil@left"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "cabin-left",
+       "pose": "explain",
+       "wear": "hat",
+       "expr": "point",
+       "look": "camera"
+      },
+      {
+       "at": 2.3,
+       "pose": "show",
+       "look": "right",
+       "expr": "happy"
+      },
+      {
+       "at": 3.08,
+       "look": "camera"
+      },
+      {
+       "at": 9.66,
+       "pose": "relax",
+       "expr": "happy"
+      },
+      {
+       "at": 10.62,
+       "pose": "show",
+       "look": "right"
+      },
+      {
+       "at": 13.6,
+       "look": "camera",
+       "expr": "smug"
+      }
+     ]
+    },
+    "props": {
+     "cabin": [
+      {
+       "to": 0
+      },
+      {
+       "at": 2.0,
+       "to": 1,
+       "over": 2.0
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/whoosh.mp3",
+     "at": 2.0,
+     "volume": 0.34
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 6.6,
+     "volume": 0.32
+    },
+    {
+     "src": "sounds/tick.mp3",
+     "at": 9.61,
+     "volume": 0.24
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "beat": "other",
+   "vo": "Line number two, log. Loan ki baat sirf aapse hogi, ya aapke guarantor se. Mummy se nahi. Boss se nahi. Aur us dost se bhi nahi, jiska number aapne reference mein daala tha, aur use aaj tak bataya nahi!",
+   "notes": [
+    "[VISUAL: 3:51 The agent bowls towards the boundary, where Mummy, a boss with a laptop and a confused friend sit as spectators; a soft net rises and the ball rolls back to the agent]",
+    "[ON-SCREEN: 3:53 \"only with the borrower / guarantor\", yellow, source tag \"RBI, para 454Y(1) / 100Y(1)\". Then \"Matlab: loan ki baat sirf aapse, ya guarantor se\"]",
+    "Retention: jokes from real life; the count keeps moving."
+   ],
+   "layers": [
+    {
+     "c": "ClauseWide",
+     "slot": "top",
+     "at": 1.74,
+     "until": 8.21,
+     "props": {
+      "label": "LINE 2 · LOG",
+      "text": "\"only with the borrower / guarantor\"",
+      "highlights": [
+       "only"
+      ],
+      "sweepAt": 0.8800000000000001,
+      "fontSize": 54,
+      "source": "RBI, Responsible Business Conduct Directions 2026: para 454Y(1) / 100Y(1)",
+      "meaning": "Loan ki baat sirf aapse, ya guarantor se",
+      "meaningAt": 2.58
+     }
+    },
+    {
+     "c": "NoteWide",
+     "slot": "top",
+     "at": 8.31,
+     "props": {
+      "tone": "catch",
+      "size": 66,
+      "rows": [
+       {
+        "text": "Reference mein dost ka number diya?",
+        "at": 0.1
+       },
+       {
+        "text": "Usse bhi nahi",
+        "tone": "catch",
+        "at": 1.04
+       }
+      ]
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "3:51",
+   "room": {
+    "set": "gully",
+    "time": "day",
+    "camera": [
+     {
+      "pos": [
+       1.25,
+       1.5,
+       0.95
+      ],
+      "look": [
+       1.12,
+       1.68,
+       -4.7
+      ],
+      "tall": "spectators"
+     },
+     {
+      "at": 12,
+      "pos": [
+       1.4,
+       1.5,
+       0.6
+      ],
+      "look": [
+       1.25,
+       1.64,
+       -4.7
+      ],
+      "tall": "spectators"
+     }
+    ],
+    "cast": {
+     "agent": [
+      {
+       "mark": "mid-left",
+       "pose": "bowl",
+       "hold": "ball",
+       "expr": "smug",
+       "look": "right"
+      },
+      {
+       "at": 4.22,
+       "pose": "show",
+       "hold": ""
+      },
+      {
+       "at": 6.48,
+       "expr": "shock",
+       "pose": "shrug"
+      },
+      {
+       "at": 8.8,
+       "look": "friend"
+      }
+     ],
+     "mummy": [
+      {
+       "mark": "bench-1",
+       "pose": "hold",
+       "hold": "popcorn",
+       "expr": "neutral",
+       "look": "camera"
+      },
+      {
+       "at": 5.22,
+       "expr": "shock",
+       "look": "left"
+      },
+      {
+       "at": 6.48,
+       "expr": "happy"
+      }
+     ],
+     "boss": [
+      {
+       "mark": "bench-2",
+       "pose": "hold",
+       "hold": "laptop",
+       "expr": "neutral",
+       "look": "down"
+      },
+      {
+       "at": 6.48,
+       "look": "left",
+       "expr": "worry"
+      }
+     ],
+     "friend": [
+      {
+       "mark": "bench-3",
+       "pose": "rest",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 8.8,
+       "expr": "worry",
+       "look": "left"
+      },
+      {
+       "at": 10.88,
+       "expr": "shock",
+       "look": "camera",
+       "pose": "shrug"
+      }
+     ]
+    },
+    "speaker": "nikhil",
+    "props": {
+     "lines": [
+      {
+       "to": 1
+      }
+     ],
+     "live": [
+      {
+       "to": 2
+      }
+     ],
+     "net": [
+      {
+       "to": 0
+      },
+      {
+       "at": 4.52,
+       "to": 1,
+       "over": 1.4
+      }
+     ],
+     "ballx": [
+      {
+       "to": 99
+      },
+      {
+       "at": 4.22,
+       "to": -0.3,
+       "over": 0.01
+      },
+      {
+       "at": 4.27,
+       "to": 0.95,
+       "over": 1.5
+      },
+      {
+       "at": 6.18,
+       "to": -0.25,
+       "over": 2.0
+      }
+     ],
+     "ballz": [
+      {
+       "to": -4.2
+      }
+     ]
+    },
+    "tags": [
+     {
+      "who": "mummy",
+      "text": "Mummy",
+      "at": 5.12
+     },
+     {
+      "who": "boss",
+      "text": "Boss",
+      "at": 6.38
+     },
+     {
+      "who": "friend",
+      "text": "Dost",
+      "at": 8.7
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "src": "sounds/pen.mp3",
+     "at": 2.72,
+     "volume": 0.21
+    },
+    {
+     "src": "sounds/whoosh.mp3",
+     "at": 4.52,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/bounce.mp3",
+     "at": 5.42,
+     "volume": 0.4
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 6.43,
+     "volume": 0.32
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "beat": "other",
+   "vo": "Aur phone ke contacts, photos? Naye rules mein, recovery ke liye bank inhe chhoo bhi nahi sakta. Waise bhi, aapki gallery mein screenshots ke alawa hai kya?",
+   "notes": [
+    "[VISUAL: 4:07 Rahul hugs his phone; the gallery on screen is nothing but screenshots]",
+    "[ON-SCREEN: 4:08 \"shall not access or make use of the personal data\", yellow on \"shall not\", source tag \"para 454U / 100U (phone-lock technology)\"]"
+   ],
+   "layers": [
+    {
+     "c": "ClauseSide",
+     "slot": "right",
+     "at": 0.2,
+     "until": 6.6,
+     "props": {
+      "label": "LINE 2 · PHONE KA DATA",
+      "text": "\"shall not access or make use of the personal data\"",
+      "highlights": [
+       "shall not"
+      ],
+      "sweepAt": 4.279999999999999,
+      "fontSize": 52,
+      "source": "RBI, para 454U / 100U (phone-lock technology)",
+      "meaning": "Contacts, photos: recovery ke liye mana",
+      "meaningAt": 2.44
+     }
+    },
+    {
+     "c": "Gallery",
+     "slot": "right",
+     "at": 6.67,
+     "props": {}
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "4:06",
+   "room": {
+    "set": "flat",
+    "time": "evening",
+    "camera": [
+     {
+      "shot": "mid:rahul@left"
+     },
+     {
+      "at": 9.5,
+      "shot": "mid:rahul@left"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "sofa",
+       "pose": "phone",
+       "look": "phone",
+       "expr": "worry"
+      },
+      {
+       "at": 5.04,
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 7.9,
+       "look": "phone",
+       "expr": "neutral"
+      },
+      {
+       "at": 8.5,
+       "look": "camera",
+       "expr": "smug"
+      }
+     ]
+    },
+    "speaker": "none"
+   },
+   "sounds": [
+    {
+     "src": "sounds/pen.mp3",
+     "at": 4.38,
+     "volume": 0.21
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 7.9,
+     "volume": 0.32
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "beat": "mode-change",
+   "vo": "Ab hat aap pehno. Aap umpire ho. Teen ball aayengi. Har ball pe bolo, legal, ya no-ball.",
+   "notes": [
+    "[VISUAL: 4:16 Camera glides behind the stumps to the umpire's view; Nikhil places the hat towards us. Each ball rolls in slowly with a message card on it and stops at the line while a 2-second ring runs. The umpire's arm answers]",
+    "[ON-SCREEN: 4:19 \"Legal ya no-ball?\" in yellow]",
+    "Retention: mode change near halfway; the viewer plays."
+   ],
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 0.5,
+     "props": {
+      "title": "Ab umpire aap ho",
+      "tone": "catch",
+      "size": 80,
+      "rows": [
+       {
+        "text": "3 ball",
+        "at": 1.94
+       },
+       {
+        "text": "Legal ya no-ball?",
+        "tone": "catch",
+        "at": 4.34
+       }
+      ],
+      "note": "Hat pehno, faisla karo",
+      "noteAt": 0.3
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "modeChange": true,
+   "scriptTime": "4:16",
+   "room": {
+    "set": "gully",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "close:nikhil@left"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "mid-left",
+       "pose": "show",
+       "hold": "hat",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 3.72,
+       "expr": "point"
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/whoosh.mp3",
+     "at": 0.05,
+     "volume": 0.31
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 2.49,
+     "volume": 0.32
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "beat": "mode-change",
+   "vo": "Ball one. Subah gyarah baje call. \"Sir, EMI pending hai, kab tak ho jaayegi?\" Legal! Paisa maangna uska kaam hai.",
+   "notes": [
+    "[ON-SCREEN: 4:29 \"LEGAL\" in green]"
+   ],
+   "layers": [
+    {
+     "c": "BallCard",
+     "slot": "right",
+     "at": 0.1,
+     "props": {
+      "n": 1,
+      "time": "11:00 AM",
+      "text": "\"Sir, EMI pending hai, kab tak ho jaayegi?\"",
+      "textAt": 2.3,
+      "askAt": 3.3,
+      "answerAt": 5.25,
+      "answer": "LEGAL",
+      "tone": "fix",
+      "why": "Paisa maangna uska kaam hai",
+      "whyAt": 6.319999999999999
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "4:23",
+   "room": {
+    "set": "gully",
+    "time": "day",
+    "camera": [
+     {
+      "pos": [
+       3.3,
+       1.5,
+       -1.3
+      ],
+      "look": [
+       -0.75,
+       1.05,
+       -4.4
+      ],
+      "tall": "umpire-view"
+     }
+    ],
+    "cast": {
+     "agent": [
+      {
+       "mark": "bowler",
+       "pose": "call",
+       "expr": "neutral",
+       "look": "camera"
+      },
+      {
+       "at": 5.3,
+       "expr": "happy",
+       "pose": "rest"
+      }
+     ]
+    },
+    "speaker": [
+     {
+      "who": "none"
+     },
+     {
+      "at": 2.45,
+      "who": "agent"
+     },
+     {
+      "at": 5.25,
+      "who": "none"
+     }
+    ],
+    "props": {
+     "lines": [
+      {
+       "to": 1
+      }
+     ],
+     "ballx": [
+      {
+       "to": 99
+      },
+      {
+       "at": 0.9,
+       "to": -2.0,
+       "over": 0.01
+      },
+      {
+       "at": 0.95,
+       "to": 0.55,
+       "over": 3.0
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/bounce.mp3",
+     "at": 0.9,
+     "volume": 0.43
+    },
+    {
+     "src": "sounds/tick.mp3",
+     "at": 5.25,
+     "volume": 0.32
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "beat": "mode-change",
+   "vo": "Ball two. Call aata hai, naam nahi batata. \"Kal tak paisa nahi aaya, toh photo sabko bhej dunga.\" [shocked] No-ball! Dhamki wala call bhi mana hai, aur bina naam wala bhi.",
+   "notes": [
+    "[ON-SCREEN: 4:39 \"NO-BALL\" in yellow, source tag \"RBI, para 454Z(5) / 100Z(5)\"]"
+   ],
+   "layers": [
+    {
+     "c": "Pulse",
+     "slot": "full",
+     "at": 3.12,
+     "props": {
+      "strength": 0.45
+     }
+    },
+    {
+     "c": "BallCard",
+     "slot": "right",
+     "at": 0.1,
+     "props": {
+      "n": 2,
+      "from": "Naam nahi bataya",
+      "text": "\"Kal tak paisa nahi aaya, toh photo sabko bhej dunga.\"",
+      "textAt": 2.92,
+      "askAt": 4.06,
+      "answerAt": 6.65,
+      "answer": "NO-BALL!",
+      "why": "Dhamki mana, bina naam bhi mana",
+      "whyAt": 7.5200000000000005,
+      "source": "RBI, para 454Z(5) / 100Z(5)"
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "4:32",
+   "room": {
+    "set": "gully",
+    "time": "evening",
+    "camera": [
+     {
+      "pos": [
+       3.3,
+       1.5,
+       -1.3
+      ],
+      "look": [
+       -0.75,
+       1.05,
+       -4.4
+      ],
+      "tall": "umpire-view"
+     },
+     {
+      "at": 10,
+      "pos": [
+       2.9,
+       1.48,
+       -1.5
+      ],
+      "look": [
+       -0.7,
+       1.05,
+       -4.4
+      ],
+      "tall": "umpire-view"
+     }
+    ],
+    "cast": {
+     "agent": [
+      {
+       "mark": "bowler",
+       "pose": "call",
+       "shade": true,
+       "look": "camera"
+      },
+      {
+       "at": 6.7,
+       "pose": "rest"
+      }
+     ]
+    },
+    "speaker": [
+     {
+      "who": "none"
+     },
+     {
+      "at": 3.0700000000000003,
+      "who": "agent"
+     },
+     {
+      "at": 6.65,
+      "who": "none"
+     }
+    ],
+    "props": {
+     "lines": [
+      {
+       "to": 1
+      }
+     ],
+     "ballx": [
+      {
+       "to": 99
+      },
+      {
+       "at": 1.2,
+       "to": -2.0,
+       "over": 0.01
+      },
+      {
+       "at": 1.25,
+       "to": 0.55,
+       "over": 3.0
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/bounce.mp3",
+     "at": 1.2,
+     "volume": 0.43
+    },
+    {
+     "src": "sounds/buzz.mp3",
+     "at": 0.88,
+     "volume": 0.14
+    },
+    {
+     "src": "sounds/whistle.mp3",
+     "at": 6.6,
+     "volume": 0.34
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "beat": "mode-change",
+   "vo": "Ball three, thodi tricky. \"Sir, aapka due ek lakh tees hazaar hai.\" Par bank ne aaj hi likh ke diya hai, sab charges jod ke, ek lakh. Socho. [excited] No-ball! Due ke baare mein jhooth bolna bhi mana hai.",
+   "notes": [
+    "[ON-SCREEN: 4:52 \"₹1,30,000 bola · ₹1,00,000 aaj ka total due\" then \"NO-BALL\" in yellow, source tag \"para 454Z(8) / 100Z(8)\"]"
+   ],
+   "layers": [
+    {
+     "c": "BallCard",
+     "slot": "right",
+     "at": 0.1,
+     "props": {
+      "n": 3,
+      "text": "\"Sir, aapka due ₹1,30,000 hai.\"",
+      "textAt": 2.77,
+      "facts": [
+       {
+        "text": "Bank ne aaj likh ke diya",
+        "value": "₹1,00,000",
+        "at": 7.85
+       }
+      ],
+      "askAt": 8.7,
+      "answerAt": 10.01,
+      "answer": "NO-BALL!",
+      "why": "Due pe jhooth bolna mana hai",
+      "whyAt": 11.88,
+      "source": "RBI, para 454Z(8) / 100Z(8)"
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "4:45",
+   "room": {
+    "set": "gully",
+    "time": "day",
+    "camera": [
+     {
+      "pos": [
+       -1.98,
+       1.5,
+       0.85
+      ],
+      "look": [
+       -1.87,
+       1.22,
+       -3.9
+      ],
+      "tall": "two"
+     },
+     {
+      "at": 12.5,
+      "pos": [
+       -1.98,
+       1.5,
+       0.6
+      ],
+      "look": [
+       -1.87,
+       1.22,
+       -3.9
+      ],
+      "tall": "two"
+     }
+    ],
+    "cast": {
+     "agent": [
+      {
+       "mark": "bowler",
+       "pose": "hold",
+       "hold": "calc",
+       "expr": "smug",
+       "look": "camera"
+      },
+      {
+       "at": 10.06,
+       "expr": "shock",
+       "look": "nikhil"
+      }
+     ],
+     "nikhil": [
+      {
+       "mark": "bowler-far",
+       "pose": "rest",
+       "wear": "hat",
+       "expr": "neutral",
+       "look": "agent"
+      },
+      {
+       "at": 4.64,
+       "look": "camera",
+       "pose": "show",
+       "hold": "letter",
+       "expr": "point"
+      },
+      {
+       "at": 9.91,
+       "pose": "no-ball",
+       "hold": ""
+      },
+      {
+       "at": 11.08,
+       "expr": "happy"
+      }
+     ]
+    },
+    "speaker": [
+     {
+      "who": "nikhil"
+     },
+     {
+      "at": 1.97,
+      "who": "agent"
+     },
+     {
+      "at": 4.59,
+      "who": "nikhil"
+     }
+    ],
+    "props": {
+     "lines": [
+      {
+       "to": 1
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/paper.mp3",
+     "at": 5.66,
+     "volume": 0.36
+    },
+    {
+     "src": "sounds/whistle.mp3",
+     "at": 9.96,
+     "volume": 0.32
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "beat": "other",
+   "vo": "Yeh thi line number three, zubaan. Gaali nahi. Dhamki nahi. Jhooth nahi. Aur social media pe aapka naam uchhaalna toh bilkul nahi. Haan, legal notice ki baat karna alag hai. Darana alag.",
+   "notes": [
+    "[VISUAL: 5:01 Pitch; the agent opens his mouth and umpire Nikhil calmly holds up one finger to his lips]",
+    "[VISUAL: 5:13 The pitch becomes the flat's front door. Rahul looks through the peephole: the agent outside holds up an ID card, then pats his pockets for the letter]",
+    "[ON-SCREEN: 5:03 \"Gaali · Dhamki · Jhooth · Social media\" with yellow crosses, source tag \"RBI, para 454Z / 100Z\"]",
+    "Retention: the count of four is complete; the word is still open."
+   ],
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 0.1,
+     "props": {
+      "title": "LINE 3 · ZUBAAN",
+      "tone": "catch",
+      "size": 60,
+      "rows": [
+       {
+        "text": "Gaali",
+        "at": 2.18,
+        "strike": true
+       },
+       {
+        "text": "Dhamki",
+        "at": 3.34,
+        "strike": true
+       },
+       {
+        "text": "Jhooth",
+        "at": 4.16,
+        "strike": true
+       },
+       {
+        "text": "Social media pe naam",
+        "at": 5.72,
+        "strike": true
+       }
+      ],
+      "note": "Legal notice ki baat alag. Darana alag.",
+      "noteAt": 9.64,
+      "source": "RBI, para 454Z / 100Z"
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "5:01",
+   "room": {
+    "set": "gully",
+    "time": "day",
+    "camera": [
+     {
+      "pos": [
+       -1.78,
+       1.5,
+       0.6
+      ],
+      "look": [
+       -1.62,
+       1.22,
+       -3.9
+      ],
+      "tall": "two"
+     },
+     {
+      "at": 12,
+      "pos": [
+       -1.78,
+       1.5,
+       0.25
+      ],
+      "look": [
+       -1.62,
+       1.22,
+       -3.9
+      ],
+      "tall": "two"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "bowler",
+       "pose": "stop",
+       "wear": "hat",
+       "expr": "neutral",
+       "look": "agent"
+      },
+      {
+       "at": 5.82,
+       "pose": "explain-left",
+       "look": "camera",
+       "expr": "point"
+      },
+      {
+       "at": 9.28,
+       "expr": "happy",
+       "pose": "explain"
+      }
+     ],
+     "agent": [
+      {
+       "mark": "bowler-far",
+       "pose": "explain",
+       "expr": "point",
+       "look": "nikhil"
+      },
+      {
+       "at": 2.28,
+       "expr": "shock",
+       "pose": "rest"
+      },
+      {
+       "at": 5.82,
+       "look": "down",
+       "expr": "worry"
+      },
+      {
+       "at": 9.84,
+       "pose": "hold",
+       "hold": "letter",
+       "look": "camera",
+       "expr": "neutral"
+      }
+     ]
+    },
+    "props": {
+     "lines": [
+      {
+       "to": 1
+      }
+     ],
+     "live": [
+      {
+       "to": 3
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/strike.mp3",
+     "at": 2.4,
+     "volume": 0.24
+    },
+    {
+     "src": "sounds/strike.mp3",
+     "at": 3.56,
+     "volume": 0.24
+    },
+    {
+     "src": "sounds/strike.mp3",
+     "at": 4.38,
+     "volume": 0.24
+    },
+    {
+     "src": "sounds/strike.mp3",
+     "at": 5.94,
+     "volume": 0.24
+    },
+    {
+     "src": "sounds/paper.mp3",
+     "at": 9.74,
+     "volume": 0.29
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "beat": "other",
+   "vo": "Line number four, darwaza. Agency ka banda pehli baar ghar aaye, toh kam se kam ek din pehle, bank ko uski agency ki details aapko batani hai. Aur aane wale ke paas ID card, aur authorisation letter hona chahiye. Bina bataye aa gaya? No-ball!",
+   "notes": [
+    "[ON-SCREEN: 5:15 \"at least one day prior to the first visit\", yellow on \"one day\", source tag \"para 454L / 100L\"]",
+    "[ON-SCREEN: 5:23 \"ID card + authorisation letter\" in green, source tag \"para 454X / 100X\"]"
+   ],
+   "layers": [
+    {
+     "c": "ClauseWide",
+     "slot": "top",
+     "at": 1.72,
+     "until": 9.28,
+     "props": {
+      "label": "LINE 4 · DARWAZA",
+      "text": "\"at least one day prior to the first visit\"",
+      "highlights": [
+       "one day"
+      ],
+      "sweepAt": 3.1799999999999993,
+      "fontSize": 52,
+      "source": "RBI, Responsible Business Conduct Directions 2026: para 454L / 100L",
+      "meaning": "Pehli visit se 1 din pehle, bank agency ki details dega",
+      "meaningAt": 4.279999999999999
+     }
+    },
+    {
+     "c": "NoteWide",
+     "slot": "top",
+     "at": 9.35,
+     "until": 15.51,
+     "props": {
+      "tone": "fix",
+      "size": 70,
+      "title": "Aane wale ke paas",
+      "rows": [
+       {
+        "text": "ID card",
+        "tone": "fix",
+        "at": 1.42,
+        "tick": true
+       },
+       {
+        "text": "Authorisation letter",
+        "tone": "fix",
+        "at": 2.72,
+        "tick": true
+       }
+      ],
+      "source": "RBI, para 454X / 100X"
+     }
+    },
+    {
+     "c": "UmpireCall",
+     "slot": "top",
+     "at": 15.51,
+     "props": {
+      "text": "NO-BALL!"
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "5:13",
+   "room": {
+    "set": "front-door",
+    "time": "day",
+    "camera": [
+     {
+      "pos": [
+       -0.1,
+       1.5,
+       0.75
+      ],
+      "look": [
+       -0.15,
+       1.86,
+       -4.2
+      ],
+      "tall": "two"
+     },
+     {
+      "at": 15,
+      "pos": [
+       -0.1,
+       1.5,
+       0.45
+      ],
+      "look": [
+       -0.15,
+       1.83,
+       -4.2
+      ],
+      "tall": "two"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "inside-far",
+       "pose": "rest",
+       "wear": "hat",
+       "expr": "point",
+       "look": "camera"
+      },
+      {
+       "at": 15.41,
+       "pose": "no-ball"
+      }
+     ],
+     "rahul": [
+      {
+       "mark": "inside",
+       "pose": "rest",
+       "expr": "neutral",
+       "look": "right"
+      },
+      {
+       "at": 10.82,
+       "expr": "happy"
+      },
+      {
+       "at": 13.82,
+       "expr": "worry"
+      }
+     ],
+     "agent": [
+      {
+       "mark": "off-right-back",
+       "pose": "rest",
+       "expr": "neutral",
+       "look": "left"
+      },
+      {
+       "at": 2.12,
+       "mark": "outside"
+      },
+      {
+       "at": 9.68,
+       "pose": "hold",
+       "hold": "idcard",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 12.24,
+       "pose": "balance",
+       "holdLeft": "letter"
+      },
+      {
+       "at": 13.82,
+       "hold": "",
+       "holdLeft": "",
+       "pose": "shrug",
+       "expr": "worry",
+       "look": "left"
+      },
+      {
+       "at": 15.56,
+       "expr": "shock"
+      }
+     ]
+    },
+    "speaker": "nikhil",
+    "props": {
+     "line4": [
+      {
+       "to": 0
+      },
+      {
+       "at": 0.8,
+       "to": 1,
+       "over": 1.4
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/chalk.mp3",
+     "at": 0.8,
+     "volume": 0.24
+    },
+    {
+     "src": "sounds/steps.mp3",
+     "at": 2.12,
+     "volume": 0.29,
+     "until": 4.12,
+     "fadeOut": 0.4
+    },
+    {
+     "src": "sounds/pen.mp3",
+     "at": 5.05,
+     "volume": 0.21
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 10.72,
+     "volume": 0.35
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 12.02,
+     "volume": 0.35
+    },
+    {
+     "src": "sounds/whistle.mp3",
+     "at": 15.46,
+     "volume": 0.32
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "beat": "other",
+   "vo": "Aur ghar mein shaadi hai, ya koi beemar hai? RBI kehta hai, us waqt aane se bacho. [laughs] Itna khayal toh rishtedaar bhi nahi rakhte!",
+   "notes": [
+    "[VISUAL: 5:30 A wedding band passes by; the agent politely steps back with a sweet in his hand]",
+    "[ON-SCREEN: 5:31 \"Shaadi, beemari, dukh: us waqt aane se bacho\", source tag \"para 454Y(6) / 100Y(6)\"]"
+   ],
+   "layers": [
+    {
+     "c": "NoteWide",
+     "slot": "top",
+     "at": 0.1,
+     "props": {
+      "tone": "fix",
+      "size": 60,
+      "rows": [
+       {
+        "text": "Shaadi, beemari, dukh:",
+        "at": 0.1
+       },
+       {
+        "text": "us waqt aane se bacho",
+        "tone": "fix",
+        "at": 3.34
+       }
+      ],
+      "note": "Itna khayal toh rishtedaar bhi nahi rakhte",
+      "noteAt": 5.56,
+      "source": "RBI, para 454Y(6) / 100Y(6)"
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "5:30",
+   "room": {
+    "set": "front-door",
+    "time": "day",
+    "camera": [
+     {
+      "pos": [
+       1.5,
+       1.5,
+       1.0
+      ],
+      "look": [
+       1.55,
+       1.95,
+       -4.2
+      ],
+      "tall": "corridor"
+     },
+     {
+      "at": 8.4,
+      "pos": [
+       1.7,
+       1.5,
+       0.7
+      ],
+      "look": [
+       1.75,
+       1.9,
+       -4.2
+      ],
+      "tall": "corridor"
+     }
+    ],
+    "cast": {
+     "friend": [
+      {
+       "mark": "corridor-in",
+       "pose": "dance",
+       "wear": "safa",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 0.1,
+       "mark": "corridor-1"
+      }
+     ],
+     "aunty": [
+      {
+       "mark": "corridor-in2",
+       "pose": "dance",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 0.1,
+       "mark": "corridor-2"
+      }
+     ],
+     "agent": [
+      {
+       "mark": "outside-right",
+       "pose": "rest",
+       "expr": "neutral",
+       "look": "right"
+      },
+      {
+       "at": 0.8,
+       "mark": "outside",
+       "expr": "shock"
+      },
+      {
+       "at": 2.48,
+       "pose": "hold",
+       "hold": "sweets",
+       "look": "camera",
+       "expr": "happy"
+      }
+     ]
+    },
+    "speaker": "nikhil"
+   },
+   "sounds": [
+    {
+     "src": "sounds/dhol.mp3",
+     "volume": 0.22,
+     "fadeOut": 0.8
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "beat": "who-benefits",
+   "vo": "Chaar lines ho gayi. Ab woh ball, jo sabse khatarnak hai. Kyunki woh legal hai!",
+   "notes": [
+    "[VISUAL: 5:39 Evening light. The agent swaps the ball for a gift box with a ribbon and tiptoes in, smiling]",
+    "Retention: **[LOOP 2 PAID, 6:05]** **[LOOP 5 PAID, 6:25]** Climax and reframe. **[LOOP 6 OPEN: toh call aaye toh kya bolna hai?]**"
+   ],
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 1.28,
+     "props": {
+      "tone": "catch",
+      "size": 80,
+      "rows": [
+       {
+        "text": "Sabse khatarnak ball",
+        "at": 0.05
+       },
+       {
+        "text": "Par legal hai",
+        "tone": "catch",
+        "at": 2.6
+       }
+      ]
+     }
+    }
+   ],
+   "pauseAfter": 0.6,
+   "scriptTime": "5:39",
+   "room": {
+    "set": "gully",
+    "time": "evening",
+    "camera": [
+     {
+      "pos": [
+       -1.78,
+       1.5,
+       0.75
+      ],
+      "look": [
+       -1.62,
+       1.22,
+       -3.9
+      ],
+      "tall": "two"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "bowler",
+       "pose": "explain",
+       "wear": "hat",
+       "expr": "neutral",
+       "look": "camera"
+      },
+      {
+       "at": 2.18,
+       "expr": "point"
+      },
+      {
+       "at": 4.08,
+       "expr": "shock",
+       "pose": "shrug"
+      }
+     ],
+     "agent": [
+      {
+       "mark": "off-left",
+       "pose": "hold",
+       "hold": "gift",
+       "expr": "happy",
+       "look": "right"
+      },
+      {
+       "at": 0.1,
+       "mark": "bowler-far"
+      }
+     ]
+    },
+    "props": {
+     "lines": [
+      {
+       "to": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s33",
+   "beat": "who-benefits",
+   "vo": "[whispering] Agent achanak sweet ho jaata hai. \"Sir, special offer. Ek lakh chhodo. Saath hazaar do, file khatam.\"",
+   "notes": [
+    "[ON-SCREEN: 5:48 \"₹1,00,000 → ₹60,000\", small text \"Example\"]"
+   ],
+   "layers": [
+    {
+     "c": "NoteWide",
+     "slot": "top",
+     "at": 2.54,
+     "props": {
+      "title": "Special offer (example)",
+      "tone": "catch",
+      "size": 82,
+      "across": true,
+      "rows": [
+       {
+        "text": "₹1,00,000",
+        "at": 1.18,
+        "strike": true
+       },
+       {
+        "text": "₹60,000 do",
+        "tone": "catch",
+        "at": 2.14
+       }
+      ],
+      "note": "\"File khatam.\"",
+      "noteAt": 3.3400000000000003,
+      "carryOut": false
+     },
+     "tall": {
+      "props": {
+       "size": 130,
+       "across": false
+      }
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "5:45",
+   "room": {
+    "set": "front-door",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "stage",
+      "tall": "two"
+     },
+     {
+      "at": 6.5,
+      "shot": "stage"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "inside",
+       "pose": "rest",
+       "expr": "worry",
+       "look": "agent"
+      },
+      {
+       "at": 2.64,
+       "expr": "neutral"
+      },
+      {
+       "at": 6.32,
+       "expr": "happy"
+      }
+     ],
+     "agent": [
+      {
+       "mark": "outside-right",
+       "pose": "hold",
+       "hold": "gift",
+       "expr": "happy",
+       "look": "rahul"
+      },
+      {
+       "at": 0.2,
+       "mark": "at-line"
+      },
+      {
+       "at": 3.7,
+       "pose": "show"
+      }
+     ]
+    },
+    "speaker": [
+     {
+      "who": "none"
+     },
+     {
+      "at": 1.99,
+      "who": "agent"
+     }
+    ],
+    "props": {
+     "door": [
+      {
+       "to": 0
+      },
+      {
+       "at": 0.3,
+       "to": 1,
+       "over": 2.0
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/door.mp3",
+     "at": 0.2,
+     "volume": 0.36
+    },
+    {
+     "src": "sounds/shimmer.mp3",
+     "at": 2.49,
+     "volume": 0.2
+    },
+    {
+     "src": "sounds/strike.mp3",
+     "at": 4.12,
+     "volume": 0.2
+    },
+    {
+     "src": "sounds/coins.mp3",
+     "at": 5.0,
+     "volume": 0.23
+    }
+   ]
+  },
+  {
+   "id": "s34",
+   "beat": "who-benefits",
+   "vo": "[excited] Chaalees hazaar bach gaye! Rahul toh naachne laga.",
+   "notes": [
+    "[VISUAL: 5:52 Rahul dances with the bat]",
+    "[ON-SCREEN: 5:53 \"₹40,000 bache\" in green]"
+   ],
+   "layers": [
+    {
+     "c": "Shower",
+     "slot": "full",
+     "props": {
+      "kind": "notes",
+      "count": 60,
+      "pour": 4.2,
+      "early": 2.2,
+      "avoid": [
+       [
+        360,
+        660
+       ],
+       [
+        980,
+        1260
+       ]
+      ]
+     },
+     "tall": {
+      "props": {
+       "avoid": [
+        [
+         40,
+         400
+        ],
+        [
+         760,
+         1080
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "c": "NoteWide",
+     "slot": "top",
+     "at": 0.05,
+     "props": {
+      "tone": "fix",
+      "size": 104,
+      "rows": [
+       {
+        "text": "₹40,000 bach gaye!",
+        "tone": "fix",
+        "at": 0.05
+       }
+      ]
+     },
+     "tall": {
+      "props": {
+       "size": 130
+      }
+     }
+    }
+   ],
+   "pauseAfter": 0.5,
+   "scriptTime": "5:51",
+   "room": {
+    "set": "front-door",
+    "time": "day",
+    "continue": true,
+    "camera": [
+     {
+      "at": 0.2,
+      "shot": "stage"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "at": 0.05,
+       "pose": "dance",
+       "expr": "happy",
+       "look": "camera"
+      }
+     ],
+     "agent": [
+      {
+       "at": 0.1,
+       "look": "rahul",
+       "expr": "smug",
+       "pose": "hold"
+      }
+     ]
+    },
+    "speaker": "none"
+   },
+   "sounds": [
+    {
+     "src": "sounds/cheer.mp3",
+     "volume": 0.32
+    },
+    {
+     "src": "sounds/dhol.mp3",
+     "at": 0.02,
+     "volume": 0.36,
+     "until": 3.7
+    },
+    {
+     "src": "sounds/scratch.mp3",
+     "at": 3.66,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "beat": "who-benefits",
+   "vo": "Ruko. CIBIL ki website kehti hai, poora paisa diya hota, toh report mein aata \"closed.\" Kam diya, toh aata hai, \"settled.\" Yahi hai woh ek word. Aur lenders ko yeh word, risky lagta hai. Ek bank likhta hai, yeh saat saal tak report mein dikhta hai. Yaani kal home loan lene jaoge, toh yeh word aapse pehle pahunch jaayega.",
+   "notes": [
+    "[VISUAL: 5:59 Nikhil lifts the ribbon: under it, a rubber stamp. It lands slowly on Rahul's report: \"SETTLED\"]",
+    "[VISUAL: 6:13 A home loan desk; the stamped page is already sitting there when Rahul arrives]",
+    "[ON-SCREEN: 6:01 \"CLOSED\" vs \"SETTLED\", yellow on \"SETTLED\"]",
+    "[ON-SCREEN: 6:07 \"Lenders view 'settled' as risky\", source tag \"CIBIL blog\"]",
+    "[ON-SCREEN: 6:10 \"visible on your credit report for seven years from the date of settlement\", yellow on \"seven years\", source tag \"Kotak Mahindra Bank website\"]"
+   ],
+   "layers": [
+    {
+     "c": "Pulse",
+     "slot": "full",
+     "at": 7.22,
+     "props": {
+      "tone": "catch",
+      "strength": 0.45
+     }
+    },
+    {
+     "c": "CreditReport",
+     "slot": "left",
+     "at": 1.02,
+     "until": 12.01,
+     "props": {
+      "firstAt": 3.72,
+      "firstSub": "Poora paisa diya",
+      "secondAt": 5.8999999999999995,
+      "secondSub": "Kam diya",
+      "foot": "Lenders view \"settled\" as risky",
+      "footAt": 8.52,
+      "source": "CIBIL blog"
+     }
+    },
+    {
+     "c": "ClauseSide",
+     "slot": "left",
+     "at": 12.06,
+     "until": 16.6,
+     "props": {
+      "label": "EK BANK KI WEBSITE",
+      "text": "\"visible on your credit report for seven years from the date of settlement\"",
+      "highlights": [
+       "seven years"
+      ],
+      "sweepAt": 1.6400000000000001,
+      "fontSize": 50,
+      "source": "Kotak Mahindra Bank website"
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [],
+    "paid": [
+     2
+    ]
+   },
+   "scriptTime": "5:54",
+   "room": {
+    "set": "loan-desk",
+    "camera": [
+     {
+      "shot": "close:nikhil@right"
+     },
+     {
+      "at": 2.8,
+      "shot": "mid:nikhil@right"
+     },
+     {
+      "at": 13.6,
+      "shot": "mid:nikhil@right"
+     },
+     {
+      "at": 19.2,
+      "pos": [
+       0.35,
+       1.5,
+       -0.35
+      ],
+      "look": [
+       0.15,
+       1.2,
+       -4.8
+      ],
+      "tall": "page"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "side",
+       "pose": "stop",
+       "expr": "point",
+       "look": "camera"
+      },
+      {
+       "at": 0.8,
+       "pose": "explain"
+      },
+      {
+       "at": 6.92,
+       "pose": "hold",
+       "hold": "stamp"
+      },
+      {
+       "at": 9.36,
+       "hold": "",
+       "pose": "explain"
+      },
+      {
+       "at": 16.2,
+       "look": "left",
+       "pose": "rest",
+       "expr": "neutral"
+      }
+     ],
+     "rahul": [
+      {
+       "mark": "off-left",
+       "pose": "rest",
+       "expr": "happy",
+       "look": "right"
+      },
+      {
+       "at": 16.0,
+       "mark": "customer"
+      },
+      {
+       "at": 18.74,
+       "expr": "shock",
+       "look": "right"
+      }
+     ],
+     "lender": [
+      {
+       "at": 16.7,
+       "mark": "officer",
+       "pose": "rest",
+       "expr": "neutral",
+       "look": "camera"
+      },
+      {
+       "at": 17.08,
+       "look": "left"
+      }
+     ]
+    },
+    "props": {
+     "page": [
+      {
+       "to": 0
+      },
+      {
+       "at": 16.6,
+       "to": 1,
+       "over": 1.6
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/stamp.mp3",
+     "at": 4.89,
+     "volume": 0.3
+    },
+    {
+     "src": "sounds/stamp.mp3",
+     "at": 7.17,
+     "volume": 0.49
+    },
+    {
+     "src": "sounds/pen.mp3",
+     "at": 13.7,
+     "volume": 0.21
+    },
+    {
+     "src": "sounds/boom.mp3",
+     "at": 18.69,
+     "volume": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s36",
+   "beat": "who-benefits",
+   "vo": "Ab scoreboard dekho. Bank ko mila saath hazaar. Us policy ke hisaab se, agency ko teen hazaar. Settlement pe bhi commission, yaad hai? Aur aapko? Chaalees hazaar ki chhoot, aur ek word.",
+   "notes": [
+    "[VISUAL: 6:22 The wooden scoreboard turns three tiles: bank, agency, aap]",
+    "[ON-SCREEN: 6:22 \"Bank ₹60,000 · Agency ₹3,000 · Aap: 'SETTLED'\", yellow on \"SETTLED\", small text \"5% commission, PNB policy ke hisaab se\"]"
+   ],
+   "layers": [
+    {
+     "c": "SourceNote",
+     "slot": "upper-left",
+     "at": 3.08,
+     "props": {
+      "text": "5%: Punjab National Bank policy, 8.1",
+      "note": "example"
+     }
+    }
+   ],
+   "pauseAfter": 0.8,
+   "loops": {
+    "open": [],
+    "paid": [
+     5
+    ]
+   },
+   "scriptTime": "6:16",
+   "room": {
+    "set": "gully",
+    "time": "evening",
+    "camera": [
+     {
+      "shot": "board"
+     },
+     {
+      "at": 11,
+      "pos": [
+       -0.2,
+       1.75,
+       -1.95
+      ],
+      "look": [
+       0.2,
+       1.75,
+       -6.3
+      ],
+      "tall": "board"
+     }
+    ],
+    "cast": {
+     "agent": [
+      {
+       "mark": "board-left",
+       "pose": "rest",
+       "expr": "neutral",
+       "look": "right"
+      },
+      {
+       "at": 5.3,
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 6.3,
+       "expr": "smug"
+      }
+     ],
+     "rahul": [
+      {
+       "mark": "board-right",
+       "pose": "rest",
+       "expr": "happy",
+       "look": "left"
+      },
+      {
+       "at": 9.88,
+       "look": "camera"
+      },
+      {
+       "at": 11.72,
+       "expr": "shock",
+       "look": "left"
+      }
+     ]
+    },
+    "speaker": "nikhil",
+    "board": [
+     {
+      "title": "SETTLEMENT",
+      "rows": [
+       [
+        "BANK",
+        ""
+       ],
+       [
+        "AGENCY",
+        ""
+       ],
+       [
+        "AAP BACHE",
+        ""
+       ],
+       [
+        "REPORT",
+        ""
+       ]
+      ]
+     },
+     {
+      "at": 1.94,
+      "title": "SETTLEMENT",
+      "rows": [
+       [
+        "BANK",
+        "₹60,000"
+       ],
+       [
+        "AGENCY",
+        ""
+       ],
+       [
+        "AAP BACHE",
+        ""
+       ],
+       [
+        "REPORT",
+        ""
+       ]
+      ]
+     },
+     {
+      "at": 5.1,
+      "title": "SETTLEMENT",
+      "rows": [
+       [
+        "BANK",
+        "₹60,000"
+       ],
+       [
+        "AGENCY",
+        "₹3,000"
+       ],
+       [
+        "AAP BACHE",
+        ""
+       ],
+       [
+        "REPORT",
+        ""
+       ]
+      ]
+     },
+     {
+      "at": 9.68,
+      "title": "SETTLEMENT",
+      "rows": [
+       [
+        "BANK",
+        "₹60,000"
+       ],
+       [
+        "AGENCY",
+        "₹3,000"
+       ],
+       [
+        "AAP BACHE",
+        "₹40,000",
+        "fix"
+       ],
+       [
+        "REPORT",
+        ""
+       ]
+      ]
+     },
+     {
+      "at": 10.74,
+      "title": "SETTLEMENT",
+      "rows": [
+       [
+        "BANK",
+        "₹60,000"
+       ],
+       [
+        "AGENCY",
+        "₹3,000"
+       ],
+       [
+        "AAP BACHE",
+        "₹40,000",
+        "fix"
+       ],
+       [
+        "REPORT",
+        "SETTLED",
+        "catch"
+       ]
+      ]
+     }
+    ]
+   },
+   "sounds": [
+    {
+     "src": "sounds/flip.mp3",
+     "at": 0.1,
+     "volume": 0.35
+    },
+    {
+     "src": "sounds/flip.mp3",
+     "at": 1.94,
+     "volume": 0.35
+    },
+    {
+     "src": "sounds/flip.mp3",
+     "at": 5.1,
+     "volume": 0.35
+    },
+    {
+     "src": "sounds/flip.mp3",
+     "at": 9.68,
+     "volume": 0.35
+    },
+    {
+     "src": "sounds/coins.mp3",
+     "at": 5.3,
+     "volume": 0.29
+    },
+    {
+     "src": "sounds/stamp.mp3",
+     "at": 11.69,
+     "volume": 0.46
+    }
+   ]
+  },
+  {
+   "id": "s37",
+   "beat": "who-benefits",
+   "vo": "Kya settlement hamesha galat hai? Nahi. Naukri chali gayi, paisa sach mein nahi hai, toh kabhi yahi raasta bachta hai. Par yeh offer nahi hai, decision hai. Aur haan bolne se pehle, bank se likhwa ke lo.",
+   "notes": [
+    "[VISUAL: 6:39 Slow move in on Nikhil, hat off, looking at us]",
+    "[ON-SCREEN: 6:41 \"Report mein kya likhoge?\" in yellow]"
+   ],
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 0.2,
+     "until": 6.82,
+     "props": {
+      "tone": "catch",
+      "size": 68,
+      "rows": [
+       {
+        "text": "Settlement hamesha galat?",
+        "at": 0.05
+       },
+       {
+        "text": "Nahi",
+        "tone": "catch",
+        "at": 1.68
+       }
+      ],
+      "note": "Kabhi yahi raasta bachta hai",
+      "noteAt": 5.16
+     }
+    },
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 6.89,
+     "props": {
+      "tone": "fix",
+      "size": 78,
+      "rows": [
+       {
+        "text": "Offer",
+        "at": 0.2,
+        "strike": true
+       },
+       {
+        "text": "Decision",
+        "at": 1.32
+       },
+       {
+        "text": "Bank se likhwa ke lo",
+        "tone": "fix",
+        "at": 3.76
+       }
+      ]
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "6:28",
+   "room": {
+    "set": "flat",
+    "time": "evening",
+    "camera": [
+     {
+      "shot": "seats-left-far"
+     },
+     {
+      "at": 11,
+      "shot": "seats-left"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "sofa",
+       "pose": "explain",
+       "expr": "neutral",
+       "look": "camera"
+      },
+      {
+       "at": 2.62,
+       "look": "rahul"
+      },
+      {
+       "at": 6.84,
+       "look": "camera",
+       "expr": "point"
+      }
+     ],
+     "rahul": [
+      {
+       "mark": "sofa-right",
+       "pose": "rest",
+       "expr": "worry",
+       "look": "nikhil"
+      },
+      {
+       "at": 8.36,
+       "look": "camera",
+       "expr": "neutral"
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/strike.mp3",
+     "at": 7.3,
+     "volume": 0.22
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 8.26,
+     "volume": 0.35
+    },
+    {
+     "src": "sounds/pen.mp3",
+     "at": 11.39,
+     "volume": 0.21
+    }
+   ]
+  },
+  {
+   "id": "s38",
+   "beat": "who-benefits",
+   "vo": "Problem recovery call kabhi tha hi nahi. Problem woh darr hai, jismein hum yeh poochna bhool jaate hain, ki report mein kya likhoge?",
+   "notes": [],
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "left",
+     "at": 0.1,
+     "until": 6.0,
+     "props": {
+      "tone": "catch",
+      "size": 72,
+      "title": "Problem kya hai?",
+      "rows": [
+       {
+        "text": "Recovery call",
+        "at": 0.86,
+        "strike": true
+       },
+       {
+        "text": "Woh darr",
+        "tone": "catch",
+        "at": 2.86
+       }
+      ]
+     }
+    },
+    {
+     "c": "NoteCard",
+     "slot": "left",
+     "at": 6.1,
+     "props": {
+      "tone": "catch",
+      "size": 92,
+      "rows": [
+       {
+        "text": "\"Report mein kya likhoge?\"",
+        "tone": "catch",
+        "at": 0.05
+       }
+      ]
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [
+     6
+    ],
+    "paid": []
+   },
+   "scriptTime": "6:42",
+   "room": {
+    "set": "gully",
+    "time": "evening",
+    "camera": [
+     {
+      "shot": "mid:nikhil@right"
+     },
+     {
+      "at": 7.6,
+      "shot": "close:nikhil@right"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "mid-left",
+       "pose": "hold",
+       "hold": "hat",
+       "expr": "neutral",
+       "look": "camera"
+      },
+      {
+       "at": 2.48,
+       "expr": "point"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s39",
+   "beat": "fix",
+   "vo": "[warm] Toh agli call pe kya karna hai? Chaar steps. Iska screenshot le lo.",
+   "notes": [
+    "[VISUAL: 6:50 Flat, morning. Rahul, relaxed with chai, writes on a small whiteboard; each step appears beside Nikhil with a green tick]",
+    "[ON-SCREEN: 6:53 \"Iska screenshot le lo\"]",
+    "[ON-SCREEN: 6:55 \"1. Pehle batao, likh ke\", source tag \"RBI, para 454D / 100D\"]",
+    "Retention: **[LOOP 6 PAID, 6:53]** **[LOOP 4 PAID, 7:22]** **[LOOP 7 OPEN: Trap Score kitna?]** (the badge outline sits empty in its corner)"
+   ],
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 0.1,
+     "props": {
+      "title": "Agli call pe: aapka over",
+      "tone": "fix",
+      "size": 52,
+      "rows": [
+       {
+        "text": "1. Bank ko pehle batao",
+        "at": 0.5
+       },
+       {
+        "text": "2. Agent ka naam lo",
+        "at": 0.9
+       },
+       {
+        "text": "3. Paisa loan account mein",
+        "at": 1.3
+       },
+       {
+        "text": "4. Line cross? Likh ke complaint",
+        "at": 1.7
+       }
+      ],
+      "note": "Iska screenshot le lo",
+      "noteAt": 2.42
+     }
+    }
+   ],
+   "pauseAfter": 0.9,
+   "loops": {
+    "open": [],
+    "paid": [
+     6
+    ]
+   },
+   "scriptTime": "6:50",
+   "room": {
+    "set": "gully",
+    "time": "day",
+    "camera": [
+     {
+      "pos": [
+       2.75,
+       1.5,
+       -0.2
+      ],
+      "look": [
+       3.1,
+       1.2,
+       -3.9
+      ],
+      "tall": "two"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "batsman",
+       "pose": "bat",
+       "hold": "bat",
+       "wear": "pads",
+       "expr": "happy",
+       "look": "camera"
+      }
+     ],
+     "nikhil": [
+      {
+       "mark": "umpire-right",
+       "pose": "explain",
+       "wear": "hat",
+       "expr": "happy",
+       "look": "camera"
+      }
+     ]
+    },
+    "speaker": "nikhil"
+   },
+   "sounds": [
+    {
+     "src": "sounds/tap.mp3",
+     "at": 0.5,
+     "volume": 0.32
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 0.9,
+     "volume": 0.32
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 1.3,
+     "volume": 0.32
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 1.7,
+     "volume": 0.32
+    }
+   ]
+  },
+  {
+   "id": "s40",
+   "beat": "fix",
+   "vo": "Step one. Chhupo mat. EMI miss hone wali hai, toh bank ko pehle batao, likh ke. Naye rules mein, paise ki dikkat wale cases ke liye, bank ke paas likha hua process hona chahiye. Usi ke baare mein poocho.",
+   "notes": [
+    "[ON-SCREEN: 7:07 \"2. Agency ka naam bank ki list mein dekho\", source tag \"para 454K / 100K\"]"
+   ],
+   "layers": [
+    {
+     "c": "OverCard",
+     "slot": "right",
+     "at": 0.1,
+     "props": {
+      "step": 1,
+      "head": "Chhupo mat, pehle batao",
+      "lines": [
+       {
+        "text": "Bank ko, likh ke",
+        "at": 4.7,
+        "tone": "fix"
+       },
+       {
+        "text": "Poocho: paise ki dikkat wala process kya hai?",
+        "at": 6.72
+       }
+      ],
+      "source": "RBI, para 454D / 100D"
+     },
+     "tall": {
+      "props": {
+       "lines": [
+        {
+         "text": "Bank ko, likh ke",
+         "at": 4.7,
+         "tone": "fix"
+        },
+        {
+         "text": "Poocho: process kya hai?",
+         "at": 6.72
+        }
+       ]
+      }
+     }
+    },
+    {
+     "c": "TrapPending",
+     "slot": "full",
+     "at": 0.4,
+     "props": {
+      "side": "left"
+     },
+     "tall": {
+      "hide": true
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "6:55",
+   "room": {
+    "set": "flat",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "mid:rahul@left"
+     },
+     {
+      "at": 12.5,
+      "shot": "mid:rahul@left"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "sofa",
+       "pose": "hold",
+       "hold": "cup",
+       "expr": "neutral",
+       "look": "camera"
+      },
+      {
+       "at": 1.7,
+       "pose": "phone",
+       "hold": "",
+       "look": "phone"
+      },
+      {
+       "at": 5.26,
+       "look": "camera",
+       "expr": "happy"
+      },
+      {
+       "at": 11.26,
+       "look": "phone"
+      }
+     ]
+    },
+    "speaker": "none"
+   },
+   "loops": {
+    "paid": [],
+    "open": [
+     7
+    ]
+   },
+   "sounds": [
+    {
+     "src": "sounds/tick.mp3",
+     "at": 0.15,
+     "volume": 0.2
+    },
+    {
+     "src": "sounds/message.mp3",
+     "at": 3.77,
+     "volume": 0.16
+    }
+   ]
+  },
+  {
+   "id": "s41",
+   "beat": "fix",
+   "vo": "Step two. Agent ka naam aur agency ka naam lo. Phir bank ki website pe, recovery agencies ki list mein check karo. Naam nahi mila? Toh pehle bank ko call karo, paisa baad mein.",
+   "notes": [
+    "[VISUAL: 7:22 Rahul types the message]",
+    "[ON-SCREEN: 7:17 \"3. Paisa loan account mein + receipt\", source tag \"para 454Y(9) / 100Y\"]",
+    "[ON-SCREEN: 7:22 \"4. Free hit: likh ke complaint\", all green]"
+   ],
+   "layers": [
+    {
+     "c": "OverCard",
+     "slot": "left",
+     "at": 0.1,
+     "props": {
+      "step": 2,
+      "head": "Agent aur agency ka naam lo",
+      "lines": [
+       {
+        "text": "Bank ki website: recovery agencies ki list",
+        "at": 3.6999999999999997
+       },
+       {
+        "text": "Naam nahi? Pehle bank ko call",
+        "at": 7.32,
+        "tone": "fix"
+       }
+      ],
+      "source": "RBI, para 454K / 100K"
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [],
+    "paid": [
+     4
+    ]
+   },
+   "scriptTime": "7:10",
+   "room": {
+    "set": "flat",
+    "time": "day",
+    "camera": [
+     {
+      "shot": "pair-right"
+     },
+     {
+      "at": 10,
+      "shot": "pair-right"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "sofa-right",
+       "pose": "call",
+       "expr": "neutral",
+       "look": "camera"
+      },
+      {
+       "at": 3.9,
+       "pose": "phone",
+       "look": "phone"
+      },
+      {
+       "at": 7.42,
+       "expr": "shock",
+       "look": "nikhil"
+      },
+      {
+       "at": 8.36,
+       "pose": "call",
+       "expr": "happy",
+       "look": "camera"
+      }
+     ],
+     "nikhil": [
+      {
+       "mark": "by-table",
+       "pose": "explain",
+       "expr": "point",
+       "look": "camera"
+      },
+      {
+       "at": 7.42,
+       "look": "rahul"
+      },
+      {
+       "at": 8.36,
+       "look": "camera",
+       "expr": "happy"
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tick.mp3",
+     "at": 0.15,
+     "volume": 0.2
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 3.8,
+     "volume": 0.29
+    },
+    {
+     "src": "sounds/buzz.mp3",
+     "at": 7.52,
+     "volume": 0.14
+    }
+   ]
+  },
+  {
+   "id": "s42",
+   "beat": "fix",
+   "vo": "Step three. Paisa seedha loan account mein. Aur receipt zaroor lo.",
+   "notes": [
+    "[ON-SCREEN: 7:26 the English message in a green box, small text \"Jo line cross hui, woh likho\"]"
+   ],
+   "layers": [
+    {
+     "c": "OverCard",
+     "slot": "right",
+     "at": 0.1,
+     "props": {
+      "step": 3,
+      "head": "Paisa loan account mein",
+      "lines": [
+       {
+        "text": "Receipt zaroor lo",
+        "at": 2.6999999999999997,
+        "tone": "fix"
+       }
+      ],
+      "source": "RBI, para 454Y(9) / 100Y"
+     }
+    },
+    {
+     "c": "TrapPending",
+     "slot": "full",
+     "props": {
+      "side": "left"
+     },
+     "tall": {
+      "hide": true
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "7:22",
+   "room": {
+    "set": "loan-desk",
+    "camera": [
+     {
+      "pos": [
+       1.15,
+       1.5,
+       0.95
+      ],
+      "look": [
+       1.35,
+       1.25,
+       -4.2
+      ],
+      "tall": "two"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "desk-front",
+       "pose": "show",
+       "hold": "notes",
+       "expr": "happy",
+       "look": "right"
+      },
+      {
+       "at": 2.5,
+       "hold": "receipt",
+       "look": "camera"
+      }
+     ],
+     "lender": [
+      {
+       "mark": "officer",
+       "pose": "rest",
+       "expr": "happy",
+       "look": "left"
+      }
+     ]
+    },
+    "speaker": "none",
+    "props": {
+     "page": [
+      {
+       "to": -1
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tick.mp3",
+     "at": 0.15,
+     "volume": 0.2
+    },
+    {
+     "src": "sounds/cash.mp3",
+     "at": 1.11,
+     "volume": 0.18
+    },
+    {
+     "src": "sounds/stamp.mp3",
+     "at": 2.85,
+     "volume": 0.35
+    }
+   ]
+  },
+  {
+   "id": "s43",
+   "beat": "fix",
+   "vo": "Step four, aapka free hit! Line cross hui? Date, time, screenshot rakho. Aur bank ke grievance officer ko bhejo. \"Your recovery agent contacted me outside the permitted hours. Please preserve the call recording and reply in writing.\"",
+   "notes": [
+    "[VISUAL: 7:34 The pitch again for one shot: free hit, a slow clean swing, the ball sails over the building; Mummy claps from the balcony]",
+    "[ON-SCREEN: 7:37 \"30 din → cms.rbi.org.in (free)\", small text \"Jaldi karo: recording 6 mahine, Ombudsman ke liye uske baad 90 din\"]"
+   ],
+   "layers": [
+    {
+     "c": "Shower",
+     "slot": "full",
+     "at": 1.62,
+     "until": 6.86,
+     "props": {
+      "kind": "confetti",
+      "count": 60,
+      "pour": 1.2
+     }
+    },
+    {
+     "c": "OverCard",
+     "slot": "right",
+     "at": 0.1,
+     "until": 8.27,
+     "props": {
+      "step": 4,
+      "head": "Line cross? Free hit!",
+      "lines": [
+       {
+        "text": "Date, time, screenshot rakho",
+        "at": 3.34
+       },
+       {
+        "text": "Bank ke grievance officer ko bhejo",
+        "at": 6.5600000000000005,
+        "tone": "fix"
+       }
+      ]
+     }
+    },
+    {
+     "c": "ClauseSide",
+     "slot": "right",
+     "at": 8.32,
+     "props": {
+      "label": "YEH BHEJO",
+      "border": "fix",
+      "tone": "fix",
+      "text": "\"Your recovery agent contacted me outside the permitted hours. Please preserve the call recording and reply in writing.\"",
+      "highlights": [
+       "preserve the call recording"
+      ],
+      "sweepAt": 4.24,
+      "fontSize": 44,
+      "meaning": "Jo line cross hui, woh likho",
+      "meaningAt": 3.959999999999999
+     }
+    },
+    {
+     "c": "TrapPending",
+     "slot": "full",
+     "props": {
+      "side": "left"
+     },
+     "tall": {
+      "hide": true
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "7:26",
+   "room": {
+    "set": "gully",
+    "time": "day",
+    "camera": [
+     {
+      "pos": [
+       3.0,
+       1.6,
+       0.9
+      ],
+      "look": [
+       3.35,
+       1.5,
+       -3.9
+      ],
+      "tall": "two"
+     },
+     {
+      "at": 7.5,
+      "pos": [
+       2.95,
+       1.55,
+       0.2
+      ],
+      "look": [
+       3.2,
+       1.35,
+       -3.9
+      ],
+      "tall": "mid:rahul"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "batsman",
+       "pose": "bat",
+       "hold": "bat",
+       "wear": "pads",
+       "expr": "neutral",
+       "look": "left"
+      },
+      {
+       "at": 1.42,
+       "pose": "bat-up",
+       "hold": "bat:150",
+       "expr": "happy",
+       "look": "up"
+      },
+      {
+       "at": 2.3,
+       "look": "camera",
+       "pose": "bat",
+       "hold": "bat"
+      },
+      {
+       "at": 5.82,
+       "pose": "phone",
+       "hold": "",
+       "look": "phone"
+      },
+      {
+       "at": 12.28,
+       "look": "camera"
+      }
+     ]
+    },
+    "speaker": [
+     {
+      "who": "none"
+     },
+     {
+      "at": 8.27,
+      "who": "rahul"
+     }
+    ],
+    "props": {
+     "lines": [
+      {
+       "to": 1
+      }
+     ],
+     "ballx": [
+      {
+       "to": 99
+      },
+      {
+       "at": 0.1,
+       "to": -1.6,
+       "over": 0.01
+      },
+      {
+       "at": 0.15,
+       "to": 2.0,
+       "over": 1.32
+      },
+      {
+       "at": 1.52,
+       "to": -2.6,
+       "over": 2.6
+      }
+     ],
+     "bally": [
+      {
+       "to": 0
+      },
+      {
+       "at": 1.52,
+       "to": 6.2,
+       "over": 2.4
+      }
+     ],
+     "ballz": [
+      {
+       "to": -3.6
+      },
+      {
+       "at": 1.52,
+       "to": -6.6,
+       "over": 2.4
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/bat.mp3",
+     "at": 1.5,
+     "volume": 0.5
+    },
+    {
+     "src": "sounds/cheer.mp3",
+     "at": 1.64,
+     "volume": 0.35,
+     "until": 2.8,
+     "fadeOut": 0.9
+    },
+    {
+     "src": "sounds/message.mp3",
+     "at": 7.79,
+     "volume": 0.2
+    },
+    {
+     "src": "sounds/pen.mp3",
+     "at": 12.56,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s44",
+   "beat": "fix",
+   "vo": "Tees din mein baat nahi bani? RBI Ombudsman. Complaint free hai. Aur pareshani ke liye, woh teen lakh rupaye tak ka compensation dila sakta hai. Guarantee nahi hai, par power hai.",
+   "notes": [
+    "[VISUAL: 7:50 The \"SETTLED\" stamp fades and \"CLOSED\" settles in its place]",
+    "[ON-SCREEN: 7:41 \"up to ₹3 lakh: harassment / mental anguish\", small text \"guarantee nahi; kuch lenders cover nahi hote\", source tag \"RBI Ombudsman Scheme 2026, FAQ 22\"]",
+    "[ON-SCREEN: 7:50 \"SETTLED → CLOSED\" in green, source tag \"CIBIL blog\"]"
+   ],
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "left",
+     "at": 0.1,
+     "props": {
+      "title": "30 din mein baat nahi bani?",
+      "tone": "fix",
+      "size": 60,
+      "rows": [
+       {
+        "text": "RBI Ombudsman: free",
+        "tone": "fix",
+        "at": 1.36
+       },
+       {
+        "text": "cms.rbi.org.in",
+        "at": 2.86
+       },
+       {
+        "text": "Pareshani ke liye ₹3 lakh tak",
+        "tone": "fix",
+        "at": 5.3
+       }
+      ],
+      "note": "Guarantee nahi, par power hai",
+      "noteAt": 8.200000000000001,
+      "source": "RBI Ombudsman Scheme 2026, FAQ 17, 21-23"
+     }
+    },
+    {
+     "c": "TrapPending",
+     "slot": "full",
+     "props": {},
+     "tall": {
+      "hide": true
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "7:40",
+   "room": {
+    "set": "gully",
+    "time": "day",
+    "camera": [
+     {
+      "pos": [
+       1.35,
+       1.7,
+       2.6
+      ],
+      "look": [
+       1.35,
+       2.35,
+       -4.6
+      ],
+      "tall": "two"
+     },
+     {
+      "at": 10.5,
+      "pos": [
+       1.45,
+       1.7,
+       1.9
+      ],
+      "look": [
+       1.5,
+       2.3,
+       -4.6
+      ],
+      "tall": "two"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "batsman",
+       "pose": "cheer",
+       "hold": "bat:170",
+       "wear": "pads",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 1.56,
+       "pose": "bat",
+       "hold": "bat"
+      }
+     ],
+     "mummy": [
+      {
+       "mark": "balcony-3",
+       "pose": "cheer",
+       "expr": "happy",
+       "look": "down"
+      },
+      {
+       "at": 5.6,
+       "pose": "wave"
+      }
+     ],
+     "person2": [
+      {
+       "mark": "balcony-4",
+       "pose": "wave",
+       "expr": "happy",
+       "look": "down"
+      }
+     ],
+     "nikhil": [
+      {
+       "mark": "slip",
+       "pose": "free-hit",
+       "wear": "hat",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 1.56,
+       "pose": "explain",
+       "expr": "point"
+      },
+      {
+       "at": 8.4,
+       "expr": "smug",
+       "pose": "shrug"
+      },
+      {
+       "at": 9.6,
+       "expr": "happy",
+       "pose": "relax"
+      }
+     ]
+    },
+    "speaker": "nikhil",
+    "props": {
+     "lines": [
+      {
+       "to": 1
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/cheer.mp3",
+     "at": 1.66,
+     "volume": 0.19
+    },
+    {
+     "src": "sounds/tick.mp3",
+     "at": 2.81,
+     "volume": 0.18
+    },
+    {
+     "src": "sounds/coins.mp3",
+     "at": 5.5,
+     "volume": 0.23
+    }
+   ]
+  },
+  {
+   "id": "s45",
+   "beat": "fix",
+   "vo": "Aur \"settled\" pehle se laga hua hai? Baaki paisa do, bank se NOC lo, phir CIBIL pe status theek karwao.",
+   "notes": [],
+   "layers": [
+    {
+     "c": "CreditReport",
+     "slot": "right",
+     "at": 0.1,
+     "props": {
+      "first": "SETTLED",
+      "firstTone": "catch",
+      "firstSub": "Baaki paisa do, NOC lo",
+      "firstSubAt": 1.8399999999999999,
+      "firstAt": 0.05,
+      "second": "CLOSED",
+      "secondTone": "fix",
+      "secondSub": "CIBIL pe status theek karwao",
+      "secondAt": 4.720000000000001,
+      "source": "CIBIL blog"
+     }
+    },
+    {
+     "c": "TrapPending",
+     "slot": "full",
+     "props": {
+      "side": "left"
+     },
+     "tall": {
+      "hide": true
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [
+     7
+    ],
+    "paid": []
+   },
+   "scriptTime": "7:52",
+   "room": {
+    "set": "loan-desk",
+    "camera": [
+     {
+      "shot": "mid:rahul@left"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "customer",
+       "pose": "hold",
+       "hold": "report",
+       "expr": "worry",
+       "look": "down"
+      },
+      {
+       "at": 1.94,
+       "look": "camera",
+       "expr": "neutral"
+      },
+      {
+       "at": 4.82,
+       "hold": "",
+       "pose": "relax",
+       "expr": "happy"
+      }
+     ]
+    },
+    "speaker": "none",
+    "props": {
+     "page": [
+      {
+       "to": -1
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/stamp.mp3",
+     "at": 5.12,
+     "volume": 0.38
+    }
+   ]
+  },
+  {
+   "id": "s46",
+   "beat": "trap-score",
+   "vo": "Toh Trap Score. Recovery call ko, das mein se chhe.",
+   "notes": [
+    "[VISUAL: 7:59 Flat, night again, same lamp, same dinner]",
+    "[ON-SCREEN: 8:00 Trap Score badge \"6/10\"]",
+    "Retention: **[LOOP 7 PAID, 8:01]** Bookend: same call, new Rahul. One easy comment, one next video."
+   ],
+   "layers": [
+    {
+     "c": "TrapScore",
+     "slot": "right",
+     "at": 0.1,
+     "props": {
+      "score": 6,
+      "scoreAt": 2.88,
+      "verdict": "Recovery call",
+      "carryOut": true
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "loops": {
+    "open": [],
+    "paid": [
+     7
+    ]
+   },
+   "scriptTime": "7:59",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "camera": [
+     {
+      "shot": "pair-left"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "sofa",
+       "pose": "hold",
+       "hold": "thali",
+       "expr": "neutral",
+       "look": "nikhil"
+      }
+     ],
+     "nikhil": [
+      {
+       "mark": "rug-left",
+       "pose": "hold",
+       "hold": "hat",
+       "expr": "point",
+       "look": "camera"
+      },
+      {
+       "at": 3.18,
+       "expr": "smug"
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/drumroll.mp3",
+     "at": 1.68,
+     "volume": 0.41
+    }
+   ]
+  },
+  {
+   "id": "s47",
+   "beat": "trap-score",
+   "vo": "Kyun? Rules ab strong hain. Par jahan kamai recovery se judi hai, wahan galat agent isi pe khelega, ki aapko lines pata nahi. Ab pata hain.",
+   "notes": [
+    "[VISUAL: 8:09 The phone lights up at 9:00; Rahul looks at the clock, smiles, turns it face down and takes his bite]",
+    "[ON-SCREEN: 8:10 \"Paisa dena hai. Darna nahi hai.\" in yellow]"
+   ],
+   "layers": [
+    {
+     "c": "TrapScore",
+     "slot": "right",
+     "until": 1.65,
+     "props": {
+      "score": 6,
+      "verdict": "Recovery call",
+      "carryIn": true
+     }
+    },
+    {
+     "c": "NoteCard",
+     "slot": "right",
+     "at": 1.7,
+     "props": {
+      "tone": "catch",
+      "size": 62,
+      "rows": [
+       {
+        "text": "Rules strong hain",
+        "at": 0.1
+       },
+       {
+        "text": "Khel: aapko lines pata nahi",
+        "tone": "catch",
+        "at": 4.44
+       },
+       {
+        "text": "Ab pata hain",
+        "at": 5.88
+       }
+      ]
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "8:03",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "continue": true,
+    "camera": [
+     {
+      "at": 8.4,
+      "shot": "pair-left"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "at": 0.1,
+       "expr": "happy"
+      },
+      {
+       "at": 1.7,
+       "expr": "point",
+       "look": "rahul"
+      },
+      {
+       "at": 7.58,
+       "look": "camera",
+       "expr": "happy"
+      }
+     ],
+     "rahul": [
+      {
+       "at": 1.7,
+       "expr": "worry"
+      },
+      {
+       "at": 7.58,
+       "expr": "happy",
+       "look": "camera"
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tick.mp3",
+     "at": 7.53,
+     "volume": 0.26
+    }
+   ]
+  },
+  {
+   "id": "s48",
+   "beat": "trap-score",
+   "vo": "Paisa dena hai, toh dena hai. Lekin darna nahi hai.",
+   "notes": [
+    "[ON-SCREEN: 8:16 \"Kitne baje aayi thi?\"]"
+   ],
+   "layers": [
+    {
+     "c": "NoteCard",
+     "slot": "left",
+     "at": 0.05,
+     "props": {
+      "tone": "catch",
+      "size": 78,
+      "rows": [
+       {
+        "text": "Paisa dena hai.",
+        "at": 0.1
+       },
+       {
+        "text": "Darna nahi hai.",
+        "tone": "catch",
+        "at": 1.82
+       }
+      ]
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "8:13",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "camera": [
+     {
+      "pos": [
+       0.6,
+       1.45,
+       -1.35
+      ],
+      "look": [
+       0.95,
+       1.58,
+       -6
+      ],
+      "tall": "mid:rahul"
+     }
+    ],
+    "cast": {
+     "rahul": [
+      {
+       "mark": "window",
+       "pose": "phone",
+       "look": [
+        0.8,
+        -0.8
+       ],
+       "expr": "neutral"
+      },
+      {
+       "at": 1.82,
+       "pose": "rest",
+       "look": "camera",
+       "expr": "happy"
+      }
+     ]
+    },
+    "speaker": "none",
+    "props": {
+     "clock": [
+      {
+       "to": 21
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "s49",
+   "beat": "trap-score",
+   "vo": "Comment mein sirf time likho. Aapko sabse ajeeb recovery call, kitne baje aayi thi? Dekhte hain, sabse badi no-ball kiski nikalti hai.",
+   "notes": [
+    "[VISUAL: 8:19 Nikhil hangs the umpire's hat on the door. Space opens on the right for the end screen, held about 12 seconds]"
+   ],
+   "layers": [
+    {
+     "c": "NoteWide",
+     "slot": "top",
+     "at": 0.1,
+     "props": {
+      "tone": "catch",
+      "size": 74,
+      "rows": [
+       {
+        "text": "Sabse ajeeb recovery call: kitne baje?",
+        "at": 2.16
+       },
+       {
+        "text": "Comment mein sirf time likho",
+        "tone": "catch",
+        "at": 0.1
+       }
+      ]
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "8:16",
+   "room": {
+    "set": "gully",
+    "time": "evening",
+    "camera": [
+     {
+      "shot": "stage"
+     },
+     {
+      "at": 8.4,
+      "shot": "wide"
+     }
+    ],
+    "cast": {
+     "agent": [
+      {
+       "mark": "bowler",
+       "pose": "call",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 5.5,
+       "pose": "shrug",
+       "expr": "worry"
+      }
+     ],
+     "nikhil": [
+      {
+       "mark": "umpire",
+       "pose": "explain",
+       "wear": "hat",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 7.04,
+       "pose": "no-ball"
+      }
+     ],
+     "rahul": [
+      {
+       "mark": "batsman",
+       "pose": "bat",
+       "hold": "bat",
+       "wear": "pads",
+       "expr": "happy",
+       "look": "camera"
+      },
+      {
+       "at": 6.38,
+       "pose": "cheer",
+       "hold": ""
+      }
+     ],
+     "mummy": [
+      {
+       "mark": "bench-3",
+       "pose": "wave",
+       "expr": "happy",
+       "look": "camera"
+      }
+     ]
+    },
+    "props": {
+     "lines": [
+      {
+       "to": 1
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tap.mp3",
+     "at": 0.67,
+     "volume": 0.29
+    },
+    {
+     "src": "sounds/whistle.mp3",
+     "at": 7.14,
+     "volume": 0.24
+    },
+    {
+     "src": "sounds/cheer.mp3",
+     "at": 7.64,
+     "volume": 0.19,
+     "fadeOut": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s50",
+   "beat": "trap-score",
+   "vo": "Aur yeh loan shuru kahan se hua tha? Shayad ek app ke banner se. Us app ko aapke loan pe kitna milta hai? Woh is video mein hai.",
+   "notes": [
+    "[ON-SCREEN: 8:27 end screen card: Har App Aapko Loan Kyun Dena Chahta Hai?]"
+   ],
+   "layers": [
+    {
+     "c": "EndPanel",
+     "slot": "right",
+     "at": 3.4,
+     "props": {
+      "title": "Ab yeh dekho",
+      "next": "Har App Aapko Loan Kyun Dena Chahta Hai?",
+      "subscribeAt": 5.5
+     }
+    }
+   ],
+   "pauseAfter": 0.25,
+   "scriptTime": "8:25",
+   "room": {
+    "set": "flat",
+    "time": "night",
+    "camera": [
+     {
+      "shot": "seats-left"
+     },
+     {
+      "at": 18,
+      "shot": "seats-left-far"
+     }
+    ],
+    "cast": {
+     "nikhil": [
+      {
+       "mark": "sofa",
+       "pose": "hold",
+       "hold": "hat",
+       "expr": "point",
+       "look": "camera"
+      },
+      {
+       "at": 5.36,
+       "expr": "smug"
+      },
+      {
+       "at": 8.5,
+       "expr": "happy",
+       "look": "rahul",
+       "hold": "cup"
+      },
+      {
+       "at": 13.5,
+       "look": "camera"
+      }
+     ],
+     "rahul": [
+      {
+       "mark": "sofa-right",
+       "pose": "hold",
+       "hold": "thali",
+       "expr": "happy",
+       "look": "nikhil"
+      },
+      {
+       "at": 5.36,
+       "expr": "shock",
+       "look": "camera"
+      },
+      {
+       "at": 8,
+       "expr": "happy",
+       "look": "nikhil"
+      },
+      {
+       "at": 14,
+       "look": "camera"
+      }
+     ]
+    }
+   },
+   "sounds": [
+    {
+     "src": "sounds/end-theme.mp3",
+     "volume": 0.07,
+     "fadeIn": 1.2,
+     "rise": {
+      "at": 7.5,
+      "volume": 0.4
+     },
+     "fadeOut": 2.5
+    }
+   ],
+   "minDuration": 19.3
+  }
+ ],
+ "beds": [
+  {
+   "src": "sounds/threat.wav",
+   "volume": 0.24,
+   "fadeIn": 0.3,
+   "fadeOut": 0.5,
+   "from": {
+    "scene": "s01",
+    "at": 2.78
+   },
+   "to": {
+    "scene": "s02"
+   }
+  },
+  {
+   "src": "sounds/night.wav",
+   "volume": 0.07,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s01"
+   },
+   "to": {
+    "scene": "s02"
+   }
+  },
+  {
+   "src": "sounds/tension.wav",
+   "volume": 0.26,
+   "fadeIn": 1,
+   "fadeOut": 0.8,
+   "from": {
+    "scene": "s04"
+   },
+   "to": {
+    "scene": "s04"
+   }
+  },
+  {
+   "src": "sounds/night.wav",
+   "volume": 0.07,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s04"
+   },
+   "to": {
+    "scene": "s04"
+   }
+  },
+  {
+   "src": "sounds/threat.wav",
+   "volume": 0.24,
+   "fadeIn": 0.4,
+   "fadeOut": 0.6,
+   "from": {
+    "scene": "s07"
+   },
+   "to": {
+    "scene": "s07"
+   }
+  },
+  {
+   "src": "sounds/gully.wav",
+   "volume": 0.2,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s09"
+   },
+   "to": {
+    "scene": "s10"
+   }
+  },
+  {
+   "src": "sounds/callcentre.wav",
+   "volume": 0.12,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4,
+   "from": {
+    "scene": "s11"
+   },
+   "to": {
+    "scene": "s11"
+   }
+  },
+  {
+   "src": "sounds/gully.wav",
+   "volume": 0.2,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s13"
+   },
+   "to": {
+    "scene": "s13"
+   }
+  },
+  {
+   "src": "sounds/gully.wav",
+   "volume": 0.2,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s15"
+   },
+   "to": {
+    "scene": "s23"
+   }
+  },
+  {
+   "src": "sounds/gully.wav",
+   "volume": 0.2,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s25"
+   },
+   "to": {
+    "scene": "s29"
+   }
+  },
+  {
+   "src": "sounds/threat.wav",
+   "volume": 0.24,
+   "fadeIn": 0.2,
+   "fadeOut": 0.15,
+   "from": {
+    "scene": "s27",
+    "at": 2.92
+   },
+   "to": {
+    "scene": "s27",
+    "at": 6.5
+   }
+  },
+  {
+   "src": "sounds/tension.wav",
+   "volume": 0.26,
+   "fadeIn": 1,
+   "fadeOut": 0.3,
+   "from": {
+    "scene": "s32"
+   },
+   "to": {
+    "scene": "s33",
+    "at": 2.44
+   }
+  },
+  {
+   "src": "sounds/gully.wav",
+   "volume": 0.2,
+   "fadeIn": 1,
+   "fadeOut": 0.3,
+   "from": {
+    "scene": "s32"
+   },
+   "to": {
+    "scene": "s32"
+   }
+  },
+  {
+   "src": "sounds/office.wav",
+   "volume": 0.22,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s35",
+    "at": 1.5
+   },
+   "to": {
+    "scene": "s35"
+   }
+  },
+  {
+   "src": "sounds/tension.wav",
+   "volume": 0.26,
+   "fadeIn": 1.5,
+   "fadeOut": 0.5,
+   "from": {
+    "scene": "s35",
+    "at": 12.06
+   },
+   "to": {
+    "scene": "s35"
+   }
+  },
+  {
+   "src": "sounds/gully.wav",
+   "volume": 0.2,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s36"
+   },
+   "to": {
+    "scene": "s36"
+   }
+  },
+  {
+   "src": "sounds/gully.wav",
+   "volume": 0.2,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s39"
+   },
+   "to": {
+    "scene": "s39"
+   }
+  },
+  {
+   "src": "sounds/office.wav",
+   "volume": 0.22,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s42"
+   },
+   "to": {
+    "scene": "s42"
+   }
+  },
+  {
+   "src": "sounds/gully.wav",
+   "volume": 0.2,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s43"
+   },
+   "to": {
+    "scene": "s44"
+   }
+  },
+  {
+   "src": "sounds/office.wav",
+   "volume": 0.22,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s45"
+   },
+   "to": {
+    "scene": "s45"
+   }
+  },
+  {
+   "src": "sounds/night.wav",
+   "volume": 0.07,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s46"
+   },
+   "to": {
+    "scene": "s47"
+   }
+  },
+  {
+   "src": "sounds/gully.wav",
+   "volume": 0.2,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s49"
+   },
+   "to": {
+    "scene": "s49"
+   }
+  }
+ ]
+}

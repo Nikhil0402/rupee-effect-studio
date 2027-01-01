@@ -153,7 +153,7 @@ def finish(x: np.ndarray, sr: int, cfg: dict) -> tuple[np.ndarray, list[str]]:
 
 def synth_scenes(a, name: str, cfg: dict) -> None:
     """For providers that read whole scenes from voice.json (the voice clone)."""
-    from .align import time_words
+    from .align import split_points, time_words
     scenes = load_scenes(a.slug)
     copy = check_copy(a.slug, scenes)
     prov = get_provider(name, cfg)
@@ -165,7 +165,10 @@ def synth_scenes(a, name: str, cfg: dict) -> None:
     entries.update({s["id"]: {"id": s["id"], "file": None, "duration": 0, "sentences": []} for s in scenes if s["id"] not in spoken})
     seeds = {i: int(copy[i].get("seed", cfg.get("seed", 7))) for i in spoken}
     sha = lambda t: hashlib.sha1(t.encode()).hexdigest()[:16]
-    takes = {i: sha(f"{prov.cache_key()}|{seeds[i]}|{copy[i]['say']}") for i in spoken}  # what the model made
+    groups = voicecopy.passages(list(spoken), copy)
+    of = {i: g for g in groups for i in g}
+    script = lambda g: " ".join(copy[i]["say"] for i in g)
+    takes = {i: sha(f"{prov.cache_key()}|{seeds[of[i][0]]}|{script(of[i])}" + (f"|{of[i].index(i)}" if len(of[i]) > 1 else "")) for i in spoken}  # what the model made
     keys = {i: sha(f"{takes[i]}|{s['vo']}|{cfg.get('tempo', 1.07)}|{cfg.get('maxPause', 0.25)}|{FINISH}") for i, s in spoken.items()}  # ... and how it was finished
     raw = lambda i: d / "audio" / "cache" / f"{takes[i]}.wav"
     wav = lambda i: d / "audio" / "scenes" / f"{i}.wav"
@@ -173,6 +176,9 @@ def synth_scenes(a, name: str, cfg: dict) -> None:
         raise SystemExit(f"No spoken scene called {', '.join(sorted(only - set(spoken)))}")
     todo = [i for i in spoken if (only is None or i in only) and (a.force or entries.get(i, {}).get("key") != keys[i] or not wav(i).exists())]
     fresh = [i for i in todo if a.force or not raw(i).exists()]  # the rest only need finishing again, which takes seconds
+    runs = [g for g in groups if any(i in fresh for i in g)]  # a joined scene is made again together with its neighbours
+    todo += [i for g in runs for i in g if i not in todo]
+    fresh = [i for g in runs for i in g]
     words = sum(len(voicecopy.words(spoken[i]["vo"])) for i in fresh)
     rate = float(cfg.get("secondsPerWord", 9))
     print(f"{len(todo)} of {len(spoken)} scenes to do, {len(fresh)} of them new ({words} words, about {round(words * rate / 60 + 0.5) if fresh else 0} min). Finished scenes are saved as they come.", flush=True)
@@ -197,15 +203,18 @@ def synth_scenes(a, name: str, cfg: dict) -> None:
             unclear.append(f"  {sid}: {' '.join(missed)}")
         print(f"  {sid}: {entries[sid]['duration']:.1f}s, {time.time() - t0:.0f}s so far", flush=True)
 
-    def made(sid: str, au) -> None:
-        write_wav(raw(sid), au.samples, au.sr)
-        ready(sid, au)
+    def made(first: str, au) -> None:
+        g = of[first]
+        cuts = split_points(au.samples, au.sr, [voicecopy.words(copy[i]["say"]) for i in g]) if len(g) > 1 else []
+        for sid, x in zip(g, np.split(au.samples, cuts)):
+            write_wav(raw(sid), x, au.sr)
+            ready(sid, Audio(x, au.sr))
 
     for i in todo:
         if i not in fresh:
             ready(i, Audio(*read_wav(raw(i))))
     if fresh:
-        prov.synth_scenes([{"id": i, "text": copy[i]["say"], "seed": seeds[i]} for i in fresh], made)
+        prov.synth_scenes([{"id": g[0], "text": script(g), "seed": seeds[g[0]]} for g in runs], made)
     gone = [i for i in spoken if i not in entries or not wav(i).exists()]
     if gone:
         print(f"Still to make: {', '.join(gone)}")

@@ -41,21 +41,26 @@ export const RoomSchema = z.object({
     z.strictObject({ at: At.default(0), shot: z.string(), tall: z.string().optional() }), // tall = another shot for the 9:16 version
     z.strictObject({ at: At.default(0), pos: Vec3, look: Vec3, tall: z.string().optional() }),
   ])).default([]),
-  cast: z.partialRecord(z.enum(["rahul", "nikhil", "shopkeeper", "person1", "person2", "aunty", "aunty2", "aunty3", "aunty4", "lender", "delivery"]), z.array(z.strictObject({
+  cast: z.partialRecord(z.enum(["rahul", "nikhil", "shopkeeper", "person1", "person2", "aunty", "aunty2", "aunty3", "aunty4", "lender", "delivery", "agent", "agent2", "agent3", "mummy", "boss", "friend"]), z.array(z.strictObject({
     at: At.default(0),
     mark: z.string().optional(),       // where they are; a new mark = they walk there
     pose: z.string().optional(),
     expr: z.enum(EXPRESSIONS).optional(),
     look: z.union([z.string(), z.tuple([z.number(), z.number()])]).optional(),
     hide: z.boolean().optional(),
-    hold: z.string().optional(),       // in the hand on screen right: box, slip, book, bag, notes, calc, cup, pizza, scroll, frame, handbag, handbag-open, suitcase, apr; "bag:1.4" = bigger; "" = put away
+    hold: z.string().optional(),       // in the hand on screen right: box, slip, book, bag, notes, calc, cup, pizza, scroll, frame, handbag, handbag-open, suitcase, apr and the rest in README.md; "bag:1.4" = bigger; "" = put away
     holdLeft: z.string().optional(),
-    wear: z.enum(["", "sunglasses"]).optional(),
+    wear: z.string().regex(/^$|^(sunglasses|hat|cap|safa|pads)(\+(sunglasses|hat|cap|safa|pads))*$/).optional(), // "hat+pads" = both
+    size: z.number().min(0.5).max(1.6).optional(), // 1.4 = a giant, for imagined people
     shade: z.boolean().optional(),     // only an outline: someone we don't know yet
   })).min(1)).default({}),
   // name tags above people and money moving between them. They follow the camera and are drawn over the clip.
   tags: z.array(z.strictObject({ who: z.string(), text: z.string(), tone: z.enum(TONES).default("neutral"), at: At.default(0), until: At.optional() })).default([]),
   flows: z.array(z.strictObject({ from: z.string(), to: z.string(), text: z.string(), tone: z.enum(TONES).default("catch"), at: At.default(0), until: At.optional() })).default([]),
+  // moving parts of the set (a door, a chalk line, the ball), by name: see "Moving parts" in src/rooms/README.md
+  props: z.record(z.string(), z.array(z.strictObject({ at: At.default(0), to: z.number(), over: z.number().optional() })).min(1)).default({}),
+  // the painted scoreboard: each key is a new page, and tiles whose text changed turn over
+  board: z.array(z.strictObject({ at: At.default(0), title: z.string().optional(), rows: z.array(z.tuple([z.string(), z.string()]).or(z.tuple([z.string(), z.string(), z.enum(TONES)]))).max(4) })).default([]),
   mood: z.array(z.strictObject({ at: At.default(0), cold: z.number().min(0).max(1) })).default([]),
 });
 
@@ -67,7 +72,7 @@ export const SceneSchema = z.object({
   layers: z.array(LayerSchema).default([]),
   camera: CameraSchema.optional(),     // 2D zoom/pan for the layers of a scene without a room
   room: RoomSchema.optional(),
-  sounds: z.array(z.strictObject({ src: z.string(), at: At.default(0), volume: z.number().default(0.3), fadeIn: z.number().default(0), rise: z.object({ at: At, volume: z.number() }).optional(), fadeOut: z.number().default(0) })).default([]), // files in public/; rise = louder from there (after the voice)
+  sounds: z.array(z.strictObject({ src: z.string(), at: At.default(0), until: At.optional(), volume: z.number().default(0.3), fadeIn: z.number().default(0), rise: z.object({ at: At, volume: z.number() }).optional(), fadeOut: z.number().default(0) })).default([]), // files in public/; rise = louder from there (after the voice), until = cut short there (0.15 s fade, or fadeOut)
   minDuration: z.number().default(0),  // seconds; used for scenes without VO (sting)
   pauseAfter: z.number().default(0.25),// seconds of silence after the VO
   loops: z.object({ open: z.array(z.number()).default([]), paid: z.array(z.number()).default([]) }).partial().optional(),
@@ -83,6 +88,12 @@ export const VideoSchema = z.object({
   targetSeconds: z.number().optional(),
   captions: z.boolean().default(true), // word captions in the 16:9 video (Shorts always have them)
   music: z.object({ src: z.string(), volume: z.number().default(0.08) }).optional(),
+  // music and room sounds that run on under several scenes (a scene's own `sounds` start and stop with it).
+  // from/to: a scene, `at` seconds or "w:word" into it; without `to.at` it runs to the end of that scene.
+  beds: z.array(z.strictObject({
+    src: z.string(), volume: z.number().default(0.1), fadeIn: z.number().default(1), fadeOut: z.number().default(1),
+    from: z.strictObject({ scene: z.string(), at: At.default(0) }), to: z.strictObject({ scene: z.string(), at: At.optional() }),
+  })).default([]),
   endScreen: z.object({ next: z.string(), line: z.string().optional() }).optional(),
   scenes: z.array(SceneSchema),
 });

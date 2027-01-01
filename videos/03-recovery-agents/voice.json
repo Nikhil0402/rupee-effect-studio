@@ -1,0 +1,221 @@
+{
+ "s01": {
+  "vo": "Raat ke nau baje. Rahul ka phone bajta hai. \"Paisa kab de rahe ho? Ya main ghar aaun?\"",
+  "say": "[tense, in a low voice] रात के नौ बजे। राहुल का फ़ोन बजता है। [angry, shouting] पैसा कब दे रहे हो?! या मैं घर आऊँ?!"
+ },
+ "s02": {
+  "vo": "[shocked] EMI Rahul ne miss ki hai. Par is call mein, rule agent tod raha hai!",
+  "say": "[shocked] ई-एम-आई राहुल ने मिस की है। [very excited] पर इस कॉल में, रूल एजेंट तोड़ रहा है!"
+ },
+ "s03": {
+  "vo": "Aur iska proof bhi hona chahiye. Bas, Rahul ko pata nahi ki kiske paas.",
+  "say": "और इसका प्रूफ़ भी होना चाहिए! [chuckling] बस, राहुल को पता नहीं कि किसके पास।",
+  "join": true
+ },
+ "s04": {
+  "vo": "Aaj ek missed EMI ko follow karenge, pehle SMS se ghar ke darwaze tak. Chaar lines, jo agent cross nahi kar sakta. Aur ek word, jo aaj chaalees hazaar bachata hai, par saat saal tak peecha kar sakta hai.",
+  "say": "[very excited, loud] आज एक मिस्ड ई-एम-आई को फ़ॉलो करेंगे, पहले एस-एम-एस से घर के दरवाज़े तक! [excited] चार लाइन्स, जो एजेंट क्रॉस नहीं कर सकता! [whispering] और एक वर्ड, जो आज चालीस हज़ार बचाता है, [shocked, loud] पर सात साल तक पीछा कर सकता है!"
+ },
+ "s05": {
+  "vo": "Thoda rewind. Paanch tareekh. Salary aayi, dosto ki shaadi bhi aayi. EMI wale din account mein bacha, sirf chai ka paisa. EMI bounce!",
+  "say": "[warm, casual, like talking to a friend] थोड़ा रीवाइंड। पाँच तारीख़। सैलरी आई, [laughing] दोस्तों की शादी भी आई! [sighing] ई-एम-आई वाले दिन अकाउंट में बचा, सिर्फ़ चाय का पैसा। [shocked, loud] ई-एम-आई बाउंस!"
+ },
+ "s06": {
+  "vo": "Rahul ne socha, chalta hai, agle mahine de dunga. Phir SMS aaya. Phir call. Phir naye number se call. Phir ek aur naye number se! Itne call toh birthday pe bhi nahi aaye the.",
+  "say": "[careless] राहुल ने सोचा, चलता है, अगले महीने दे दूँगा। [building panic, faster and faster] फिर एस-एम-एस आया। फिर कॉल। फिर नए नंबर से कॉल। फिर एक और नए नंबर से! [laughing] इतने कॉल तो बर्थडे पे भी नहीं आए थे!"
+ },
+ "s07": {
+  "vo": "Ab dimaag mein poori film chal rahi hai. Lambe chaude log, darwaze pe thak thak, aur society wale balcony mein, popcorn leke.",
+  "say": "[excited, dramatic] अब दिमाग़ में पूरी फ़िल्म चल रही है! लंबे चौड़े लोग, दरवाज़े पे ठक ठक, [laughing] और सोसाइटी वाले बालकनी में, पॉपकॉर्न लेके!",
+  "join": true
+ },
+ "s08": {
+  "vo": "Aur hum maan lete hain, galti meri hai, toh ab woh kuch bhi bol sakta hai.",
+  "say": "[sighing, guilty] और हम मान लेते हैं, ग़लती मेरी है, तो अब वो कुछ भी बोल सकता है।"
+ },
+ "s09": {
+  "vo": "[sarcastic] Aur darane wala agent yahi chahta hai, ki aap sochein.",
+  "say": "[suspicious, sarcastic] और डराने वाला एजेंट, यही चाहता है, कि आप सोचें!",
+  "join": true
+ },
+ "s10": {
+  "vo": "Paisa dena aapki zimmedari hai, bilkul. Par rules dono pe lagte hain. Aur yeh game aap bachpan se jaante ho. Cricket! Agent bowler, aap batsman. Line cross ki, toh? [excited] No-ball! Aur no-ball pe free hit bhi milta hai. Woh kaise lena hai, end mein.",
+  "say": "[warm, sincere] पैसा देना आपकी ज़िम्मेदारी है, बिल्कुल। [excited] पर रूल्स दोनों पे लगते हैं! और ये गेम आप बचपन से जानते हो। [very excited, loud] क्रिकेट! एजेंट बोलर, आप बैट्समैन! लाइन क्रॉस की, तो? [shouting like an umpire] नो-बॉल! [excited] और नो-बॉल पे फ़्री हिट भी मिलता है! वो कैसे लेना है, एंड में।",
+  "seed": 21
+ },
+ "s11": {
+  "vo": "Pehle yeh batao. Call bank ka hai, toh awaaz har baar nayi kyun hai?",
+  "say": "[curious, suspicious] पहले ये बताओ। कॉल बैंक का है, तो आवाज़ हर बार नयी क्यों है?",
+  "join": true
+ },
+ "s13": {
+  "vo": "Pehle scoreboard dekho. Ek lakh ka loan, baarah mahine, EMI lagbhag nau hazaar. Ek bade bank ki rate list kehti hai, EMI bounce hui toh paanch sau rupaye. Aur jo EMI reh gayi, uspe saal ka paanch percent. Ek mahina late, toh yeh do charge milake, paanch sau saintees rupaye. GST alag. Aur CIBIL score pe bhi asar pad sakta hai.",
+  "say": "[very excited] पहले स्कोरबोर्ड देखो! एक लाख का लोन, बारह महीने, ई-एम-आई लगभग नौ हज़ार। [suspicious] एक बड़े बैंक की रेट लिस्ट कहती है, ई-एम-आई बाउंस हुई तो पाँच सौ रुपये! और जो ई-एम-आई रह गई, उसपे साल का पाँच परसेंट। [excited] एक महीना लेट, तो ये दो चार्ज मिलाके, पाँच सौ सैंतीस रुपये! [sarcastic] जी-एस-टी अलग! [serious] और सिबिल स्कोर पे भी असर पड़ सकता है।"
+ },
+ "s14": {
+  "vo": "Bura laga? Haan. Zindagi khatam? Nahi.",
+  "say": "[sighing] बुरा लगा? हाँ। [very excited] ज़िंदगी ख़त्म? नहीं!"
+ },
+ "s15": {
+  "vo": "Lekin mahine nikalte gaye, paisa nahi gaya. Ab phone pe awaaz badal gayi. Naam bank ka, banda kisi aur company ka! Ek bank apni website pe khud likhta hai, collection ke liye hum \"outsourced vendors\" rakhte hain. Yaani bank ne bowler, bahar se mangwaya hai.",
+  "say": "[serious] लेकिन महीने निकलते गए, पैसा नहीं गया। अब फ़ोन पे आवाज़ बदल गई! [shocked, loud] नाम बैंक का, बंदा किसी और कंपनी का! [suspicious] एक बैंक अपनी वेबसाइट पे ख़ुद लिखता है, कलेक्शन के लिए हम आउटसोर्स्ड वेंडर्स रखते हैं। [very excited] यानी बैंक ने बोलर, बाहर से मँगवाया है!",
+  "join": true
+ },
+ "s16": {
+  "vo": "Aur bahar ka bowler, muft mein bowling karega? Ek sarkari bank ki policy mein rate likha hai. Jitna paisa wapas aaya, uska paanch percent commission. Rahul poora ek lakh de, toh agency ko paanch hazaar. Rahul kuch na de? [laughs] Zero! Ab samajh aaya, woh aapki EMI ke liye itna emotional kyun hai?",
+  "say": "[sarcastic, laughing] और बाहर का बोलर, मुफ़्त में बोलिंग करेगा?! [excited] एक सरकारी बैंक की पॉलिसी में रेट लिखा है! जितना पैसा वापस आया, उसका पाँच परसेंट कमीशन! राहुल पूरा एक लाख दे, तो एजेंसी को पाँच हज़ार! राहुल कुछ ना दे? [laughing] ज़ीरो! [sarcastic] अब समझ आया, वो आपकी ई-एम-आई के लिए इतना इमोशनल क्यों है?"
+ },
+ "s17": {
+  "vo": "Usi policy mein ek aur line hai. Yeh commission, customer se nahi lena hai. Toh koi bole, \"sir, mere aane ka do hazaar alag se,\" toh pehle bank se poocho, yeh charge likha kahan hai.",
+  "say": "[excited] उसी पॉलिसी में एक और लाइन है! ये कमीशन, कस्टमर से नहीं लेना है! [serious] तो कोई बोले, सर, मेरे आने का दो हज़ार अलग से, [confident, loud] तो पहले बैंक से पूछो, ये चार्ज लिखा कहाँ है?!"
+ },
+ "s18": {
+  "vo": "Toh bank ko paisa chahiye. Agency ko commission chahiye. Aur pressure kisko milta hai? Aapko. Free mein!",
+  "say": "[calm] तो बैंक को पैसा चाहिए। एजेंसी को कमीशन चाहिए। [excited] और प्रेशर किसको मिलता है? आपको! [laughing] फ़्री में!",
+  "join": true
+ },
+ "s19": {
+  "vo": "Isiliye RBI ne pitch pe lines kheenchi hain. Kuch purani hain, kuch pehli January se nayi. Bank aur loan company, dono ke liye.",
+  "say": "[very excited] इसीलिए आर-बी-आई ने पिच पे लाइन्स खींची हैं! कुछ पुरानी हैं, कुछ पहली जनवरी से नई! बैंक और लोन कंपनी, दोनों के लिए!"
+ },
+ "s20": {
+  "vo": "Aur ek baat yaad rakhna. Us policy mein, commission settlement pe bhi milta hai. Yeh kyun zaroori hai, thodi der mein. Pehle, chaar lines.",
+  "say": "[warm, secretive] और एक बात याद रखना। उस पॉलिसी में, कमीशन सेटलमेंट पे भी मिलता है! ये क्यों ज़रूरी है, थोड़ी देर में। [very excited] पहले, चार लाइन्स!",
+  "join": true
+ },
+ "s21": {
+  "vo": "Fine Print Scan. Line number one, time. RBI ka rule kehta hai, agent call ya visit karega, \"only between 08:00 hours and 19:00 hours.\" Subah aath se shaam saat. Raat ke nau baje? No-ball! Haan, aap khud raat ka time do, toh alag baat hai.",
+  "say": "[very excited] फ़ाइन प्रिंट स्कैन! लाइन नंबर वन, टाइम! [serious] आर-बी-आई का रूल कहता है, एजेंट कॉल या विज़िट करेगा, ओनली बिटवीन एट-हंड्रेड आवर्स ऐंड नाइनटीन-हंड्रेड आवर्स। [excited] सुबह आठ से शाम सात! रात के नौ बजे? [shouting like an umpire] नो-बॉल! [warm] हाँ, आप ख़ुद रात का टाइम दो, तो अलग बात है।"
+ },
+ "s22": {
+  "vo": "Aur proof? Cricket mein kiske paas hota hai? Third umpire! Naye rule mein, recovery calls ki recording rakhni hai. Kam se kam chhe mahine. Aur kisko rakhni hai? [excited] Bank ko! Agent ne raat ke nau baje jo bola, uska proof, uske apne bank ke paas hona chahiye.",
+  "say": "[curious] और प्रूफ़? क्रिकेट में किसके पास होता है? [very excited, loud] थर्ड अंपायर! नए रूल में, रिकवरी कॉल्स की रिकॉर्डिंग रखनी है! कम से कम छह महीने! और किसको रखनी है? [laughing] बैंक को! [excited] एजेंट ने रात के नौ बजे जो बोला, उसका प्रूफ़, उसके अपने बैंक के पास होना चाहिए!"
+ },
+ "s23": {
+  "vo": "Line number two, log. Loan ki baat sirf aapse hogi, ya aapke guarantor se. Mummy se nahi. Boss se nahi. Aur us dost se bhi nahi, jiska number aapne reference mein daala tha, aur use aaj tak bataya nahi!",
+  "say": "[very excited] लाइन नंबर टू, लोग! लोन की बात सिर्फ़ आपसे होगी, या आपके गारंटर से। [angry] मम्मी से नहीं! बॉस से नहीं! [laughing] और उस दोस्त से भी नहीं, जिसका नंबर आपने रेफ़रेंस में डाला था, और उसे आज तक बताया नहीं!"
+ },
+ "s24": {
+  "vo": "Aur phone ke contacts, photos? Naye rules mein, recovery ke liye bank inhe chhoo bhi nahi sakta. Waise bhi, aapki gallery mein screenshots ke alawa hai kya?",
+  "say": "[curious] और फ़ोन के कॉन्टैक्ट्स, फ़ोटोज़? [excited, firm] नए रूल्स में, रिकवरी के लिए बैंक इन्हें छू भी नहीं सकता! [laughing, teasing] वैसे भी, आपकी गैलरी में स्क्रीनशॉट्स के अलावा है क्या?"
+ },
+ "s25": {
+  "vo": "Ab hat aap pehno. Aap umpire ho. Teen ball aayengi. Har ball pe bolo, legal, ya no-ball.",
+  "say": "[very excited] अब हैट आप पहनो! आप अंपायर हो! तीन बॉल आएँगी! हर बॉल पे बोलो, लीगल, या नो-बॉल?",
+  "join": true
+ },
+ "s26": {
+  "vo": "Ball one. Subah gyarah baje call. \"Sir, EMI pending hai, kab tak ho jaayegi?\" Legal! Paisa maangna uska kaam hai.",
+  "say": "[very excited] बॉल वन! सुबह ग्यारह बजे कॉल। [polite] सर, ई-एम-आई पेंडिंग है, कब तक हो जाएगी? [excited, loud] लीगल! पैसा माँगना उसका काम है।",
+  "seed": 21
+ },
+ "s27": {
+  "vo": "Ball two. Call aata hai, naam nahi batata. \"Kal tak paisa nahi aaya, toh photo sabko bhej dunga.\" [shocked] No-ball! Dhamki wala call bhi mana hai, aur bina naam wala bhi.",
+  "say": "[tense] बॉल टू! कॉल आता है, नाम नहीं बताता। [angry, threatening] कल तक पैसा नहीं आया, तो फ़ोटो सबको भेज दूँगा! [shouting like an umpire] नो-बॉल! [excited] धमकी वाला कॉल भी मना है, और बिना नाम वाला भी!",
+  "join": true
+ },
+ "s28": {
+  "vo": "Ball three, thodi tricky. \"Sir, aapka due ek lakh tees hazaar hai.\" Par bank ne aaj hi likh ke diya hai, sab charges jod ke, ek lakh. Socho. [excited] No-ball! Due ke baare mein jhooth bolna bhi mana hai.",
+  "say": "[excited, playful] बॉल थ्री, थोड़ी ट्रिकी! [serious] सर, आपका ड्यू एक लाख तीस हज़ार है। [excited] पर बैंक ने आज ही लिख के दिया है, सब चार्जेस जोड़ के, एक लाख! सोचो! [shouting like an umpire] नो-बॉल! [excited] ड्यू के बारे में झूठ बोलना भी मना है!"
+ },
+ "s29": {
+  "vo": "Yeh thi line number three, zubaan. Gaali nahi. Dhamki nahi. Jhooth nahi. Aur social media pe aapka naam uchhaalna toh bilkul nahi. Haan, legal notice ki baat karna alag hai. Darana alag.",
+  "say": "[firm] ये थी लाइन नंबर थ्री, ज़ुबान! [angry, loud] गाली नहीं! धमकी नहीं! झूठ नहीं! और सोशल मीडिया पे आपका नाम उछालना तो बिल्कुल नहीं! [calm] हाँ, लीगल नोटिस की बात करना अलग है। डराना अलग।",
+  "seed": 21
+ },
+ "s30": {
+  "vo": "Line number four, darwaza. Agency ka banda pehli baar ghar aaye, toh kam se kam ek din pehle, bank ko uski agency ki details aapko batani hai. Aur aane wale ke paas ID card, aur authorisation letter hona chahiye. Bina bataye aa gaya? No-ball!",
+  "say": "[very excited] लाइन नंबर फ़ोर, दरवाज़ा! [serious] एजेंसी का बंदा पहली बार घर आए, तो कम से कम एक दिन पहले, बैंक को उसकी एजेंसी की डीटेल्स आपको बतानी हैं! और आने वाले के पास आई-डी कार्ड, और ऑथराइज़ेशन लेटर होना चाहिए! [suspicious] बिना बताए आ गया? [shouting like an umpire] नो-बॉल!"
+ },
+ "s31": {
+  "vo": "Aur ghar mein shaadi hai, ya koi beemar hai? RBI kehta hai, us waqt aane se bacho. [laughs] Itna khayal toh rishtedaar bhi nahi rakhte!",
+  "say": "[warm] और घर में शादी है, या कोई बीमार है? आर-बी-आई कहता है, उस वक़्त आने से बचो। [laughing] इतना ख़याल तो रिश्तेदार भी नहीं रखते!"
+ },
+ "s32": {
+  "vo": "Chaar lines ho gayi. Ab woh ball, jo sabse khatarnak hai. Kyunki woh legal hai!",
+  "say": "[serious] चार लाइन्स हो गईं। [tense, dramatic] अब वो बॉल, जो सबसे ख़तरनाक है! [shocked, loud] क्योंकि वो लीगल है!",
+  "join": true
+ },
+ "s33": {
+  "vo": "[whispering] Agent achanak sweet ho jaata hai. \"Sir, special offer. Ek lakh chhodo. Saath hazaar do, file khatam.\"",
+  "say": "[suspicious] एजेंट अचानक स्वीट हो जाता है! [sweet, polite] सर, स्पेशल ऑफ़र! एक लाख छोड़ो। साठ हज़ार दो, फ़ाइल ख़त्म!",
+  "seed": 21
+ },
+ "s34": {
+  "vo": "[excited] Chaalees hazaar bach gaye! Rahul toh naachne laga.",
+  "say": "[very excited, shouting with joy] चालीस हज़ार बच गए! [laughing] राहुल तो नाचने लगा!",
+  "join": true
+ },
+ "s35": {
+  "vo": "Ruko. CIBIL ki website kehti hai, poora paisa diya hota, toh report mein aata \"closed.\" Kam diya, toh aata hai, \"settled.\" Yahi hai woh ek word. Aur lenders ko yeh word, risky lagta hai. Ek bank likhta hai, yeh saat saal tak report mein dikhta hai. Yaani kal home loan lene jaoge, toh yeh word aapse pehle pahunch jaayega.",
+  "say": "[shocked, loud] रुको! [serious] सिबिल की वेबसाइट कहती है, पूरा पैसा दिया होता, तो रिपोर्ट में आता क्लोज़्ड। [tense] कम दिया, तो आता है, सेटल्ड! यही है वो एक वर्ड! और लेंडर्स को ये वर्ड, रिस्की लगता है। [shocked] एक बैंक लिखता है, ये सात साल तक रिपोर्ट में दिखता है! [worried] यानी कल होम लोन लेने जाओगे, तो ये वर्ड आपसे पहले पहुँच जाएगा!"
+ },
+ "s36": {
+  "vo": "Ab scoreboard dekho. Bank ko mila saath hazaar. Us policy ke hisaab se, agency ko teen hazaar. Settlement pe bhi commission, yaad hai? Aur aapko? Chaalees hazaar ki chhoot, aur ek word.",
+  "say": "[very excited] अब स्कोरबोर्ड देखो! बैंक को मिला साठ हज़ार! उस पॉलिसी के हिसाब से, एजेंसी को तीन हज़ार! [laughing] सेटलमेंट पे भी कमीशन, याद है? [curious] और आपको? [sarcastic] चालीस हज़ार की छूट, और एक वर्ड!"
+ },
+ "s37": {
+  "vo": "Kya settlement hamesha galat hai? Nahi. Naukri chali gayi, paisa sach mein nahi hai, toh kabhi yahi raasta bachta hai. Par yeh offer nahi hai, decision hai. Aur haan bolne se pehle, bank se likhwa ke lo.",
+  "say": "[warm, sincere] क्या सेटलमेंट हमेशा ग़लत है? नहीं। नौकरी चली गई, पैसा सच में नहीं है, तो कभी यही रास्ता बचता है। [firm] पर ये ऑफ़र नहीं है, डिसीज़न है! और हाँ बोलने से पहले, बैंक से लिखवा के लो!"
+ },
+ "s38": {
+  "vo": "Problem recovery call kabhi tha hi nahi. Problem woh darr hai, jismein hum yeh poochna bhool jaate hain, ki report mein kya likhoge?",
+  "say": "[serious] प्रॉब्लम रिकवरी कॉल कभी था ही नहीं। [excited, passionate] प्रॉब्लम वो डर है, जिसमें हम ये पूछना भूल जाते हैं, कि रिपोर्ट में क्या लिखोगे?!",
+  "join": true
+ },
+ "s39": {
+  "vo": "[warm] Toh agli call pe kya karna hai? Chaar steps. Iska screenshot le lo.",
+  "say": "[excited, friendly] तो अगली कॉल पे क्या करना है? चार स्टेप्स! इसका स्क्रीनशॉट ले लो!"
+ },
+ "s40": {
+  "vo": "Step one. Chhupo mat. EMI miss hone wali hai, toh bank ko pehle batao, likh ke. Naye rules mein, paise ki dikkat wale cases ke liye, bank ke paas likha hua process hona chahiye. Usi ke baare mein poocho.",
+  "say": "[excited] स्टेप वन! छुपो मत! [warm] ई-एम-आई मिस होने वाली है, तो बैंक को पहले बताओ, लिख के। नए रूल्स में, पैसे की दिक़्क़त वाले केसेस के लिए, बैंक के पास लिखा हुआ प्रोसेस होना चाहिए। [excited] उसी के बारे में पूछो!",
+  "join": true
+ },
+ "s41": {
+  "vo": "Step two. Agent ka naam aur agency ka naam lo. Phir bank ki website pe, recovery agencies ki list mein check karo. Naam nahi mila? Toh pehle bank ko call karo, paisa baad mein.",
+  "say": "[excited] स्टेप टू! एजेंट का नाम और एजेंसी का नाम लो! फिर बैंक की वेबसाइट पे, रिकवरी एजेंसीज़ की लिस्ट में चेक करो। [suspicious] नाम नहीं मिला? [firm, loud] तो पहले बैंक को कॉल करो, पैसा बाद में!"
+ },
+ "s42": {
+  "vo": "Step three. Paisa seedha loan account mein. Aur receipt zaroor lo.",
+  "say": "[excited] स्टेप थ्री! पैसा सीधा लोन अकाउंट में! और रिसीट ज़रूर लो!",
+  "join": true
+ },
+ "s43": {
+  "vo": "Step four, aapka free hit! Line cross hui? Date, time, screenshot rakho. Aur bank ke grievance officer ko bhejo. \"Your recovery agent contacted me outside the permitted hours. Please preserve the call recording and reply in writing.\"",
+  "say": "[very excited, loud] स्टेप फ़ोर, आपका फ़्री हिट! लाइन क्रॉस हुई? डेट, टाइम, स्क्रीनशॉट रखो! और बैंक के ग्रीवन्स ऑफ़िसर को भेजो! [confident, firm] योर रिकवरी एजेंट कॉन्टैक्टेड मी आउटसाइड द परमिटेड आवर्स। प्लीज़ प्रिज़र्व द कॉल रिकॉर्डिंग ऐंड रिप्लाई इन राइटिंग।"
+ },
+ "s44": {
+  "vo": "Tees din mein baat nahi bani? RBI Ombudsman. Complaint free hai. Aur pareshani ke liye, woh teen lakh rupaye tak ka compensation dila sakta hai. Guarantee nahi hai, par power hai.",
+  "say": "[curious] तीस दिन में बात नहीं बनी? [very excited] आर-बी-आई ओम्बड्समैन! कंप्लेंट फ़्री है! और परेशानी के लिए, वो तीन लाख रुपये तक का कंपनसेशन दिला सकता है! [warm, confident] गारंटी नहीं है, पर पावर है!",
+  "seed": 21
+ },
+ "s45": {
+  "vo": "Aur \"settled\" pehle se laga hua hai? Baaki paisa do, bank se NOC lo, phir CIBIL pe status theek karwao.",
+  "say": "[warm] और सेटल्ड पहले से लगा हुआ है? [excited] बाक़ी पैसा दो, बैंक से एन-ओ-सी लो, फिर सिबिल पे स्टेटस ठीक करवाओ!",
+  "join": true
+ },
+ "s46": {
+  "vo": "Toh Trap Score. Recovery call ko, das mein se chhe.",
+  "say": "[very excited] तो ट्रैप स्कोर! [dramatic] रिकवरी कॉल को, दस में से, छह!"
+ },
+ "s47": {
+  "vo": "Kyun? Rules ab strong hain. Par jahan kamai recovery se judi hai, wahan galat agent isi pe khelega, ki aapko lines pata nahi. Ab pata hain.",
+  "say": "[curious] क्यों? रूल्स अब स्ट्रॉन्ग हैं! [serious] पर जहाँ कमाई रिकवरी से जुड़ी है, वहाँ ग़लत एजेंट इसी पे खेलेगा, कि आपको लाइन्स पता नहीं। [very excited] अब पता हैं!",
+  "join": true
+ },
+ "s48": {
+  "vo": "Paisa dena hai, toh dena hai. Lekin darna nahi hai.",
+  "say": "[warm, sincere] पैसा देना है, तो देना है। [proud, loud] लेकिन डरना नहीं है!",
+  "join": true
+ },
+ "s49": {
+  "vo": "Comment mein sirf time likho. Aapko sabse ajeeb recovery call, kitne baje aayi thi? Dekhte hain, sabse badi no-ball kiski nikalti hai.",
+  "say": "[very excited] कमेंट में सिर्फ़ टाइम लिखो! आपको सबसे अजीब रिकवरी कॉल, कितने बजे आई थी? [laughing] देखते हैं, सबसे बड़ी नो-बॉल किसकी निकलती है!"
+ },
+ "s50": {
+  "vo": "Aur yeh loan shuru kahan se hua tha? Shayad ek app ke banner se. Us app ko aapke loan pe kitna milta hai? Woh is video mein hai.",
+  "say": "[curious] और ये लोन शुरू कहाँ से हुआ था? शायद एक ऐप के बैनर से! [suspicious] उस ऐप को आपके लोन पे कितना मिलता है? [very excited] वो इस वीडियो में है!",
+  "join": true
+ }
+}

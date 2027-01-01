@@ -31,7 +31,7 @@ export const NoteCard: React.FC<{ title?: string; rows: Row[]; note?: string; no
               <div style={{ overflow: "hidden", minHeight: 0, padding: `${10 * p}px 0`, display: "flex", gap: 20, alignItems: "center", justifyContent: "space-between" }}>
                 <div style={{ position: "relative", fontFamily: r.value ? fonts.body : fonts.headline, fontWeight: 800, fontSize: r.value ? size * 0.82 : size, lineHeight: 1.18, color: r.tone && !r.value ? toneColor(r.tone) : colors.paper }}>
                   <span style={{ display: "flex", gap: 16 }}>{r.tick && <span style={{ color: colors.green }}>✓</span>}<span>{r.text}</span></span>
-                  {r.strike && <div style={{ position: "absolute", left: 0, top: "50%", height: 9, width: `${cross * 100}%`, background: colors.red, borderRadius: 5 }} />}
+                  {r.strike && <div style={{ position: "absolute", left: 0, top: "50%", height: 9, width: `${cross * 100}%`, background: tone === "fix" ? colors.paperDim : colors.red, borderRadius: 5 }} />}
                 </div>
                 {r.value && <div style={{ flex: "0 0 auto", fontFamily: fonts.headline, fontSize: size * 1.2, color: toneColor(r.tone), whiteSpace: "nowrap" }}>{r.value}</div>}
               </div>

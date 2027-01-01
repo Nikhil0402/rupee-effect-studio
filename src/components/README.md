@@ -14,6 +14,7 @@ Slots (16:9 → 9:16): `full`, `center`, `left`, `right`, `top`, `bottom`, `lowe
 | `NoteCard`, `NoteWide` | The everyday card beside a person; rows arrive one at a time. `NoteWide` is for `top` | `title`, `rows` [{`text`, `value`, `tone`, `at`, `tick`, `strike`}], `note`, `noteAt`, `source`, `tone` (top line), `size` (54), `across` (rows side by side, for `NoteWide`), `ring` (countdown seconds for "pause and check"), `carryIn`/`carryOut` (the same card continues from or into the next scene) |
 | `EndPanel` | End screen beside the characters, with an empty box for YouTube's next-video element | `title`, `next`, `subscribeAt` |
 | `SourceTag` | Where it's from; the only place a bank name appears | `text`, `note` (e.g. "past offer, Jan–Feb 2026") |
+| `SourceNote` | `SourceTag` as a narrow block for `upper-left`/`upper-right`, beside a board | `text`, `note`, `width`, `align` |
 | `RupeeMeter` | Fine Print Scan "Calculate": counts up through steps | `steps` [{`value`, `at`, `label`}], `start`, `tone` (cost), `label` ("Cost #1"), `sign` ("+"/"−"), `formula` ("₹67,491 × 3% = ₹2,025"), `countSeconds` |
 | `MoneyFlow` | "How the machine works" board | `nodes` [{`id`, `who`, `label`, `pose`, `tone`, `at`, `poseAt` [{at, pose}], `bag` ("₹4,420")}], `arrows` [{`from`, `to`, `label`, `tone`, `at`, `curve`}], `title` |
 | `Character` | Rahul, salesperson, cashier, bank, shop, govt chair, lender, insurer, unknown | `who`, `pose` (`idle`/`talk`/`shock`/`happy`/`point`/`hidden`), `label`, `tone`, `flip`, `bob` |
@@ -34,8 +35,19 @@ Slots (16:9 → 9:16): `full`, `center`, `left`, `right`, `top`, `bottom`, `lowe
 | `Countdown` | Pause-and-check ring | `from` (5), `label` |
 | `Stamp` | "SCREENSHOT THIS", "NOT FREE" | `text`, `tone`, `rotate` |
 | `Checklist` | The fix, with stamp | `title`, `items` [{`text`, `sub`, `at`}], `stamp`, `stampAt` |
-| `TrapScore` | The badge | `score` (1–10), `verdict`, `compact` |
-| `TrapPending` | The same badge still empty ("?"), small in the top-right corner, to keep the loop open before the reveal | `carryIn`/`carryOut` |
+| `TrapScore` | The badge | `score` (1–10), `scoreAt` (shows "?" until then), `verdict`, `compact` |
+| `TrapPending` | The same badge still empty ("?"), small in a top corner, to keep the loop open before the reveal | `side` (`right`/`left`), `carryIn`/`carryOut` |
+| `UmpireCall` | The umpire's verdict across the top: NO-BALL!, LEGAL | `text`, `tone`, `sub`, `arm` |
+| `BallCard` | "Legal ya no-ball?" quiz card: a line the agent says, facts, countdown, verdict | `n`, `time`, `from`, `text`, `textAt`, `facts` [{`text`, `value`, `at`, `tone`}], `askAt`, `answerAt`, `answer`, `tone`, `why`, `whyAt`, `source` |
+| `DayDial` | A 24-hour dial with the allowed hours in green and a hand | `from`, `to`, `arcAt`, `hand`, `handAt`, `verdict`, `verdictAt`, `note`, `noteAt`, `source` |
+| `OverCard` | The fix as one over: balls ticked off, one step at a time | `title`, `names`, `step`, `head`, `lines` [{`text`, `at`, `tone`}], `source`, `note`, `noteAt` |
+| `CallScreen` | Incoming call, then a list of what the caller does | `time`, `name`, `quote`, `quoteAt`, `calls` [{`icon`, `text`, `at`, `tone`}], `note`, `noteAt` |
+| `Gallery` | A phone gallery full of screenshots | `title`, `note` |
+| `CoinShare` | A pile of coins, then the share that goes to someone else | `title`, `count`, `mine`, `splitAt`, `from`, `to`, `toAt`, `zeroAt`, `zeroFrom`, `zeroTo`, `source` |
+| `CreditReport` | A generic credit report with a status stamp that can change | `first`, `firstTone`, `firstSub`, `firstAt`, `second`, `secondTone`, `secondSub`, `secondAt`, `foot`, `footAt`, `source` |
+| `Shower` | Rupee notes or confetti drifting down (slot `full`, first in `layers`) | `kind` (`notes`, `confetti`), `count`, `pour` (seconds of new ones), `early` (seconds already falling at the start), `avoid` (columns with faces, `[[x0, x1]]` in pixels) |
+| `Pulse` | The edges glow once, for a hit without a camera shake (slot `full`, first in `layers`) | `tone`, `strength` |
+| `DreamFrame` | Soft edge that says "this is in his head" | `label` |
 | `Logo` | ₹ mark | `size` |
 | `Sting` | 3 s channel sting (slot ignored, full frame) | none |
 | `EndCard` | `mode: "long"` end-screen backdrop; `"short"` is added to Shorts automatically | `mode`, `next`, `line` |

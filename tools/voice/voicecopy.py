@@ -11,9 +11,20 @@ import json
 import re
 from pathlib import Path
 
-CUES = ["laughs", "excited", "sarcastic", "shocked", "whispering", "sighs", "warm"]  # tested, Bible §9
+CUE_OK = re.compile(r"[a-z]+(,? [a-z]+){0,8}")  # an acting note in plain English: "shocked", "very excited, loud", "building panic, faster and faster"
 CUE = re.compile(r"\[([^\]]*)\]")
 WORD = re.compile(r"\S*\w\S*")
+
+
+def passages(ids: list[str], copy: dict) -> list[list[str]]:
+    """Scenes voiced in one go: `"join": true` carries on in the same breath as the scene before."""
+    out: list[list[str]] = []
+    for i in ids:
+        if out and copy[i].get("join"):
+            out[-1].append(i)
+        else:
+            out.append([i])
+    return out
 
 
 def words(text: str) -> list[str]:
@@ -39,9 +50,11 @@ def problems(scene: dict, copy: dict) -> list[str]:
     out, say = [], c["say"]
     if squash(c.get("vo", "")) != squash(scene["vo"]):
         out.append("the script line changed after this voice copy was written")
-    bad = [t for t in CUE.findall(say) if t not in CUES]
+    bad = [t for t in CUE.findall(say) if not CUE_OK.fullmatch(t)]
     if bad:
-        out.append(f"untested cue(s) {bad}; use {CUES}")
+        out.append(f"unclear cue(s) {bad}; use a few plain lower-case English words")
+    if re.search(r"\][\s]*\[[^\]]*\]\s*ई-एम-आई", say):
+        out.append("two cues right before ई-एम-आई: the clone swallows its start")
     body = CUE.sub(" ", say)
     if re.search(r"[A-Za-z0-9₹%]", body):
         out.append("has Latin letters, digits or symbols; write everything in Devanagari words")

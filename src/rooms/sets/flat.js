@@ -34,9 +34,9 @@ export function flat(E, time = "night") {
   const live = [
     P.chai(S, 1.45, 0.57, Z + 0.85),
     P.plant(S, 2.75, Z + 0.75),
-    P.wallClock(S, 2.65, 2.55, Z + 0.13),
     P.curtains(S, 0, 3.05, Z + 0.25, 2.9),
     P.ceilingFan(S, 0, 3.0, Z + 2.6),
   ];
-  return { scene: S, exposure: night ? 1.05 : 0.95, update: (t) => live.forEach((f) => f(t)) };
+  const clock = P.wallClock(S, 2.62, 2.5, Z + 0.14, 1.35);
+  return { scene: S, exposure: night ? 1.05 : 0.95, update: (t, p) => { live.forEach((f) => f(t)); clock(t, p("clock", null)); } };
 }

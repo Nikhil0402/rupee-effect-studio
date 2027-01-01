@@ -112,6 +112,7 @@ const video = VideoSchema.parse({
   slug, title, format,
   targetSeconds: blocks.length ? Math.max(...blocks.map((b) => b.end)) : undefined,
   ...(prev?.music ? { music: prev.music } : {}),
+  ...(prev?.beds ? { beds: prev.beds } : {}),
   ...(prev?.endScreen ? { endScreen: prev.endScreen } : {}),
   scenes,
 });
