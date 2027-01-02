@@ -6,7 +6,10 @@
     "notes": "\"Go ahead with voice over and make ki mistake\" (read as: make no mistake)"
   },
   "g2": {
-    "approved": false
+    "approved": true,
+    "by": "Nikhil",
+    "at": "2027-01-02T07:51:46Z",
+    "notes": "\"its approved lets go ahead\" (voiceover v2, voice A)"
   },
   "g3": {
     "approved": false

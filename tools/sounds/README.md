@@ -7,6 +7,7 @@ Every file in `public/sounds/` except `sting.mp3` and `end-theme.mp3` is made in
 | Phone | `ring`, `buzz`, `message` |
 | Cricket | `bat`, `bounce`, `whistle` (no-ball), `cheer`, `flip` (scoreboard), `chalk` |
 | Money | `coin`, `coins`, `cash` |
+| Home | `bangles` (aunty), `clasp` (her handbag), `doorbell`, `bite` |
 | Paper | `pen` (highlighter on a clause), `strike`, `stamp`, `paper` |
 | Door | `knock`, `bang`, `door`, `steps` |
 | Feeling | `boom`, `riser`, `womp`, `shimmer`, `scratch`, `drumroll`, `dhol` |

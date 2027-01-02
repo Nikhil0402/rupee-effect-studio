@@ -19,7 +19,7 @@
     {
      "c": "NoteCard",
      "slot": "right",
-     "at": 1.18,
+     "at": 1.2,
      "props": {
       "title": "Loan app",
       "tone": "cost",
@@ -36,7 +36,7 @@
         "text": "Account mein",
         "value": "₹97,640",
         "tone": "cost",
-        "at": 2.56
+        "at": 2.24
        }
       ],
       "carryOut": true
@@ -72,22 +72,34 @@
        "expr": "happy"
       },
       {
-       "at": 3.06,
+       "at": 3.16,
        "pose": "phone",
        "look": "phone"
       },
       {
-       "at": 4.24,
+       "at": 3.94,
        "expr": "shock"
       },
       {
-       "at": 5.16,
+       "at": 5.48,
        "look": "camera"
       }
      ]
     },
     "speaker": "none"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/coins.mp3",
+     "at": 1.45,
+     "volume": 0.22
+    },
+    {
+     "src": "sounds/tick.mp3",
+     "at": 3.59,
+     "volume": 0.17
+    }
+   ]
   },
   {
    "id": "s02",
@@ -97,6 +109,12 @@
     "[ON-SCREEN: 0:08 \"EMI: poore ₹1,00,000 pe\"]"
    ],
    "layers": [
+    {
+     "c": "Pulse",
+     "slot": "full",
+     "at": 0.69,
+     "props": {}
+    },
     {
      "c": "NoteCard",
      "slot": "right",
@@ -123,7 +141,7 @@
         "text": "EMI: poore",
         "value": "₹1,00,000 pe",
         "tone": "cost",
-        "at": 0.68
+        "at": 0.64
        }
       ]
      }
@@ -138,7 +156,7 @@
     "cast": {
      "rahul": [
       {
-       "at": 0.78,
+       "at": 0.74,
        "pose": "shrug",
        "expr": "shock"
       }
@@ -151,7 +169,14 @@
       "cold": 0.35
      }
     ]
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/boom.mp3",
+     "at": 0.69,
+     "volume": 0.3
+    }
+   ]
   },
   {
    "id": "s03",
@@ -165,26 +190,26 @@
      "c": "OfferRow",
      "slot": "top",
      "at": 0.1,
-     "until": 7.6,
+     "until": 7.46,
      "props": {
       "items": [
        {
         "did": "Recharge kiya",
         "icon": "✓",
         "at": 0.2,
-        "offerAt": 1.08
+        "offerAt": 1.12
        },
        {
         "did": "Shopping ki",
         "icon": "✓",
-        "at": 2.22,
-        "offerAt": 2.84
+        "at": 2.18,
+        "offerAt": 2.82
        },
        {
         "did": "Dost ko paise",
         "icon": "✓",
-        "at": 4.16,
-        "offerAt": 6.54
+        "at": 3.98,
+        "offerAt": 6.4
        }
       ]
      }
@@ -200,11 +225,11 @@
       "shot": "stage"
      },
      {
-      "at": 7.4,
+      "at": 7.26,
       "shot": "stage"
      },
      {
-      "at": 11.32,
+      "at": 12.38,
       "shot": "mid:rahul"
      }
     ],
@@ -225,7 +250,7 @@
        "look": "camera"
       },
       {
-       "at": 9.02,
+       "at": 9.6,
        "pose": "explain",
        "look": "rahul"
       }
@@ -258,26 +283,26 @@
        "mark": "lane-left"
       },
       {
-       "at": 2.22,
+       "at": 2.18,
        "look": "right",
        "expr": "neutral",
        "pose": "rest"
       },
       {
-       "at": 3.86,
+       "at": 3.68,
        "mark": "lane"
       },
       {
-       "at": 6.54,
+       "at": 6.4,
        "expr": "worry",
        "look": "camera"
       },
       {
-       "at": 9.32,
+       "at": 9.9,
        "look": "aunty2"
       },
       {
-       "at": 10.52,
+       "at": 11.04,
        "look": "camera",
        "pose": "shrug",
        "expr": "worry"
@@ -289,11 +314,33 @@
       "who": "none"
      },
      {
-      "at": 9.22,
+      "at": 9.8,
       "who": "aunty2"
      }
     ]
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/message.mp3",
+     "at": 1.12,
+     "volume": 0.18
+    },
+    {
+     "src": "sounds/message.mp3",
+     "at": 2.82,
+     "volume": 0.2
+    },
+    {
+     "src": "sounds/message.mp3",
+     "at": 6.4,
+     "volume": 0.23
+    },
+    {
+     "src": "sounds/bangles.mp3",
+     "at": 9.6,
+     "volume": 0.22
+    }
+   ]
   },
   {
    "id": "s04",
@@ -306,7 +353,7 @@
     {
      "c": "NoteCard",
      "slot": "right",
-     "at": 2.08,
+     "at": 2.26,
      "props": {
       "title": "Aaj ka hisaab",
       "tone": "catch",
@@ -323,11 +370,11 @@
        {
         "text": "3 number",
         "tone": "catch",
-        "at": 2.08
+        "at": 1.98
        }
       ],
       "note": "Teesra number sabse zaroori",
-      "noteAt": 3.0799999999999996
+      "noteAt": 2.8800000000000003
      }
     }
    ],
@@ -348,7 +395,7 @@
       "shot": "seats-left-far"
      },
      {
-      "at": 8.9,
+      "at": 9.02,
       "shot": "seats-left"
      }
     ],
@@ -362,15 +409,15 @@
        "look": "camera"
       },
       {
-       "at": 1.24,
+       "at": 1.32,
        "expr": "point"
       },
       {
-       "at": 2.18,
+       "at": 2.36,
        "look": "rahul"
       },
       {
-       "at": 5.26,
+       "at": 5.24,
        "look": "camera",
        "expr": "happy"
       }
@@ -383,13 +430,30 @@
        "look": "nikhil"
       },
       {
-       "at": 6.78,
+       "at": 6.82,
        "look": "camera",
        "expr": "happy"
       }
      ]
     }
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tap.mp3",
+     "at": 2.64,
+     "volume": 0.29
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 3.44,
+     "volume": 0.29
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 4.34,
+     "volume": 0.35
+    }
+   ]
   },
   {
    "id": "s05",
@@ -404,7 +468,7 @@
     {
      "c": "GroupChat",
      "slot": "right",
-     "at": 1.38,
+     "at": 1.0,
      "props": {
       "title": "Goa Plan",
       "sub": "2019 se pending",
@@ -417,12 +481,12 @@
        {
         "from": "Neha",
         "text": "Tickets dekh li!",
-        "at": 1.9
+        "at": 2.06
        },
        {
         "text": "Bag pack ho gaya",
         "me": true,
-        "at": 3.0000000000000004
+        "at": 3.18
        }
       ]
      }
@@ -447,7 +511,7 @@
       ]
      },
      {
-      "at": 6.5,
+      "at": 6.93,
       "pos": [
        -0.15,
        1.38,
@@ -476,14 +540,31 @@
        "mark": "rug-left"
       },
       {
-       "at": 4.14,
+       "at": 3.4,
        "pose": "relax",
        "look": "camera"
       }
      ]
     },
     "speaker": "none"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/message.mp3",
+     "at": 1.4,
+     "volume": 0.17
+    },
+    {
+     "src": "sounds/message.mp3",
+     "at": 3.16,
+     "volume": 0.15
+    },
+    {
+     "src": "sounds/shimmer.mp3",
+     "at": 3.35,
+     "volume": 0.18
+    }
+   ]
   },
   {
    "id": "s06",
@@ -497,13 +578,13 @@
     {
      "c": "OfferBanner",
      "slot": "right",
-     "at": 2.22,
+     "at": 2.76,
      "props": {
       "greeting": "Congratulations Rahul!",
       "amount": "₹1,00,000 ready*",
-      "amountAt": 1.6900000000000004,
+      "amountAt": 3.12,
       "line": "Interest 14% se shuru",
-      "lineAt": 4.33,
+      "lineAt": 5.2,
       "source": "Moneyview website: \"Starting from 14% per annum\""
      }
     }
@@ -522,7 +603,7 @@
        "pose": "shrug"
       },
       {
-       "at": 1.74,
+       "at": 2.04,
        "pose": "phone",
        "look": "phone",
        "hold": "",
@@ -530,17 +611,34 @@
        "wear": ""
       },
       {
-       "at": 2.91,
+       "at": 3.76,
        "expr": "happy"
       },
       {
-       "at": 5.22,
+       "at": 6.72,
        "look": "camera"
       }
      ]
     },
     "speaker": "none"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/buzz.mp3",
+     "at": 2.14,
+     "volume": 0.15
+    },
+    {
+     "src": "sounds/whoosh.mp3",
+     "at": 2.76,
+     "volume": 0.22
+    },
+    {
+     "src": "sounds/shimmer.mp3",
+     "at": 6.03,
+     "volume": 0.17
+    }
+   ]
   },
   {
    "id": "s07",
@@ -550,6 +648,22 @@
     "[ON-SCREEN: 0:46 \"14% se shuru\" with source tag \"Moneyview website: 'Starting from 14% per annum'\"]"
    ],
    "layers": [
+    {
+     "c": "Shower",
+     "slot": "full",
+     "at": 5.64,
+     "props": {
+      "kind": "notes",
+      "count": 36,
+      "pour": 1.4,
+      "avoid": [
+       [
+        330,
+        760
+       ]
+      ]
+     }
+    },
     {
      "c": "NoteCard",
      "slot": "right",
@@ -565,23 +679,23 @@
        },
        {
         "text": "Manager ke nakhre",
-        "at": 1.36,
+        "at": 1.56,
         "strike": true
        },
        {
         "text": "Papa ka lecture",
-        "at": 2.8,
+        "at": 2.9,
         "strike": true
        },
        {
         "text": "2 minute, 5 tap",
         "tone": "fix",
-        "at": 3.92
+        "at": 4.1
        },
        {
         "text": "Paisa account mein",
         "tone": "fix",
-        "at": 5.72
+        "at": 5.74
        }
       ]
      }
@@ -595,7 +709,7 @@
     "continue": true,
     "camera": [
      {
-      "at": 6.5,
+      "at": 6.59,
       "shot": "mid:rahul@left"
      }
     ],
@@ -607,19 +721,46 @@
        "expr": "smug"
       },
       {
-       "at": 3.92,
+       "at": 4.1,
        "pose": "phone",
        "look": "phone",
        "expr": "happy"
       },
       {
-       "at": 5.72,
+       "at": 5.74,
        "look": "camera"
       }
      ]
     },
     "speaker": "none"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/strike.mp3",
+     "at": 0.4,
+     "volume": 0.2
+    },
+    {
+     "src": "sounds/strike.mp3",
+     "at": 1.71,
+     "volume": 0.2
+    },
+    {
+     "src": "sounds/strike.mp3",
+     "at": 3.05,
+     "volume": 0.2
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 4.05,
+     "volume": 0.29
+    },
+    {
+     "src": "sounds/cash.mp3",
+     "at": 5.69,
+     "volume": 0.22
+    }
+   ]
   },
   {
    "id": "s08",
@@ -632,7 +773,7 @@
     {
      "c": "PhoneMock",
      "slot": "left",
-     "at": 0.28,
+     "at": 0.24,
      "props": {
       "screen": "message",
       "title": "Loan app",
@@ -650,7 +791,7 @@
       "shot": "pair-right"
      },
      {
-      "at": 6.6,
+      "at": 5.74,
       "shot": "pair-right"
      }
     ],
@@ -663,7 +804,7 @@
        "expr": "happy"
       },
       {
-       "at": 4.6,
+       "at": 4.04,
        "pose": "namaste",
        "look": "down"
       }
@@ -676,14 +817,21 @@
        "expr": "neutral"
       },
       {
-       "at": 4.0,
+       "at": 3.66,
        "look": "camera",
        "expr": "smug",
        "pose": "explain"
       }
      ]
     }
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/message.mp3",
+     "at": 0.24,
+     "volume": 0.17
+    }
+   ]
   },
   {
    "id": "s09",
@@ -694,7 +842,7 @@
     {
      "c": "NoteCard",
      "slot": "right",
-     "at": 3.43,
+     "at": 2.71,
      "props": {
       "tone": "catch",
       "size": 74,
@@ -718,7 +866,7 @@
     "continue": true,
     "camera": [
      {
-      "at": 4.8,
+      "at": 4.35,
       "shot": "mid:nikhil@left"
      }
     ],
@@ -731,7 +879,7 @@
        "expr": "point"
       },
       {
-       "at": 2.86,
+       "at": 2.52,
        "pose": "show",
        "expr": "smug"
       }
@@ -758,7 +906,7 @@
     {
      "c": "ClauseSide",
      "slot": "right",
-     "at": 1.56,
+     "at": 1.78,
      "props": {
       "label": "EK PAYMENT APP KI TERMS",
       "text": "\"a technology platform for display of Loan Facility offers\"",
@@ -783,7 +931,7 @@
     "continue": true,
     "camera": [
      {
-      "at": 11.5,
+      "at": 12.5,
       "shot": "mid:nikhil@left"
      }
     ],
@@ -795,23 +943,30 @@
        "expr": "happy"
       },
       {
-       "at": 1.76,
+       "at": 1.98,
        "pose": "rest",
        "look": "right",
        "expr": "point"
       },
       {
-       "at": 5.42,
+       "at": 6.3,
        "look": "camera",
        "pose": "show"
       },
       {
-       "at": 9.38,
+       "at": 10.72,
        "expr": "smug"
       }
      ]
     }
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/paper.mp3",
+     "at": 1.83,
+     "volume": 0.36
+    }
+   ]
   },
   {
    "id": "s11",
@@ -851,32 +1006,32 @@
     {
      "c": "ClauseSide",
      "slot": "right",
-     "at": 1.16,
-     "until": 9.06,
+     "at": 1.34,
+     "until": 9.28,
      "props": {
       "label": "EK PAYMENT APP KI TERMS",
       "text": "\"a technology platform for display of Loan Facility offers\"",
       "highlights": [
        "display of Loan Facility offers"
       ],
-      "sweepAt": 3.16,
+      "sweepAt": 3.2600000000000002,
       "fontSize": 48,
       "source": "Google Pay Terms, Section 3",
       "meaning": "Matlab: main sirf offer dikhata hoon",
-      "meaningAt": 5.8
+      "meaningAt": 5.960000000000001
      }
     },
     {
      "c": "ClauseSide",
      "slot": "right",
-     "at": 9.16,
+     "at": 9.38,
      "props": {
       "label": "EK PAYMENT APP KI TERMS",
       "text": "\"Google is not a party to such loan agreements\"",
       "highlights": [
        "not a party"
       ],
-      "sweepAt": 1.9399999999999995,
+      "sweepAt": 2.0199999999999996,
       "fontSize": 54,
       "source": "Google Pay Terms, Section 3"
      }
@@ -911,26 +1066,48 @@
        "look": "camera"
       },
       {
-       "at": 2.8,
+       "at": 3.12,
        "look": "right"
       },
       {
-       "at": 6.74,
+       "at": 7.04,
        "look": "camera",
        "pose": "hold"
       },
       {
-       "at": 8.96,
+       "at": 9.18,
        "pose": "explain-left"
       },
       {
-       "at": 10.32,
+       "at": 10.08,
        "pose": "relax",
        "expr": "shock"
       }
      ]
     }
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/paper.mp3",
+     "at": 1.39,
+     "volume": 0.31
+    },
+    {
+     "src": "sounds/pen.mp3",
+     "at": 4.7,
+     "volume": 0.22
+    },
+    {
+     "src": "sounds/paper.mp3",
+     "at": 9.43,
+     "volume": 0.31
+    },
+    {
+     "src": "sounds/pen.mp3",
+     "at": 11.25,
+     "volume": 0.22
+    }
+   ]
   },
   {
    "id": "s13",
@@ -959,7 +1136,7 @@
       ]
      },
      {
-      "at": 3.4,
+      "at": 3.81,
       "pos": [
        0.2,
        1.5,
@@ -982,7 +1159,7 @@
        "look": "camera"
       },
       {
-       "at": 2.54,
+       "at": 2.78,
        "pose": "wave"
       }
      ]
@@ -993,17 +1170,56 @@
       "who": "aunty",
       "text": "App = Rishte wali aunty",
       "tone": "catch",
-      "at": 1.88
+      "at": 2.04
      }
     ]
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/bangles.mp3",
+     "at": 2.88,
+     "volume": 0.31
+    },
+    {
+     "src": "sounds/dhol.mp3",
+     "at": 3.53,
+     "volume": 0.2,
+     "fadeOut": 0.4
+    }
+   ]
   },
   {
    "id": "s14",
    "beat": "machine",
    "vo": "Socho. Aunty photo dikhati hai. \"Beta, bahut achha rishta hai, haath se nikal jaayega!\" Dono taraf baat karati hai. Rishta pakka, aunty khush. Par shaadi kiske saath nibhani hai? Aunty ke saath toh nahi!",
    "notes": [],
-   "layers": [],
+   "layers": [
+    {
+     "c": "Shower",
+     "slot": "full",
+     "at": 7.38,
+     "until": 9.62,
+     "props": {
+      "kind": "confetti",
+      "count": 60,
+      "pour": 1.0,
+      "avoid": [
+       [
+        420,
+        700
+       ],
+       [
+        820,
+        1100
+       ],
+       [
+        1220,
+        1500
+       ]
+      ]
+     }
+    }
+   ],
    "pauseAfter": 0.25,
    "scriptTime": "1:38",
    "room": {
@@ -1027,20 +1243,20 @@
        "look": "aunty"
       },
       {
-       "at": 4.46,
+       "at": 4.56,
        "expr": "shock"
       },
       {
-       "at": 5.4,
+       "at": 5.42,
        "expr": "happy"
       },
       {
-       "at": 9.14,
+       "at": 9.26,
        "look": "camera",
        "expr": "worry"
       },
       {
-       "at": 10.82,
+       "at": 11.76,
        "look": "aunty",
        "expr": "shock"
       }
@@ -1054,23 +1270,23 @@
        "look": "rahul"
       },
       {
-       "at": 5.4,
+       "at": 5.42,
        "pose": "explain",
        "holdLeft": "",
        "look": "lender"
       },
       {
-       "at": 6.18,
+       "at": 6.32,
        "look": "rahul"
       },
       {
-       "at": 7.38,
+       "at": 7.48,
        "pose": "namaste",
        "look": "camera",
        "expr": "happy"
       },
       {
-       "at": 8.96,
+       "at": 9.0,
        "expr": "smug",
        "pose": "rest"
       }
@@ -1088,15 +1304,29 @@
       "who": "none"
      },
      {
-      "at": 1.95,
+      "at": 2.0500000000000003,
       "who": "aunty"
      },
      {
-      "at": 5.300000000000001,
+      "at": 5.32,
       "who": "none"
      }
     ]
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/bangles.mp3",
+     "at": 1.75,
+     "volume": 0.21
+    },
+    {
+     "src": "sounds/dhol.mp3",
+     "at": 7.38,
+     "volume": 0.2,
+     "until": 9.1,
+     "fadeOut": 0.5
+    }
+   ]
   },
   {
    "id": "s15",
@@ -1110,7 +1340,7 @@
     {
      "c": "NoteWide",
      "slot": "top",
-     "at": 6.3,
+     "at": 6.32,
      "props": {
       "title": "Lender kaun?",
       "size": 52,
@@ -1119,16 +1349,16 @@
       "rows": [
        {
         "text": "Paisa uska",
-        "at": 1.78
+        "at": 1.82
        },
        {
         "text": "EMI usko",
-        "at": 3.0
+        "at": 3.06
        },
        {
         "text": "Naam? Padha hi nahi",
         "tone": "catch",
-        "at": 4.74
+        "at": 4.94
        }
       ]
      },
@@ -1161,7 +1391,7 @@
        "pose": "rest"
       },
       {
-       "at": 9.3,
+       "at": 9.38,
        "look": "lender",
        "expr": "worry"
       }
@@ -1173,24 +1403,24 @@
        "expr": "happy"
       },
       {
-       "at": 2.86,
+       "at": 2.88,
        "pose": "wave"
       },
       {
-       "at": 4.86,
+       "at": 4.84,
        "pose": "rest",
        "look": "lender"
       }
      ],
      "lender": [
       {
-       "at": 4.86,
+       "at": 4.84,
        "shade": false,
        "look": "camera",
        "expr": "neutral"
       },
       {
-       "at": 8.08,
+       "at": 8.14,
        "expr": "smug",
        "pose": "show"
       }
@@ -1201,21 +1431,38 @@
      {
       "who": "rahul",
       "text": "1. Aap",
-      "at": 1.64
+      "at": 1.86
      },
      {
       "who": "aunty",
       "text": "2. App (aunty)",
-      "at": 2.96
+      "at": 2.98
      },
      {
       "who": "lender",
       "text": "3. Lender",
       "tone": "catch",
-      "at": 5.22
+      "at": 5.18
      }
     ]
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tap.mp3",
+     "at": 1.81,
+     "volume": 0.29
+    },
+    {
+     "src": "sounds/bangles.mp3",
+     "at": 2.93,
+     "volume": 0.22
+    },
+    {
+     "src": "sounds/stamp.mp3",
+     "at": 5.13,
+     "volume": 0.23
+    }
+   ]
   },
   {
    "id": "s16",
@@ -1230,8 +1477,8 @@
     {
      "c": "ClauseWide",
      "slot": "top",
-     "at": 2.24,
-     "until": 6.8,
+     "at": 1.98,
+     "until": 6.58,
      "props": {
       "label": "SHOPPING APP KI LISTING",
       "text": "\"only provides a platform to facilitate money lending by Regulated Entities\"",
@@ -1246,7 +1493,7 @@
     {
      "c": "NoteWide",
      "slot": "top",
-     "at": 14.2,
+     "at": 13.84,
      "props": {
       "tone": "fix",
       "size": 66,
@@ -1281,7 +1528,7 @@
       "tall": "stage"
      },
      {
-      "at": 16.9,
+      "at": 16.27,
       "pos": [
        -0.3,
        1.5,
@@ -1304,12 +1551,12 @@
        "look": "camera"
       },
       {
-       "at": 6.5,
+       "at": 6.28,
        "pose": "rest",
        "look": "right"
       },
       {
-       "at": 14.0,
+       "at": 13.64,
        "look": "camera",
        "pose": "explain"
       }
@@ -1322,12 +1569,12 @@
        "look": "camera"
       },
       {
-       "at": 6.5,
+       "at": 6.28,
        "expr": "smug",
        "look": "lender"
       },
       {
-       "at": 12.42,
+       "at": 12.06,
        "pose": "show",
        "look": "camera",
        "expr": "happy"
@@ -1341,12 +1588,12 @@
        "look": "camera"
       },
       {
-       "at": 12.62,
+       "at": 12.26,
        "expr": "shock",
        "look": "aunty"
       },
       {
-       "at": 14.0,
+       "at": 13.64,
        "look": "camera",
        "expr": "smug"
       }
@@ -1357,23 +1604,40 @@
       "who": "aunty",
       "text": "App",
       "at": 0.2,
-      "until": 14.0
+      "until": 13.64
      },
      {
       "who": "lender",
       "text": "Lender",
       "at": 0.4,
-      "until": 6.5
+      "until": 6.28
      },
      {
       "who": "lender",
       "text": "Aunty ka beta!",
       "tone": "catch",
-      "at": 12.42,
-      "until": 14.0
+      "at": 12.06,
+      "until": 13.64
      }
     ]
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/pen.mp3",
+     "at": 2.93,
+     "volume": 0.22
+    },
+    {
+     "src": "sounds/womp.mp3",
+     "at": 12.41,
+     "volume": 0.16
+    },
+    {
+     "src": "sounds/tick.mp3",
+     "at": 13.99,
+     "volume": 0.22
+    }
+   ]
   },
   {
    "id": "s17",
@@ -1384,7 +1648,7 @@
     {
      "c": "NoteWide",
      "slot": "top",
-     "at": 1.58,
+     "at": 1.38,
      "props": {
       "tone": "fix",
       "size": 58,
@@ -1393,7 +1657,7 @@
        {
         "text": "Lender se seedha aapke account mein",
         "tone": "fix",
-        "at": 1.9
+        "at": 1.72
        }
       ],
       "source": "RBI, NBFC Credit Facilities Directions 2025, para 10(1)"
@@ -1419,7 +1683,7 @@
        "expr": "neutral"
       },
       {
-       "at": 4.38,
+       "at": 3.98,
        "expr": "happy",
        "look": "camera"
       }
@@ -1432,12 +1696,12 @@
        "look": "lender"
       },
       {
-       "at": 3.98,
+       "at": 3.6,
        "look": "rahul",
        "expr": "worry"
       },
       {
-       "at": 6.0,
+       "at": 5.5,
        "look": "camera",
        "expr": "smug"
       }
@@ -1451,7 +1715,7 @@
        "look": "rahul"
       },
       {
-       "at": 4.38,
+       "at": 3.98,
        "holdLeft": "",
        "pose": "rest"
       }
@@ -1475,11 +1739,23 @@
       "from": "lender",
       "to": "rahul",
       "text": "Loan ka paisa",
-      "at": 3.34,
+      "at": 3.06,
       "tone": "fix"
      }
     ]
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/whoosh.mp3",
+     "at": 3.01,
+     "volume": 0.22
+    },
+    {
+     "src": "sounds/cash.mp3",
+     "at": 4.08,
+     "volume": 0.18
+    }
+   ]
   },
   {
    "id": "s18",
@@ -1493,7 +1769,7 @@
      "c": "NoteWide",
      "slot": "top",
      "at": 0.1,
-     "until": 3.8,
+     "until": 4.24,
      "props": {
       "tone": "catch",
       "size": 42,
@@ -1515,7 +1791,7 @@
         "text": "EMI",
         "value": "Lender ki",
         "tone": "catch",
-        "at": 2.4
+        "at": 2.76
        }
       ]
      }
@@ -1523,7 +1799,7 @@
     {
      "c": "NoteWide",
      "slot": "top",
-     "at": 3.9,
+     "at": 4.34,
      "props": {
       "tone": "catch",
       "size": 68,
@@ -1536,7 +1812,7 @@
        {
         "text": "muft mein?",
         "tone": "catch",
-        "at": 4.72
+        "at": 4.22
        }
       ]
      }
@@ -1561,7 +1837,7 @@
       ]
      },
      {
-      "at": 9.2,
+      "at": 9.27,
       "pos": [
        1.7,
        1.5,
@@ -1592,7 +1868,7 @@
        "look": "camera"
       },
       {
-       "at": 3.7,
+       "at": 4.14,
        "pose": "wave"
       }
      ],
@@ -1604,7 +1880,7 @@
        "look": "camera"
       },
       {
-       "at": 5.96,
+       "at": 6.32,
        "pose": "wave"
       }
      ],
@@ -1618,7 +1894,34 @@
      ]
     },
     "speaker": "none"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tap.mp3",
+     "at": 0.15,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 1.32,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 2.76,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/message.mp3",
+     "at": 6.7,
+     "volume": 0.16
+    },
+    {
+     "src": "sounds/message.mp3",
+     "at": 7.98,
+     "volume": 0.16
+    }
+   ]
   },
   {
    "id": "s19",
@@ -1667,7 +1970,7 @@
        "look": "camera"
       },
       {
-       "at": 1.22,
+       "at": 1.6,
        "hold": "handbag",
        "expr": "smug",
        "look": "right"
@@ -1675,7 +1978,14 @@
      ]
     },
     "speaker": "none"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/clasp.mp3",
+     "at": 1.65,
+     "volume": 0.36
+    }
+   ]
   },
   {
    "id": "s20",
@@ -1686,7 +1996,7 @@
     {
      "c": "NoteCard",
      "slot": "right",
-     "until": 6.53,
+     "until": 6.67,
      "props": {
       "tone": "catch",
       "size": 84,
@@ -1700,13 +2010,13 @@
        }
       ],
       "note": "Company ne khud investors ko bataya tha",
-      "noteAt": 3.54
+      "noteAt": 3.66
      }
     },
     {
      "c": "NoteCard",
      "slot": "right",
-     "at": 6.58,
+     "at": 6.72,
      "props": {
       "title": "Pehle yeh dhoondhte hain",
       "tone": "cost",
@@ -1716,7 +2026,7 @@
         "text": "Gayab",
         "value": "₹2,360",
         "tone": "cost",
-        "at": 1.33
+        "at": 1.82
        }
       ]
      }
@@ -1737,7 +2047,7 @@
     "continue": true,
     "camera": [
      {
-      "at": 9.8,
+      "at": 10.62,
       "shot": "mid:aunty@left"
      }
     ],
@@ -1749,17 +2059,29 @@
        "expr": "smug"
       },
       {
-       "at": 4.06,
+       "at": 4.24,
        "expr": "worry"
       },
       {
-       "at": 6.48,
+       "at": 6.62,
        "expr": "happy"
       }
      ]
     },
     "speaker": "none"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/whoosh.mp3",
+     "at": 6.67,
+     "volume": 0.22
+    },
+    {
+     "src": "sounds/coins.mp3",
+     "at": 8.54,
+     "volume": 0.23
+    }
+   ]
   },
   {
    "id": "s21",
@@ -1781,12 +2103,12 @@
       "rows": [
        {
         "text": "Number 1",
-        "at": 0.71
+        "at": 1.06
        },
        {
         "text": "Haath mein kitna aaya?",
         "tone": "catch",
-        "at": 1.78
+        "at": 1.74
        }
       ]
      }
@@ -1802,7 +2124,7 @@
       "shot": "window"
      },
      {
-      "at": 3.0,
+      "at": 3.32,
       "shot": "mid:nikhil@right"
      }
     ],
@@ -1816,7 +2138,19 @@
       }
      ]
     }
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/stamp.mp3",
+     "at": 0.1,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 1.16,
+     "volume": 0.29
+    }
+   ]
   },
   {
    "id": "s22",
@@ -1829,18 +2163,18 @@
     {
      "c": "ClauseSide",
      "slot": "left",
-     "at": 0.14,
+     "at": 0.12,
      "props": {
       "label": "CLAUSE 1 · PROCESSING FEE",
       "text": "\"Starts at 2% of the approved loan amount\" … \"will be deducted from your loan amount\"",
       "highlights": [
        "deducted"
       ],
-      "sweepAt": 5.1,
+      "sweepAt": 5.22,
       "fontSize": 44,
       "source": "Moneyview website",
       "meaning": "Matlab: fee pehle hi kat jaayegi",
-      "meaningAt": 7.0
+      "meaningAt": 7.140000000000001
      }
     }
    ],
@@ -1852,7 +2186,7 @@
     "continue": true,
     "camera": [
      {
-      "at": 9.2,
+      "at": 9.63,
       "shot": "mid:nikhil@right"
      }
     ],
@@ -1864,14 +2198,31 @@
        "look": "left"
       },
       {
-       "at": 7.1,
+       "at": 7.24,
        "look": "camera",
        "pose": "shrug",
        "expr": "smug"
       }
      ]
     }
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/paper.mp3",
+     "at": 0.17,
+     "volume": 0.32
+    },
+    {
+     "src": "sounds/pen.mp3",
+     "at": 5.27,
+     "volume": 0.22
+    },
+    {
+     "src": "sounds/scratch.mp3",
+     "at": 8.84,
+     "volume": 0.16
+    }
+   ]
   },
   {
    "id": "s23",
@@ -1891,12 +2242,12 @@
       "steps": [
        {
         "value": 2000,
-        "at": 0.62,
+        "at": 0.64,
         "label": "2% processing fee"
        },
        {
         "value": 2360,
-        "at": 3.75,
+        "at": 4.31,
         "label": "+ 18% GST"
        }
       ],
@@ -1920,7 +2271,7 @@
       "shot": "mid:rahul@right"
      },
      {
-      "at": 7.6,
+      "at": 7.81,
       "shot": "mid:rahul@right"
      }
     ],
@@ -1933,18 +2284,35 @@
        "expr": "neutral"
       },
       {
-       "at": 2.73,
+       "at": 3.04,
        "expr": "worry"
       },
       {
-       "at": 3.3,
+       "at": 3.86,
        "look": "camera",
        "expr": "shock"
       }
      ]
     },
     "speaker": "none"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/coins.mp3",
+     "at": 0.64,
+     "volume": 0.21
+    },
+    {
+     "src": "sounds/coins.mp3",
+     "at": 4.31,
+     "volume": 0.23
+    },
+    {
+     "src": "sounds/cash.mp3",
+     "at": 6.19,
+     "volume": 0.22
+    }
+   ]
   },
   {
    "id": "s24",
@@ -1955,7 +2323,7 @@
     {
      "c": "NoteWide",
      "slot": "top",
-     "at": 3.72,
+     "at": 3.84,
      "props": {
       "tone": "cost",
       "size": 62,
@@ -1967,7 +2335,7 @@
        {
         "text": "Bill: poore pizza ka",
         "tone": "cost",
-        "at": 1.5
+        "at": 1.34
        }
       ]
      },
@@ -1997,7 +2365,7 @@
       ]
      },
      {
-      "at": 6.9,
+      "at": 6.8,
       "pos": [
        0.45,
        1.5,
@@ -2020,7 +2388,7 @@
        "look": "right"
       },
       {
-       "at": 3.16,
+       "at": 3.26,
        "look": "delivery"
       },
       {
@@ -2028,7 +2396,7 @@
        "expr": "shock"
       },
       {
-       "at": 5.52,
+       "at": 5.48,
        "look": "camera",
        "expr": "worry",
        "pose": "shrug"
@@ -2054,7 +2422,24 @@
      ]
     },
     "speaker": "none"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/doorbell.mp3",
+     "at": 2.0,
+     "volume": 0.2
+    },
+    {
+     "src": "sounds/bite.mp3",
+     "at": 4.39,
+     "volume": 0.42
+    },
+    {
+     "src": "sounds/boom.mp3",
+     "at": 5.43,
+     "volume": 0.22
+    }
+   ]
   },
   {
    "id": "s25",
@@ -2067,17 +2452,23 @@
    ],
    "layers": [
     {
+     "c": "Pulse",
+     "slot": "full",
+     "at": 7.37,
+     "props": {}
+    },
+    {
      "c": "ClauseSide",
      "slot": "right",
-     "at": 1.8,
-     "until": 7.37,
+     "at": 1.7,
+     "until": 7.05,
      "props": {
       "label": "RECHARGE APP KI WEBSITE",
       "text": "\"around 2% to 5% of the loan amount and GST\"",
       "highlights": [
        "2% to 5%"
       ],
-      "sweepAt": 2.08,
+      "sweepAt": 2.02,
       "fontSize": 52,
       "source": "Airtel website"
      }
@@ -2085,7 +2476,7 @@
     {
      "c": "NoteCard",
      "slot": "right",
-     "at": 7.42,
+     "at": 7.1,
      "props": {
       "tone": "cost",
       "size": 86,
@@ -2112,7 +2503,7 @@
       "shot": "mid:rahul@left"
      },
      {
-      "at": 11.5,
+      "at": 10.94,
       "shot": "mid:rahul@left"
      }
     ],
@@ -2126,23 +2517,40 @@
        "look": "down"
       },
       {
-       "at": 2.71,
+       "at": 2.64,
        "look": "right"
       },
       {
-       "at": 7.32,
+       "at": 7.0,
        "look": "camera",
        "expr": "shock"
       },
       {
-       "at": 10.46,
+       "at": 9.92,
        "hold": "pizza:2",
        "look": "down"
       }
      ]
     },
     "speaker": "none"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/pen.mp3",
+     "at": 3.82,
+     "volume": 0.22
+    },
+    {
+     "src": "sounds/boom.mp3",
+     "at": 7.37,
+     "volume": 0.28
+    },
+    {
+     "src": "sounds/bite.mp3",
+     "at": 9.92,
+     "volume": 0.39
+    }
+   ]
   },
   {
    "id": "s26",
@@ -2157,7 +2565,7 @@
     {
      "c": "NoteCard",
      "slot": "right",
-     "at": 2.55,
+     "at": 2.61,
      "props": {
       "tone": "catch",
       "size": 60,
@@ -2168,16 +2576,16 @@
        },
        {
         "text": "Short mein: KFS",
-        "at": 2.58
+        "at": 2.32
        },
        {
         "text": "Loan ki kundli",
         "tone": "catch",
-        "at": 4.72
+        "at": 4.1
        }
       ],
       "note": "Kundli dekhe bina rishta?",
-      "noteAt": 6.159999999999999
+      "noteAt": 6.120000000000001
      }
     }
    ],
@@ -2211,13 +2619,13 @@
        "look": "camera"
       },
       {
-       "at": 0.66,
+       "at": 0.78,
        "pose": "hold",
        "hold": "scroll",
        "expr": "point"
       },
       {
-       "at": 10.46,
+       "at": 10.38,
        "look": "rahul",
        "expr": "smug"
       }
@@ -2230,19 +2638,36 @@
        "expr": "neutral"
       },
       {
-       "at": 0.86,
+       "at": 0.98,
        "pose": "rest",
        "look": "nikhil"
       },
       {
-       "at": 10.46,
+       "at": 10.38,
        "look": "camera",
        "expr": "shock"
       }
      ]
     },
     "speaker": "nikhil"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/paper.mp3",
+     "at": 0.88,
+     "volume": 0.4
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 5.03,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/stamp.mp3",
+     "at": 6.81,
+     "volume": 0.24
+    }
+   ]
   },
   {
    "id": "s27",
@@ -2258,7 +2683,7 @@
     {
      "c": "KfsPage",
      "slot": "right",
-     "at": 3.88,
+     "at": 3.26,
      "props": {
       "note": "Sample, illustrative values",
       "source": "Komac Investments (KIFPL), specimen",
@@ -2266,17 +2691,17 @@
        {
         "text": "Loan",
         "value": "₹20,000",
-        "at": 1.8
+        "at": 1.62
        },
        {
         "text": "Time",
         "value": "7 mahine",
-        "at": 2.56
+        "at": 2.74
        },
        {
         "text": "Interest rate",
         "value": "36%",
-        "at": 5.94
+        "at": 5.48
        }
       ],
       "carryOut": true
@@ -2299,11 +2724,11 @@
        "expr": "point"
       },
       {
-       "at": 5.68,
+       "at": 4.88,
        "look": "right"
       },
       {
-       "at": 9.92,
+       "at": 8.84,
        "look": "camera"
       }
      ],
@@ -2314,13 +2739,30 @@
        "expr": "neutral"
       },
       {
-       "at": 9.92,
+       "at": 8.84,
        "expr": "happy"
       }
      ]
     },
     "speaker": "nikhil"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tap.mp3",
+     "at": 4.98,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 6.1,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 8.84,
+     "volume": 0.32
+    }
+   ]
   },
   {
    "id": "s28",
@@ -2361,7 +2803,7 @@
        {
         "text": "APR (asli rate)",
         "value": "59.83%",
-        "at": 1.42,
+        "at": 1.4,
         "revealAt": 60
        }
       ]
@@ -2385,14 +2827,36 @@
      ],
      "rahul": [
       {
-       "at": 2.34,
+       "at": 2.16,
        "look": "up",
        "expr": "worry"
       }
      ]
     },
     "speaker": "nikhil"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tap.mp3",
+     "at": 0.13,
+     "volume": 0.29
+    },
+    {
+     "src": "sounds/tick.mp3",
+     "at": 1.18,
+     "volume": 0.11
+    },
+    {
+     "src": "sounds/tick.mp3",
+     "at": 2.18,
+     "volume": 0.11
+    },
+    {
+     "src": "sounds/tick.mp3",
+     "at": 3.18,
+     "volume": 0.11
+    }
+   ]
   },
   {
    "id": "s29",
@@ -2496,7 +2960,7 @@
         "text": "Interest rate",
         "value": "36%",
         "at": -1,
-        "markAt": 2.14
+        "markAt": 2.38
        },
        {
         "text": "APR (asli rate)",
@@ -2516,7 +2980,7 @@
     "continue": true,
     "camera": [
      {
-      "at": 3.4,
+      "at": 3.8,
       "shot": "pair-left"
      }
     ],
@@ -2530,14 +2994,21 @@
      ],
      "rahul": [
       {
-       "at": 2.14,
+       "at": 2.38,
        "look": "nikhil",
        "expr": "worry"
       }
      ]
     },
     "speaker": "nikhil"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/stamp.mp3",
+     "at": 2.33,
+     "volume": 0.32
+    }
+   ]
   },
   {
    "id": "s31",
@@ -2546,9 +3017,15 @@
    "notes": [],
    "layers": [
     {
+     "c": "Pulse",
+     "slot": "full",
+     "at": 9.57,
+     "props": {}
+    },
+    {
      "c": "NoteCard",
      "slot": "right",
-     "at": 1.06,
+     "at": 0.86,
      "props": {
       "title": "₹20,000 ka loan, 7 mahine",
       "tone": "cost",
@@ -2562,17 +3039,17 @@
        {
         "text": "Dena",
         "value": "₹22,470",
-        "at": 4.28
+        "at": 4.42
        },
        {
         "text": "Kharcha",
         "value": "₹3,886",
         "tone": "cost",
-        "at": 8.06
+        "at": 8.66
        }
       ],
       "note": "Fees bhi isi mein hain",
-      "noteAt": 8.860000000000001,
+      "noteAt": 9.46,
       "source": "wahi sample KFS"
      }
     }
@@ -2587,7 +3064,7 @@
       "shot": "seats-left"
      },
      {
-      "at": 11,
+      "at": 11.85,
       "shot": "seats-left-far"
      }
     ],
@@ -2600,7 +3077,7 @@
        "look": "camera"
       },
       {
-       "at": 7.26,
+       "at": 7.62,
        "look": "rahul"
       }
      ],
@@ -2613,18 +3090,35 @@
        "expr": "neutral"
       },
       {
-       "at": 8.52,
+       "at": 9.1,
        "look": "camera",
        "expr": "worry"
       },
       {
-       "at": 9.22,
+       "at": 9.62,
        "expr": "shock"
       }
      ]
     },
     "speaker": "nikhil"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/coins.mp3",
+     "at": 1.73,
+     "volume": 0.21
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 5.33,
+     "volume": 0.29
+    },
+    {
+     "src": "sounds/boom.mp3",
+     "at": 9.57,
+     "volume": 0.27
+    }
+   ]
   },
   {
    "id": "s32",
@@ -2662,7 +3156,7 @@
     "continue": true,
     "camera": [
      {
-      "at": 2.9,
+      "at": 4.07,
       "shot": "seats-left"
      }
     ],
@@ -2684,7 +3178,19 @@
      ]
     },
     "speaker": "nikhil"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tap.mp3",
+     "at": 0.1,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 0.5,
+     "volume": 0.27
+    }
+   ]
   },
   {
    "id": "s33",
@@ -2699,14 +3205,14 @@
     {
      "c": "ClauseSide",
      "slot": "right",
-     "at": 1.38,
+     "at": 1.7,
      "props": {
       "label": "APR = SAAL KA POORA KHARCHA",
       "text": "\"Annual Percentage Rate (APR) is the annual cost of credit to the borrower which includes interest rate and all other charges…\"",
       "highlights": [
        "interest rate and all other charges"
       ],
-      "sweepAt": 1.8400000000000003,
+      "sweepAt": 2.1199999999999997,
       "fontSize": 41,
       "source": "RBI, KFS circular, 15 Apr 2024, para 3(c)"
      }
@@ -2722,7 +3228,7 @@
       "shot": "pair-left"
      },
      {
-      "at": 7.6,
+      "at": 7.95,
       "shot": "pair-left"
      }
     ],
@@ -2736,7 +3242,7 @@
        "look": "camera"
       },
       {
-       "at": 3.22,
+       "at": 3.82,
        "look": "rahul"
       }
      ],
@@ -2748,12 +3254,24 @@
        "look": "nikhil"
       },
       {
-       "at": 6.56,
+       "at": 6.9,
        "expr": "happy"
       }
      ]
     }
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/paper.mp3",
+     "at": 1.75,
+     "volume": 0.32
+    },
+    {
+     "src": "sounds/pen.mp3",
+     "at": 4.22,
+     "volume": 0.22
+    }
+   ]
   },
   {
    "id": "s34",
@@ -2762,9 +3280,15 @@
    "notes": [],
    "layers": [
     {
+     "c": "Pulse",
+     "slot": "full",
+     "at": 7.53,
+     "props": {}
+    },
+    {
      "c": "NoteCard",
      "slot": "right",
-     "at": 1.36,
+     "at": 1.28,
      "props": {
       "title": "Rahul ka loan",
       "tone": "catch",
@@ -2773,21 +3297,21 @@
        {
         "text": "Banner",
         "value": "14%",
-        "at": 0.7
+        "at": 0.9
        },
        {
         "text": "+ Fee aur GST",
-        "at": 4.36
+        "at": 4.48
        },
        {
         "text": "APR",
         "value": "18.6%",
         "tone": "catch",
-        "at": 6.12
+        "at": 6.1
        }
       ],
       "note": "Hamara hisaab: 12 mahine, fee 2% + GST",
-      "noteAt": 1.6
+      "noteAt": 1.96
      }
     }
    ],
@@ -2799,7 +3323,7 @@
     "continue": true,
     "camera": [
      {
-      "at": 9,
+      "at": 8.96,
       "shot": "pair-left"
      }
     ],
@@ -2820,16 +3344,33 @@
        "expr": "neutral"
       },
       {
-       "at": 6.82,
+       "at": 6.7,
        "look": "camera"
       },
       {
-       "at": 7.68,
+       "at": 7.58,
        "expr": "shock"
       }
      ]
     }
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tap.mp3",
+     "at": 2.33,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 5.91,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/boom.mp3",
+     "at": 7.53,
+     "volume": 0.3
+    }
+   ]
   },
   {
    "id": "s35",
@@ -2844,18 +3385,18 @@
      "c": "RupeeMeter",
      "slot": "left",
      "at": 0.1,
-     "until": 7.39,
+     "until": 7.85,
      "props": {
       "label": "Ek saal ka kharcha",
       "steps": [
        {
         "value": 7745,
-        "at": 1.62,
+        "at": 1.54,
         "label": "Banner ke hisaab se"
        },
        {
         "value": 10105,
-        "at": 5.44,
+        "at": 5.56,
         "label": "Asli: fee + GST ke saath"
        }
       ],
@@ -2865,7 +3406,7 @@
     {
      "c": "NoteCard",
      "slot": "left",
-     "at": 7.44,
+     "at": 7.9,
      "props": {
       "title": "Teesra number",
       "tone": "catch",
@@ -2878,7 +3419,7 @@
        },
        {
         "text": "Banner pe nahi",
-        "at": 2.08
+        "at": 2.2
        }
       ]
      }
@@ -2894,7 +3435,7 @@
       "shot": "mid:rahul@right"
      },
      {
-      "at": 10.4,
+      "at": 11.14,
       "shot": "mid:rahul@right"
      }
     ],
@@ -2907,22 +3448,39 @@
        "expr": "neutral"
       },
       {
-       "at": 4.04,
+       "at": 4.12,
        "look": "left"
       },
       {
-       "at": 5.54,
+       "at": 5.66,
        "expr": "shock"
       },
       {
-       "at": 7.34,
+       "at": 7.8,
        "look": "camera",
        "expr": "worry"
       }
      ]
     },
     "speaker": "none"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tap.mp3",
+     "at": 1.59,
+     "volume": 0.29
+    },
+    {
+     "src": "sounds/coins.mp3",
+     "at": 5.56,
+     "volume": 0.26
+    },
+    {
+     "src": "sounds/stamp.mp3",
+     "at": 7.95,
+     "volume": 0.27
+    }
+   ]
   },
   {
    "id": "s36",
@@ -2936,7 +3494,7 @@
     {
      "c": "NoteCard",
      "slot": "left",
-     "at": 1.52,
+     "at": 1.9,
      "props": {
       "title": "Shopping app ka purana example",
       "tone": "catch",
@@ -2945,27 +3503,27 @@
        {
         "text": "Loan",
         "value": "₹1,02,008",
-        "at": 4.16
+        "at": 4.3
        },
        {
         "text": "Account mein",
         "value": "₹99,581",
-        "at": 6.34
+        "at": 6.64
        },
        {
         "text": "Interest",
         "value": "20.5%",
-        "at": 9.34
+        "at": 10.1
        },
        {
         "text": "APR lagbhag",
         "value": "23.8%",
         "tone": "catch",
-        "at": 13.11
+        "at": 14.0
        }
       ],
       "note": "APR: hamara hisaab",
-      "noteAt": 10.5,
+      "noteAt": 11.42,
       "source": "Flipkart app listing, 2023"
      }
     }
@@ -2986,7 +3544,7 @@
       "shot": "mid:nikhil@right"
      },
      {
-      "at": 18,
+      "at": 19.7,
       "shot": "mid:nikhil@right"
      }
     ],
@@ -2999,26 +3557,48 @@
        "look": "camera"
       },
       {
-       "at": 6.82,
+       "at": 7.7,
        "look": "left"
       },
       {
-       "at": 12.12,
+       "at": 13.42,
        "look": "camera",
        "pose": "rest"
       },
       {
-       "at": 15.03,
+       "at": 16.3,
        "expr": "shock"
       },
       {
-       "at": 15.62,
+       "at": 17.2,
        "pose": "explain-left",
        "expr": "smug"
       }
      ]
     }
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tap.mp3",
+     "at": 6.25,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 8.59,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 12.05,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/stamp.mp3",
+     "at": 16.05,
+     "volume": 0.3
+    }
+   ]
   },
   {
    "id": "s37",
@@ -3032,7 +3612,7 @@
     {
      "c": "NoteCard",
      "slot": "right",
-     "at": 0.48,
+     "at": 0.32,
      "props": {
       "tone": "catch",
       "size": 74,
@@ -3044,7 +3624,7 @@
        },
        {
         "text": "Sabse chhupa hua",
-        "at": 2.0
+        "at": 1.86
        }
       ]
      }
@@ -3069,13 +3649,25 @@
        "look": "camera"
       },
       {
-       "at": 2.04,
+       "at": 1.8,
        "pose": "explain-left",
        "expr": "smug"
       }
      ]
     }
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/scratch.mp3",
+     "at": 0.02,
+     "volume": 0.16
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 0.37,
+     "volume": 0.29
+    }
+   ]
   },
   {
    "id": "s38",
@@ -3090,11 +3682,11 @@
     {
      "c": "GroupChat",
      "slot": "right",
-     "at": 1.2,
+     "at": 1.22,
      "props": {
       "title": "Goa Plan",
       "sub": "2019 se pending",
-      "strikeAt": 7.840000000000001,
+      "strikeAt": 7.34,
       "messages": [
        {
         "text": "Kal 6 baje nikalna hai!",
@@ -3104,12 +3696,12 @@
        {
         "from": "Rohit",
         "text": "Bhai, chhutti approve nahi hui",
-        "at": 2.2199999999999998
+        "at": 1.7
        },
        {
         "text": "Rohit left the group",
         "left": true,
-        "at": 4.38
+        "at": 4.3999999999999995
        },
        {
         "text": "Neha left the group",
@@ -3135,7 +3727,7 @@
       "shot": "mid:rahul@left"
      },
      {
-      "at": 12,
+      "at": 12.61,
       "shot": "mid:rahul@left"
      }
     ],
@@ -3150,33 +3742,60 @@
        "look": "camera"
       },
       {
-       "at": 1.9,
+       "at": 1.96,
        "pose": "phone",
        "hold": "",
        "look": "phone"
       },
       {
-       "at": 5.04,
+       "at": 5.02,
        "expr": "neutral"
       },
       {
-       "at": 7.1,
+       "at": 7.12,
        "expr": "shock"
       },
       {
-       "at": 10.02,
+       "at": 9.22,
        "wear": "",
        "expr": "worry",
        "look": "camera"
       },
       {
-       "at": 10.86,
+       "at": 9.58,
        "pose": "shrug"
       }
      ]
     },
     "speaker": "none"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/message.mp3",
+     "at": 2.06,
+     "volume": 0.18
+    },
+    {
+     "src": "sounds/message.mp3",
+     "at": 5.93,
+     "volume": 0.18
+    },
+    {
+     "src": "sounds/message.mp3",
+     "at": 7.07,
+     "volume": 0.18
+    },
+    {
+     "src": "sounds/strike.mp3",
+     "at": 8.61,
+     "volume": 0.22
+    },
+    {
+     "src": "sounds/womp.mp3",
+     "at": 9.67,
+     "volume": 0.2
+    }
+   ]
   },
   {
    "id": "s39",
@@ -3190,7 +3809,7 @@
      "c": "ClauseSide",
      "slot": "right",
      "at": 0.2,
-     "until": 5.01,
+     "until": 4.81,
      "props": {
       "label": "NUMBER 2 · COOLING-OFF",
       "border": "fix",
@@ -3207,7 +3826,7 @@
     {
      "c": "NoteCard",
      "slot": "right",
-     "at": 5.06,
+     "at": 4.86,
      "props": {
       "title": "Cooling-off period",
       "tone": "fix",
@@ -3220,12 +3839,12 @@
        },
        {
         "text": "Do: principal + utne din ka kharcha",
-        "at": 3.5
+        "at": 3.54
        },
        {
         "text": "Penalty: nahi",
         "tone": "fix",
-        "at": 5.82,
+        "at": 5.86,
         "tick": true
        }
       ]
@@ -3242,7 +3861,7 @@
       "shot": "pair-left"
      },
      {
-      "at": 11.8,
+      "at": 11.76,
       "shot": "pair-left"
      }
     ],
@@ -3255,11 +3874,11 @@
        "expr": "worry"
       },
       {
-       "at": 7.36,
+       "at": 7.26,
        "expr": "happy"
       },
       {
-       "at": 10.98,
+       "at": 10.82,
        "look": "camera"
       }
      ],
@@ -3271,18 +3890,35 @@
        "look": "camera"
       },
       {
-       "at": 4.96,
+       "at": 4.76,
        "look": "rahul"
       },
       {
-       "at": 10.98,
+       "at": 10.82,
        "look": "camera",
        "expr": "happy",
        "pose": "relax"
       }
      ]
     }
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/pen.mp3",
+     "at": 2.6,
+     "volume": 0.22
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 4.91,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/tick.mp3",
+     "at": 10.72,
+     "volume": 0.24
+    }
+   ]
   },
   {
    "id": "s40",
@@ -3296,8 +3932,8 @@
     {
      "c": "NoteCard",
      "slot": "right",
-     "at": 0.14,
-     "until": 5.5,
+     "at": 0.2,
+     "until": 5.86,
      "props": {
       "title": "Ek catch",
       "tone": "catch",
@@ -3305,23 +3941,23 @@
       "rows": [
        {
         "text": "Processing fee",
-        "at": 0.72
+        "at": 0.74
        },
        {
         "text": "Wapas nahi bhi mil sakti",
         "tone": "catch",
-        "at": 1.78
+        "at": 1.74
        }
       ],
       "note": "agar KFS mein pehle se likha ho",
-      "noteAt": 2.66,
+      "noteAt": 2.4200000000000004,
       "source": "RBI, NBFC Credit Facilities Directions 2025, para 11(2)"
      }
     },
     {
      "c": "NoteCard",
      "slot": "right",
-     "at": 5.6,
+     "at": 5.96,
      "props": {
       "tone": "catch",
       "size": 70,
@@ -3334,7 +3970,7 @@
        {
         "text": "Hall ka advance gaya",
         "tone": "catch",
-        "at": 1.58
+        "at": 0.84
        }
       ]
      }
@@ -3350,7 +3986,7 @@
       "shot": "seats-left"
      },
      {
-      "at": 8.4,
+      "at": 7.99,
       "shot": "seats-left"
      }
     ],
@@ -3363,11 +3999,11 @@
        "look": "camera"
       },
       {
-       "at": 0.96,
+       "at": 1.04,
        "expr": "worry"
       },
       {
-       "at": 5.1,
+       "at": 5.46,
        "look": "aunty"
       }
      ],
@@ -3380,12 +4016,12 @@
        "look": "camera"
       },
       {
-       "at": 5.1,
+       "at": 5.46,
        "expr": "worry",
        "look": "rahul"
       },
       {
-       "at": 7.28,
+       "at": 6.9,
        "pose": "shrug",
        "hold": "",
        "expr": "shock",
@@ -3394,7 +4030,29 @@
      ]
     },
     "speaker": "none"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tap.mp3",
+     "at": 0.99,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/stamp.mp3",
+     "at": 1.99,
+     "volume": 0.24
+    },
+    {
+     "src": "sounds/strike.mp3",
+     "at": 6.11,
+     "volume": 0.2
+    },
+    {
+     "src": "sounds/womp.mp3",
+     "at": 7.05,
+     "volume": 0.16
+    }
+   ]
   },
   {
    "id": "s41",
@@ -3431,7 +4089,14 @@
      ]
     },
     "speaker": "none"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/clasp.mp3",
+     "at": 0.45,
+     "volume": 0.45
+    }
+   ]
   },
   {
    "id": "s42",
@@ -3446,16 +4111,16 @@
     {
      "c": "ClauseSide",
      "slot": "right",
-     "at": 1.74,
-     "until": 10.49,
+     "at": 1.62,
+     "until": 10.85,
      "props": {
       "label": "INVESTORS KO KYA BATAYA",
       "text": "\"On disbursement of loans, we make 2.5% to 3.5% of loan value upfront\"",
       "highlights": [
        "2.5% to 3.5%"
       ],
-      "sweepAt": 6.680000000000001,
-      "blurUntil": 6.130000000000001,
+      "sweepAt": 6.92,
+      "blurUntil": 6.37,
       "fontSize": 48,
       "source": "Paytm, Q3 FY2023 earnings release (Dec 2022 quarter)"
      }
@@ -3463,7 +4128,7 @@
     {
      "c": "NoteCard",
      "slot": "right",
-     "at": 10.54,
+     "at": 10.9,
      "props": {
       "title": "Aunty ki fee · ₹1,00,000 pe",
       "tone": "catch",
@@ -3472,7 +4137,7 @@
        {
         "text": "₹2,500 se",
         "tone": "catch",
-        "at": 1.18
+        "at": 0.78
        },
        {
         "text": "₹3,500",
@@ -3481,7 +4146,7 @@
        }
       ],
       "note": "+ collection ka paisa alag (2022 ki report)",
-      "noteAt": 4.520000000000001
+      "noteAt": 4.359999999999999
      }
     }
    ],
@@ -3503,7 +4168,7 @@
       "shot": "mid:aunty@left"
      },
      {
-      "at": 16.4,
+      "at": 16.99,
       "shot": "mid:aunty@left"
      }
     ],
@@ -3514,11 +4179,11 @@
        "expr": "happy"
       },
       {
-       "at": 6.16,
+       "at": 6.32,
        "look": "right"
       },
       {
-       "at": 10.44,
+       "at": 10.8,
        "look": "camera",
        "expr": "smug"
       },
@@ -3529,7 +4194,24 @@
      ]
     },
     "speaker": "none"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/pen.mp3",
+     "at": 8.59,
+     "volume": 0.22
+    },
+    {
+     "src": "sounds/cash.mp3",
+     "at": 11.63,
+     "volume": 0.24
+    },
+    {
+     "src": "sounds/coins.mp3",
+     "at": 14.09,
+     "volume": 0.22
+    }
+   ]
   },
   {
    "id": "s43",
@@ -3540,7 +4222,7 @@
     {
      "c": "NoteWide",
      "slot": "top",
-     "at": 2.68,
+     "at": 2.8,
      "props": {
       "tone": "catch",
       "size": 54,
@@ -3555,11 +4237,11 @@
         "text": "Loan milte hi fee",
         "value": "App ki",
         "tone": "catch",
-        "at": 2.9
+        "at": 2.42
        }
       ],
       "note": "Us company ki 2022 ki report ke hisaab se",
-      "noteAt": 3.2000000000000006
+      "noteAt": 2.72
      }
     }
    ],
@@ -3573,7 +4255,7 @@
       "shot": "stage"
      },
      {
-      "at": 7.4,
+      "at": 6.93,
       "shot": "wide"
      }
     ],
@@ -3618,13 +4300,30 @@
        "look": "camera"
       },
       {
-       "at": 4.82,
+       "at": 4.62,
        "pose": "relax",
        "expr": "point"
       }
      ]
     }
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tap.mp3",
+     "at": 2.9,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/coins.mp3",
+     "at": 5.37,
+     "volume": 0.23
+    },
+    {
+     "src": "sounds/bangles.mp3",
+     "at": 6.25,
+     "volume": 0.21
+    }
+   ]
   },
   {
    "id": "s44",
@@ -3638,7 +4337,7 @@
     {
      "c": "ClauseWide",
      "slot": "top",
-     "at": 0.98,
+     "at": 0.82,
      "props": {
       "label": "RBI KA RULE: APP KI FEE",
       "text": "\"paid directly by the NBFC and are not charged to or collected from the borrowers separately by LSP\"",
@@ -3649,7 +4348,7 @@
       "fontSize": 36,
       "source": "RBI, NBFC Credit Facilities Directions 2025, para 10(4)",
       "meaning": "LSP = loan app. Uski fee lender dega, aap nahi.",
-      "meaningAt": 4.9399999999999995
+      "meaningAt": 5.3999999999999995
      }
     }
    ],
@@ -3672,16 +4371,16 @@
        "look": "camera"
       },
       {
-       "at": 2.48,
+       "at": 2.5,
        "expr": "happy"
       },
       {
-       "at": 6.9,
+       "at": 7.12,
        "look": "lender",
        "expr": "neutral"
       },
       {
-       "at": 8.72,
+       "at": 8.9,
        "expr": "shock",
        "look": "camera"
       }
@@ -3694,7 +4393,7 @@
        "look": "lender"
       },
       {
-       "at": 6.9,
+       "at": 7.12,
        "pose": "rest",
        "look": "camera"
       }
@@ -3707,7 +4406,7 @@
        "look": "aunty"
       },
       {
-       "at": 6.9,
+       "at": 7.12,
        "look": "camera",
        "expr": "smug"
       }
@@ -3736,18 +4435,40 @@
       "from": "lender",
       "to": "aunty",
       "text": "Fee",
-      "at": 5.62,
-      "until": 8.72
+      "at": 5.92,
+      "until": 8.9
      },
      {
       "from": "rahul",
       "to": "lender",
       "text": "Interest + fee",
-      "at": 8.82,
+      "at": 9.0,
       "tone": "cost"
      }
     ]
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/paper.mp3",
+     "at": 0.82,
+     "volume": 0.31
+    },
+    {
+     "src": "sounds/pen.mp3",
+     "at": 2.07,
+     "volume": 0.22
+    },
+    {
+     "src": "sounds/whoosh.mp3",
+     "at": 5.97,
+     "volume": 0.2
+    },
+    {
+     "src": "sounds/coins.mp3",
+     "at": 9.0,
+     "volume": 0.26
+    }
+   ]
   },
   {
    "id": "s45",
@@ -3768,7 +4489,7 @@
       "shot": "trio"
      },
      {
-      "at": 9.8,
+      "at": 11.26,
       "pos": [
        -0.1,
        1.35,
@@ -3791,16 +4512,16 @@
        "look": "camera"
       },
       {
-       "at": 1.56,
+       "at": 2.5,
        "look": "right"
       },
       {
-       "at": 3.46,
+       "at": 4.54,
        "look": "camera",
        "expr": "point"
       },
       {
-       "at": 8.84,
+       "at": 10.14,
        "pose": "show"
       }
      ],
@@ -3813,11 +4534,11 @@
        "look": "camera"
       },
       {
-       "at": 2.0,
+       "at": 3.02,
        "look": "nikhil"
       },
       {
-       "at": 4.62,
+       "at": 5.82,
        "look": "camera",
        "expr": "smug"
       }
@@ -3828,16 +4549,28 @@
       "who": "aunty",
       "text": "Kaam: rishta karana",
       "tone": "catch",
-      "at": 4.92
+      "at": 6.02
      },
      {
       "who": "nikhil",
       "text": "Check karna: aapka kaam",
       "tone": "fix",
-      "at": 7.92
+      "at": 9.08
      }
     ]
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/bangles.mp3",
+     "at": 2.45,
+     "volume": 0.23
+    },
+    {
+     "src": "sounds/tick.mp3",
+     "at": 9.13,
+     "volume": 0.2
+    }
+   ]
   },
   {
    "id": "s46",
@@ -3860,7 +4593,7 @@
        {
         "text": "Problem woh APR jo dekha hi nahi.",
         "tone": "catch",
-        "at": 1.6
+        "at": 1.64
        }
       ]
      }
@@ -3882,7 +4615,7 @@
       "shot": "mid:nikhil@right"
      },
      {
-      "at": 6.0,
+      "at": 6.06,
       "shot": "close:nikhil@right"
      }
     ],
@@ -3895,7 +4628,7 @@
        "look": "camera"
       },
       {
-       "at": 1.8,
+       "at": 1.84,
        "pose": "explain-left",
        "expr": "point"
       }
@@ -3916,7 +4649,7 @@
     {
      "c": "NoteCard",
      "slot": "left",
-     "at": 5.34,
+     "at": 4.94,
      "props": {
       "title": "Accept se pehle",
       "tone": "fix",
@@ -3929,7 +4662,7 @@
        }
       ],
       "note": "Iska screenshot le lo",
-      "noteAt": 1.2200000000000004
+      "noteAt": 1.4199999999999997
      }
     }
    ],
@@ -3956,7 +4689,7 @@
        "look": "nikhil"
       },
       {
-       "at": 3.24,
+       "at": 3.02,
        "expr": "happy"
       }
      ],
@@ -3972,14 +4705,26 @@
        "mark": "by-table"
       },
       {
-       "at": 3.76,
+       "at": 3.46,
        "pose": "explain-left",
        "look": "camera",
        "expr": "point"
       }
      ]
     }
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tap.mp3",
+     "at": 5.04,
+     "volume": 0.29
+    },
+    {
+     "src": "sounds/shimmer.mp3",
+     "at": 6.41,
+     "volume": 0.12
+    }
+   ]
   },
   {
    "id": "s48",
@@ -4005,12 +4750,12 @@
        {
         "text": "Pehle KFS kholo",
         "tone": "fix",
-        "at": 3.8,
+        "at": 3.98,
         "tick": true
        },
        {
         "text": "Phir Accept",
-        "at": 4.54
+        "at": 4.78
        }
       ],
       "source": "RBI, NBFC Responsible Business Conduct Directions 2025, para 29(1)"
@@ -4025,7 +4770,7 @@
     "continue": true,
     "camera": [
      {
-      "at": 6.5,
+      "at": 6.69,
       "shot": "pair-right"
      }
     ],
@@ -4037,7 +4782,7 @@
        "pose": "explain"
       },
       {
-       "at": 3.8,
+       "at": 3.98,
        "look": "rahul",
        "expr": "happy"
       }
@@ -4048,12 +4793,12 @@
        "look": "nikhil"
       },
       {
-       "at": 3.94,
+       "at": 4.18,
        "pose": "phone",
        "look": "phone"
       },
       {
-       "at": 5.3,
+       "at": 5.56,
        "pose": "hold",
        "hold": "scroll",
        "look": "down",
@@ -4061,7 +4806,19 @@
       }
      ]
     }
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/paper.mp3",
+     "at": 5.46,
+     "volume": 0.36
+    },
+    {
+     "src": "sounds/tick.mp3",
+     "at": 3.98,
+     "volume": 0.18
+    }
+   ]
   },
   {
    "id": "s49",
@@ -4080,12 +4837,12 @@
       "rows": [
        {
         "text": "1. Net disbursed amount",
-        "at": 0.6,
+        "at": 0.84,
         "tick": true
        }
       ],
       "note": "Account mein asal mein kitna aayega",
-      "noteAt": 2.44,
+      "noteAt": 2.24,
       "carryIn": false,
       "carryOut": true
      }
@@ -4113,7 +4870,7 @@
       "shot": "mid:nikhil@right"
      },
      {
-      "at": 10,
+      "at": 9.34,
       "shot": "mid:nikhil@right"
      }
     ],
@@ -4126,7 +4883,7 @@
        "look": "camera"
       },
       {
-       "at": 2.44,
+       "at": 2.24,
        "pose": "explain"
       }
      ]
@@ -4137,7 +4894,14 @@
     "open": [
      6
     ]
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tick.mp3",
+     "at": 0.89,
+     "volume": 0.24
+    }
+   ]
   },
   {
    "id": "s50",
@@ -4162,12 +4926,12 @@
        },
        {
         "text": "2. Cooling-off period",
-        "at": 0.46,
+        "at": 0.6,
         "tick": true
        }
       ],
       "note": "Kitne din mein, bina penalty wapas",
-      "noteAt": 2.06,
+      "noteAt": 2.18,
       "carryIn": true,
       "carryOut": true
      }
@@ -4197,13 +4961,20 @@
        "pose": "show-left"
       },
       {
-       "at": 2.06,
+       "at": 2.18,
        "pose": "explain-left",
        "expr": "happy"
       }
      ]
     }
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tick.mp3",
+     "at": 0.65,
+     "volume": 0.24
+    }
+   ]
   },
   {
    "id": "s51",
@@ -4231,12 +5002,12 @@
        },
        {
         "text": "3. APR",
-        "at": 0.62,
+        "at": 0.82,
         "tick": true
        }
       ],
       "note": "Same amount, same time: jiska kam, woh sasta",
-      "noteAt": 4.14,
+      "noteAt": 4.62,
       "carryIn": true,
       "carryOut": true
      }
@@ -4269,7 +5040,7 @@
       "shot": "full:rahul@right"
      },
      {
-      "at": 7.8,
+      "at": 7.99,
       "pos": [
        1.05,
        1.3,
@@ -4292,29 +5063,36 @@
        "look": "left"
       },
       {
-       "at": 1.9,
+       "at": 2.04,
        "pose": "balance",
        "hold": "scroll",
        "holdLeft": "scroll",
        "look": "left"
       },
       {
-       "at": 2.82,
+       "at": 3.0,
        "look": "right"
       },
       {
-       "at": 6.26,
+       "at": 6.3,
        "look": "left",
        "expr": "happy"
       },
       {
-       "at": 7.0,
+       "at": 7.04,
        "look": "camera"
       }
      ]
     },
     "speaker": "none"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tick.mp3",
+     "at": 0.87,
+     "volume": 0.24
+    }
+   ]
   },
   {
    "id": "s52",
@@ -4347,12 +5125,12 @@
        },
        {
         "text": "+ Lender ka naam",
-        "at": 0.36,
+        "at": 0.42,
         "tick": true
        }
       ],
       "note": "Shaadi usi se hai",
-      "noteAt": 2.42,
+      "noteAt": 1.7,
       "carryIn": true
      }
     },
@@ -4387,7 +5165,7 @@
        "look": "camera"
       },
       {
-       "at": 2.42,
+       "at": 1.7,
        "pose": "namaste",
        "expr": "happy"
       }
@@ -4401,7 +5179,20 @@
       "at": 0.1
      }
     ]
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tick.mp3",
+     "at": 0.57,
+     "volume": 0.24
+    },
+    {
+     "src": "sounds/dhol.mp3",
+     "at": 2.0,
+     "volume": 0.16,
+     "fadeOut": 0.5
+    }
+   ]
   },
   {
    "id": "s53",
@@ -4415,7 +5206,7 @@
     {
      "c": "PhoneMock",
      "slot": "right",
-     "at": 1.02,
+     "at": 1.18,
      "props": {
       "screen": "message",
       "title": "App support ko bhejo",
@@ -4444,7 +5235,7 @@
       "shot": "mid:rahul@left"
      },
      {
-      "at": 10,
+      "at": 10.06,
       "shot": "mid:rahul@left"
      }
     ],
@@ -4457,11 +5248,11 @@
        "expr": "neutral"
       },
       {
-       "at": 2.86,
+       "at": 3.0,
        "expr": "happy"
       },
       {
-       "at": 8.49,
+       "at": 8.44,
        "look": "camera"
       }
      ]
@@ -4471,11 +5262,18 @@
       "who": "none"
      },
      {
-      "at": 2.86,
+      "at": 3.0,
       "who": "rahul"
      }
     ]
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/whoosh.mp3",
+     "at": 2.85,
+     "volume": 0.22
+    }
+   ]
   },
   {
    "id": "s54",
@@ -4490,15 +5288,15 @@
      "c": "FeeBounce",
      "slot": "right",
      "at": 0.1,
-     "until": 3.89,
+     "until": 3.95,
      "props": {
-      "hitAt": 2.5
+      "hitAt": 2.04
      }
     },
     {
      "c": "ClauseSide",
      "slot": "right",
-     "at": 3.94,
+     "at": 4.0,
      "props": {
       "label": "RBI KA RULE",
       "text": "\"Any fees, charges, etc. which are not mentioned in the KFS cannot be charged by the NBFC to the borrower…\"",
@@ -4509,7 +5307,7 @@
       "fontSize": 39,
       "source": "RBI, NBFC Responsible Business Conduct Directions 2025, para 29(5)",
       "meaning": "bina aapki clear permission ke",
-      "meaningAt": 1.7000000000000004
+      "meaningAt": 1.5399999999999998
      }
     }
    ],
@@ -4523,7 +5321,7 @@
       "shot": "pair-left"
      },
      {
-      "at": 8.8,
+      "at": 8.53,
       "shot": "pair-left"
      }
     ],
@@ -4536,12 +5334,12 @@
        "expr": "neutral"
       },
       {
-       "at": 1.18,
+       "at": 0.98,
        "expr": "shock",
        "look": "right"
       },
       {
-       "at": 7.64,
+       "at": 7.3,
        "expr": "happy",
        "look": "camera",
        "pose": "rest"
@@ -4555,14 +5353,31 @@
        "look": "rahul"
       },
       {
-       "at": 3.84,
+       "at": 3.9,
        "pose": "explain",
        "expr": "point",
        "look": "camera"
       }
      ]
     }
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/bounce.mp3",
+     "at": 1.99,
+     "volume": 0.28
+    },
+    {
+     "src": "sounds/paper.mp3",
+     "at": 4.05,
+     "volume": 0.31
+    },
+    {
+     "src": "sounds/pen.mp3",
+     "at": 5.2,
+     "volume": 0.22
+    }
+   ]
   },
   {
    "id": "s55",
@@ -4575,7 +5390,7 @@
     {
      "c": "NoteCard",
      "slot": "right",
-     "at": 0.36,
+     "at": 0.4,
      "props": {
       "title": "Phir bhi fee li?",
       "tone": "fix",
@@ -4587,21 +5402,21 @@
        },
        {
         "text": "2. 30 din mein baat nahi bani?",
-        "at": 1.26
+        "at": 1.8
        },
        {
         "text": "3. RBI Ombudsman, free",
         "tone": "fix",
-        "at": 3.2
+        "at": 3.44
        },
        {
         "text": "cms.rbi.org.in",
         "tone": "fix",
-        "at": 3.45
+        "at": 3.69
        }
       ],
       "note": "Kuch chhote lenders is scheme mein cover nahi hote",
-      "noteAt": 3.6500000000000004
+      "noteAt": 3.89
      }
     }
    ],
@@ -4617,7 +5432,7 @@
     "continue": true,
     "camera": [
      {
-      "at": 5.6,
+      "at": 6.13,
       "shot": "pair-left"
      }
     ],
@@ -4630,12 +5445,12 @@
        "expr": "smug"
       },
       {
-       "at": 1.72,
+       "at": 2.3,
        "pose": "explain",
        "expr": "point"
       },
       {
-       "at": 4.94,
+       "at": 5.3,
        "expr": "happy"
       }
      ],
@@ -4646,7 +5461,24 @@
       }
      ]
     }
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tap.mp3",
+     "at": 0.5,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 2.25,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/tick.mp3",
+     "at": 3.89,
+     "volume": 0.24
+    }
+   ]
   },
   {
    "id": "s56",
@@ -4695,7 +5527,7 @@
        "look": "camera"
       },
       {
-       "at": 3.66,
+       "at": 3.64,
        "expr": "smug"
       }
      ],
@@ -4708,13 +5540,22 @@
        "look": "nikhil"
       },
       {
-       "at": 3.66,
+       "at": 3.64,
        "expr": "shock",
        "look": "camera"
       }
      ]
     }
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/drumroll.mp3",
+     "at": 2.46,
+     "volume": 0.32,
+     "until": 3.62,
+     "fadeOut": 0.1
+    }
+   ]
   },
   {
    "id": "s57",
@@ -4725,7 +5566,7 @@
     {
      "c": "TrapScore",
      "slot": "right",
-     "until": 2.73,
+     "until": 2.49,
      "props": {
       "score": 7,
       "verdict": "App wala loan",
@@ -4735,7 +5576,7 @@
     {
      "c": "NoteCard",
      "slot": "right",
-     "at": 2.78,
+     "at": 2.54,
      "props": {
       "tone": "catch",
       "size": 62,
@@ -4749,11 +5590,11 @@
         "text": "KFS",
         "value": "poori kahani",
         "tone": "catch",
-        "at": 2.44
+        "at": 2.16
        }
       ],
       "note": "Jo hum scroll karke nikal jaate hain",
-      "noteAt": 4.880000000000001
+      "noteAt": 4.3
      }
     }
    ],
@@ -4765,7 +5606,7 @@
     "continue": true,
     "camera": [
      {
-      "at": 9,
+      "at": 8.17,
       "shot": "seats-left"
      }
     ],
@@ -4776,12 +5617,12 @@
        "expr": "neutral"
       },
       {
-       "at": 2.78,
+       "at": 2.54,
        "expr": "point",
        "look": "rahul"
       },
       {
-       "at": 5.22,
+       "at": 4.7,
        "look": "camera"
       }
      ],
@@ -4792,13 +5633,25 @@
        "look": "nikhil"
       },
       {
-       "at": 7.66,
+       "at": 6.84,
        "expr": "worry",
        "look": "camera"
       }
      ]
     }
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tap.mp3",
+     "at": 2.59,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 4.65,
+     "volume": 0.27
+    }
+   ]
   },
   {
    "id": "s58",
@@ -4814,7 +5667,7 @@
     {
      "c": "NoteWide",
      "slot": "top",
-     "at": 1.42,
+     "at": 1.46,
      "props": {
       "tone": "catch",
       "size": 62,
@@ -4826,7 +5679,7 @@
        {
         "text": "Comment mein number likho",
         "tone": "catch",
-        "at": 3.88
+        "at": 3.58
        }
       ]
      },
@@ -4851,7 +5704,7 @@
       "shot": "stage"
      },
      {
-      "at": 10.6,
+      "at": 10.59,
       "shot": "wide"
      }
     ],
@@ -4872,7 +5725,7 @@
        "look": "camera"
       },
       {
-       "at": 8.48,
+       "at": 8.26,
        "pose": "wave"
       }
      ],
@@ -4884,7 +5737,7 @@
        "look": "camera"
       },
       {
-       "at": 8.48,
+       "at": 8.26,
        "pose": "wave"
       }
      ],
@@ -4904,26 +5757,58 @@
        "expr": "neutral"
       },
       {
-       "at": 2.54,
+       "at": 2.48,
        "mark": "lane"
       },
       {
-       "at": 3.12,
+       "at": 2.92,
        "expr": "shock"
       },
       {
-       "at": 5.4,
+       "at": 5.14,
        "look": "camera",
        "expr": "happy"
       },
       {
-       "at": 8.48,
+       "at": 8.26,
        "pose": "shrug"
       }
      ]
     },
     "speaker": "none"
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tap.mp3",
+     "at": 1.56,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/message.mp3",
+     "at": 2.92,
+     "volume": 0.13
+    },
+    {
+     "src": "sounds/message.mp3",
+     "at": 3.47,
+     "volume": 0.15
+    },
+    {
+     "src": "sounds/message.mp3",
+     "at": 4.02,
+     "volume": 0.17
+    },
+    {
+     "src": "sounds/tick.mp3",
+     "at": 5.14,
+     "volume": 0.2
+    },
+    {
+     "src": "sounds/bangles.mp3",
+     "at": 8.21,
+     "volume": 0.23
+    }
+   ]
   },
   {
    "id": "s59",
@@ -4934,7 +5819,7 @@
     {
      "c": "NoteCard",
      "slot": "right",
-     "at": 1.54,
+     "at": 1.34,
      "props": {
       "title": "Aage ek video mein",
       "tone": "catch",
@@ -4947,7 +5832,7 @@
        {
         "text": "60 second ka check",
         "tone": "catch",
-        "at": 1.96
+        "at": 1.9
        }
       ]
      }
@@ -4963,7 +5848,7 @@
       "shot": "mid:nikhil@left"
      },
      {
-      "at": 6.4,
+      "at": 5.95,
       "shot": "mid:nikhil@left"
      }
     ],
@@ -4976,17 +5861,29 @@
        "look": "camera"
       },
       {
-       "at": 2.68,
+       "at": 2.26,
        "pose": "rest"
       },
       {
-       "at": 3.7,
+       "at": 3.44,
        "pose": "explain-left",
        "expr": "happy"
       }
      ]
     }
-   }
+   },
+   "sounds": [
+    {
+     "src": "sounds/tap.mp3",
+     "at": 1.44,
+     "volume": 0.27
+    },
+    {
+     "src": "sounds/tap.mp3",
+     "at": 3.29,
+     "volume": 0.29
+    }
+   ]
   },
   {
    "id": "s60",
@@ -5015,7 +5912,7 @@
       "shot": "pair-left"
      },
      {
-      "at": 16.4,
+      "at": 15.98,
       "shot": "pair-left"
      }
     ],
@@ -5029,7 +5926,7 @@
        "look": "camera"
       },
       {
-       "at": 2.72,
+       "at": 2.6,
        "expr": "smug"
       },
       {
@@ -5051,7 +5948,7 @@
        "look": "nikhil"
       },
       {
-       "at": 2.72,
+       "at": 2.6,
        "expr": "shock",
        "look": "camera"
       },
@@ -5077,9 +5974,297 @@
       "volume": 0.4
      },
      "fadeOut": 2.5
+    },
+    {
+     "src": "sounds/whoosh.mp3",
+     "at": 0.3,
+     "volume": 0.2
     }
    ],
    "minDuration": 16.6
+  }
+ ],
+ "beds": [
+  {
+   "src": "sounds/night.wav",
+   "volume": 0.07,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s01"
+   },
+   "to": {
+    "scene": "s02"
+   }
+  },
+  {
+   "src": "sounds/shop.wav",
+   "volume": 0.18,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s03"
+   },
+   "to": {
+    "scene": "s03"
+   }
+  },
+  {
+   "src": "sounds/night.wav",
+   "volume": 0.07,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s04"
+   },
+   "to": {
+    "scene": "s04"
+   }
+  },
+  {
+   "src": "sounds/gully.wav",
+   "volume": 0.14,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s05"
+   },
+   "to": {
+    "scene": "s09"
+   }
+  },
+  {
+   "src": "sounds/tension.wav",
+   "volume": 0.24,
+   "fadeIn": 1,
+   "fadeOut": 0.3,
+   "from": {
+    "scene": "s10",
+    "at": 1.98
+   },
+   "to": {
+    "scene": "s10",
+    "at": 10.62
+   }
+  },
+  {
+   "src": "sounds/shop.wav",
+   "volume": 0.18,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s12"
+   },
+   "to": {
+    "scene": "s12"
+   }
+  },
+  {
+   "src": "sounds/gully.wav",
+   "volume": 0.14,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s13"
+   },
+   "to": {
+    "scene": "s17"
+   }
+  },
+  {
+   "src": "sounds/shop.wav",
+   "volume": 0.18,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s18"
+   },
+   "to": {
+    "scene": "s18"
+   }
+  },
+  {
+   "src": "sounds/gully.wav",
+   "volume": 0.098,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s19"
+   },
+   "to": {
+    "scene": "s20"
+   }
+  },
+  {
+   "src": "sounds/night.wav",
+   "volume": 0.07,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s21"
+   },
+   "to": {
+    "scene": "s25"
+   }
+  },
+  {
+   "src": "sounds/gully.wav",
+   "volume": 0.14,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s26"
+   },
+   "to": {
+    "scene": "s27"
+   }
+  },
+  {
+   "src": "sounds/tension.wav",
+   "volume": 0.24,
+   "fadeIn": 0.3,
+   "fadeOut": 0.15,
+   "from": {
+    "scene": "s28"
+   },
+   "to": {
+    "scene": "s28"
+   }
+  },
+  {
+   "src": "sounds/night.wav",
+   "volume": 0.07,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s31"
+   },
+   "to": {
+    "scene": "s35"
+   }
+  },
+  {
+   "src": "sounds/tension.wav",
+   "volume": 0.204,
+   "fadeIn": 1,
+   "fadeOut": 0.25,
+   "from": {
+    "scene": "s34",
+    "at": 3.44
+   },
+   "to": {
+    "scene": "s34",
+    "at": 7.48
+   }
+  },
+  {
+   "src": "sounds/shop.wav",
+   "volume": 0.18,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s36"
+   },
+   "to": {
+    "scene": "s36"
+   }
+  },
+  {
+   "src": "sounds/gully.wav",
+   "volume": 0.14,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s37"
+   },
+   "to": {
+    "scene": "s40"
+   }
+  },
+  {
+   "src": "sounds/tension.wav",
+   "volume": 0.24,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4,
+   "from": {
+    "scene": "s41"
+   },
+   "to": {
+    "scene": "s42",
+    "at": 11.58
+   }
+  },
+  {
+   "src": "sounds/shop.wav",
+   "volume": 0.18,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s43"
+   },
+   "to": {
+    "scene": "s43"
+   }
+  },
+  {
+   "src": "sounds/gully.wav",
+   "volume": 0.098,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s44"
+   },
+   "to": {
+    "scene": "s45"
+   }
+  },
+  {
+   "src": "sounds/gully.wav",
+   "volume": 0.14,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s47"
+   },
+   "to": {
+    "scene": "s55"
+   }
+  },
+  {
+   "src": "sounds/night.wav",
+   "volume": 0.07,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s56"
+   },
+   "to": {
+    "scene": "s57"
+   }
+  },
+  {
+   "src": "sounds/shop.wav",
+   "volume": 0.18,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s58"
+   },
+   "to": {
+    "scene": "s58"
+   }
+  },
+  {
+   "src": "sounds/gully.wav",
+   "volume": 0.098,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "from": {
+    "scene": "s59"
+   },
+   "to": {
+    "scene": "s59"
+   }
   }
  ]
 }

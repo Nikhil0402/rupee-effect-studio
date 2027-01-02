@@ -181,6 +181,22 @@ def cheer():  # the gully going wild
     c = np.zeros(len(y))
     for _ in range(150): put(c, band(noise(.05), 700, rng.uniform(2400, 4200)) * env(.05, .0008, curve=10), rng.uniform(.1, 2.6), rng.uniform(.3, 1))
     return room(y * .8 + c / np.abs(c).max() * .6 * e, .6, .35, 5000)
+def bangles():  # aunty's choodiyan: a handful of glass and metal rings sliding down the wrist
+    y = np.zeros(int(1.0 * SR)); a = 0
+    for i in range(16): f = rng.uniform(3800, 6800); put(y, modes(.25, [(f, .035, 1), (f * 1.43, .025, .7), (f * 1.91, .015, .4)], .01), a, rng.uniform(.3, 1) * (1 - i / 24)); a += rng.uniform(.012, .055)
+    return room(y, .12, .12, 9000)
+def clasp():  # handbag snapped open or shut
+    y = np.zeros(int(.5 * SR))
+    for a, g in ((0, .45), (.07, 1)): put(y, modes(.2, [(640, .02, .8), (1710, .03, 1), (2950, .02, .6)], .02) + .5 * band(noise(.2), 800, 6000) * env(.2, .0004, curve=90), a, g)
+    return y + .12 * band(noise(.5), 300, 1800) * np.exp(-((t_(.5) - .16) / .06) ** 2)
+def doorbell():  # ding-dong
+    y = np.zeros(int(1.6 * SR))
+    for a, f in ((0, 830.6), (.38, 659.3)): put(y, modes(1.1, [(f, .34, 1), (f * 2, .16, .35), (f * 3.01, .07, .18), (f * 5.2, .02, .1)]), a)
+    return room(y, .3, .2)
+def bite():  # a mouthful of pizza crust
+    y = np.zeros(int(.5 * SR)); a = 0
+    for i in range(12): d = rng.uniform(.012, .03); put(y, band(noise(.05), 900, 6500) * env(.05, .0006, curve=40), a, rng.uniform(.3, 1) * (1 - i / 16)); a += d
+    return y
 def dhol(beats=12):
     """a dhol at a baraat: thick bass side, sharp stick side"""
     step = 60 / 104 / 3 ; bar = [(0, "B"), (0, "t"), (2, "t"), (3, "B"), (5, "t"), (6, "t"), (8, "t"), (9, "B"), (9, "t"), (11, "t")]; bars = 6; y = np.zeros(int((12 * bars * step + .5) * SR))
@@ -257,7 +273,7 @@ def threat():
     return y
 
 # peak level of each file: rooms and music are far below the effects already, the edit sets the rest
-FX = "ring buzz message knock bang whistle bat bounce coins coin cash pen strike chalk flip stamp door steps paper tick tap whoosh boom riser scratch womp shimmer drumroll cheer dhol".split()
+FX = "ring buzz message knock bang whistle bat bounce coins coin cash pen strike chalk flip stamp door steps paper tick tap whoosh boom riser scratch womp shimmer drumroll cheer dhol bangles clasp doorbell bite".split()
 BEDS = "gully night shop office callcentre tension threat".split()
 
 def save(name):
