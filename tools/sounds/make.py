@@ -220,6 +220,19 @@ def callcentre():
     d = 14; y = voices(d, 16, (95, 230), ((550, 120), (1300, 200), (2400, 250)), .05, 4.2); y /= np.std(y); y = band(y, 200, 2600)
     for s in (2.5, 9): put(y, band(ring(), 500, 3500), s, 1.2)
     return loop(room(y, .4, .4, 2500)[: int(d * SR)])
+def shop():
+    """a phone shop on a market road: people talking far off in waves, horns outside, the till, a phone being tried"""
+    d = 41.5; n = int(d * SR); y = np.zeros(n)
+    for a, l, c in ((0, 9, 6), (7.5, 10, 7), (18, 8, 5), (26.5, 9, 7), (34, 7.5, 6)):
+        v = voices(l, c, (105, 260), ((520, 120), (1250, 200), (2400, 250)), .05, 3.8)[: int(l * SR)]; put(y, v / np.std(v) * np.sin(np.pi * np.arange(len(v)) / len(v)) ** .8, a, .05)
+    y = band(y, 220, 2400); o = np.zeros(n)
+    for a, f, ds in ((4.1, 392, (.16, .28)), (15.2, 440, (.4,)), (23.6, 349, (.14, .14, .3)), (36.8, 415, (.2, .2))):  # horns on the road
+        for l in ds: t = t_(l); put(o, (saw(np.full(len(t), f), k=8) + saw(np.full(len(t), f * 1.26), k=8)) * np.minimum(1, t / .02) * np.minimum(1, (l - t) / .05), a, .09); a += l + .09
+    o = band(o, 250, 1500); q = np.zeros(n)
+    for a in (11.3, 31.2): put(q, cash(), a, .1)
+    for a, ms in ((8.2, (79, 84, 88)), (20.7, (88, 83, 86)), (28.9, (76, 83)), (38.6, (84, 88, 91))):  # demo phones
+        for i, k in enumerate(ms): put(q, modes(.5, [(440 * 2 ** ((k - 69) / 12), .15, 1), (880 * 2 ** ((k - 69) / 12), .06, .3)]), a + i * .13, .08)
+    return loop(room(y + o + q, .8, .6, 3000)[:n])
 
 # ---------- music (soft, looping, only where tension builds)
 N = lambda n: 440 * 2 ** ((n - 69) / 12)
@@ -245,7 +258,7 @@ def threat():
 
 # peak level of each file: rooms and music are far below the effects already, the edit sets the rest
 FX = "ring buzz message knock bang whistle bat bounce coins coin cash pen strike chalk flip stamp door steps paper tick tap whoosh boom riser scratch womp shimmer drumroll cheer dhol".split()
-BEDS = "gully night office callcentre tension threat".split()
+BEDS = "gully night shop office callcentre tension threat".split()
 
 def save(name):
     x = globals()[name](); x = band(x, 35, SR)  # no rumble

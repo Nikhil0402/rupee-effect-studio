@@ -29,12 +29,12 @@ Bank ko yeh bhejo:
 
 Chapters
 0:00 ₹796 kahan se aaye?
-0:21 "No-cost EMI hai na!"
-1:09 Paisa asli mein kaun deta hai
-2:54 Fine print ke teen charges
-5:16 Fayda kiska hota hai
-6:14 Shop pe kya poochna hai
-7:17 Trap Score
+0:23 "No-cost EMI hai na!"
+1:11 Paisa asli mein kaun deta hai
+2:56 Fine print ke teen charges
+5:20 Fayda kiska hota hai
+6:18 Shop pe kya poochna hai
+7:20 Trap Score
 
 Example: ₹1,00,000, 6 mahine, 15% saal ka interest. Aapke bank ke charges alag ho sakte hain.
 
@@ -140,6 +140,7 @@ Educational, not financial advice.
 
 ## 8. Upload checklist (Nikhil, in YouTube Studio)
 
+- [ ] Use only this version (voice A with sound effects, 8:09). The 28 Dec version (8:05) is replaced
 - [ ] Watch `long.mp4` once in full screen (Gate 4)
 - [ ] Open the DBS and Axis pages in the sources. Axis matched on 27 Dec. The DBS offer ran to 26 Dec 2026, so DBS may change or remove that page: save a copy of the PDF now
 - [ ] Upload, paste title, description and tags

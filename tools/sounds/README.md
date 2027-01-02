@@ -14,7 +14,7 @@ Every file in `public/sounds/` except `sting.mp3` and `end-theme.mp3` is made in
 
 | Beds (`.wav`, they loop) | |
 |---|---|
-| Rooms | `gully` (birds, a far-off game), `night` (crickets), `office` (keys), `callcentre` |
+| Rooms | `gully` (birds, a far-off game), `night` (crickets), `shop` (far-off talk, horns, a till, demo phones), `office` (keys), `callcentre` |
 | Music | `tension`, `threat` |
 
 ## In scenes.json

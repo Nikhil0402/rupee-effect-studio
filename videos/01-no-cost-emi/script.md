@@ -133,7 +133,7 @@ Ab fair baat bhi sun lo. Jaldi band karne se aage ka interest aur GST ruk jaaye,
 Toh is zero se fayda kiska hai?
 Bank ko poora interest mila, plus fee. Government ko dono pe GST. Shop ko sale mili, aur interest wala discount uska marketing kharcha hai. Aur aapko? Chhe mahine ka time. Woh bhi kaam ki cheez hai. Bas free nahi hai.
 Lekin ek cheez abhi bhi chhupi hai. Woh kisi statement mein nahi aayegi, kyunki woh charge hai hi nahi. Woh ek discount hai, jo aapko mila hi nahi.
-Isi saal, October aur November mein, ek electronics chain ka offer tha. Kuch select appliances pe, bank card se das hazaar rupaye tak ka instant discount. Aur usi offer ke terms mein likha tha, no-cost EMI pe yeh discount nahi milega.
+Pichhle saal, October aur November mein, ek electronics chain ka offer tha. Kuch select appliances pe, bank card se das hazaar rupaye tak ka instant discount. Aur usi offer ke terms mein likha tha, no-cost EMI pe yeh discount nahi milega.
 [sarcastic] Aapne no-cost chuna, aur discount chup-chaap ghar chala gaya.
 Kabhi no-cost EMI hi sasti padegi, kabhi poora payment. Par dono price saath mein rakhe bina, pata kaise chalega?
 Problem no-cost EMI kabhi thi hi nahi. Problem woh doosra price hai, jo aapko dikhaya nahi gaya.
